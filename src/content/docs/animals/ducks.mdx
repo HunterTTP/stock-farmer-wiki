@@ -19,7 +19,7 @@ Ducks live on water and have no building. A big enough pond gets ducklings on it
 | First duckling | <Fact path="animals.ducks.firstDucklingSeconds" as="duration" /> after the pond first qualifies |
 | Next duckling | Every <Fact path="animals.ducks.nextDucklingSeconds" as="duration" /> while the pond and the farm have room |
 | No room | It tries again <Fact path="animals.ducks.nextDucklingSeconds" as="duration" /> later |
-| Duckling grows up in | <Fact path="animals.livestock.duck.growSeconds" as="duration" /> (<Fact path="animals.meal.speedUpPercent" />% faster while Well Fed) |
+| Duckling grows up in | <Fact path="animals.livestock.duck.growSeconds" as="duration" /> (ducks never get hungry) |
 | Color | One of <Fact path="animals.ducks.colorCount" />, each equally likely |
 
 - A duck gives nothing. Its only use is selling.
@@ -58,7 +58,7 @@ Each pond on a new farm starts with a random number of grown ducks, from none up
 
 ## Selling
 
-A duck or duckling sells for <Fact path="animals.livestock.duck.salePrice" as="money" /> at any age. The sale counts in the day's earnings and frees room for the pond's next duckling. Ducks are the only animals that can be sold.
+A duck or duckling sells for <Fact path="animals.livestock.duck.salePrice" as="money" /> at any age. The sale counts in the day's earnings and frees room for the pond's next duckling.
 
 ## Related pages
 

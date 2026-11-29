@@ -15,15 +15,15 @@ The farm has its own clock. A real second is a minute on it, so one farm day las
 
 - The farm's clock runs only while the game is open. When you open a farm, the clock reads what it read when you left.
 - Crops, animals, workshops and fish timers carry on in real time, whatever the farm's clock says.
-- The clock decides the light, the rain, the seasons, the fireflies, when animals shelter and when wild fish swim away.
+- The clock decides the light, the rain, the fireflies, when animals shelter and when wild fish swim away.
 
 | Farm time | Real time |
 | --- | --- |
 | 1 minute | 1 s |
 | 1 hour | 1 min |
 | 1 day | <Fact path="world.realSecondsPerFarmDay" as="duration" /> |
-| 1 season (<Fact path="world.daysPerSeason" /> days) | <Fact path="world.dayNight.seasonRealSeconds" as="duration" /> |
-| 1 year (<Fact path="world.dayNight.seasonCount" /> seasons) | <Fact path="world.dayNight.yearRealSeconds" as="duration" /> |
+
+Seasons don't follow the clock: each one turns once its Quest Board quests are done, about 2 hours of play (see [Seasons](../seasons/)).
 
 ## Night
 
@@ -53,6 +53,7 @@ On every winter night the northern lights shine over the whole farm.
 - Three bright ribbons of light cross the farm at a slant. Their lower edges roll in big, slow waves, and straight rays stream up from them.
 - The ribbons cast a faint glow on the ground under them. Ponds and lakes keep their stars and do not mirror the aurora.
 - With Reduce Motion on, the aurora holds still.
+- A Winter lasts until its quests are done (see [Seasons](../seasons/)), so it can have any number of nights, each with an aurora. A season can turn during the aurora's hours, and the aurora then starts or stops with it.
 
 ## Midnight
 
@@ -63,10 +64,10 @@ At midnight on the farm's clock the day ends and the next one begins.
 
 ## Day summary
 
-At the start of each day, a summary lists what you sold the day before: each kind of item, biggest earner first, with how many and what they earned, and the total.
+At the start of each day, a card says "Day N has begun!" and, under "Harvested Yesterday", lists everything you harvested or gathered the day before: each kind of item with its picture and how many, the most first. The list scrolls when it is long. A day with no harvest shows only the greeting.
 
-- Sales are crops and other items sold from Storage or on the spot, and ducks sold.
-- Trash and the refunds for destroyed buildings, decorations and fences are not sales.
+- Counted: crops and fruit, animal produce, eggs, fish you land, logs and stone, ore, butterflies and fireflies, and a Tractor's cargo once it is unloaded into Storage.
+- Not counted: things you buy, craft, sell or trash, refunds, and fences and decorations you take back down.
 - The tally starts again from zero after each summary.
 
 ## Related pages

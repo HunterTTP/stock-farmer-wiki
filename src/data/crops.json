@@ -12,8 +12,8 @@
     "seedPrice" : 0,
     "sellValue" : 0.1,
     "unlockLevel" : 1,
-    "xp" : 1,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 30,
@@ -28,8 +28,8 @@
     "seedPrice" : 0.14,
     "sellValue" : 0.3,
     "unlockLevel" : 2,
-    "xp" : 3,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 60,
@@ -44,8 +44,8 @@
     "seedPrice" : 0.33,
     "sellValue" : 0.66,
     "unlockLevel" : 3,
-    "xp" : 4,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 106,
@@ -60,8 +60,8 @@
     "seedPrice" : 0.61,
     "sellValue" : 1.22,
     "unlockLevel" : 5,
-    "xp" : 6,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 140,
@@ -76,8 +76,8 @@
     "seedPrice" : 0.85,
     "sellValue" : 1.7,
     "unlockLevel" : 6,
-    "xp" : 7,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 186,
@@ -92,8 +92,8 @@
     "seedPrice" : 1.18,
     "sellValue" : 2.36,
     "unlockLevel" : 7,
-    "xp" : 8,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 246,
@@ -108,8 +108,8 @@
     "seedPrice" : 1.64,
     "sellValue" : 3.28,
     "unlockLevel" : 9,
-    "xp" : 10,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 326,
@@ -124,8 +124,8 @@
     "seedPrice" : 2.29,
     "sellValue" : 4.58,
     "unlockLevel" : 10,
-    "xp" : 10,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 431,
@@ -140,8 +140,8 @@
     "seedPrice" : 3.18,
     "sellValue" : 6.36,
     "unlockLevel" : 11,
-    "xp" : 10,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 571,
@@ -156,8 +156,8 @@
     "seedPrice" : 4.43,
     "sellValue" : 8.86,
     "unlockLevel" : 13,
-    "xp" : 8,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 757,
@@ -172,8 +172,8 @@
     "seedPrice" : 6.16,
     "sellValue" : 12.32,
     "unlockLevel" : 14,
-    "xp" : 7,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 1003,
@@ -187,9 +187,9 @@
     "plantingName" : "Zucchini Seeds",
     "seedPrice" : 8.58,
     "sellValue" : 17.16,
-    "unlockLevel" : 15,
-    "xp" : 7,
-    "xpAtMaxFade" : 1
+    "unlockLevel" : 16,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 1329,
@@ -203,9 +203,9 @@
     "plantingName" : "Tomato Seeds",
     "seedPrice" : 11.65,
     "sellValue" : 23.3,
-    "unlockLevel" : 17,
-    "xp" : 5,
-    "xpAtMaxFade" : 1
+    "unlockLevel" : 18,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 1762,
@@ -219,9 +219,9 @@
     "plantingName" : "Pepper Seeds",
     "seedPrice" : 15.82,
     "sellValue" : 31.64,
-    "unlockLevel" : 18,
-    "xp" : 5,
-    "xpAtMaxFade" : 2
+    "unlockLevel" : 19,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 2335,
@@ -235,9 +235,9 @@
     "plantingName" : "Eggplant Seeds",
     "seedPrice" : 21.49,
     "sellValue" : 42.98,
-    "unlockLevel" : 19,
-    "xp" : 5,
-    "xpAtMaxFade" : 3
+    "unlockLevel" : 21,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 3094,
@@ -251,9 +251,9 @@
     "plantingName" : "Red Onion Sets",
     "seedPrice" : 29.2,
     "sellValue" : 58.4,
-    "unlockLevel" : 21,
-    "xp" : 4,
-    "xpAtMaxFade" : 4
+    "unlockLevel" : 23,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 4100,
@@ -267,9 +267,9 @@
     "plantingName" : "Strawberry Runners",
     "seedPrice" : 39.66,
     "sellValue" : 79.32,
-    "unlockLevel" : 22,
-    "xp" : 5,
-    "xpAtMaxFade" : 5
+    "unlockLevel" : 24,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 5433,
@@ -283,9 +283,9 @@
     "plantingName" : "Raspberry Canes",
     "seedPrice" : 53.88,
     "sellValue" : 107.76,
-    "unlockLevel" : 23,
-    "xp" : 7,
-    "xpAtMaxFade" : 7
+    "unlockLevel" : 26,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -299,9 +299,9 @@
     "plantingName" : "Blackberry Canes",
     "seedPrice" : 73.19,
     "sellValue" : 146.38,
-    "unlockLevel" : 24,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 27,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -315,9 +315,9 @@
     "plantingName" : "Radish Seeds",
     "seedPrice" : 75.02,
     "sellValue" : 150.04,
-    "unlockLevel" : 25,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 28,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -331,9 +331,9 @@
     "plantingName" : "Turnip Seeds",
     "seedPrice" : 76.9,
     "sellValue" : 153.8,
-    "unlockLevel" : 26,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 29,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -347,9 +347,9 @@
     "plantingName" : "Corn Seeds",
     "seedPrice" : 78.82,
     "sellValue" : 157.64,
-    "unlockLevel" : 27,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 31,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -363,9 +363,9 @@
     "plantingName" : "Pumpkin Seeds",
     "seedPrice" : 80.79,
     "sellValue" : 161.58,
-    "unlockLevel" : 28,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 32,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -379,9 +379,9 @@
     "plantingName" : "Watermelon Seeds",
     "seedPrice" : 82.81,
     "sellValue" : 165.62,
-    "unlockLevel" : 29,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 33,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -395,9 +395,9 @@
     "plantingName" : "Pineapple Crowns",
     "seedPrice" : 84.88,
     "sellValue" : 169.76,
-    "unlockLevel" : 30,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 34,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -411,9 +411,9 @@
     "plantingName" : "Cotton Seeds",
     "seedPrice" : 87,
     "sellValue" : 174,
-    "unlockLevel" : 31,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 36,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -427,9 +427,9 @@
     "plantingName" : "Grape Cuttings",
     "seedPrice" : 89.17,
     "sellValue" : 178.34,
-    "unlockLevel" : 32,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 37,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -443,9 +443,9 @@
     "plantingName" : "Prickly Pear Pads",
     "seedPrice" : 91.4,
     "sellValue" : 182.8,
-    "unlockLevel" : 33,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 38,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "growSeconds" : 7201,
@@ -459,8 +459,8 @@
     "plantingName" : "Coffee Seeds",
     "seedPrice" : 93.69,
     "sellValue" : 187.38,
-    "unlockLevel" : 34,
-    "xp" : 9,
-    "xpAtMaxFade" : 9
+    "unlockLevel" : 40,
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   }
 ]

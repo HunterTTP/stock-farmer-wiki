@@ -130,8 +130,7 @@
       }
     ],
     "name" : "Market Stand",
-    "purpose" : "Offers quests and daily supplies",
-    "quests" : 4,
+    "purpose" : "Sells ore, gems, logs and stone daily",
     "recipes" : [
 
     ],
@@ -144,7 +143,7 @@
   },
   {
     "animals" : "Rabbits",
-    "cost" : 4000,
+    "cost" : 2000,
     "height" : 2,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -179,11 +178,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 8,
+    "unlockLevel" : 10,
     "width" : 3
   },
   {
-    "cost" : 5000,
+    "cost" : 2500,
     "height" : 2,
     "icon" : {
       "height" : 37,
@@ -209,6 +208,13 @@
     ],
     "name" : "Grain Machine",
     "purpose" : "Mills wheat into flour and presses juice",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      625,
+      1500,
+      3000
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Flour",
       "Watermelon Juice",
@@ -218,12 +224,12 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 9,
+    "unlockLevel" : 11,
     "width" : 2
   },
   {
     "animals" : "Sheep",
-    "cost" : 6000,
+    "cost" : 3000,
     "height" : 5,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -258,11 +264,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 10,
+    "unlockLevel" : 13,
     "width" : 4
   },
   {
-    "cost" : 8500,
+    "cost" : 4250,
     "height" : 4,
     "icon" : {
       "height" : 135,
@@ -296,11 +302,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 10,
+    "unlockLevel" : 13,
     "width" : 4
   },
   {
-    "cost" : 1500,
+    "cost" : 750,
     "height" : 5,
     "icon" : {
       "height" : 224,
@@ -335,12 +341,12 @@
       "Tower",
       "Tower and Shed"
     ],
-    "unlockLevel" : 11,
+    "unlockLevel" : 14,
     "width" : 2
   },
   {
     "animals" : "Goats",
-    "cost" : 9500,
+    "cost" : 4750,
     "height" : 5,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -379,11 +385,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 12,
+    "unlockLevel" : 15,
     "width" : 4
   },
   {
-    "cost" : 11000,
+    "cost" : 5500,
     "height" : 1,
     "icon" : {
       "height" : 57,
@@ -423,11 +429,11 @@
       "Front",
       "Back"
     ],
-    "unlockLevel" : 13,
+    "unlockLevel" : 17,
     "width" : 2
   },
   {
-    "cost" : 12500,
+    "cost" : 6250,
     "height" : 2,
     "icon" : {
       "height" : 51,
@@ -457,16 +463,23 @@
     ],
     "name" : "Stone Oven",
     "purpose" : "Bakes bread, smelts ore and cooks preserves",
+    "queueMaxSlots" : 6,
+    "queueSlotCosts" : [
+      1563,
+      3750,
+      7500
+    ],
+    "queueStartingSlots" : 3,
     "recipes" : [
       "Bread",
       "Apple Preserves",
       "Orange Preserves",
       "Peach Preserves",
       "Lemon Preserves",
+      "Banana Preserves",
       "Copper Bar",
       "Iron Bar",
       "Gold Bar",
-      "Banana Preserves",
       "Turnip Soup",
       "Pumpkin Pie",
       "Pineapple Preserves",
@@ -477,12 +490,12 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 14,
+    "unlockLevel" : 18,
     "width" : 3
   },
   {
     "animals" : "Pigs",
-    "cost" : 13000,
+    "cost" : 6500,
     "height" : 5,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -521,12 +534,12 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 14,
+    "unlockLevel" : 20,
     "width" : 4
   },
   {
     "animals" : "Donkeys",
-    "cost" : 14000,
+    "cost" : 7000,
     "height" : 4,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -565,11 +578,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 15,
+    "unlockLevel" : 21,
     "width" : 6
   },
   {
-    "cost" : 15000,
+    "cost" : 7500,
     "height" : 2,
     "icon" : {
       "height" : 57,
@@ -599,6 +612,13 @@
     ],
     "name" : "Woodwork Bench",
     "purpose" : "Saws logs into planks and furniture",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      1875,
+      4500,
+      9000
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Planks",
       "Furniture"
@@ -607,11 +627,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 16,
+    "unlockLevel" : 22,
     "width" : 3
   },
   {
-    "cost" : 20000,
+    "cost" : 10000,
     "height" : 2,
     "icon" : {
       "height" : 41,
@@ -641,6 +661,13 @@
     ],
     "name" : "Tailor Table",
     "purpose" : "Spins wool and cotton into cloth",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      2500,
+      6000,
+      12000
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Wool Cloth",
       "Cloth",
@@ -650,11 +677,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 18,
+    "unlockLevel" : 24,
     "width" : 2
   },
   {
-    "cost" : 22000,
+    "cost" : 11000,
     "height" : 2,
     "icon" : {
       "height" : 37,
@@ -684,6 +711,13 @@
     ],
     "name" : "DIY Crafting Table",
     "purpose" : "Makes bricks, polished gems and pickles",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      2750,
+      6600,
+      13200
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Bricks",
       "Polished Ruby",
@@ -694,12 +728,12 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 19,
+    "unlockLevel" : 25,
     "width" : 2
   },
   {
     "animals" : "Cows",
-    "cost" : 24000,
+    "cost" : 12000,
     "height" : 5,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -738,11 +772,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 19,
+    "unlockLevel" : 27,
     "width" : 10
   },
   {
-    "cost" : 26000,
+    "cost" : 13000,
     "height" : 2,
     "icon" : {
       "height" : 37,
@@ -772,6 +806,13 @@
     ],
     "name" : "Dairy",
     "purpose" : "Turns milk and goat milk into cheese",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      3250,
+      7800,
+      15600
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Cheese",
       "Goat Cheese"
@@ -780,11 +821,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 20,
+    "unlockLevel" : 29,
     "width" : 3
   },
   {
-    "cost" : 28000,
+    "cost" : 14000,
     "height" : 2,
     "icon" : {
       "height" : 32,
@@ -814,6 +855,13 @@
     ],
     "name" : "Cheese Cellar",
     "purpose" : "Ages cheese into pricier aged cheese",
+    "queueMaxSlots" : 5,
+    "queueSlotCosts" : [
+      3500,
+      8400,
+      16800
+    ],
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Aged Cheese"
     ],
@@ -821,11 +869,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 21,
+    "unlockLevel" : 30,
     "width" : 2
   },
   {
-    "cost" : 30000,
+    "cost" : 15000,
     "height" : 4,
     "icon" : {
       "height" : 127,
@@ -862,7 +910,33 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 22,
+    "unlockLevel" : 35,
     "width" : 3
+  },
+  {
+    "cost" : 0,
+    "height" : 2,
+    "icon" : {
+      "height" : 42,
+      "src" : "sprites/buildings/questBoard.png",
+      "width" : 43
+    },
+    "id" : "questBoard",
+    "limit" : 1,
+    "logs" : 0,
+    "materials" : [
+
+    ],
+    "name" : "Quest Board",
+    "purpose" : "Posts delivery orders and farm quests for XP",
+    "recipes" : [
+
+    ],
+    "stones" : 0,
+    "styles" : [
+
+    ],
+    "unlockLevel" : 1,
+    "width" : 2
   }
 ]

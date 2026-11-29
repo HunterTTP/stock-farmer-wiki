@@ -33,7 +33,7 @@
           "width" : 32
         },
         "level" : 3,
-        "unlockLevel" : 8
+        "unlockLevel" : 15
       }
     ]
   },
@@ -73,7 +73,7 @@
           "width" : 23
         },
         "level" : 3,
-        "unlockLevel" : 7
+        "unlockLevel" : 12
       }
     ]
   },
@@ -99,7 +99,7 @@
           "width" : 28
         },
         "level" : 2,
-        "unlockLevel" : 6
+        "unlockLevel" : 10
       },
       {
         "cost" : 2000,
@@ -113,7 +113,7 @@
           "width" : 28
         },
         "level" : 3,
-        "unlockLevel" : 10
+        "unlockLevel" : 19
       }
     ]
   },
@@ -138,7 +138,7 @@
           "width" : 22
         },
         "level" : 2,
-        "unlockLevel" : 5
+        "unlockLevel" : 8
       },
       {
         "cost" : 1500,
@@ -151,7 +151,7 @@
           "width" : 22
         },
         "level" : 3,
-        "unlockLevel" : 9
+        "unlockLevel" : 17
       }
     ]
   },
@@ -176,7 +176,7 @@
           "width" : 29
         },
         "level" : 2,
-        "unlockLevel" : 4
+        "unlockLevel" : 6
       },
       {
         "cost" : 900,
@@ -190,8 +190,21 @@
           "width" : 29
         },
         "level" : 3,
-        "unlockLevel" : 7
+        "unlockLevel" : 14
       }
+    ]
+  },
+  {
+    "gathers" : "Butterflies and fireflies",
+    "icon" : {
+      "height" : 30,
+      "src" : "sprites/tools/net-1.png",
+      "width" : 26
+    },
+    "id" : "net",
+    "name" : "Net",
+    "upgrades" : [
+
     ]
   },
   {
@@ -215,7 +228,7 @@
           "width" : 27
         },
         "level" : 2,
-        "unlockLevel" : 6
+        "unlockLevel" : 8
       },
       {
         "cost" : 600,
@@ -228,21 +241,8 @@
           "width" : 27
         },
         "level" : 3,
-        "unlockLevel" : 8
+        "unlockLevel" : 16
       }
-    ]
-  },
-  {
-    "gathers" : "Butterflies and fireflies",
-    "icon" : {
-      "height" : 30,
-      "src" : "sprites/tools/net-1.png",
-      "width" : 26
-    },
-    "id" : "net",
-    "name" : "Net",
-    "upgrades" : [
-
     ]
   }
 ]

@@ -56,6 +56,13 @@ The chance of each rarity at your level:
 
 The odds shift every <Fact path="fish.spawnRateStep" /> levels and stay put from level <Fact path="fish.spawnRateTopLevel" />. A fish keeps the rarity it was drawn with, so fish already swimming do not change when you level up.
 
+### Quests change the odds
+
+While a Fishing quest on the Quest Board asks for a species and none of it swims wild on your map, about three in every four new fish that appear in ponds and lakes are that species (split evenly if several quests each need one). The rest, and every new fish once one of it is on the map, lean toward the quest's rarity: about three in every five are of that rarity, plus that rarity's usual share of the rest. The rarity one tier above it is likelier too, about one in four, since the next Fishing quest may ask for it; this only counts once Fishing quests can ask for that tier at your level. The rest are drawn by the usual odds above.
+
+- The boost stops as soon as Storage holds every fish the quest still needs, or the row is turned in.
+- It never brings in a rarity that could not appear anyway, and it does not change the fish a new farm starts with.
+
 ## Weight
 
 - Each fish gets a weight in pounds within its kind's range (see [Fish](../fish/)), to one decimal place.

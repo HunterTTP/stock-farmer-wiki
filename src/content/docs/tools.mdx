@@ -33,7 +33,9 @@ The Harvest tool holds one implement at a time. Most gather their own kind of th
 | Fishing Rod | [Fishing](../gathering/fishing/) |
 | Net | [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/) |
 
-- The Scythe and the Bucket can be set to Sell or Store (see [Storage and Selling](../storage-and-selling/#sell-or-store)). The Axe, the Pickaxe and the Net always store. The Fishing Rod asks on each catch. The Watering Can waters farmland and refills at any pond when below full.
+- Every tool starts on Store, sending what it gathers to Storage, where a full Storage refuses the harvest. The Scythe and the Bucket can be set to Sell instead (see [Storage and Selling](../storage-and-selling/#store-or-sell)).
+- The Fishing Rod asks on each catch whether to sell or keep the fish.
+- The Watering Can waters farmland and refills at any pond when below full.
 
 ## Upgrades
 
@@ -41,7 +43,7 @@ Each implement except the Net can be upgraded to Level 2 and then Level 3. The N
 
 <DataTable name="tool-upgrades" />
 
-- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, wool, milk, goat milk or fertilizer gathered. The second item pays or stores like the first and earns no XP, is only taken if it fits in Storage, and a second crop counts toward harvest quests.
+- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, wool, milk, goat milk or fertilizer gathered. The second item pays or stores like the first and earns no XP and is only taken if it fits in Storage.
 - Workshop batches, butterflies and fireflies never give a second item, and neither does the Tractor.
 - Any Axe fells any tree and any Pickaxe breaks any rock or vein. A better one takes fewer passes and gives extra logs or stones from wild trees and plain wild rocks. Planted trees and placed rocks give none.
 - Upgrading the Watering Can raises how many tiles it holds (12, 24 and 48 tiles) and adds a 3×3 splash at Level 3.

@@ -1,18 +1,40 @@
 ---
 title: Feeding
-description: What counts as food, the Well Fed boost and how it is worked out, favorite foods, and crops animals eat on their own.
+description: Hunger, feeding by hand and from the menu, what counts as food, favorite foods, and ripe crops hungry animals eat on their own.
 sidebar:
   order: 2
 ---
 import Fact from '../../../components/Fact.astro';
 
-Animals have no hunger. They give eggs, milk, wool and fertilizer at their usual pace whether or not they have eaten. Feeding by hand is optional and gives a short boost called Well Fed.
+Chickens and every farm animal except ducks get hungry. A hungry animal is never harmed, but it grows up and makes its items at half speed until it eats. Pets and ducks never get hungry.
 
-## Feeding by hand
+## Hunger
 
-- Any animal can be fed any food from Storage, including pets and grown ducks. Each feeding uses one of the food.
-- A fish fed to an animal is the one you hold, or else the lightest of its kind.
-- An animal that is Well Fed cannot be fed again until its meal ends. Meals never stack.
+| Rule | Value |
+| --- | --- |
+| Fed for | <Fact path="animals.hunger.fedSeconds" as="duration" /> of real time after each meal, game open or closed |
+| While hungry | Grows up and makes eggs, milk, goat milk, wool or fertilizer at <Fact path="animals.hunger.hungrySpeedPercent" />% speed |
+| Who gets hungry | Hens, roosters, chicks and every farm animal and baby except ducks |
+| Who never does | Cats, dogs, ducks and ducklings |
+
+- Each wait counts its hungry part at half speed, so one spent wholly hungry takes <Fact path="animals.hunger.hungryTimeFactor" /> times as long.
+- A meal ends hunger from then on. Time already spent hungry is not given back.
+- An item already waiting to be collected stays ready.
+- A rooster gets hungry too, but it changes nothing for him.
+- Animals from a save made before hunger start fed, with the full time left.
+- A hungry animal shows a plate with a fork and knife over its head now and then. Its menu says "Hungry" and its timer bar turns amber.
+
+## Feeding
+
+Each meal uses one food and keeps the animal fed for the full time. An animal that is fed will not eat: nothing happens and nothing is used.
+
+- **Drop food on it:** drag any food from the toolbar or Storage onto a hungry animal.
+- **Feed button:** in a hungry animal's menu, Feed gives one crop: <Fact path="animals.hunger.farmFavorite" /> if there is any, otherwise the crop you have most of. Long press Feed to choose any food. The button is greyed out while the animal is fed, and reads "No Crops" with none in Storage.
+- **Ripe crops:** a hungry animal eats a ripe crop nearby on its own (see below).
+
+A fish fed to an animal is the one you hold, or else the lightest of its kind.
+
+Pets and ducks can still be fed by dropping food on them, which changes nothing about them. Each can eat once every <Fact path="animals.hunger.justAteSeconds" as="duration" />.
 
 ## What counts as food
 
@@ -25,39 +47,21 @@ Animals have no hunger. They give eggs, milk, wool and fertilizer at their usual
 
 Wool, fertilizer, logs, stones, ore and what is made from them (cloth, planks, furniture, bricks, bars, polished gems) are not food, and neither are butterflies, fireflies, decorations or fences.
 
-## Well Fed
-
-Every meal gives the same boost for <Fact path="animals.meal.seconds" as="duration" />, whatever the food.
-
-| Animal | While Well Fed |
-| --- | --- |
-| Hen | Lays <Fact path="animals.meal.speedUpPercent" />% more often |
-| Grown farm animal | Makes its milk, goat milk, wool or fertilizer <Fact path="animals.meal.speedUpPercent" />% faster |
-| Baby, duckling or chick | Grows up <Fact path="animals.meal.speedUpPercent" />% faster |
-| Cat or dog | Is <Fact path="animals.meal.speedUpPercent" />% more likely to ripen the crop it stands on |
-| Rooster, grown duck | Nothing changes |
-
-How it works: each second of the meal counts as <Fact path="animals.meal.speedMultiplier" /> seconds of waiting. A wait spent wholly Well Fed takes <Fact path="animals.meal.timeFactor" /> of its usual time, so one meal saves at most <Fact path="animals.meal.maxTimeSavedSeconds" as="duration" />.
-
-- A meal speeds an item only until it is ready. Once ready it waits to be collected, and no time is saved toward the next one.
-- A baby that grows up during its meal gets the boost only for the part of the meal before it grew up, then for its first item.
-
 ## Favorites
 
 | Animals | Favorite food |
 | --- | --- |
-| Chickens and farm animals | <Fact path="animals.meal.farmFavorite" /> |
-| Cats and dogs | <Fact path="animals.meal.petFavorite" /> |
+| Chickens and farm animals | <Fact path="animals.hunger.farmFavorite" /> |
+| Cats and dogs | <Fact path="animals.hunger.petFavorite" /> |
 
-- A favorite gives the same boost as any other food.
-- Feeding quests count only favorite foods fed by hand to animals from the home the quest names. See [Quests](../../quests/).
+- A favorite feeds the same as any other food.
 
 ## Eating crops in the field
 
-Grown chickens and farm animals sometimes eat a crop they stand on (odds on [Growth](../../farming/growth/#animals-eating-crops)). The crop feeds the animal like a meal by hand.
+A hungry chicken or farm animal out in the open walks to a ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles and eats it. More on [Growth](../../farming/growth/#animals-eating-crops).
 
-- The animal is Well Fed for <Fact path="animals.meal.seconds" as="duration" />.
-- An animal that is already Well Fed leaves crops alone.
+- The animal is then fed for <Fact path="animals.hunger.fedSeconds" as="duration" />.
+- A fed animal leaves crops alone.
 - The crop earns no gold or XP and counts toward no quest.
 
 ## Related pages

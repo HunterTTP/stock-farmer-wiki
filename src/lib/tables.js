@@ -466,7 +466,6 @@ export const tables = {
         ...r.homeUpgrades.map((name) => `${name} upgrade`),
         ...r.fishRarities.map((name) => `${name} fish`),
         r.rarerFish ? 'Rarer fish more often' : '',
-        r.stockQuests ? 'Stock Market quests' : '',
       ])],
     ],
   },

@@ -33,12 +33,12 @@ Livestock are the farm animals that live in barns and similar homes: rabbits, sh
 
 ## Growing up and giving
 
-1. A baby grows up in its "Grows up in" time, <Fact path="animals.meal.speedUpPercent" />% faster while Well Fed.
+1. A baby grows up in its "Grows up in" time, at half speed while hungry (see [Feeding](../feeding/#hunger)).
 2. Its first item is ready one "Every" time after it grows up.
 3. It holds one item at a time. A ready item waits as long as it takes you to collect it.
 4. The next countdown starts the moment you collect.
 
-- A meal speeds the countdown only until the item is ready. Time Well Fed with an item waiting is not saved toward the next one.
+- Every animal here but a duck counts down at half speed while hungry. A ready item stays ready.
 - Births, growth and items carry on while the game is closed, caught up for at most <Fact path="animals.herdCatchUpDays" /> days.
 
 ## Collecting
@@ -47,7 +47,7 @@ Livestock are the farm animals that live in barns and similar homes: rabbits, sh
 
 - Each item earns the unlock level of the home that makes it plus one, in XP (none at the top level).
 - Use the right tool on the animal. Any other tool is told which one to use.
-- The item goes to Storage, or sells at once when the tool is set to Sell. A full Storage leaves it on the animal.
+- The item always goes to Storage; sell it from there. A full Storage leaves it on the animal.
 - A Scythe or Bucket upgrade gives a chance of a second item, with no extra XP (see [Tools](../../tools/)).
 - Animals inside at night or in heavy rain cannot be milked or shorn.
 - A sheared sheep has no wool until its next fleece is ready.
@@ -92,9 +92,17 @@ On rare clear nights, a UFO saucer can visit a farm that has at least one grown 
 - **Zero loss:** the UFO beams one eligible grown cow up for the night while it stays in its herd, then returns it safely at 6 AM the next morning.
 - **Cosmic Shimmer:** a returned cow gains a permanent Cosmic Shimmer coat and yields 2× milk (2 cans per milking). A Bucket upgrade can still roll one extra Milk on top.
 
-## Releasing
+## Selling and releasing
 
-Livestock cannot be sold. A released animal leaves for good, for no gold or XP, and its home has a replacement baby in its own time.
+| Animal | What you can do |
+| --- | --- |
+| Pig | Sell for <Fact path="animals.livestock.pig.salePrice" as="money" /> at any age |
+| Donkey | Sell for <Fact path="animals.livestock.donkey.salePrice" as="money" /> at any age |
+| Other livestock | Release, for no gold or XP |
+
+- A sale counts in the day's earnings.
+- Either way the animal leaves for good, and its home has a replacement baby in its own time.
+- Rabbits, pigs and donkeys can also be given to an Animals quest on the [Quest Board](../../quests/). It takes one of that kind at random, baby or grown, only from the ones you haven't named, and pays the quest's XP, not the animal's price.
 
 ## Related pages
 

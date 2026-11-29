@@ -111,7 +111,7 @@
   },
   {
     "availableFromLevel" : 1,
-    "cost" : 100,
+    "cost" : 250,
     "effect" : "Waters farmland within 2 tiles",
     "height" : 1,
     "icon" : {
@@ -448,7 +448,7 @@
   },
   {
     "availableFromLevel" : 1,
-    "cost" : 40,
+    "cost" : 100,
     "effect" : "Waters farmland within 1 tile",
     "height" : 1,
     "icon" : {
@@ -545,7 +545,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 12,
+    "availableFromLevel" : 15,
     "cost" : 20,
     "height" : 1,
     "icon" : {
@@ -565,7 +565,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 12,
+    "availableFromLevel" : 15,
     "cost" : 20,
     "height" : 1,
     "icon" : {
@@ -589,7 +589,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 14,
+    "availableFromLevel" : 18,
     "cost" : 40,
     "height" : 2,
     "icon" : {
@@ -613,7 +613,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -637,7 +637,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -661,7 +661,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -685,7 +685,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -705,7 +705,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -725,7 +725,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -749,7 +749,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 120,
     "height" : 3,
     "icon" : {
@@ -773,7 +773,31 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
+    "cost" : 80,
+    "height" : 2,
+    "icon" : {
+      "height" : 22,
+      "src" : "sprites/decorations/fruitCrates.png",
+      "width" : 31
+    },
+    "id" : "fruitCrates",
+    "looks" : 10,
+    "materials" : [
+      {
+        "count" : 2,
+        "name" : "Planks"
+      },
+      {
+        "count" : 2,
+        "name" : "Banana Basket"
+      }
+    ],
+    "name" : "Fruit Crates",
+    "width" : 2
+  },
+  {
+    "availableFromLevel" : 22,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -797,7 +821,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 180,
     "height" : 3,
     "icon" : {
@@ -821,7 +845,7 @@
     "width" : 3
   },
   {
-    "availableFromLevel" : 16,
+    "availableFromLevel" : 22,
     "cost" : 240,
     "height" : 3,
     "icon" : {
@@ -849,7 +873,7 @@
     "width" : 4
   },
   {
-    "availableFromLevel" : 18,
+    "availableFromLevel" : 24,
     "cost" : 500,
     "height" : 1,
     "icon" : {
@@ -869,7 +893,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 18,
+    "availableFromLevel" : 24,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -893,7 +917,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 19,
+    "availableFromLevel" : 25,
     "cost" : 120,
     "height" : 2,
     "icon" : {
@@ -917,7 +941,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 19,
+    "availableFromLevel" : 25,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -945,7 +969,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 20,
+    "availableFromLevel" : 29,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -969,31 +993,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 20,
-    "cost" : 80,
-    "height" : 2,
-    "icon" : {
-      "height" : 22,
-      "src" : "sprites/decorations/fruitCrates.png",
-      "width" : 31
-    },
-    "id" : "fruitCrates",
-    "looks" : 10,
-    "materials" : [
-      {
-        "count" : 2,
-        "name" : "Planks"
-      },
-      {
-        "count" : 2,
-        "name" : "Banana Basket"
-      }
-    ],
-    "name" : "Fruit Crates",
-    "width" : 2
-  },
-  {
-    "availableFromLevel" : 28,
+    "availableFromLevel" : 32,
     "cost" : 20,
     "height" : 1,
     "icon" : {
@@ -1013,7 +1013,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 29,
+    "availableFromLevel" : 33,
     "cost" : 20,
     "height" : 1,
     "icon" : {
@@ -1033,7 +1033,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 31,
+    "availableFromLevel" : 36,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -1057,7 +1057,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 31,
+    "availableFromLevel" : 36,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -1081,7 +1081,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 31,
+    "availableFromLevel" : 36,
     "cost" : 40,
     "height" : 1,
     "icon" : {

@@ -22,18 +22,18 @@ Your level decides what you can plant, build and craft, and how much farmland yo
 | Collect a finished workshop batch | 8 XP per minute of craft time (1.25× for two-step recipes) |
 | Land a fish | Depends on rarity, weight and level |
 | Catch a butterfly or a wild firefly with the Net | Depends on color |
-| Complete a Market Stand quest | A share of the level's XP |
+| Complete a Quest Board quest | Paid for the time the quest takes |
 
 ### Crops and fruit
 
 - Through level 9, a crop earns its unlock level plus one (Wheat 1, Carrot 3, Potato 4, up to Broccoli 10), and a fruit tree basket earns one and a half times its level's crop XP, rounded.
-- From level 10 to level 22, crop XP gradually tapers down by grow time (always staying at least 1 XP) so animals, Market Stand quests and workshops become the fastest way to level up while crops stay essential for gold, quest targets and workshop ingredients.
+- From level 10 to level 22, crop XP gradually tapers down by grow time (always staying at least 1 XP) so animals, Quest Board quests and workshops become the fastest way to level up while crops stay essential for gold, quest targets and workshop ingredients.
 - A second crop from a tool upgrade earns no XP.
 - The [Tractor](../buildings/tractor/) earns the XP when its load is stored or sold.
 
 ### Animal produce
 
-Each animal pays a fixed XP per item collected (3.2 XP per minute of its base interval), so upgrading homes and tending animals pays steady XP at every level. Hand-feeding earns no direct XP, while Well Fed speeds production by 25%.
+Each animal pays a fixed XP per item collected (3.2 XP per minute of its base interval), so upgrading homes and tending animals pays steady XP at every level. Hand-feeding earns no direct XP, and a hungry animal produces at half speed until fed.
 
 <DataTable name="animal-produce-xp" columns="Item,From,XP" />
 
@@ -58,8 +58,8 @@ These earn a share of the XP needed to leave your level.
 
 ### Quests
 
-- Through level 9, a quest pays <Fact path="quests.smallRewardMinPercent" />% to <Fact path="quests.smallRewardMaxPercent" />% of the XP needed to leave your level (<Fact path="quests.largeRewardMinPercent" />% to <Fact path="quests.largeRewardMaxPercent" />% on the upgraded stand).
-- From level 10 on, quests scale to 2% to 6% on the Market Stand and 8.5% to 16.5% on the upgraded stand, favoring animal, workshop, ore and stock objectives. See [Quests](../quests/#xp-rewards).
+- A Quest Board quest pays XP for the time it takes, with no bonus on top, so each level takes a steady amount of play time.
+- Slow crops, crafted goods and rare fish pay more than the same number of quick crops. See [Quests](../quests/#xp).
 
 ## How level XP is worked out
 
@@ -88,4 +88,4 @@ Total XP is what you need to be at that level. Farmland is the most tiles you ca
 ## Leveling up
 
 - A level-up unlocks everything listed for the new level in the level table at once.
-- Farmland, crops, fruit trees, buildings, recipes, tool and home upgrades, the levels where rarer fish bite more often, and stock quests all unlock by level. Decorations never do: they need only gold and materials.
+- Farmland, crops, fruit trees, buildings, recipes, tool and home upgrades and the levels where rarer fish bite more often all unlock by level. Decorations never do: they need only gold and materials.

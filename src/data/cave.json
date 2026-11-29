@@ -4,7 +4,7 @@
       "hitShare" : "100%",
       "id" : "stone",
       "levels" : [
-        10
+        5
       ],
       "name" : "Stone Boss",
       "secondsToChest" : 22.5,
@@ -14,8 +14,8 @@
       "hitShare" : "80%",
       "id" : "moleChief",
       "levels" : [
-        20,
-        50
+        10,
+        25
       ],
       "name" : "Mole Chief",
       "secondsToChest" : 22.5,
@@ -25,7 +25,7 @@
       "hitShare" : "80%",
       "id" : "pillBugQueen",
       "levels" : [
-        60
+        30
       ],
       "name" : "Pill Bug Queen",
       "secondsToChest" : 27,
@@ -35,7 +35,7 @@
       "hitShare" : "50%",
       "id" : "greatBat",
       "levels" : [
-        70
+        35
       ],
       "name" : "Great Bat",
       "secondsToChest" : 18,
@@ -45,7 +45,7 @@
       "hitShare" : "60%",
       "id" : "kingSlime",
       "levels" : [
-        30
+        15
       ],
       "name" : "King Slime",
       "secondsToChest" : 22.5,
@@ -55,7 +55,7 @@
       "hitShare" : "100%",
       "id" : "moss",
       "levels" : [
-        100
+        50
       ],
       "name" : "Moss Boss",
       "secondsToChest" : 22.5,
@@ -65,7 +65,7 @@
       "hitShare" : "100%",
       "id" : "iceBoss",
       "levels" : [
-        40
+        20
       ],
       "name" : "Ice Boss",
       "secondsToChest" : 22.5,
@@ -75,7 +75,7 @@
       "hitShare" : "60%",
       "id" : "prismKing",
       "levels" : [
-        80
+        40
       ],
       "name" : "Prism King",
       "secondsToChest" : 22.5,
@@ -85,7 +85,7 @@
       "hitShare" : "50%",
       "id" : "glitchBoss",
       "levels" : [
-        90
+        45
       ],
       "name" : "Glitch Boss",
       "secondsToChest" : 12.9,
@@ -136,9 +136,9 @@
       "name" : "Frost",
       "purpose" : "Freezes enemies near it for a moment.",
       "stats" : [
-        "Freezes every 3 s",
+        "Freezes every 2.4 s",
         "Spread 2 tiles",
-        "Freezes for 1 s"
+        "Freezes for 2 s"
       ],
       "unlockOrder" : 1
     },
@@ -249,15 +249,15 @@
     },
     {
       "crew" : 4,
-      "from" : 11
+      "from" : 6
     },
     {
       "crew" : 5,
-      "from" : 31
+      "from" : 16
     },
     {
       "crew" : 6,
-      "from" : 61
+      "from" : 31
     }
   ],
   "enemies" : [
@@ -286,7 +286,7 @@
       "speed" : 1.5
     },
     {
-      "firstLevel" : 21,
+      "firstLevel" : 11,
       "id" : "slime",
       "moves" : "Walks",
       "name" : "Slime",
@@ -294,7 +294,7 @@
       "speed" : 0.8
     },
     {
-      "firstLevel" : 41,
+      "firstLevel" : 21,
       "id" : "geode",
       "moves" : "Walks",
       "name" : "Geode",
@@ -302,7 +302,7 @@
       "speed" : 0.9
     },
     {
-      "firstLevel" : 51,
+      "firstLevel" : 26,
       "id" : "glowBug",
       "moves" : "Walks",
       "name" : "Glow Bug",
@@ -310,7 +310,7 @@
       "speed" : 0.7
     },
     {
-      "firstLevel" : 61,
+      "firstLevel" : 31,
       "id" : "emberBat",
       "moves" : "Flies",
       "name" : "Ember Bat",
@@ -318,7 +318,7 @@
       "speed" : 1.5
     },
     {
-      "firstLevel" : 71,
+      "firstLevel" : 36,
       "id" : "glareSlime",
       "moves" : "Walks",
       "name" : "Glare Slime",
@@ -326,7 +326,7 @@
       "speed" : 0.8
     },
     {
-      "firstLevel" : 81,
+      "firstLevel" : 41,
       "id" : "glitchNewt",
       "moves" : "Walks",
       "name" : "Glitch Newt",
@@ -343,67 +343,67 @@
   ],
   "gates" : [
     {
-      "afterLevel" : 10,
+      "afterLevel" : 5,
       "cooldownSeconds" : 3600,
       "fullSkipPrice" : 1500,
       "gate" : 1,
+      "unlocksLevel" : 6
+    },
+    {
+      "afterLevel" : 10,
+      "cooldownSeconds" : 3600,
+      "fullSkipPrice" : 4200,
+      "gate" : 2,
       "unlocksLevel" : 11
+    },
+    {
+      "afterLevel" : 15,
+      "cooldownSeconds" : 3600,
+      "fullSkipPrice" : 9600,
+      "gate" : 3,
+      "unlocksLevel" : 16
     },
     {
       "afterLevel" : 20,
       "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 4200,
-      "gate" : 2,
+      "fullSkipPrice" : 21000,
+      "gate" : 4,
       "unlocksLevel" : 21
+    },
+    {
+      "afterLevel" : 25,
+      "cooldownSeconds" : 3600,
+      "fullSkipPrice" : 42000,
+      "gate" : 5,
+      "unlocksLevel" : 26
     },
     {
       "afterLevel" : 30,
       "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 9600,
-      "gate" : 3,
+      "fullSkipPrice" : 66000,
+      "gate" : 6,
       "unlocksLevel" : 31
+    },
+    {
+      "afterLevel" : 35,
+      "cooldownSeconds" : 3600,
+      "fullSkipPrice" : 81000,
+      "gate" : 7,
+      "unlocksLevel" : 36
     },
     {
       "afterLevel" : 40,
       "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 21000,
-      "gate" : 4,
+      "fullSkipPrice" : 90000,
+      "gate" : 8,
       "unlocksLevel" : 41
     },
     {
-      "afterLevel" : 50,
-      "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 42000,
-      "gate" : 5,
-      "unlocksLevel" : 51
-    },
-    {
-      "afterLevel" : 60,
-      "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 66000,
-      "gate" : 6,
-      "unlocksLevel" : 61
-    },
-    {
-      "afterLevel" : 70,
-      "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 81000,
-      "gate" : 7,
-      "unlocksLevel" : 71
-    },
-    {
-      "afterLevel" : 80,
-      "cooldownSeconds" : 3600,
-      "fullSkipPrice" : 90000,
-      "gate" : 8,
-      "unlocksLevel" : 81
-    },
-    {
-      "afterLevel" : 90,
+      "afterLevel" : 45,
       "cooldownSeconds" : 3600,
       "fullSkipPrice" : 96000,
       "gate" : 9,
-      "unlocksLevel" : 91
+      "unlocksLevel" : 46
     }
   ],
   "glitchBossHeartGrabPercent" : 40,
@@ -435,7 +435,7 @@
       "largeGolems" : 0,
       "level" : 1,
       "mediumGolems" : 0,
-      "reward" : "5 Copper Ore",
+      "reward" : "5 Copper Ore + 3 Iron Ore",
       "smallEnemies" : 12,
       "smallGolems" : 0,
       "wall" : false,
@@ -446,7 +446,7 @@
       "largeGolems" : 0,
       "level" : 2,
       "mediumGolems" : 0,
-      "reward" : "3 Iron Ore",
+      "reward" : "2 Gold Ore + Crew Upgrade",
       "smallEnemies" : 8,
       "smallGolems" : 0,
       "wall" : false,
@@ -457,7 +457,7 @@
       "largeGolems" : 0,
       "level" : 3,
       "mediumGolems" : 0,
-      "reward" : "2 Gold Ore",
+      "reward" : "4 Copper Ore + 1 Rough Ruby",
       "smallEnemies" : 12,
       "smallGolems" : 0,
       "wall" : false,
@@ -468,63 +468,8 @@
       "largeGolems" : 0,
       "level" : 4,
       "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
+      "reward" : "3 Gold Ore + 1 Rough Sapphire",
       "smallEnemies" : 14,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 5,
-      "mediumGolems" : 0,
-      "reward" : "4 Copper Ore",
-      "smallEnemies" : 15,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 6,
-      "mediumGolems" : 0,
-      "reward" : "1 Rough Ruby",
-      "smallEnemies" : 16,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 7,
-      "mediumGolems" : 0,
-      "reward" : "3 Gold Ore",
-      "smallEnemies" : 17,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 8,
-      "mediumGolems" : 0,
-      "reward" : "1 Rough Sapphire",
-      "smallEnemies" : 19,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 9,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 22,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 4
@@ -534,9 +479,9 @@
       "bossHits" : 30,
       "bossName" : "Stone Boss",
       "largeGolems" : 0,
-      "level" : 10,
+      "level" : 5,
       "mediumGolems" : 0,
-      "reward" : "Frost + Random Skin",
+      "reward" : "Crew Upgrade + Frost + Random Skin",
       "smallEnemies" : 10,
       "smallGolems" : 0,
       "wall" : true,
@@ -546,9 +491,9 @@
       "boss" : false,
       "gateSkipPrice" : 1500,
       "largeGolems" : 0,
-      "level" : 11,
+      "level" : 6,
       "mediumGolems" : 0,
-      "reward" : "5 Copper Ore",
+      "reward" : "5 Copper Ore + 4 Iron Ore",
       "smallEnemies" : 23,
       "smallGolems" : 0,
       "wall" : false,
@@ -557,9 +502,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 12,
+      "level" : 7,
       "mediumGolems" : 0,
-      "reward" : "4 Iron Ore",
+      "reward" : "3 Gold Ore + Crew Upgrade",
       "smallEnemies" : 24,
       "smallGolems" : 0,
       "wall" : false,
@@ -568,53 +513,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 13,
+      "level" : 8,
       "mediumGolems" : 0,
-      "reward" : "3 Gold Ore",
-      "smallEnemies" : 25,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 14,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 26,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 15,
-      "mediumGolems" : 0,
-      "reward" : "4 Copper Ore",
-      "smallEnemies" : 27,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 16,
-      "mediumGolems" : 0,
-      "reward" : "1 Rough Ruby",
-      "smallEnemies" : 28,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 17,
-      "mediumGolems" : 0,
-      "reward" : "4 Gold Ore",
+      "reward" : "4 Copper Ore + 1 Rough Ruby",
       "smallEnemies" : 29,
       "smallGolems" : 0,
       "wall" : false,
@@ -623,21 +524,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 18,
+      "level" : 9,
       "mediumGolems" : 0,
-      "reward" : "1 Rough Sapphire",
+      "reward" : "4 Gold Ore + 1 Rough Sapphire",
       "smallEnemies" : 30,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 19,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 31,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 4
@@ -647,9 +537,9 @@
       "bossHits" : 19.2,
       "bossName" : "Mole Chief",
       "largeGolems" : 0,
-      "level" : 20,
+      "level" : 10,
       "mediumGolems" : 0,
-      "reward" : "Bomber + Random Skin",
+      "reward" : "Crew Upgrade + Bomber + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -659,9 +549,9 @@
       "boss" : false,
       "gateSkipPrice" : 4200,
       "largeGolems" : 0,
-      "level" : 21,
+      "level" : 11,
       "mediumGolems" : 0,
-      "reward" : "6 Copper Ore",
+      "reward" : "6 Copper Ore + 4 Iron Ore",
       "smallEnemies" : 31,
       "smallGolems" : 0,
       "wall" : false,
@@ -670,9 +560,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 22,
+      "level" : 12,
       "mediumGolems" : 0,
-      "reward" : "4 Iron Ore",
+      "reward" : "4 Gold Ore + Crew Upgrade",
       "smallEnemies" : 31,
       "smallGolems" : 0,
       "wall" : false,
@@ -681,53 +571,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 23,
+      "level" : 13,
       "mediumGolems" : 0,
-      "reward" : "4 Gold Ore",
-      "smallEnemies" : 32,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 24,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 32,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 25,
-      "mediumGolems" : 0,
-      "reward" : "5 Copper Ore",
-      "smallEnemies" : 33,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 26,
-      "mediumGolems" : 0,
-      "reward" : "2 Rough Ruby",
-      "smallEnemies" : 33,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 4
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 27,
-      "mediumGolems" : 0,
-      "reward" : "5 Gold Ore",
+      "reward" : "5 Copper Ore + 2 Rough Ruby",
       "smallEnemies" : 34,
       "smallGolems" : 0,
       "wall" : false,
@@ -736,21 +582,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 28,
+      "level" : 14,
       "mediumGolems" : 0,
-      "reward" : "2 Rough Sapphire",
+      "reward" : "5 Gold Ore + 2 Rough Sapphire",
       "smallEnemies" : 34,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 29,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 35,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 5
@@ -760,9 +595,9 @@
       "bossHits" : 21.6,
       "bossName" : "King Slime",
       "largeGolems" : 0,
-      "level" : 30,
+      "level" : 15,
       "mediumGolems" : 0,
-      "reward" : "Sniper + Random Skin",
+      "reward" : "Crew Upgrade + Sniper + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -772,10 +607,10 @@
       "boss" : false,
       "gateSkipPrice" : 9600,
       "largeGolems" : 0,
-      "level" : 31,
+      "level" : 16,
       "mediumGolemHits" : 24,
       "mediumGolems" : 1,
-      "reward" : "6 Copper Ore",
+      "reward" : "6 Copper Ore + 5 Iron Ore",
       "smallEnemies" : 32,
       "smallGolemHits" : 12,
       "smallGolems" : 2,
@@ -785,10 +620,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 32,
+      "level" : 17,
       "mediumGolemHits" : 24,
       "mediumGolems" : 1,
-      "reward" : "5 Iron Ore",
+      "reward" : "5 Gold Ore + Crew Upgrade",
       "smallEnemies" : 33,
       "smallGolemHits" : 12,
       "smallGolems" : 2,
@@ -798,62 +633,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 33,
-      "mediumGolemHits" : 26,
-      "mediumGolems" : 1,
-      "reward" : "5 Gold Ore",
-      "smallEnemies" : 33,
-      "smallGolemHits" : 13,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 34,
-      "mediumGolemHits" : 26,
-      "mediumGolems" : 1,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 34,
-      "smallGolemHits" : 13,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 35,
-      "mediumGolemHits" : 26,
-      "mediumGolems" : 2,
-      "reward" : "5 Copper Ore",
-      "smallEnemies" : 34,
-      "smallGolemHits" : 13,
-      "smallGolems" : 1,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 36,
+      "level" : 18,
       "mediumGolemHits" : 28,
       "mediumGolems" : 2,
-      "reward" : "2 Rough Ruby",
-      "smallEnemies" : 34,
-      "smallGolemHits" : 14,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 37,
-      "mediumGolemHits" : 28,
-      "mediumGolems" : 2,
-      "reward" : "6 Gold Ore",
+      "reward" : "5 Copper Ore + 2 Rough Ruby",
       "smallEnemies" : 35,
       "smallGolemHits" : 14,
       "smallGolems" : 2,
@@ -863,24 +646,11 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 38,
+      "level" : 19,
       "mediumGolemHits" : 30,
       "mediumGolems" : 2,
-      "reward" : "2 Rough Sapphire",
+      "reward" : "6 Gold Ore + 2 Rough Sapphire",
       "smallEnemies" : 35,
-      "smallGolemHits" : 15,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 39,
-      "mediumGolemHits" : 30,
-      "mediumGolems" : 2,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 36,
       "smallGolemHits" : 15,
       "smallGolems" : 2,
       "wall" : false,
@@ -891,9 +661,9 @@
       "bossHits" : 42,
       "bossName" : "Ice Boss",
       "largeGolems" : 0,
-      "level" : 40,
+      "level" : 20,
       "mediumGolems" : 0,
-      "reward" : "Lantern + Random Skin",
+      "reward" : "Crew Upgrade + Lantern + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -903,9 +673,9 @@
       "boss" : false,
       "gateSkipPrice" : 21000,
       "largeGolems" : 0,
-      "level" : 41,
+      "level" : 21,
       "mediumGolems" : 0,
-      "reward" : "7 Copper Ore",
+      "reward" : "7 Copper Ore + 5 Iron Ore",
       "smallEnemies" : 40,
       "smallGolems" : 0,
       "wall" : false,
@@ -914,9 +684,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 42,
+      "level" : 22,
       "mediumGolems" : 0,
-      "reward" : "5 Iron Ore",
+      "reward" : "6 Gold Ore + Crew Upgrade",
       "smallEnemies" : 40,
       "smallGolems" : 0,
       "wall" : false,
@@ -925,42 +695,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 43,
+      "level" : 23,
       "mediumGolems" : 0,
-      "reward" : "6 Gold Ore",
-      "smallEnemies" : 40,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 44,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 41,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 45,
-      "mediumGolems" : 0,
-      "reward" : "6 Copper Ore",
-      "smallEnemies" : 41,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 46,
-      "mediumGolems" : 0,
-      "reward" : "3 Rough Ruby",
+      "reward" : "6 Copper Ore + 3 Rough Ruby",
       "smallEnemies" : 42,
       "smallGolems" : 0,
       "wall" : false,
@@ -969,32 +706,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 47,
+      "level" : 24,
       "mediumGolems" : 0,
-      "reward" : "7 Gold Ore",
-      "smallEnemies" : 42,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 48,
-      "mediumGolems" : 0,
-      "reward" : "3 Rough Sapphire",
+      "reward" : "7 Gold Ore + 3 Rough Sapphire",
       "smallEnemies" : 43,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 5
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 49,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 44,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 5
@@ -1004,9 +719,9 @@
       "bossHits" : 38.4,
       "bossName" : "Mole Chief",
       "largeGolems" : 0,
-      "level" : 50,
+      "level" : 25,
       "mediumGolems" : 0,
-      "reward" : "Alchemist + Random Skin",
+      "reward" : "Crew Upgrade + Alchemist + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -1016,9 +731,9 @@
       "boss" : false,
       "gateSkipPrice" : 42000,
       "largeGolems" : 0,
-      "level" : 51,
+      "level" : 26,
       "mediumGolems" : 0,
-      "reward" : "7 Copper Ore",
+      "reward" : "7 Copper Ore + 6 Iron Ore",
       "smallEnemies" : 44,
       "smallGolems" : 0,
       "wall" : false,
@@ -1027,9 +742,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 52,
+      "level" : 27,
       "mediumGolems" : 0,
-      "reward" : "6 Iron Ore",
+      "reward" : "7 Gold Ore + Crew Upgrade",
       "smallEnemies" : 45,
       "smallGolems" : 0,
       "wall" : false,
@@ -1038,42 +753,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 53,
+      "level" : 28,
       "mediumGolems" : 0,
-      "reward" : "7 Gold Ore",
-      "smallEnemies" : 46,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 54,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 47,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 55,
-      "mediumGolems" : 0,
-      "reward" : "6 Copper Ore",
-      "smallEnemies" : 48,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 56,
-      "mediumGolems" : 0,
-      "reward" : "3 Rough Ruby",
+      "reward" : "6 Copper Ore + 3 Rough Ruby",
       "smallEnemies" : 49,
       "smallGolems" : 0,
       "wall" : false,
@@ -1082,32 +764,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 57,
+      "level" : 29,
       "mediumGolems" : 0,
-      "reward" : "8 Gold Ore",
-      "smallEnemies" : 49,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 58,
-      "mediumGolems" : 0,
-      "reward" : "3 Rough Sapphire",
+      "reward" : "8 Gold Ore + 3 Rough Sapphire",
       "smallEnemies" : 50,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 59,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 51,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 6
@@ -1117,9 +777,9 @@
       "bossHits" : 43.2,
       "bossName" : "Pill Bug Queen",
       "largeGolems" : 0,
-      "level" : 60,
+      "level" : 30,
       "mediumGolems" : 0,
-      "reward" : "Puffball + Random Skin",
+      "reward" : "Crew Upgrade + Puffball + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -1129,10 +789,10 @@
       "boss" : false,
       "gateSkipPrice" : 66000,
       "largeGolems" : 0,
-      "level" : 61,
+      "level" : 31,
       "mediumGolemHits" : 20,
       "mediumGolems" : 3,
-      "reward" : "8 Copper Ore",
+      "reward" : "8 Copper Ore + 6 Iron Ore",
       "smallEnemies" : 45,
       "smallGolemHits" : 10,
       "smallGolems" : 3,
@@ -1142,10 +802,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 62,
+      "level" : 32,
       "mediumGolemHits" : 21,
       "mediumGolems" : 3,
-      "reward" : "6 Iron Ore",
+      "reward" : "8 Gold Ore + Crew Upgrade",
       "smallEnemies" : 45,
       "smallGolemHits" : 10.5,
       "smallGolems" : 3,
@@ -1154,66 +814,12 @@
     },
     {
       "boss" : false,
-      "largeGolems" : 0,
-      "level" : 63,
-      "mediumGolemHits" : 22,
-      "mediumGolems" : 3,
-      "reward" : "8 Gold Ore",
-      "smallEnemies" : 46,
-      "smallGolemHits" : 11,
-      "smallGolems" : 3,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 64,
-      "mediumGolemHits" : 23,
-      "mediumGolems" : 4,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 46,
-      "smallGolemHits" : 11.5,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolemHits" : 48,
-      "largeGolems" : 1,
-      "level" : 65,
-      "mediumGolemHits" : 24,
-      "mediumGolems" : 3,
-      "reward" : "7 Copper Ore",
-      "smallEnemies" : 47,
-      "smallGolemHits" : 12,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolemHits" : 50,
-      "largeGolems" : 1,
-      "level" : 66,
-      "mediumGolemHits" : 25,
-      "mediumGolems" : 3,
-      "reward" : "4 Rough Ruby",
-      "smallEnemies" : 48,
-      "smallGolemHits" : 12.5,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
       "largeGolemHits" : 44,
       "largeGolems" : 1,
-      "level" : 67,
+      "level" : 33,
       "mediumGolemHits" : 22,
       "mediumGolems" : 3,
-      "reward" : "9 Gold Ore",
+      "reward" : "7 Copper Ore + 4 Rough Ruby",
       "smallEnemies" : 49,
       "smallGolemHits" : 11,
       "smallGolems" : 2,
@@ -1224,27 +830,13 @@
       "boss" : false,
       "largeGolemHits" : 44,
       "largeGolems" : 2,
-      "level" : 68,
+      "level" : 34,
       "mediumGolemHits" : 22,
       "mediumGolems" : 2,
-      "reward" : "4 Rough Sapphire",
+      "reward" : "9 Gold Ore + 4 Rough Sapphire",
       "smallEnemies" : 50,
       "smallGolemHits" : 11,
       "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolemHits" : 46,
-      "largeGolems" : 2,
-      "level" : 69,
-      "mediumGolemHits" : 23,
-      "mediumGolems" : 3,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 51,
-      "smallGolemHits" : 11.5,
-      "smallGolems" : 1,
       "wall" : false,
       "waves" : 6
     },
@@ -1253,9 +845,9 @@
       "bossHits" : 30,
       "bossName" : "Great Bat",
       "largeGolems" : 0,
-      "level" : 70,
+      "level" : 35,
       "mediumGolems" : 0,
-      "reward" : "Mender + Random Skin",
+      "reward" : "Crew Upgrade + Mender + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -1265,9 +857,9 @@
       "boss" : false,
       "gateSkipPrice" : 81000,
       "largeGolems" : 0,
-      "level" : 71,
+      "level" : 36,
       "mediumGolems" : 0,
-      "reward" : "8 Copper Ore",
+      "reward" : "8 Copper Ore + 7 Iron Ore",
       "smallEnemies" : 57,
       "smallGolems" : 0,
       "wall" : false,
@@ -1276,9 +868,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 72,
+      "level" : 37,
       "mediumGolems" : 0,
-      "reward" : "7 Iron Ore",
+      "reward" : "9 Gold Ore + Crew Upgrade",
       "smallEnemies" : 57,
       "smallGolems" : 0,
       "wall" : false,
@@ -1287,42 +879,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 73,
+      "level" : 38,
       "mediumGolems" : 0,
-      "reward" : "9 Gold Ore",
-      "smallEnemies" : 58,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 74,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 59,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 75,
-      "mediumGolems" : 0,
-      "reward" : "7 Copper Ore",
-      "smallEnemies" : 60,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 76,
-      "mediumGolems" : 0,
-      "reward" : "4 Rough Ruby",
+      "reward" : "7 Copper Ore + 4 Rough Ruby",
       "smallEnemies" : 61,
       "smallGolems" : 0,
       "wall" : false,
@@ -1331,32 +890,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 77,
+      "level" : 39,
       "mediumGolems" : 0,
-      "reward" : "10 Gold Ore",
+      "reward" : "10 Gold Ore + 4 Rough Sapphire",
       "smallEnemies" : 61,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 6
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 78,
-      "mediumGolems" : 0,
-      "reward" : "4 Rough Sapphire",
-      "smallEnemies" : 61,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 79,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 62,
       "smallGolems" : 0,
       "wall" : false,
       "waves" : 7
@@ -1366,9 +903,9 @@
       "bossHits" : 39.6,
       "bossName" : "Prism King",
       "largeGolems" : 0,
-      "level" : 80,
+      "level" : 40,
       "mediumGolems" : 0,
-      "reward" : "Trapper + Random Skin",
+      "reward" : "Crew Upgrade + Trapper + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -1378,9 +915,9 @@
       "boss" : false,
       "gateSkipPrice" : 90000,
       "largeGolems" : 0,
-      "level" : 81,
+      "level" : 41,
       "mediumGolems" : 0,
-      "reward" : "9 Copper Ore",
+      "reward" : "9 Copper Ore + 7 Iron Ore",
       "smallEnemies" : 63,
       "smallGolems" : 0,
       "wall" : false,
@@ -1389,9 +926,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 82,
+      "level" : 42,
       "mediumGolems" : 0,
-      "reward" : "7 Iron Ore",
+      "reward" : "10 Gold Ore + Crew Upgrade",
       "smallEnemies" : 64,
       "smallGolems" : 0,
       "wall" : false,
@@ -1400,42 +937,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 83,
+      "level" : 43,
       "mediumGolems" : 0,
-      "reward" : "10 Gold Ore",
-      "smallEnemies" : 65,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 84,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 65,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 85,
-      "mediumGolems" : 0,
-      "reward" : "8 Copper Ore",
-      "smallEnemies" : 66,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 86,
-      "mediumGolems" : 0,
-      "reward" : "5 Rough Ruby",
+      "reward" : "8 Copper Ore + 5 Rough Ruby",
       "smallEnemies" : 67,
       "smallGolems" : 0,
       "wall" : false,
@@ -1444,31 +948,9 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 87,
+      "level" : 44,
       "mediumGolems" : 0,
-      "reward" : "12 Gold Ore",
-      "smallEnemies" : 67,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 88,
-      "mediumGolems" : 0,
-      "reward" : "5 Rough Sapphire",
-      "smallEnemies" : 68,
-      "smallGolems" : 0,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 89,
-      "mediumGolems" : 0,
-      "reward" : "Crew Upgrade",
+      "reward" : "12 Gold Ore + 5 Rough Sapphire",
       "smallEnemies" : 68,
       "smallGolems" : 0,
       "wall" : false,
@@ -1479,9 +961,9 @@
       "bossHits" : 36,
       "bossName" : "Glitch Boss",
       "largeGolems" : 0,
-      "level" : 90,
+      "level" : 45,
       "mediumGolems" : 0,
-      "reward" : "Torch + Random Skin",
+      "reward" : "Crew Upgrade + Torch + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
@@ -1491,10 +973,10 @@
       "boss" : false,
       "gateSkipPrice" : 96000,
       "largeGolems" : 0,
-      "level" : 91,
+      "level" : 46,
       "mediumGolemHits" : 15,
       "mediumGolems" : 1,
-      "reward" : "9 Copper Ore",
+      "reward" : "9 Copper Ore + 9 Iron Ore",
       "smallEnemies" : 63,
       "smallGolemHits" : 7.5,
       "smallGolems" : 4,
@@ -1504,10 +986,10 @@
     {
       "boss" : false,
       "largeGolems" : 0,
-      "level" : 92,
+      "level" : 47,
       "mediumGolemHits" : 15,
       "mediumGolems" : 2,
-      "reward" : "9 Iron Ore",
+      "reward" : "12 Gold Ore + Crew Upgrade",
       "smallEnemies" : 63,
       "smallGolemHits" : 7.5,
       "smallGolems" : 3,
@@ -1516,65 +998,12 @@
     },
     {
       "boss" : false,
-      "largeGolems" : 0,
-      "level" : 93,
-      "mediumGolemHits" : 16,
-      "mediumGolems" : 2,
-      "reward" : "12 Gold Ore",
-      "smallEnemies" : 64,
-      "smallGolemHits" : 8,
-      "smallGolems" : 3,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 94,
-      "mediumGolemHits" : 16,
-      "mediumGolems" : 3,
-      "reward" : "Crew Upgrade",
-      "smallEnemies" : 64,
-      "smallGolemHits" : 8,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolems" : 0,
-      "level" : 95,
-      "mediumGolemHits" : 16,
-      "mediumGolems" : 3,
-      "reward" : "8 Copper Ore",
-      "smallEnemies" : 64,
-      "smallGolemHits" : 8,
-      "smallGolems" : 3,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolemHits" : 32,
-      "largeGolems" : 1,
-      "level" : 96,
-      "mediumGolemHits" : 16,
-      "mediumGolems" : 2,
-      "reward" : "6 Rough Ruby",
-      "smallEnemies" : 65,
-      "smallGolemHits" : 8,
-      "smallGolems" : 3,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
       "largeGolemHits" : 34,
       "largeGolems" : 1,
-      "level" : 97,
+      "level" : 48,
       "mediumGolemHits" : 17,
       "mediumGolems" : 3,
-      "reward" : "14 Gold Ore",
+      "reward" : "8 Copper Ore + 6 Rough Ruby",
       "smallEnemies" : 65,
       "smallGolemHits" : 8.5,
       "smallGolems" : 2,
@@ -1585,24 +1014,10 @@
       "boss" : false,
       "largeGolemHits" : 34,
       "largeGolems" : 1,
-      "level" : 98,
+      "level" : 49,
       "mediumGolemHits" : 17,
       "mediumGolems" : 3,
-      "reward" : "6 Rough Sapphire",
-      "smallEnemies" : 66,
-      "smallGolemHits" : 8.5,
-      "smallGolems" : 2,
-      "wall" : false,
-      "waves" : 7
-    },
-    {
-      "boss" : false,
-      "largeGolemHits" : 34,
-      "largeGolems" : 1,
-      "level" : 99,
-      "mediumGolemHits" : 17,
-      "mediumGolems" : 3,
-      "reward" : "Crew Upgrade",
+      "reward" : "14 Gold Ore + 6 Rough Sapphire",
       "smallEnemies" : 66,
       "smallGolemHits" : 8.5,
       "smallGolems" : 2,
@@ -1614,66 +1029,66 @@
       "bossHits" : 78,
       "bossName" : "Moss Boss",
       "largeGolems" : 0,
-      "level" : 100,
+      "level" : 50,
       "mediumGolems" : 0,
-      "reward" : "1 Rough Diamond + Random Skin",
+      "reward" : "Crew Upgrade + 1 Rough Diamond + Random Skin",
       "smallEnemies" : 14,
       "smallGolems" : 0,
       "wall" : true,
       "waves" : 3
     }
   ],
-  "levels" : 100,
+  "levels" : 50,
   "rewards" : {
     "bossRewards" : [
       {
         "crewUnlock" : "Frost",
-        "level" : 10,
+        "level" : 5,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Bomber",
-        "level" : 20,
+        "level" : 10,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Sniper",
-        "level" : 30,
+        "level" : 15,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Lantern",
-        "level" : 40,
+        "level" : 20,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Alchemist",
-        "level" : 50,
+        "level" : 25,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Puffball",
-        "level" : 60,
+        "level" : 30,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Mender",
-        "level" : 70,
+        "level" : 35,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Trapper",
-        "level" : 80,
+        "level" : 40,
         "skinReward" : "Random Skin"
       },
       {
         "crewUnlock" : "Torch",
-        "level" : 90,
+        "level" : 45,
         "skinReward" : "Random Skin"
       },
       {
         "extraReward" : "1 Rough Diamond",
-        "level" : 100,
+        "level" : 50,
         "skinReward" : "Random Skin"
       }
     ],
@@ -1692,7 +1107,7 @@
     "longestBridge" : 2,
     "threePathsFrom" : 11,
     "twoLeanDoorsFrom" : 31,
-    "zoneLevels" : 10
+    "zoneLevels" : 5
   },
   "shield" : {
     "health" : 40,
@@ -1845,7 +1260,7 @@
       "boss" : "Stone Boss",
       "doors" : 2,
       "first" : 1,
-      "last" : 10,
+      "last" : 5,
       "layout" : "Plain floor",
       "lean" : [
         "Mole",
@@ -1858,8 +1273,8 @@
     {
       "boss" : "Mole Chief",
       "doors" : 3,
-      "first" : 11,
-      "last" : 20,
+      "first" : 6,
+      "last" : 10,
       "layout" : "A fall, then a river across the room",
       "lean" : [
         "Mole"
@@ -1872,8 +1287,8 @@
     {
       "boss" : "King Slime",
       "doors" : 3,
-      "first" : 21,
-      "last" : 30,
+      "first" : 11,
+      "last" : 15,
       "layout" : "A fall, then a river down the room",
       "lean" : [
         "Slime",
@@ -1887,8 +1302,8 @@
     {
       "boss" : "Ice Boss",
       "doors" : 4,
-      "first" : 31,
-      "last" : 40,
+      "first" : 16,
+      "last" : 20,
       "layout" : "A fall, then a river across the room",
       "lean" : [
         "Ice Golem",
@@ -1902,8 +1317,8 @@
     {
       "boss" : "Mole Chief",
       "doors" : 4,
-      "first" : 41,
-      "last" : 50,
+      "first" : 21,
+      "last" : 25,
       "layout" : "A fall, then a river down the room",
       "lean" : [
         "Geode",
@@ -1918,8 +1333,8 @@
     {
       "boss" : "Pill Bug Queen",
       "doors" : 5,
-      "first" : 51,
-      "last" : 60,
+      "first" : 26,
+      "last" : 30,
       "layout" : "A fall, then a river that splits round the chest",
       "lean" : [
         "Glow Bug",
@@ -1933,8 +1348,8 @@
     {
       "boss" : "Great Bat",
       "doors" : 6,
-      "first" : 61,
-      "last" : 70,
+      "first" : 31,
+      "last" : 35,
       "layout" : "A fall, then a river across the room",
       "lean" : [
         "Ember Bat",
@@ -1948,8 +1363,8 @@
     {
       "boss" : "Prism King",
       "doors" : 6,
-      "first" : 71,
-      "last" : 80,
+      "first" : 36,
+      "last" : 40,
       "layout" : "A fall, then a river across the room",
       "lean" : [
         "Glare Slime",
@@ -1964,8 +1379,8 @@
     {
       "boss" : "Glitch Boss",
       "doors" : 7,
-      "first" : 81,
-      "last" : 90,
+      "first" : 41,
+      "last" : 45,
       "layout" : "A fall, then a river across the room",
       "lean" : [
         "Glitch Newt",
@@ -1980,8 +1395,8 @@
     {
       "boss" : "Moss Boss",
       "doors" : 7,
-      "first" : 91,
-      "last" : 100,
+      "first" : 46,
+      "last" : 50,
       "layout" : "A fall and big pools",
       "lean" : [
         "Void Golem",

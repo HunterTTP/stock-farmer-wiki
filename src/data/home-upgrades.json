@@ -15,7 +15,7 @@
       "materials" : [
 
       ],
-      "unlockLevel" : 7
+      "unlockLevel" : 9
     },
     {
       "building" : "rabbitHutch",
@@ -32,7 +32,7 @@
       "materials" : [
 
       ],
-      "unlockLevel" : 9
+      "unlockLevel" : 12
     },
     {
       "building" : "barn1",
@@ -52,7 +52,7 @@
           "name" : "Copper Ore"
         }
       ],
-      "unlockLevel" : 11
+      "unlockLevel" : 15
     },
     {
       "building" : "chickenCoop",
@@ -69,7 +69,7 @@
       "materials" : [
 
       ],
-      "unlockLevel" : 12
+      "unlockLevel" : 16
     },
     {
       "building" : "goatBarn",
@@ -93,7 +93,7 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 13
+      "unlockLevel" : 18
     },
     {
       "building" : "rabbitHutch",
@@ -110,31 +110,7 @@
       "materials" : [
 
       ],
-      "unlockLevel" : 14
-    },
-    {
-      "building" : "pigBarn",
-      "buildingName" : "Pig Barn",
-      "cost" : 1300,
-      "holdsAfter" : 7,
-      "holdsBefore" : 4,
-      "icon" : {
-        "height" : 160,
-        "src" : "sprites/buildings/pigBarn.png",
-        "width" : 120
-      },
-      "level" : 2,
-      "materials" : [
-        {
-          "count" : 8,
-          "name" : "Copper Ore"
-        },
-        {
-          "count" : 4,
-          "name" : "Iron Ore"
-        }
-      ],
-      "unlockLevel" : 15
+      "unlockLevel" : 19
     },
     {
       "building" : "barn1",
@@ -158,31 +134,31 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 16
+      "unlockLevel" : 20
     },
     {
-      "building" : "stable1",
-      "buildingName" : "Stable",
-      "cost" : 1200,
+      "building" : "pigBarn",
+      "buildingName" : "Pig Barn",
+      "cost" : 1300,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
-        "height" : 128,
-        "src" : "sprites/buildings/stable1.png",
-        "width" : 160
+        "height" : 160,
+        "src" : "sprites/buildings/pigBarn.png",
+        "width" : 120
       },
       "level" : 2,
       "materials" : [
         {
-          "count" : 10,
+          "count" : 8,
           "name" : "Copper Ore"
         },
         {
-          "count" : 5,
+          "count" : 4,
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 17
+      "unlockLevel" : 21
     },
     {
       "building" : "goatBarn",
@@ -206,7 +182,31 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 18
+      "unlockLevel" : 23
+    },
+    {
+      "building" : "stable1",
+      "buildingName" : "Stable",
+      "cost" : 1200,
+      "holdsAfter" : 7,
+      "holdsBefore" : 4,
+      "icon" : {
+        "height" : 128,
+        "src" : "sprites/buildings/stable1.png",
+        "width" : 160
+      },
+      "level" : 2,
+      "materials" : [
+        {
+          "count" : 10,
+          "name" : "Copper Ore"
+        },
+        {
+          "count" : 5,
+          "name" : "Iron Ore"
+        }
+      ],
+      "unlockLevel" : 25
     },
     {
       "building" : "pigBarn",
@@ -230,7 +230,7 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 20
+      "unlockLevel" : 26
     },
     {
       "building" : "barn2",
@@ -254,7 +254,7 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 21
+      "unlockLevel" : 30
     },
     {
       "building" : "stable1",
@@ -278,7 +278,7 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 22
+      "unlockLevel" : 30
     },
     {
       "building" : "barn2",
@@ -302,7 +302,7 @@
           "name" : "Iron Ore"
         }
       ],
-      "unlockLevel" : 24
+      "unlockLevel" : 39
     }
   ],
   "house" : {
@@ -320,21 +320,16 @@
     ],
     "stockSlotsAfter" : 10,
     "stockSlotsBefore" : 5,
-    "unlockLevel" : 24,
+    "unlockLevel" : 39,
     "width" : 4
   },
   "marketStand" : {
     "cost" : 10000,
-    "height" : 2,
     "materials" : [
       {
         "count" : 12,
         "name" : "Copper Ore"
       }
-    ],
-    "questsAfter" : 6,
-    "questsBefore" : 4,
-    "questsNeeded" : 10,
-    "width" : 3
+    ]
   }
 }

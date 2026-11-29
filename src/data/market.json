@@ -29,7 +29,7 @@
       "name" : "Iron Ore",
       "price" : 250,
       "sellsFor" : 10,
-      "unlockLevel" : 12
+      "unlockLevel" : 15
     },
     {
       "dailyLimit" : 2,
@@ -42,7 +42,7 @@
       "name" : "Gold Ore",
       "price" : 450,
       "sellsFor" : 18,
-      "unlockLevel" : 18
+      "unlockLevel" : 24
     },
     {
       "dailyLimit" : 1,
@@ -55,7 +55,7 @@
       "name" : "Rough Ruby",
       "price" : 700,
       "sellsFor" : 40,
-      "unlockLevel" : 18
+      "unlockLevel" : 24
     },
     {
       "dailyLimit" : 1,
@@ -68,7 +68,7 @@
       "name" : "Rough Sapphire",
       "price" : 1000,
       "sellsFor" : 50,
-      "unlockLevel" : 18
+      "unlockLevel" : 24
     },
     {
       "dailyLimit" : 50,
@@ -151,212 +151,212 @@
       "rare" : 12000
     },
     {
-      "basic" : 20000,
+      "basic" : 10000,
       "building" : "rabbitHutch",
       "buildingName" : "Rabbit Hutch",
-      "epic" : 100000,
+      "epic" : 50000,
       "icon" : {
         "height" : 48,
         "src" : "sprites/buildings/rabbitHutch.png",
         "width" : 64
       },
-      "legendary" : 200000,
-      "rare" : 50000
+      "legendary" : 100000,
+      "rare" : 25000
     },
     {
-      "basic" : 25000,
+      "basic" : 12000,
       "building" : "grainMachine",
       "buildingName" : "Grain Machine",
-      "epic" : 125000,
+      "epic" : 62000,
       "icon" : {
         "height" : 37,
         "src" : "sprites/buildings/grainMachine.png",
         "width" : 54
       },
-      "legendary" : 250000,
-      "rare" : 62000
+      "legendary" : 125000,
+      "rare" : 31000
     },
     {
-      "basic" : 30000,
+      "basic" : 15000,
       "building" : "barn1",
       "buildingName" : "Sheep Barn",
-      "epic" : 150000,
+      "epic" : 75000,
       "icon" : {
         "height" : 160,
         "src" : "sprites/buildings/barn1.png",
         "width" : 120
       },
-      "legendary" : 300000,
-      "rare" : 75000
+      "legendary" : 150000,
+      "rare" : 38000
     },
     {
-      "basic" : 42000,
+      "basic" : 21000,
       "building" : "house1",
       "buildingName" : "House",
-      "epic" : 210000,
+      "epic" : 105000,
       "icon" : {
         "height" : 135,
         "src" : "sprites/buildings/house1.png",
         "width" : 158
       },
-      "legendary" : 425000,
-      "rare" : 105000
+      "legendary" : 210000,
+      "rare" : 53000
     },
     {
-      "basic" : 7500,
+      "basic" : 4000,
       "building" : "silo",
       "buildingName" : "Silo",
-      "epic" : 38000,
+      "epic" : 19000,
       "icon" : {
         "height" : 224,
         "src" : "sprites/buildings/silo.png",
         "width" : 71
       },
-      "legendary" : 75000,
-      "rare" : 19000
+      "legendary" : 38000,
+      "rare" : 9500
     },
     {
-      "basic" : 48000,
+      "basic" : 24000,
       "building" : "goatBarn",
       "buildingName" : "Goat Barn",
-      "epic" : 240000,
+      "epic" : 120000,
       "icon" : {
         "height" : 160,
         "src" : "sprites/buildings/goatBarn.png",
         "width" : 120
       },
-      "legendary" : 475000,
-      "rare" : 120000
+      "legendary" : 240000,
+      "rare" : 59000
     },
     {
-      "basic" : 55000,
+      "basic" : 28000,
       "building" : "tractor1",
       "buildingName" : "Tractor",
-      "epic" : 275000,
+      "epic" : 140000,
       "icon" : {
         "height" : 57,
         "src" : "sprites/buildings/tractor1.png",
         "width" : 80
       },
-      "legendary" : 550000,
-      "rare" : 140000
+      "legendary" : 275000,
+      "rare" : 69000
     },
     {
-      "basic" : 62000,
+      "basic" : 31000,
       "building" : "stoneOven",
       "buildingName" : "Stone Oven",
-      "epic" : 310000,
+      "epic" : 155000,
       "icon" : {
         "height" : 51,
         "src" : "sprites/buildings/stoneOven.png",
         "width" : 80
       },
-      "legendary" : 625000,
-      "rare" : 155000
+      "legendary" : 310000,
+      "rare" : 78000
     },
     {
-      "basic" : 65000,
+      "basic" : 32000,
       "building" : "pigBarn",
       "buildingName" : "Pig Barn",
-      "epic" : 325000,
+      "epic" : 160000,
       "icon" : {
         "height" : 160,
         "src" : "sprites/buildings/pigBarn.png",
         "width" : 120
+      },
+      "legendary" : 325000,
+      "rare" : 81000
+    },
+    {
+      "basic" : 35000,
+      "building" : "stable1",
+      "buildingName" : "Stable",
+      "epic" : 175000,
+      "icon" : {
+        "height" : 128,
+        "src" : "sprites/buildings/stable1.png",
+        "width" : 160
+      },
+      "legendary" : 350000,
+      "rare" : 88000
+    },
+    {
+      "basic" : 38000,
+      "building" : "woodworkBench",
+      "buildingName" : "Woodwork Bench",
+      "epic" : 190000,
+      "icon" : {
+        "height" : 57,
+        "src" : "sprites/buildings/woodworkBench.png",
+        "width" : 69
+      },
+      "legendary" : 375000,
+      "rare" : 94000
+    },
+    {
+      "basic" : 50000,
+      "building" : "tailorTable",
+      "buildingName" : "Tailor Table",
+      "epic" : 250000,
+      "icon" : {
+        "height" : 41,
+        "src" : "sprites/buildings/tailorTable.png",
+        "width" : 48
+      },
+      "legendary" : 500000,
+      "rare" : 125000
+    },
+    {
+      "basic" : 55000,
+      "building" : "diyTable",
+      "buildingName" : "DIY Crafting Table",
+      "epic" : 275000,
+      "icon" : {
+        "height" : 37,
+        "src" : "sprites/buildings/diyTable.png",
+        "width" : 48
+      },
+      "legendary" : 550000,
+      "rare" : 140000
+    },
+    {
+      "basic" : 60000,
+      "building" : "barn2",
+      "buildingName" : "Luxury Barn",
+      "epic" : 300000,
+      "icon" : {
+        "height" : 112,
+        "src" : "sprites/buildings/barn2.png",
+        "width" : 240
+      },
+      "legendary" : 600000,
+      "rare" : 150000
+    },
+    {
+      "basic" : 65000,
+      "building" : "dairy",
+      "buildingName" : "Dairy",
+      "epic" : 325000,
+      "icon" : {
+        "height" : 37,
+        "src" : "sprites/buildings/dairy.png",
+        "width" : 86
       },
       "legendary" : 650000,
       "rare" : 160000
     },
     {
       "basic" : 70000,
-      "building" : "stable1",
-      "buildingName" : "Stable",
-      "epic" : 350000,
-      "icon" : {
-        "height" : 128,
-        "src" : "sprites/buildings/stable1.png",
-        "width" : 160
-      },
-      "legendary" : 700000,
-      "rare" : 175000
-    },
-    {
-      "basic" : 75000,
-      "building" : "woodworkBench",
-      "buildingName" : "Woodwork Bench",
-      "epic" : 375000,
-      "icon" : {
-        "height" : 57,
-        "src" : "sprites/buildings/woodworkBench.png",
-        "width" : 69
-      },
-      "legendary" : 750000,
-      "rare" : 190000
-    },
-    {
-      "basic" : 100000,
-      "building" : "tailorTable",
-      "buildingName" : "Tailor Table",
-      "epic" : 500000,
-      "icon" : {
-        "height" : 41,
-        "src" : "sprites/buildings/tailorTable.png",
-        "width" : 48
-      },
-      "legendary" : 1000000,
-      "rare" : 250000
-    },
-    {
-      "basic" : 110000,
-      "building" : "diyTable",
-      "buildingName" : "DIY Crafting Table",
-      "epic" : 550000,
-      "icon" : {
-        "height" : 37,
-        "src" : "sprites/buildings/diyTable.png",
-        "width" : 48
-      },
-      "legendary" : 1100000,
-      "rare" : 275000
-    },
-    {
-      "basic" : 120000,
-      "building" : "barn2",
-      "buildingName" : "Luxury Barn",
-      "epic" : 600000,
-      "icon" : {
-        "height" : 112,
-        "src" : "sprites/buildings/barn2.png",
-        "width" : 240
-      },
-      "legendary" : 1200000,
-      "rare" : 300000
-    },
-    {
-      "basic" : 130000,
-      "building" : "dairy",
-      "buildingName" : "Dairy",
-      "epic" : 650000,
-      "icon" : {
-        "height" : 37,
-        "src" : "sprites/buildings/dairy.png",
-        "width" : 86
-      },
-      "legendary" : 1300000,
-      "rare" : 325000
-    },
-    {
-      "basic" : 140000,
       "building" : "cheeseCellar",
       "buildingName" : "Cheese Cellar",
-      "epic" : 700000,
+      "epic" : 350000,
       "icon" : {
         "height" : 32,
         "src" : "sprites/buildings/cheeseCellar.png",
         "width" : 32
       },
-      "legendary" : 1400000,
-      "rare" : 350000
+      "legendary" : 700000,
+      "rare" : 175000
     },
     {
       "basic" : 0,
@@ -372,30 +372,30 @@
       "rare" : 0
     },
     {
-      "basic" : 55000,
-      "building" : "marketStandLarge",
-      "buildingName" : "Market Stand (upgraded)",
-      "epic" : 275000,
+      "basic" : 0,
+      "building" : "questBoard",
+      "buildingName" : "Quest Board",
+      "epic" : 0,
       "icon" : {
-        "height" : 64,
-        "src" : "sprites/buildings/marketStandLarge.png",
-        "width" : 78
+        "height" : 42,
+        "src" : "sprites/buildings/questBoard.png",
+        "width" : 43
       },
-      "legendary" : 550000,
-      "rare" : 140000
+      "legendary" : 0,
+      "rare" : 0
     },
     {
-      "basic" : 290000,
+      "basic" : 270000,
       "building" : "house2",
       "buildingName" : "House (upgraded)",
-      "epic" : 1460000,
+      "epic" : 1355000,
       "icon" : {
         "height" : 148,
         "src" : "sprites/buildings/house2.png",
         "width" : 124
       },
-      "legendary" : 2925000,
-      "rare" : 730000
+      "legendary" : 2710000,
+      "rare" : 680000
     }
   ],
   "skinTiers" : [

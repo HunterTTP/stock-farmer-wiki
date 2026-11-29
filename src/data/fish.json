@@ -708,19 +708,19 @@
     }
   ],
   "rarityRateLevels" : [
-    5,
-    10,
-    15,
-    20,
-    25,
-    30
+    6,
+    12,
+    18,
+    24,
+    30,
+    36
   ],
   "spawnOdds" : [
     {
       "common" : "69.7%",
       "epic" : "2%",
       "legendary" : "0.5%",
-      "levels" : "1 to 4",
+      "levels" : "1 to 5",
       "rare" : "6%",
       "uncommon" : "21.9%"
     },
@@ -728,7 +728,7 @@
       "common" : "66%",
       "epic" : "2.5%",
       "legendary" : "0.5%",
-      "levels" : "5 to 9",
+      "levels" : "6 to 11",
       "rare" : "7%",
       "uncommon" : "24%"
     },
@@ -736,7 +736,7 @@
       "common" : "58%",
       "epic" : "4%",
       "legendary" : "1%",
-      "levels" : "10 to 14",
+      "levels" : "12 to 17",
       "rare" : "11%",
       "uncommon" : "26%"
     },
@@ -744,7 +744,7 @@
       "common" : "46%",
       "epic" : "9%",
       "legendary" : "3%",
-      "levels" : "15 to 19",
+      "levels" : "18 to 23",
       "rare" : "16%",
       "uncommon" : "26%"
     },
@@ -752,7 +752,7 @@
       "common" : "34%",
       "epic" : "15%",
       "legendary" : "6%",
-      "levels" : "20 to 24",
+      "levels" : "24 to 29",
       "rare" : "20%",
       "uncommon" : "25%"
     },
@@ -760,7 +760,7 @@
       "common" : "24%",
       "epic" : "20%",
       "legendary" : "12%",
-      "levels" : "25 to 29",
+      "levels" : "30 to 35",
       "rare" : "22%",
       "uncommon" : "22%"
     },
@@ -768,13 +768,13 @@
       "common" : "15%",
       "epic" : "25%",
       "legendary" : "18%",
-      "levels" : "30 and up",
+      "levels" : "36 and up",
       "rare" : "24%",
       "uncommon" : "18%"
     }
   ],
-  "spawnRateStep" : 5,
-  "spawnRateTopLevel" : 30,
+  "spawnRateStep" : 6,
+  "spawnRateTopLevel" : 36,
   "spawning" : {
     "emptyPondWaitPercent" : 25,
     "firstFishSeconds" : 600,

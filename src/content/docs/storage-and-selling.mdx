@@ -30,18 +30,27 @@ Money comes in two coins. 100 silver make 1 gold.
 - The money at the top of the farm shows only gold once you pass 10,000 gold.
 - The Stock Market uses dollars. 1 gold is $1 there (see [Stock Market](../stock-market/)).
 
-## Sell or Store
+## Store or Sell
 
-The Scythe and the Bucket each have a Sell or Store choice. The Axe, the Pickaxe and the Net always store.
+The Scythe and the Bucket each have a Store or Sell choice, kept for each tool. Every tool starts on Store. The Axe, the Pickaxe, the Fishing Rod and the Net always store.
 
 | Choice | What happens |
 | --- | --- |
-| Sell | Each thing sells the moment it is gathered, at its usual price. It still earns XP and needs no room in Storage. |
-| Store | It goes into Storage, which needs a free slot, to sell or use later. |
+| Store | The harvest goes into Storage, one slot per item. If Storage is full, the harvest is refused with "Storage is full" and the crop stays where it is. |
+| Sell | Each thing sells the moment it is gathered, at its usual price. It needs no room in Storage. |
 
-- A new farm starts the Scythe and the Bucket on Sell.
-- Each catch with the Fishing Rod can be sold or stored.
-- Selling from Storage pays the same price as selling on the spot. Prices never change with time, season or how much you sell.
+- During the tutorial, Sell opens once the Wheat lessons are done.
+- Quests only count what you store or deliver, so use Store for what a quest needs.
+- A Scythe on Sell sells the Tractor's whole load. On Store, the Tractor stores as many as fit and keeps the rest aboard (see [Tractor](../buildings/tractor/#unloading)).
+- Things sold on the spot still show in the next day's harvest summary.
+- Each catch with the Fishing Rod can be sold or kept.
+
+## Selling
+
+Things are sold from Storage, with Sell 1, Sell 10 (shown when you have more than 10) or Sell All on the item's card.
+
+- A stored item's card shows how many of it your Quests need.
+- Prices never change with time, season or how much you sell.
 - Logs and stones sell for nothing and can only be trashed, for nothing.
 - Butterflies and fireflies cannot be sold. They can be set free or released (see [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/)).
 - Every sale counts toward the next day's summary of sales (see [Day and Night](../world/day-and-night/#day-summary)) and toward Gold Earned in [Progress](../progress/).
@@ -51,6 +60,7 @@ The Scythe and the Bucket each have a Sell or Store choice. The Axe, the Pickaxe
 Fish are kept one by one, each with its own weight, number and name (see [Fishing](../gathering/fishing/#your-fish)).
 
 - Each fish sells for its own price, set by its weight.
+- A fish's rarity tag (Common, Uncommon, Rare and so on) sits right after its name on its Storage card and on each fish in Each Fish. Quest Board rows show no rarity tag.
 - Fish can be renamed in Storage.
 - Picking a kind of fish to let go or to feed takes its heaviest fish to let go, and its lightest to feed, unless you pick one fish.
 
@@ -68,13 +78,13 @@ Some stored items can be used on the farm. Each use takes one from Storage and c
 
 ## Taking decorations down
 
-The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. A stored decoration sells for what destroying it would refund: <Fact path="terrain.refundPercent" />% of its price. A rock is broken with the Pickaxe instead.
+The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. It passes sprinklers by. A stored decoration sells for what destroying it would refund: <Fact path="terrain.refundPercent" />% of its price. A rock is broken with the Pickaxe instead.
 
 ## When Storage is full
 
-- Gathering into Storage stops. A tool set to Sell still works.
+- Gathering into Storage stops. A Scythe or Bucket set to Sell still works.
 - A rock or tree is not broken or felled unless everything it gives fits.
 - A workshop keeps its finished goods until there is room.
-- The Tractor's Store moves as many as fit and leaves the rest aboard.
+- The Tractor's Store moves as many as fit and leaves the rest aboard. A new trip waits until the load is all off, so sell from Storage to make room, or take it with a Scythe set to Sell.
 - A second item from a tool upgrade is only taken if it fits.
 - Selling or trashing frees room.

@@ -21,8 +21,8 @@
     "ripenSeconds" : 317,
     "unlockLevel" : 4,
     "width" : 2,
-    "xp" : 8,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "basketIcon" : {
@@ -46,8 +46,8 @@
     "ripenSeconds" : 736,
     "unlockLevel" : 8,
     "width" : 2,
-    "xp" : 14,
-    "xpAtMaxFade" : 1
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "basketIcon" : {
@@ -71,8 +71,8 @@
     "ripenSeconds" : 1713,
     "unlockLevel" : 12,
     "width" : 2,
-    "xp" : 20,
-    "xpAtMaxFade" : 2
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "basketIcon" : {
@@ -94,10 +94,10 @@
     "preserves" : "Lemon Preserves",
     "produceName" : "Lemon Basket",
     "ripenSeconds" : 3987,
-    "unlockLevel" : 16,
+    "unlockLevel" : 17,
     "width" : 2,
-    "xp" : 23,
-    "xpAtMaxFade" : 5
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   },
   {
     "basketIcon" : {
@@ -119,9 +119,9 @@
     "preserves" : "Banana Preserves",
     "produceName" : "Banana Basket",
     "ripenSeconds" : 9280,
-    "unlockLevel" : 20,
+    "unlockLevel" : 22,
     "width" : 2,
-    "xp" : 17,
-    "xpAtMaxFade" : 12
+    "xp" : 0,
+    "xpAtMaxFade" : 0
   }
 ]

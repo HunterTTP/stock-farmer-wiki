@@ -143,7 +143,7 @@
   },
   "harvestsPerLevel" : 3,
   "mapSize" : 50,
-  "maxLevel" : 34,
+  "maxLevel" : 40,
   "newFarm" : {
     "caveMouthClearingTiles" : 4,
     "forestClearance" : 3,

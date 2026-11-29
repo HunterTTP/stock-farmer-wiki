@@ -24,7 +24,7 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 | --- | --- |
 | First chick | At once, when the coop is built |
 | Next chick | Every <Fact path="animals.chickens.hatchSeconds" as="duration" />, up to what the coop holds |
-| Chick grows up in | <Fact path="animals.chickens.growSeconds" as="duration" /> (<Fact path="animals.meal.speedUpPercent" />% faster while Well Fed) |
+| Chick grows up in | <Fact path="animals.chickens.growSeconds" as="duration" /> (half speed while hungry) |
 | A hen lays | About every <Fact path="animals.chickens.layEverySeconds" as="duration" /> on average, at random |
 | Eggs waiting per hen | At most <Fact path="animals.chickens.eggsWaitingPerHen" /> |
 | An egg sells for | <Fact path="animals.chickens.eggValue" as="money" /> |
@@ -46,9 +46,9 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 
 ## Laying
 
-- Each second a grown hen is outside, she has a 1 in <Fact path="animals.chickens.layEverySeconds" /> chance of laying (1 in <Fact path="animals.chickens.layWellFedSeconds" /> while Well Fed). That makes an average of <Fact path="animals.chickens.layEverySeconds" as="duration" /> between eggs, but any wait is possible.
+- Each second a grown hen is outside, she has a 1 in <Fact path="animals.chickens.layEverySeconds" /> chance of laying (1 in <Fact path="animals.chickens.layHungrySeconds" /> while hungry). That makes an average of <Fact path="animals.chickens.layEverySeconds" as="duration" /> between eggs, but any wait is possible.
 - She lays on the ground where she is walking, a little off the middle of the tile.
-- A tapped hen shows "Next egg in about" a time on her menu, <Fact path="animals.meal.timeFactor" /> of it while Well Fed. It is an average, so there is no bar.
+- A tapped hen shows "Next egg in about" a time on her menu, <Fact path="animals.hunger.hungryTimeFactor" /> times it while hungry. It is an average, so there is no bar.
 - A hen with an uncollected egg lays no more until it is collected.
 - Chicks, roosters and hens inside the coop at night or in heavy rain lay nothing.
 - Hens lay only while the game is open.
@@ -56,7 +56,7 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 ## Collecting eggs
 
 - Only the Bucket collects an egg. Any other tool, or an empty hand, is told to use the Bucket. The Scythe still cuts a crop on the same tile.
-- The egg goes to Storage, or sells at once when the Bucket is set to Sell. A full Storage leaves it on the ground.
+- The egg always goes to Storage; sell it from there. A full Storage leaves it on the ground.
 - A Bucket upgrade gives a chance of a second egg, with no extra XP (see [Tools](../../tools/)).
 - An egg blocks its tile: nothing can be planted, built, fertilized or set down there, no terrain can be laid there, and no wild tree or rock grows there.
 - Eggs never spoil and stay until collected. A moved coop's eggs stay where they lie.

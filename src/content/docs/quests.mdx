@@ -1,17 +1,16 @@
 ---
 title: Quests and the Market Stand
-description: The Market Stand with its quests, daily supplies and skins, how quests are picked and sized, the XP formula for rewards, and stock quests.
+description: The Market Stand's daily supplies and skins, and the Quest Board with its quests, season counts, sizes, XP and swaps.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 import Infobox from '../../components/Infobox.astro';
 
-The Market Stand has three tabs:
+The Market Stand sells supplies. It offers no quests: every quest is on the [Quest Board](#quest-board). Its menu has two tabs:
 
 | Tab | What it holds |
 | --- | --- |
-| Quests | Optional quests that pay XP |
-| Supplies | Ore, Logs and Stone for sale at fixed prices |
+| Supplies | Ore, gems, Logs and Stone for sale at fixed prices |
 | Skins | The stand's own skins (see [Skins](../buildings/skins/)) |
 
 It unlocks at level <Fact path="quests.marketStandLevel" />.
@@ -26,74 +25,133 @@ It unlocks at level <Fact path="quests.marketStandLevel" />.
 - A purchase is limited by your level, what is left today, your gold and the free room in Storage.
 - Buying supplies never counts toward a quest.
 
-## How quests work
+## Older farms
 
-- The stand shows <Fact path="quests.marketStandQuests" /> quests at once, <Fact path="quests.upgradedQuests" /> once upgraded.
-- Progress counts by itself as you play, from the moment the quest appears. Nothing done before counts.
-- A finished quest pays its XP at once and a new quest takes its place.
-- Quests have no deadline. Replacing a quest is free, but its progress is lost.
-- At the top level quests pay no XP.
+- The Market Stand can no longer be upgraded. An upgraded stand from an older farm goes back to the plain stand, and its <Fact path="home-upgrades.marketStand.cost" as="money" /> and <Fact path="home-upgrades.marketStand.materials" as="materials" /> are paid back once.
+- The Market Stand's old quests are gone. Any that were at least half done paid part of their XP once, the first time the farm opened with the Quest Board.
 
-## Kinds of quest
+## Quest Board
 
-| Kind | Asks you to | Offered |
+The Quest Board is built free at level 1. Its quests pay XP only, never gold.
+
+### Categories
+
+| Category | Unlocks |
+| --- | --- |
+| Crops | Level 1 |
+| Fishing | Level <Fact path="quests.questBoard.fishingFromLevel" /> |
+| Animals | Level <Fact path="quests.questBoard.animalsFromLevel" />, with the Chicken Coop |
+| Mining | Level <Fact path="quests.questBoard.miningFromLevel" /> |
+| Whimsy | Level <Fact path="quests.questBoard.whimsyFromLevel" /> |
+| Crafting | Level <Fact path="quests.questBoard.craftingFromLevel" />, once you own a Stone Oven or another workshop |
+
+- Until Fishing opens, the board shows Crops quests only.
+- The board lists one quest per unlocked category in a single list, in the order Crops, Animals, Fishing, Crafting, Mining, Whimsy. Locked categories are not shown.
+- Almost every quest is a delivery: it asks for items from Storage. Whimsy quests can also ask for things you do on the farm.
+
+### The board
+
+- At the top of the board, centred, is the season: its icon and name in the season's color, the year, such as Year 1, and how many of the season's quests you have turned in out of its total, such as 25 / 41 quests.
+- The board doesn't show your money. It is still at the top of the screen.
+- Each quest is a card named for its category: Crops, Animals, Fishing, Crafting, Mining or Whimsy. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Mining copper and Whimsy pink.
+- Each item it asks for has its own row: its picture, its name and a button with the count, such as 4/11.
+- A fish row shows that species' own picture, with no ring. Its rarity shows in the color of its name, with no rarity tag after it, so a long name such as Longnose Gar shows in full.
+- The card's footer shows the XP it pays and two round icon buttons: a pin to track the quest and two arrows to swap it.
+
+### Turning in
+
+- An item's button turns green and reads Turn in once Storage holds all of that item. Tap it to turn the item in.
+- Turning in takes exactly that many from Storage for good. The item flies into the button, green confetti, the Turn in button's color, bursts out, and the button becomes a checkmark. It can't be taken back.
+- Nothing is ever taken from Storage until you tap a button.
+- Fishing quests take your lightest unnamed fish first and never a fish you named.
+- Turning in the last item completes the quest. The card is stamped Complete, then fades to show the category's next quest, which is posted at once. There is no wait between quests.
+- Once all of a category's quests for the season are done, its card shows a green seal and says All done. The tracker leaves it out. It gets no new quest until the season turns.
+
+### Quest tracker
+
+- Every quest is tracked as soon as it is on the board, including each new quest posted in a slot. Tracked quests show under the Level display on one small card, always compact, with thin lines between quests.
+- Each item a tracked quest needs has one row with just its sprite and a count such as 6/9. Once it is ready to turn in, a green ✓ replaces the count. There are no titles, names or progress bars. A fish shows its own species' picture, with no ring.
+- An item you have turned in drops off the tracker, and a quest with nothing left to turn in leaves it.
+- A long list scrolls inside the card. While the tutorial's steps show, the tracker sits under them.
+- Tap a quest on the tracker to open the Quest Board on it. On the board, its pin button shows a gold pin while it is tracked; tap the pin to stop tracking it. It stays untracked, and the next quest in its slot is tracked. Tap the pin again to track it once more.
+
+### Order sizes
+
+- What a quest asks for is sized to its set XP, so no quest pays much more or less than its work is worth. A quest that would be too small asks for more, or gets another item, up to 3 items, always within the limits below.
+- Crop rows come in round amounts: 10, 20, 30 and so on, never fewer than 10. Fruit baskets and Logs keep their own counts.
+- Once you have 20 or more farmland tiles, a crop row never asks for more than half your unlocked farmland, rounded to the nearest 10 and never under 10, such as 10 with 22 tiles or 20 with 34. A crop row already on your board is lowered to fit when you open the game, keeping its XP.
+- A crop order for your newest crop asks for about two full harvests of your farmland, rounded to tens and never more than two harvests, such as 20 Potato at level 3 or 60 Cabbage at level 8.
+- If two harvests would be more than <Fact path="quests.questBoard.mostStoragePercentAsked" />% of your Storage, it asks for one harvest, or as much as fits.
+- An older, quicker crop asks for about two harvests of the patch you could keep replanting while it grows.
+- From about level 21, once your newest crop takes longer to grow than a third of a season, Crops quests are smaller and a season has 3 of them instead of 1. A crop row then asks for no more than your field grows of your newest crop in that time, such as 80 Turnip at level 30.
+- Every crop you have unlocked can be asked for. Crops unlocked recently are asked for more often.
+- From level 6 a Crops quest can ask for Logs, such as 28 Log: about what two to four wild trees give.
+- A Crops quest can ask for 2 to 4 fruit baskets beside another item, from the level you can plant that tree, whether or not you have one yet.
+- An Animals quest asks for 3 to 5 of an animal's Eggs, Wool, Goat Milk or Milk, never more, sized to what your own animals give.
+- In place of Fertilizer, an Animals quest can ask for 1 Rabbit, Pig or Donkey, from the level you can build its home, whether or not you have one yet. It is ready once you have one of that kind, baby or grown, that you haven't named. Turning it in asks "Give 1 unnamed pig?" first, then takes one of your unnamed animals of that kind at random, for good. You get the quest's XP, not the animal's price, and an animal you named is never taken. A Fertilizer quest you already had still turns in from Storage.
+- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity, but never asks for more than 3.
+- A Mining quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Copper and Iron ask for up to 3, and the rare ores just 1:
+
+| Ore | Asked for from | How many |
 | --- | --- | --- |
-| Harvest | Harvest a crop you unlocked at least <Fact path="quests.harvestCropLevelLag" /> levels ago (Wheat at first). The Tractor's harvests count. | From the start |
-| Workshop | Collect batches from a workshop | Once the workshop unlocks |
-| Feed favorites | Hand-feed favorite foods to animals from one chicken or livestock home | Once that home unlocks |
-| Collect | Collect eggs, milk, goat milk, wool or fertilizer | Eggs from level <Fact path="quests.eggQuestLevel" />, others with their animal |
-| Plant trees | Plant trees or fruit trees | From the start |
-| Ore | Collect an ore, or a bar or cut gem made from it | Level <Fact path="quests.oreQuestsFromLevel" /> |
-| Stock profit | Earn profit in the [Stock Market](../stock-market/) | Level <Fact path="quests.stockQuestsFromLevel" /> |
+| Stone | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
+| Copper | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
+| Iron | Level 15, or once you clear Cave level 1 | 2 or 3 |
+| Gold | Level 24, or once you clear Cave level 2 | 1 |
+| Ruby and Sapphire | Level 25, or once you clear Cave levels 3 and 4 | 1 |
 
-### How a board is filled
+- A Crops or Mining quest already on your board from before is set to these amounts when you open the game. It keeps its XP and anything you turned in.
 
-- The first quest is always a harvest quest, and the second a workshop quest once any workshop is unlocked. The rest come from the other kinds in a random order.
-- From level <Fact path="quests.stockQuestsFromLevel" /> the last quest is always a stock quest, and the board always keeps exactly one.
-- A replacement comes from a kind of goal not already on the board where it can. A replaced stock quest brings another stock quest.
+- Rough Diamond is never asked for.
+- Logs, Stone and ore count however you got them, including from the Market Stand.
 
-## How much a quest asks
+### Whimsy quests
 
-<DataTable name="quest-targets" />
+- Each Whimsy row says what to do, with the animal's, decoration's or bug's picture beside it.
+- A catch row asks for 1 butterfly of one wing color or 1 plain orange firefly, such as "Catch a Rare Butterfly" or "Catch a Firefly". You catch them with the Net and turn them in from Storage.
+- A pet row names one kind of animal you have, such as "Pet a cat", "Pet 2 chickens", "Pet 2 sheep" or "Pet a fish". It asks for 1 to 3, never more of that kind than you have. Cats, dogs, chickens, ducks and other livestock (babies too) count, and so does a fish in a pond, petted with Pet in the fish menu.
+- A place row names one decoration, such as "Place a Scarecrow" or "Place 2 Empty Pots", and asks for 1 or 2. A decoration whose name is already plural, such as Buckets, is asked for once ("Place Buckets").
+- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within 20 gold per level. Sprinklers and the Trunk are never asked for.
+- Each animal or decoration counts once toward the rows that name it. Petting the same animal twice counts once, and each decoration set down counts once. Pet and place rows count up on their button, such as 1/2, and turn in with one tap without taking anything from Storage.
+- A Whimsy quest from an older save that asks you to pet different animals or set down different decorations keeps that wording and counts as before.
+- Butterflies are never asked for in Winter.
+- Whimsy quests pay a little bonus XP, well under the other categories.
+- A completed Whimsy quest's next one is posted at once, like every other category. The season's count of Whimsy quests is what keeps them a small bonus.
 
-- The harvest base is 1/<Fact path="quests.harvestFieldDivisor" /> of your farmland limit, and at least <Fact path="quests.harvestBaseMin" />. A harvest quest never asks for more than <Fact path="quests.mostCropsAsked" />.
-- On the upgraded stand, every quest except a stock quest has a second part, drawn from a different kind.
+### Quests each season
 
-## XP rewards
+- Each season, every open category has a set number of quests: about what you would finish of it in 2 hours of play at your own pace. That total is the second number on its card, such as the 12 in Fishing (5 / 12).
+- A category that opens part-way through a season gets its share of the quests still to do that season.
+- The season waits until every quest of every open category is turned in. None is skipped or carried over, so each total is what you would finish in full.
+- The board then shows only the season's end, such as "Spring is done!", and a Start button, such as Start Summer. If that last quest earned a Bonus Reward, its Claim shows under it, so you can claim it before you start. The season turns when you tap Start. See [Seasons](../world/seasons/).
+- You can close the board and keep playing in the old season, but you earn no XP until you start the next one. The Level display says XP paused.
 
-> Reward = XP to leave your level × share, scaled by effort between <Fact path="quests.smallRewardMinPercent" />% and <Fact path="quests.smallRewardMaxPercent" />% through level 9 (<Fact path="quests.largeRewardMinPercent" />% to <Fact path="quests.largeRewardMaxPercent" />% on the upgraded stand), and between 2% and 6% from level 10 on (8.5% to 16.5% on the upgraded stand).
+### XP
 
-Effort adds up over the quest's parts:
+- Each quest of the season pays a set XP: what that category's quests take on average at your level, paid for their time (growing time, hands-on work or catching fish) with no bonus on top.
+- When you level up, the quests still to come that season are set afresh for your new level. A quest already on the board keeps its XP.
+- What a quest asks for can vary from one to the next, but its XP stays the one set for it.
+- XP is set so each level takes a steady amount of play time across all levels.
 
-<DataTable name="quest-effort" />
+### Bonus Reward
 
-- From level 10 on, non-crop objectives (animals, workshops, ores and stocks) are drawn twice as often as crop harvests, every upgraded quest includes at least one non-crop objective, and at most half the board is crop-only.
-- The reward is set for the level you were at when the quest appeared, and does not change if you level up before finishing it.
-- Two quests on the board never pay exactly the same XP.
+- Under the quests, a purple tracker counts completed quests toward the next Bonus Reward, such as 3/10 Quests Completed.
+- Each Bonus Reward is a Rare, Epic or Legendary skin you don't own yet for something already on your farm: a building you have placed or the Trunk. Once none of those are left, it can be any building or Trunk skin you don't own. The tracker shows complete once you own every one of those.
+- A Bonus Reward earned by a season's last quest can be claimed under the season's end, before you tap Start.
+- A Bonus Reward is never a Shroom Crew skin. Crew skins appear only in the Cave's Random Skin roulette (see [Boss rewards](../world/cave/#boss-rewards)).
 
-### Example
+### Swaps
 
-At level 10 (3,696 XP to leave) a small Market Stand quest pays between 74 XP (2%) and 222 XP (6%) by effort, and a large quest on the upgraded stand pays between 314 XP (8.5%) and 610 XP (16.5%).
+- There is no wait between quests: a completed quest's next one is posted at once. The only wait is Swap's.
+- The swap button, with two arrows, changes what a quest asks for after you confirm, right away. The quest keeps its XP and its place in the season's count. Items you already turned in for it are lost, and nothing is refunded.
+- After a swap, that category can't be swapped again for <Fact path="quests.questBoard.swapWaitHours" /> hours of real time, even with the game closed. Its swap button is greyed out, with a small badge counting down the wait. Other categories keep their own Swap.
+- The board always has a quest to work on until a category's quests for the season are done.
 
-## Stock quests
+### Older farms
 
-- A stock quest reads "Make $N profit selling stocks", with progress shown like $4 / $17. Profit from a sale counts in whole dollars, and losses take nothing back.
-- N is <Fact path="quests.stockSmallTargetPercent" />% of the price of the dearest building unlocked at your level (<Fact path="quests.stockLargeTargetPercent" />% on the upgraded stand), rounded to <Fact path="quests.stockSignificantFigures" /> significant figures.
-- Its effort is <Fact path="quests.stockEffort" />, so it pays <Fact path="quests.stockSmallRewardPercent" />% of a level on the Market Stand and <Fact path="quests.stockLargeRewardPercent" />% on the upgraded one.
-
-## The upgraded Market Stand
-
-| | Market Stand | Upgraded stand |
-| --- | --- | --- |
-| Size (tiles) | <Fact path="buildings.marketStand.width" />×<Fact path="buildings.marketStand.height" /> | <Fact path="home-upgrades.marketStand.width" />×<Fact path="home-upgrades.marketStand.height" /> |
-| Quests at once | <Fact path="home-upgrades.marketStand.questsBefore" /> | <Fact path="home-upgrades.marketStand.questsAfter" /> |
-| Parts per quest | One | Two (stock quests one) |
-| Reward share | <Fact path="quests.smallRewardMinPercent" />% to <Fact path="quests.smallRewardMaxPercent" />% of a level | <Fact path="quests.largeRewardMinPercent" />% to <Fact path="quests.largeRewardMaxPercent" />% of a level |
-
-- The upgrade needs <Fact path="home-upgrades.marketStand.questsNeeded" /> completed quests and costs <Fact path="home-upgrades.marketStand.cost" as="money" /> plus <Fact path="home-upgrades.marketStand.materials" as="materials" />. It needs no logs, stones or level.
-- The larger stand needs free ground for its size.
-- Quests already on the board stay, with their progress.
-- Only one Market Stand can be built, in either form.
+- Action quests, such as catching fish, chopping trees, watering, Cave runs, selling animals and stock quests, are gone.
+- One saved on an older farm becomes a delivery the next time the board opens, for free: catching fish asks for the fish, wood asks for Logs and rocks ask for Stone. Others become a new quest of the same category. A finished one pays its XP.
+- A Farming quest from before Crops and Animals split becomes whichever its first item belongs to, keeping the items you turned in, its tracking and its Swap wait.
 
 ## Related pages
 

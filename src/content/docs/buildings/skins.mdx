@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A skin changes how a building looks and nothing else. Skins are bought with gold and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Quests, Supplies and Skins tabs, and the House's has Stock Market and Skins. Every other building's menu has Info and Skins tabs.
+A skin changes how a building looks and nothing else. Skins are bought with gold and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Supplies and Skins tabs, and the House's has Stock Market and Skins. Every other building's menu has Info and Skins tabs.
 
 ## Tiers
 
@@ -19,7 +19,7 @@ A skin changes how a building looks and nothing else. Skins are bought with gold
 | Legendary | 50 times the cost, at least 7,500 gold | Always |
 
 - Prices are rounded to the nearest 500 gold below 10,000 gold, to 1,000 gold below 100,000 gold and to 5,000 gold above that.
-- The upgraded Market Stand and the Luxury House are priced from their upgraded cost.
+- The Luxury House is priced from its upgraded cost.
 - Gold Leaf is a flat <Fact path="market.goldLeafPrice" as="money" />.
 
 ## Prices by building
@@ -28,7 +28,7 @@ A skin changes how a building looks and nothing else. Skins are bought with gold
 
 ## Common skins
 
-Every building except the Greenhouse comes in <Fact path="market.basicColours" /> plain colours, and both Market Stands also have Classic Yellow. The Trunk has the same <Fact path="market.basicColours" /> colours.
+Every building except the Greenhouse comes in <Fact path="market.basicColours" /> plain colours, and the Market Stand also has Classic Yellow. The Trunk has the same <Fact path="market.basicColours" /> colours.
 
 ## Animated skins
 
@@ -48,7 +48,7 @@ Every building except the Greenhouse comes in <Fact path="market.basicColours" /
 - A building keeps its skin when it is moved or upgraded.
 - Destroying a building drops its skin from that building. The skins you bought stay yours.
 - A skin a building no longer sells falls back to its original look.
-- The Market Stand and its upgrade share their skins, and so do the House and the Luxury House.
+- The House and the Luxury House share their skins.
 
 ## The Trunk
 

@@ -42,6 +42,16 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 - A moved sprinkler waters its new land, and its old land dries out tile by tile.
 - Destroying a sprinkler returns <Fact path="terrain.refundPercent" />% of its gold and materials.
 
+### Upgrading
+
+Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Upgrade and Sell. The Axe never takes a sprinkler down.
+
+- Upgrade turns a Small Sprinkler into a Medium one, or a Medium into a Large one, on the same tile.
+- It costs the bigger sprinkler's gold and materials minus the smaller one's. A Small Sprinkler upgraded to Medium costs the same in total as buying a Medium one.
+- The Large Sprinkler has no Upgrade.
+- The upgraded sprinkler sprays at once. Its new land soaks up the water during that spray, and the land it already watered stays watered.
+- Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of the bigger sprinkler's gold and materials.
+
 ### Spray schedule
 
 The spray is a picture: it never changes the boost.
@@ -49,7 +59,7 @@ The spray is a picture: it never changes the boost.
 - A sprinkler sprays as soon as it is placed, and the land in reach soaks up the water during that first spray.
 - After that every sprinkler sprays together once every <Fact path="world.sprinklerSprayEverySeconds" as="duration" /> (an hour of the farm's clock), for <Fact path="world.sprinklerSprayDurationSeconds" as="duration" /> each time.
 - Sprinklers do not spray while it rains.
-- A sprinkler set to Always On sprays all the time, rain or not.
+- A sprinkler set to Always On sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved or upgraded, and a new sprinkler starts with it off.
 
 ## Scarecrow
 

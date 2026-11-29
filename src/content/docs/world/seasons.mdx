@@ -1,12 +1,12 @@
 ---
 title: Seasons
-description: The four seasons, how long each lasts, when they turn, and what each one changes on the farm.
+description: The four seasons, how they turn with the Quest Board's quests, and what each one changes on the farm.
 sidebar:
   order: 1
 ---
 import Fact from '../../../components/Fact.astro';
 
-The year runs Spring, Summer, Fall and Winter, then starts again. Each season lasts <Fact path="world.daysPerSeason" /> farm days. A new farm starts on day 1 of the Starting Season you pick when you make it, Spring unless you change it.
+The year runs Spring, Summer, Fall and Winter, then starts again. Seasons follow the Quest Board: each one lasts until you finish its quests, about 2 hours of play at any level, not a set number of days. A new farm starts in the Starting Season you pick when you make it, Spring unless you change it. From level 1 in Spring, Summer comes at about level 10.
 
 ![The farm in Winter, covered in snow](../../../assets/world/winter.webp)
 ![The farm in Fall, with golden grass](../../../assets/world/fall.webp)
@@ -28,18 +28,29 @@ Animals shelter at the same times in Winter as in other seasons: at night and in
 
 ## When a season turns
 
-- The next season comes on the morning after the current one's last day, at <Fact path="world.seasonTurnsAtHour" /> AM on the farm's clock.
-- The farm's clock stands still while the game is closed (see [Day and Night](../day-and-night/)), so seasons only pass while you play.
+- A season is done once every quest of every open Quest Board category is turned in. No quest is skipped or carried over. See [Quests each season](../../quests/#quests-each-season).
+- The Quest Board then shows "Spring is done!" (or that season's name) and a Start button for the next season, such as Start Summer. The season turns when you tap it.
+- Until you tap Start you can keep playing in the old season, but you earn no XP, and the Level display says XP paused.
+- A category that isn't open yet doesn't count. Each new season gets a fresh set of quests.
+- Seasons only pass while you play, since quests are only done while you play. A season's quests take about 2 hours of play at any level.
 - A season that comes due while a menu, a level-up, the day summary or fishing is on screen turns once that is closed.
 - A new farm opens with its first season sweeping in over it, and the tutorial starts once the season's title has gone.
 - Each season counts as seen in [Progress](../../progress/) the first time it plays.
 
-## Switching and locking seasons
+## Picking seasons
 
-- Open the Time button on the tool ring to switch to any season at any time. A season picked by hand lasts <Fact path="world.daysPerSeason" /> farm days from that day before the year moves on.
-- Turn on **Prevent seasons from changing** in the same menu to keep a farm in its current season. The setting is saved per farm.
-- Farm days keep counting while the season is locked, and you can still pick another season by hand.
-- Turning **Prevent seasons from changing** back off starts a fresh <Fact path="world.daysPerSeason" />-day cycle from that day, so days spent locked trigger no catch-up turn.
+- The Time menu shows the season and year with the day, such as Spring · Year 1 · Day 8, and the clock. Seasons can't be picked by hand or kept from changing: they turn with the quests.
+
+## Years
+
+- A farm starts in Year 1. A new year begins each time Winter turns to Spring.
+- A farm from before years were counted begins in the year its level puts it in: levels 1 to 15 are Year 1, and level 16 is Spring of Year 2.
+
+## Older farms
+
+- The first time a farm from before this change opens, its season is set from its level: levels 1 to 10 are Spring, 11 and 12 Summer, 13 and 14 Fall, 15 Winter, and later levels go on by XP.
+- It starts part-way through that season's quests, its open quests kept, and never turns its season on that first opening. Any lock on its season is let go.
+- Only the season changes: crops, animals and prices are untouched.
 
 ## Related pages
 

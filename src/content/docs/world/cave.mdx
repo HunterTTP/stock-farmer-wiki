@@ -8,7 +8,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Cave is tower defence in a room of rock. Enemies come out of the doors and follow the paths to a chest in the middle. You set down your Shroom Crew before Start, and they fight on their own. There are <Fact path="cave.levels" /> playable levels across 10 biomes of <Fact path="cave.room.zoneLevels" /> levels each, with a guaranteed first-clear reward on every level and two rewards on every boss level.
+The Cave is tower defence in a room of rock. Enemies come out of the doors and follow the paths to a chest in the middle. You set down your Shroom Crew before Start, and they fight on their own. There are <Fact path="cave.levels" /> playable levels across 10 biomes of <Fact path="cave.room.zoneLevels" /> levels each, with the boss on every 5th level. Every level has a guaranteed first-clear reward, and each level pays the rewards of two old levels.
 
 Pinch to zoom in on the room and back out to see all of it, and drag to pan around the room just like on the farm.
 
@@ -19,8 +19,8 @@ Pinch to zoom in on the room and back out to see all of it, and drag to pan arou
 - Drag a crew sideways off the list to set it down. It leaves the list at once. If it can't stand where you let go, it goes back to its place.
 - Drag a placed crew back onto the list to take it off.
 - Start sits at the bottom centre.
-- The wave bar at the top shows the biome and level position (such as Earth · 4/10 or Earth · Boss), with the red Exit door at its left end and the purple Levels button at its right end.
-- In setup, Levels opens the 10-level biome section grid, and tapping the wave bar between Exit and Levels opens the detail card for the level you are on: its first-clear reward (or two boss rewards), its enemies and Play (or free Replay on a beaten level). Tapping Play, Replay or the x closes it with your crew as they were.
+- The wave bar at the top shows the biome and level position (such as Earth · 4/5 or Earth · Boss), with the red Exit door at its left end and the purple Levels button at its right end.
+- In setup, Levels opens the 5-level biome section grid, and tapping the wave bar between Exit and Levels opens the detail card for the level you are on: its first-clear rewards (two lots, with the boss's crew and skin roulette on a boss level), its enemies and Play (or free Replay on a beaten level). Tapping Play, Replay or the x closes it with your crew as they were.
 - In a fight or after a win, Levels is greyed out and the bar between Exit and Levels takes no taps.
 - In a fight, Exit pauses it (Resume, Restart or Exit to Farm). Restarting returns your Shroom Crew to the sidebar so you can place them fresh. In setup or after a win, Exit leaves the Cave at once.
 
@@ -61,7 +61,7 @@ The Cave's creatures are its enemies. Every small enemy falls to one hit. Golems
 
 ### Earth
 
-The first biome is Earth (Levels 1 to 10). Its early levels introduce one enemy at a time before ramping up to the first boss.
+The first biome is Earth (Levels 1 to 5). Its early levels introduce one enemy at a time before ramping up to the first boss.
 
 | Level | What comes | What it teaches |
 | --- | --- | --- |
@@ -69,10 +69,9 @@ The first biome is Earth (Levels 1 to 10). Its early levels introduce one enemy 
 | 2 | Moles with a few Pebbles | Moles dig under Shields. Hit them when they pop up. |
 | 3 | Bats with a few Pebbles | Bats fly over Shields. The Bow reaches them. |
 | 4 | All three together | Place crew where paths join. |
-| 5 to 9 | Larger waves of Moles, Bats and Pebbles | Build speed and positioning before the boss. |
-| 10 | Two waves of all three, then the Stone Boss | The first boss. |
+| 5 | Two waves of all three, then the Stone Boss | The first boss. |
 
-The Water biome (Levels 11 to 20) sends Moles with Pebbles beside them, ending with the Mole Chief on Level 20.
+The Water biome (Levels 6 to 10) sends Moles with Pebbles beside them, ending with the Mole Chief on Level 10.
 
 ### Small enemies
 
@@ -87,7 +86,7 @@ Speed is in tiles a second on the easiest levels.
 - A Glitch Newt blinks a few tiles ahead every few seconds and steals <Fact path="cave.glitchNewtTheft" /> hearts instead of <Fact path="cave.chestTheft" />. A Shield stops it. See [Thieves](#thieves).
 - Ember Bats are Bats that come in big flocks.
 - A split puts the two Mini Slimes on the spot, as many as the room has places for.
-- Small enemies move faster on deeper levels, as a multiple of the speeds above: 1 on Levels 1 and 2, 1.3 on Level 5, 1.45 on Level 10, 1.6 on Level 25, 1.75 on Level 50 and 1.9 on Level 100, rising evenly between. Golems and bosses keep their own pace.
+- Small enemies move faster on deeper levels, as a multiple of the speeds above: 1 on Levels 1 and 2, 1.45 on Level 5, 1.75 on Level 25 and 1.9 on Level 50, rising between. Golems and bosses keep their own pace.
 
 ### New enemies
 
@@ -139,7 +138,7 @@ Enemies come in waves. The wave bar at the top shows the biome and level, the wa
 
 ## Boss levels and walls
 
-Every tenth level (10, 20 and so on through <Fact path="cave.levels" />) is a boss level and a wall, marked as Hard on the level list. The boss comes in the last wave with a few small enemies of its own kind. The waves before it send the level's usual mix. Each boss is a giant of a small enemy you already know, with that enemy's one trick. Level <Fact path="cave.levels" /> ends on the Moss Boss.
+Every fifth level (5, 10 and so on through <Fact path="cave.levels" />) is a boss level and a wall, marked as Hard on the level list. The boss comes in the last wave with a few small enemies of its own kind. The waves before it send the level's usual mix. Each boss is a giant of a small enemy you already know, with that enemy's one trick. Level <Fact path="cave.levels" /> ends on the Moss Boss.
 
 <DataTable name="caveBosses" />
 
@@ -149,11 +148,11 @@ Every tenth level (10, 20 and so on through <Fact path="cave.levels" />) is a bo
 - A boss's health is its share of the level's boss hits, shown in the table below.
 - Once the boss is beaten, the small enemies still to come stay away.
 - A Sword barely moves a boss.
-- The first clear of a boss level grants two rewards: a new crew kind (Levels 10 to 90) and an 8-card Random Skin roulette, or <Fact path="cave.rewards.roughDiamond" /> Rough Diamond and a Random Skin roulette on Level <Fact path="cave.levels" /> (see [Boss rewards](#boss-rewards)).
+- The first clear of a boss level grants two rewards: a new crew kind (Levels 5 to 45) and a Random Skin roulette of up to 8 Rare, Epic or Legendary skins for things on your farm, or <Fact path="cave.rewards.roughDiamond" /> Rough Diamond and a Random Skin roulette on Level <Fact path="cave.levels" /> (see [Boss rewards](#boss-rewards)).
 
 <DataTable name="caveBossLevels" />
 
-Unbeaten non-boss levels in each 10-level biome show 1 to 4 flames as the section climbs (1 on positions 1 and 2, 2 on 3 and 4, 3 on 5 to 7, and 4 on 8 and 9). Every tenth level shows a boss crown.
+Unbeaten non-boss levels in each 5-level biome show 1 to 4 flames as the section climbs (1 flame on position 1, 2 on position 2, 3 on position 3 and 4 on position 4). Every fifth level shows a boss crown.
 
 ## Shroom Crew
 
@@ -165,11 +164,13 @@ Your crew are Shrooms set down on the floor before Start. They are the only way 
 - A Mender can stand anywhere on the floor.
 - Crew can be moved or taken back until Start.
 - Crew never level up. Crew upgrade cards make a kind stronger for good (see [Crew upgrade cards](#crew-upgrade-cards)).
-- Crew skins change only how a crew looks (see [Skins](../../buildings/skins/)).
+- Crew skins change only how a crew looks (see [Skins](../../buildings/skins/)). They appear only in the Cave's Random Skin roulette, never as a Quest Board Bonus Reward.
 
 <DataTable name="caveCrewSlots" />
 
 <DataTable name="caveCrew" />
+
+Every crew member that aims picks from the enemies in its range in this order: the boss within 3 tiles of the chest, any other enemy within 3 tiles of the chest, the boss anywhere, then the rest. Within each group it keeps its own order below, and it picks again before every attack.
 
 - Sword: hits the nearest ground enemy in reach, never a flyer, and pushes it back.
 - Shield: holds walkers on its path until its shield breaks.
@@ -188,7 +189,7 @@ Each crew type is for one job. The sections below say how its power works.
 
 ### Crew powers
 
-- **Frost** freezes enemies for a moment. Golems and bosses stay frozen half as long. A frozen enemy stands still, and it can't chew a Shield, pound the chest or steal. Frost freezes flyers and Moles above ground, and a Mole underground is out of its reach. Cards add freeze time and reach.
+- **Frost** (the Frost Shroom) freezes enemies near it every few seconds, for a couple of seconds each time. Golems and bosses stay frozen half as long. A frozen enemy stands still, and it can't chew a Shield, pound the chest or steal. Frost freezes flyers and Moles above ground, and a Mole underground is out of its reach. Cards add freeze time and reach.
 - **Puffball** puffs spores every few seconds. They hit every flyer near it and leave ground enemies alone. Cards widen the cloud and speed up the spores.
 - **Trapper** sets snares on the path near it, and never more than 2 out at once. A snare holds the first walker that steps on it, coming in or running off with a theft, and then goes. Golems and bosses are held half as long. Flyers and Moles that are digging pass over. Cards hold snares longer and set them sooner.
 - **Torch** sets the enemy nearest the chest alight every few seconds. A burning enemy keeps losing health for a few seconds and can't heal. Cards burn longer and reach further.
@@ -208,10 +209,10 @@ Each crew type is for one job. The sections below say how its power works.
 
 ### Tutorial
 
-The Cave tutorial runs across Levels 1 to 4 and the Level 10 boss in a reserved top guide slot, using short story callouts, hands-on setup steps and brief time-paused spotlights during fights.
+The Cave tutorial runs across Levels 1 to 4 and the Level 5 boss in a reserved top guide slot, using short story callouts, hands-on setup steps and brief time-paused spotlights during fights.
 
 - Level 1 introduces the chest and its hearts, highlights the door and path enemies follow, guides dragging Sword, Shield and Bow into place with live range rings and lit covered path tiles, shows the crew stat card (`>`), and pauses briefly when an enemy first enters range, hits a Shield or steals a chest heart.
-- Levels 2 to 4 and Level 10 each teach one new mechanic: two doors and Moles digging under Shields on Level 2, Bow range coverage and Bats flying over Shields on Level 3, joining paths on Level 4 and the ringed boss door on Level 10.
+- Levels 2 to 4 and Level 5 each teach one new mechanic: two doors and Moles digging under Shields on Level 2, Bow range coverage and Bats flying over Shields on Level 3, joining paths on Level 4 and the ringed boss door on Level 5.
 - Dragging any Shroom Crew member highlights the path tiles covered inside its range ring in both the tutorial and normal play.
 - Tapping Exit Tutorial turns off the Cave tutorial (and resumes time if paused on a spotlight) without changing the farm tutorial.
 - Settings → Gameplay → Replay Cave Tutorial replays the Cave tutorial from Earth Level 1 on your next visit.
@@ -235,7 +236,7 @@ The Sword, the Bow and the Bomber sometimes miss. The table's Hits row is the sh
 
 ## Crew upgrade cards
 
-Each 10-level biome awards 2 Shroom Crew upgrade cards as guaranteed first-clear rewards, on its 4th and 9th levels (<Fact path="cave.rewards.upgradeCards" /> cards across all <Fact path="cave.levels" /> levels).
+Each 5-level biome awards 2 Shroom Crew upgrade cards as guaranteed first-clear rewards, on its 2nd and 5th levels (<Fact path="cave.rewards.upgradeCards" /> cards across all <Fact path="cave.levels" /> levels).
 
 - Each card adds one rank to an upgrade of a crew kind you have unlocked. An upgrade holds up to <Fact path="cave.upgradeMaxRank" /> ranks, and an upgrade at <Fact path="cave.upgradeMaxRank" /> ranks never comes up.
 - Each upgrade is named for the stat it raises, such as Knockback, Range, Accuracy, Attack Speed or Attack Power (see the table below).
@@ -244,7 +245,7 @@ Each 10-level biome awards 2 Shroom Crew upgrade cards as guaranteed first-clear
 
 ### New crew kinds
 
-- The first time you beat a boss level from Level 10 to Level 90, you unlock the next crew kind in order alongside an 8-card Random Skin roulette: Frost (Level 10), Bomber (Level 20), Sniper (Level 30), Lantern (Level 40), Alchemist (Level 50), Puffball (Level 60), Mender (Level 70), Trapper (Level 80), then Torch (Level 90).
+- The first time you beat a boss level from Level 5 to Level 45, you unlock the next crew kind in order alongside a Random Skin roulette (up to 8 Rare, Epic or Legendary skins for things on your farm, fewer when fewer are left): Frost (Level 5), Bomber (Level 10), Sniper (Level 15), Lantern (Level 20), Alchemist (Level 25), Puffball (Level 30), Mender (Level 35), Trapper (Level 40), then Torch (Level 45).
 - Each biome's boss unlocks the crew type that suits the biome after it.
 - Replays give no bonus. On Level <Fact path="cave.levels" />, all crew are already unlocked, so Space's boss awards <Fact path="cave.rewards.roughDiamond" /> Rough Diamond alongside a Random Skin roulette.
 - Crew kinds unlock only this way. The Sword, the Shield and the Bow are unlocked from the start.
@@ -256,9 +257,9 @@ Each 10-level biome awards 2 Shroom Crew upgrade cards as guaranteed first-clear
 When the last enemy falls:
 
 1. Your crew jump for joy where they stand (or bob gently with Reduce Motion).
-2. On a first clear, the chest lid opens with a glow, and each earned reward pops out one by one in its own unlock card (ore, crew upgrade stat card, new crew card or the 8-card Random Skin roulette). Tap OK inside each card to move on.
+2. On a first clear, the chest lid opens with a glow, and each earned reward pops out one by one in its own unlock card (ore, crew upgrade stat card, new crew card or the Random Skin roulette, with up to 8 skins). Tap OK inside each card to move on.
 3. After your rewards are claimed (or straight away on a replay), the clear summary card shows the biome and level badge, animated star rating, fight stats (time, chest hearts kept and score) and a recap of what you won.
-4. Tapping OK returns to the 10-level biome grid, where newly earned stars pop onto the cleared tile and the padlock drops off the next level.
+4. Tapping OK returns to the 5-level biome grid, where newly earned stars pop onto the cleared tile and the padlock drops off the next level.
 
 - Rewards are stored with the farm at the win, so leaving early never loses them.
 - Won skins apply to your collection at once.
@@ -275,19 +276,17 @@ The Storage page opens from Make room while an ore or gem reward doesn't fit in 
 
 ## First-clear rewards and replays
 
-Every playable level (1 to <Fact path="cave.levels" />) has a fixed first-clear reward: 1 guaranteed reward on each non-boss level and 2 rewards on each boss level, for <Fact path="cave.rewards.totalRewards" /> total first-clear rewards across all 10 biomes.
+Every playable level (1 to <Fact path="cave.levels" />) has a fixed first-clear reward of two lots, the rewards of the two old levels it replaces, and a boss level adds its crew kind and a Random Skin roulette, for <Fact path="cave.rewards.totalRewards" /> total first-clear rewards across all 10 biomes.
 
-Within each 10-level biome, the reward slots follow a set pattern:
+Within each 5-level biome, the first-clear rewards follow a set pattern:
 
 | Position in biome | First-clear reward |
 | --- | --- |
-| 1, 5 | Copper Ore |
-| 2 | Iron Ore |
-| 3, 7 | Gold Ore |
-| 4, 9 | Shroom Crew upgrade card |
-| 6 | Rough Ruby |
-| 8 | Rough Sapphire |
-| 10 (Boss) | New Shroom Crew (Levels 10 to 90) or Rough Diamond (Level 100), plus an 8-card Random Skin roulette |
+| 1 | Copper Ore and Iron Ore |
+| 2 | Gold Ore and a Shroom Crew upgrade card |
+| 3 | Copper Ore and Rough Ruby |
+| 4 | Gold Ore and Rough Sapphire |
+| 5 (Boss) | A Shroom Crew upgrade card, a new Shroom Crew (Levels 5 to 45) or Rough Diamond (Level 50), plus a Random Skin roulette of up to 8 Rare, Epic or Legendary skins |
 
 Total fixed first-clear rewards across all <Fact path="cave.levels" /> levels:
 
@@ -296,13 +295,14 @@ Total fixed first-clear rewards across all <Fact path="cave.levels" /> levels:
 - **Gold Ore:** <Fact path="cave.rewards.goldOre" /> pieces
 - **Rough gems:** <Fact path="cave.rewards.roughRuby" /> Rough Ruby, <Fact path="cave.rewards.roughSapphire" /> Rough Sapphire and <Fact path="cave.rewards.roughDiamond" /> Rough Diamond
 - **Shroom Crew upgrade cards:** <Fact path="cave.rewards.upgradeCards" /> cards
-- **Boss unlocks and skins:** 9 Shroom Crew unlocks and 10 all-game Random Skin roulettes
+- **Boss unlocks and skins:** 9 Shroom Crew unlocks and 10 Random Skin roulettes
 
 ### Boss rewards
 
 <DataTable name="caveBossRewards" />
 
-- Every boss skin roulette picks 8 unowned skins from across the whole game (buildings, Trunk and Shroom Crew): 2 Common, 2 Rare, 2 Epic and 2 Legendary, backfilling from remaining unowned skins if a tier runs low.
+- Every boss skin roulette picks up to 8 different unowned Rare, Epic and Legendary skins, only for things already on your farm (buildings you have placed, the Trunk and the Shroom Crew): 2 of each, backfilled from those three rarities, with fewer cards when fewer are left. Once none of those are left, it picks from every unowned skin in the game, of any rarity, as before.
+- Shroom Crew skins appear only in this roulette, and only for crew kinds you have unlocked.
 - If you already own every skin in the game when you clear a boss, the boss awards 5,000 gold instead.
 
 ### Replays
@@ -313,10 +313,10 @@ Total fixed first-clear rewards across all <Fact path="cave.levels" /> levels:
 
 ## Biome cooldowns
 
-New levels come in 10-level biomes: Levels 1 to 10, 11 to 20, and so on through Level <Fact path="cave.levels" />. Each biome ends on a boss level.
+New levels come in 5-level biomes: Levels 1 to 5, 6 to 10, and so on through Level <Fact path="cave.levels" />. Each biome ends on a boss level.
 
 - Within a biome, each level opens as soon as you clear the one before it.
-- After you clear a biome's boss level for the first time (Levels 10 to 90), a biome cooldown holds the next biome for 1 real hour. The hour counts down while the game is closed too. There is no cooldown after Level <Fact path="cave.levels" />.
+- After you clear a biome's boss level for the first time (Levels 5 to 45), a biome cooldown holds the next biome for 1 real hour. The hour counts down while the game is closed too. There is no cooldown after Level <Fact path="cave.levels" />.
 - Replays and losses don't start or reset the hour.
 - You can wait out the hour for free or spend gold via Open Now to open the next biome immediately. The Open Now price decreases by whole minutes remaining (rounded up to the nearest 10 gold) from each biome's full 1-hour price below.
 

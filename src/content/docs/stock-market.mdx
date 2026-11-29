@@ -1,6 +1,6 @@
 ---
 title: Stock Market
-description: A pretend stock market with its own cash wallet, real market prices, trading rules, limits, price updates and stock quests.
+description: A pretend stock market with its own cash wallet, real market prices, trading rules, limits and price updates.
 ---
 import Fact from '../../components/Fact.astro';
 
@@ -50,10 +50,9 @@ The [House](../buildings/house/) opens it. The House unlocks at level <Fact path
 - Between updates, the price on screen wobbles slightly above the last real price, by at most <Fact path="world.stockPriceWobblePercent" />%.
 - The day's change is against the stock's previous close.
 
-## Profit, progress and quests
+## Profit and progress
 
 - Each winning sale adds its profit to Gold Earned in [Progress](../progress/). Stock Profit there counts wins and losses together, in dollars.
-- From level <Fact path="quests.stockQuestsFromLevel" />, every Market Stand carries one stock quest, "Make $N profit selling stocks", with progress shown like $4 / $17. Profit from a sale counts in whole dollars. Losses take nothing back. See [Quests](../quests/#stock-quests).
 
 ## Related pages
 

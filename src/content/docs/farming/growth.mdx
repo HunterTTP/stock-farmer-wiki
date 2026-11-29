@@ -1,6 +1,6 @@
 ---
 title: Growth
-description: How crops grow in real time, the boosts that speed them up and how they multiply, and the odds of pets ripening and animals eating crops.
+description: How crops grow in real time, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and hungry animals eating ripe ones.
 sidebar:
   order: 5
 ---
@@ -51,24 +51,22 @@ A cat or dog standing on a growing crop may make it ripen at once. The longer it
 
 - The time counts up while the pet walks from one crop tile to the next, and starts again from zero once it steps off farmland with a crop.
 - About 1 in 5 pets ripen a crop within their first <Fact path="animals.pets.cropRushCapSeconds" as="duration" /> on crops, and about half within 30 s.
-- A Well Fed pet counts each second as <Fact path="animals.meal.speedMultiplier" /> s, so its chance is <Fact path="animals.meal.speedUpPercent" />% higher, up to <Fact path="animals.pets.cropRushWellFedMaxPercent" />% a second (see [Feeding](../../animals/feeding/)).
 - It works only on a growing crop, never on a fruit tree or a ripe crop, and never while the pet is inside its house at night or in heavy rain.
 - It happens only while the game is open.
 
 ## Animals eating crops
 
-Grown chickens and farm animals out in the open sometimes eat the crop they stand on.
+Hungry chickens and farm animals out in the open eat ripe crops (see [Feeding](../../animals/feeding/#hunger)).
 
 | Rule | Value |
 | --- | --- |
-| Who eats | Grown hens, roosters and farm animals that are outside and not Well Fed |
-| Who never eats | Pets, ducks, chicks, babies, animals inside their home |
-| What | The whole crop on the tile it stands on, growing or ripe. Never a fruit tree. |
-| Chance | 1 in <Fact path="animals.grazing.biteOddsDenominator" /> (about <Fact path="animals.grazing.biteChancePercent" />%) for each second it stands on a crop |
-| Most often | One crop per animal every <Fact path="animals.grazing.restSeconds" as="duration" /> of real time |
+| Who eats | Hungry hens, roosters, chicks, babies and farm animals that are outside |
+| Who never eats | Pets, ducks, fed animals, animals inside their home |
+| What | One whole ripe crop. Never a growing crop or a fruit tree. |
+| Reach | The nearest ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles, counting diagonals, that it can walk to |
 
-- An animal on a crop has about a 50% chance of eating it within 20 s, and about 87% within a minute.
+- The animal walks to the crop and eats it as soon as it stands on it.
 - The eaten crop gives no gold or XP and counts toward no quest. The farmland stays and its fertilizer is gone.
-- The crop feeds the animal like a meal by hand: it is Well Fed for <Fact path="animals.meal.seconds" as="duration" /> (see [Feeding](../../animals/feeding/#eating-crops-in-the-field)), so it leaves crops alone for that time too.
-- An animal eats only the tile it stands on, so a fence around a field keeps every animal out (see [Fences and Paths](../../decorations/fences-and-paths/)).
+- The crop feeds the animal for <Fact path="animals.hunger.fedSeconds" as="duration" />, so it leaves crops alone for that time.
+- Animals never cross a fence to reach a crop, so a fenced field is safe (see [Fences and Paths](../../decorations/fences-and-paths/)). Harvest ripe crops near hungry animals to keep them.
 - It happens only while the game is open.

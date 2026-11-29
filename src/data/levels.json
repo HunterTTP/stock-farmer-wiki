@@ -1,7 +1,7 @@
 [
   {
     "buildings" : [
-
+      "Quest Board"
     ],
     "crops" : [
       "Wheat"
@@ -22,7 +22,6 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -52,7 +51,6 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -82,7 +80,6 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
       "Axe level 2"
     ],
@@ -112,10 +109,8 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Scythe level 2",
-      "Watering Can level 2"
+      "Scythe level 2"
     ],
     "xpToNext" : 330,
     "xpToReach" : 252
@@ -139,13 +134,12 @@
 
     ],
     "level" : 5,
-    "rarerFish" : true,
+    "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Bucket level 2"
+
     ],
     "xpToNext" : 576,
     "xpToReach" : 582
@@ -169,14 +163,12 @@
 
     ],
     "level" : 6,
-    "rarerFish" : false,
+    "rarerFish" : true,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Pickaxe level 2",
-      "Fishing Rod level 2"
+      "Watering Can level 2"
     ],
     "xpToNext" : 924,
     "xpToReach" : 1158
@@ -197,24 +189,22 @@
 
     ],
     "homeUpgrades" : [
-      "Chicken Coop level 2"
+
     ],
     "level" : 7,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Axe level 3",
-      "Watering Can level 3"
+
     ],
     "xpToNext" : 1392,
     "xpToReach" : 2082
   },
   {
     "buildings" : [
-      "Rabbit Hutch"
+
     ],
     "crops" : [
 
@@ -235,17 +225,16 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Scythe level 3",
-      "Fishing Rod level 3"
+      "Bucket level 2",
+      "Fishing Rod level 2"
     ],
     "xpToNext" : 1998,
     "xpToReach" : 3474
   },
   {
     "buildings" : [
-      "Grain Machine"
+
     ],
     "crops" : [
       "Broccoli"
@@ -259,24 +248,22 @@
 
     ],
     "homeUpgrades" : [
-      "Rabbit Hutch level 2"
+      "Chicken Coop level 2"
     ],
     "level" : 9,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-      "Bucket level 3"
+
     ],
     "xpToNext" : 2760,
     "xpToReach" : 5472
   },
   {
     "buildings" : [
-      "Sheep Barn",
-      "House"
+      "Rabbit Hutch"
     ],
     "crops" : [
       "Cauliflower"
@@ -293,20 +280,19 @@
 
     ],
     "level" : 10,
-    "rarerFish" : true,
+    "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : true,
     "toolUpgrades" : [
-      "Pickaxe level 3"
+      "Pickaxe level 2"
     ],
     "xpToNext" : 3696,
     "xpToReach" : 8232
   },
   {
     "buildings" : [
-      "Silo"
+      "Grain Machine"
     ],
     "crops" : [
       "Garlic"
@@ -320,14 +306,13 @@
 
     ],
     "homeUpgrades" : [
-      "Sheep Barn level 2"
+
     ],
     "level" : 11,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -336,7 +321,7 @@
   },
   {
     "buildings" : [
-      "Goat Barn"
+
     ],
     "crops" : [
 
@@ -350,23 +335,23 @@
       "Peach Tree"
     ],
     "homeUpgrades" : [
-      "Chicken Coop level 3"
+      "Rabbit Hutch level 2"
     ],
     "level" : 12,
-    "rarerFish" : false,
+    "rarerFish" : true,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-
+      "Axe level 3"
     ],
     "xpToNext" : 6162,
     "xpToReach" : 16752
   },
   {
     "buildings" : [
-      "Tractor"
+      "Sheep Barn",
+      "House"
     ],
     "crops" : [
       "Leek"
@@ -380,14 +365,13 @@
 
     ],
     "homeUpgrades" : [
-      "Goat Barn level 2"
+
     ],
     "level" : 13,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -396,8 +380,7 @@
   },
   {
     "buildings" : [
-      "Stone Oven",
-      "Pig Barn"
+      "Silo"
     ],
     "crops" : [
       "Asparagus"
@@ -411,26 +394,25 @@
 
     ],
     "homeUpgrades" : [
-      "Rabbit Hutch level 3"
+
     ],
     "level" : 14,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-
+      "Watering Can level 3"
     ],
     "xpToNext" : 9540,
     "xpToReach" : 30642
   },
   {
     "buildings" : [
-      "Stable"
+      "Goat Barn"
     ],
     "crops" : [
-      "Zucchini"
+
     ],
     "farmland" : 242,
     "farmlandAdded" : 30,
@@ -441,26 +423,25 @@
 
     ],
     "homeUpgrades" : [
-      "Pig Barn level 2"
+      "Sheep Barn level 2"
     ],
     "level" : 15,
-    "rarerFish" : true,
+    "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-
+      "Scythe level 3"
     ],
     "xpToNext" : 11616,
     "xpToReach" : 40182
   },
   {
     "buildings" : [
-      "Woodwork Bench"
+
     ],
     "crops" : [
-
+      "Zucchini"
     ],
     "farmland" : 274,
     "farmlandAdded" : 32,
@@ -468,29 +449,28 @@
 
     ],
     "fruitTrees" : [
-      "Lemon Tree"
+
     ],
     "homeUpgrades" : [
-      "Sheep Barn level 3"
+      "Chicken Coop level 3"
     ],
     "level" : 16,
     "rarerFish" : false,
     "recipes" : [
-      "Lemon Preserves"
-    ],
-    "stockQuests" : false,
-    "toolUpgrades" : [
 
+    ],
+    "toolUpgrades" : [
+      "Fishing Rod level 3"
     ],
     "xpToNext" : 13974,
     "xpToReach" : 51798
   },
   {
     "buildings" : [
-
+      "Tractor"
     ],
     "crops" : [
-      "Tomato"
+
     ],
     "farmland" : 308,
     "farmlandAdded" : 34,
@@ -498,29 +478,28 @@
 
     ],
     "fruitTrees" : [
-
+      "Lemon Tree"
     ],
     "homeUpgrades" : [
-      "Stable level 2"
+
     ],
     "level" : 17,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-
+      "Bucket level 3"
     ],
     "xpToNext" : 16632,
     "xpToReach" : 65772
   },
   {
     "buildings" : [
-      "Tailor Table"
+      "Stone Oven"
     ],
     "crops" : [
-      "Pepper"
+      "Tomato"
     ],
     "farmland" : 344,
     "farmlandAdded" : 36,
@@ -531,16 +510,13 @@
 
     ],
     "homeUpgrades" : [
-      "Goat Barn level 3"
+      "Goat Barn level 2"
     ],
     "level" : 18,
-    "rarerFish" : false,
+    "rarerFish" : true,
     "recipes" : [
-      "Copper Bar",
-      "Iron Bar",
-      "Gold Bar"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -549,11 +525,10 @@
   },
   {
     "buildings" : [
-      "DIY Crafting Table",
-      "Luxury Barn"
+
     ],
     "crops" : [
-      "Eggplant"
+      "Pepper"
     ],
     "farmland" : 382,
     "farmlandAdded" : 38,
@@ -564,23 +539,22 @@
 
     ],
     "homeUpgrades" : [
-
+      "Rabbit Hutch level 3"
     ],
     "level" : 19,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
-
+      "Pickaxe level 3"
     ],
     "xpToNext" : 22920,
     "xpToReach" : 102012
   },
   {
     "buildings" : [
-      "Dairy"
+      "Pig Barn"
     ],
     "crops" : [
 
@@ -591,17 +565,16 @@
 
     ],
     "fruitTrees" : [
-      "Banana Tree"
+
     ],
     "homeUpgrades" : [
-      "Pig Barn level 3"
+      "Sheep Barn level 3"
     ],
     "level" : 20,
-    "rarerFish" : true,
+    "rarerFish" : false,
     "recipes" : [
-      "Banana Preserves"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -610,10 +583,10 @@
   },
   {
     "buildings" : [
-      "Cheese Cellar"
+      "Stable"
     ],
     "crops" : [
-      "Red Onion"
+      "Eggplant"
     ],
     "farmland" : 423,
     "farmlandAdded" : 21,
@@ -624,14 +597,13 @@
 
     ],
     "homeUpgrades" : [
-      "Luxury Barn level 2"
+      "Pig Barn level 2"
     ],
     "level" : 21,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -640,10 +612,10 @@
   },
   {
     "buildings" : [
-      "Greenhouse"
+      "Woodwork Bench"
     ],
     "crops" : [
-      "Strawberry"
+
     ],
     "farmland" : 445,
     "farmlandAdded" : 22,
@@ -651,17 +623,16 @@
 
     ],
     "fruitTrees" : [
-
+      "Banana Tree"
     ],
     "homeUpgrades" : [
-      "Stable level 3"
+
     ],
     "level" : 22,
     "rarerFish" : false,
     "recipes" : [
-
+      "Banana Preserves"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -673,7 +644,7 @@
 
     ],
     "crops" : [
-      "Raspberry"
+      "Red Onion"
     ],
     "farmland" : 468,
     "farmlandAdded" : 23,
@@ -684,14 +655,13 @@
 
     ],
     "homeUpgrades" : [
-
+      "Goat Barn level 3"
     ],
     "level" : 23,
     "rarerFish" : false,
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -700,10 +670,10 @@
   },
   {
     "buildings" : [
-
+      "Tailor Table"
     ],
     "crops" : [
-      "Blackberry"
+      "Strawberry"
     ],
     "farmland" : 492,
     "farmlandAdded" : 24,
@@ -714,15 +684,15 @@
 
     ],
     "homeUpgrades" : [
-      "Luxury Barn level 3",
-      "Luxury House"
-    ],
-    "level" : 24,
-    "rarerFish" : false,
-    "recipes" : [
 
     ],
-    "stockQuests" : false,
+    "level" : 24,
+    "rarerFish" : true,
+    "recipes" : [
+      "Copper Bar",
+      "Iron Bar",
+      "Gold Bar"
+    ],
     "toolUpgrades" : [
 
     ],
@@ -731,10 +701,10 @@
   },
   {
     "buildings" : [
-
+      "DIY Crafting Table"
     ],
     "crops" : [
-      "Radish"
+
     ],
     "farmland" : 517,
     "farmlandAdded" : 25,
@@ -745,14 +715,13 @@
 
     ],
     "homeUpgrades" : [
-
+      "Stable level 2"
     ],
     "level" : 25,
-    "rarerFish" : true,
+    "rarerFish" : false,
     "recipes" : [
-      "Radish Pickles"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -764,7 +733,7 @@
 
     ],
     "crops" : [
-      "Turnip"
+      "Raspberry"
     ],
     "farmland" : 543,
     "farmlandAdded" : 26,
@@ -775,14 +744,13 @@
 
     ],
     "homeUpgrades" : [
-
+      "Pig Barn level 3"
     ],
     "level" : 26,
     "rarerFish" : false,
     "recipes" : [
-      "Turnip Soup"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -791,10 +759,10 @@
   },
   {
     "buildings" : [
-
+      "Luxury Barn"
     ],
     "crops" : [
-      "Corn"
+      "Blackberry"
     ],
     "farmland" : 570,
     "farmlandAdded" : 27,
@@ -812,7 +780,6 @@
     "recipes" : [
 
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -824,7 +791,7 @@
 
     ],
     "crops" : [
-      "Pumpkin"
+      "Radish"
     ],
     "farmland" : 598,
     "farmlandAdded" : 28,
@@ -840,9 +807,8 @@
     "level" : 28,
     "rarerFish" : false,
     "recipes" : [
-      "Pumpkin Pie"
+      "Radish Pickles"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -851,10 +817,10 @@
   },
   {
     "buildings" : [
-
+      "Dairy"
     ],
     "crops" : [
-      "Watermelon"
+      "Turnip"
     ],
     "farmland" : 627,
     "farmlandAdded" : 29,
@@ -870,9 +836,8 @@
     "level" : 29,
     "rarerFish" : false,
     "recipes" : [
-      "Watermelon Juice"
+      "Turnip Soup"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -881,10 +846,10 @@
   },
   {
     "buildings" : [
-
+      "Cheese Cellar"
     ],
     "crops" : [
-      "Pineapple"
+
     ],
     "farmland" : 657,
     "farmlandAdded" : 30,
@@ -895,14 +860,14 @@
 
     ],
     "homeUpgrades" : [
-
+      "Luxury Barn level 2",
+      "Stable level 3"
     ],
     "level" : 30,
     "rarerFish" : true,
     "recipes" : [
-      "Pineapple Preserves"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -914,7 +879,7 @@
 
     ],
     "crops" : [
-      "Cotton"
+      "Corn"
     ],
     "farmland" : 688,
     "farmlandAdded" : 31,
@@ -930,10 +895,8 @@
     "level" : 31,
     "rarerFish" : false,
     "recipes" : [
-      "Cloth",
-      "Fine Cloth"
+
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -945,7 +908,7 @@
 
     ],
     "crops" : [
-      "Grapes"
+      "Pumpkin"
     ],
     "farmland" : 720,
     "farmlandAdded" : 32,
@@ -961,9 +924,8 @@
     "level" : 32,
     "rarerFish" : false,
     "recipes" : [
-      "Grape Juice"
+      "Pumpkin Pie"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -975,7 +937,7 @@
 
     ],
     "crops" : [
-      "Prickly Pear"
+      "Watermelon"
     ],
     "farmland" : 753,
     "farmlandAdded" : 33,
@@ -991,9 +953,8 @@
     "level" : 33,
     "rarerFish" : false,
     "recipes" : [
-      "Prickly Pear Preserves"
+      "Watermelon Juice"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
@@ -1005,7 +966,7 @@
 
     ],
     "crops" : [
-      "Coffee"
+      "Pineapple"
     ],
     "farmland" : 787,
     "farmlandAdded" : 34,
@@ -1021,12 +982,187 @@
     "level" : 34,
     "rarerFish" : false,
     "recipes" : [
-      "Roasted Coffee"
+      "Pineapple Preserves"
     ],
-    "stockQuests" : false,
     "toolUpgrades" : [
 
     ],
+    "xpToNext" : 82635,
     "xpToReach" : 795357
+  },
+  {
+    "buildings" : [
+      "Greenhouse"
+    ],
+    "crops" : [
+
+    ],
+    "farmland" : 822,
+    "farmlandAdded" : 35,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+
+    ],
+    "level" : 35,
+    "rarerFish" : false,
+    "recipes" : [
+
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToNext" : 88776,
+    "xpToReach" : 877992
+  },
+  {
+    "buildings" : [
+
+    ],
+    "crops" : [
+      "Cotton"
+    ],
+    "farmland" : 858,
+    "farmlandAdded" : 36,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+
+    ],
+    "level" : 36,
+    "rarerFish" : true,
+    "recipes" : [
+      "Cloth",
+      "Fine Cloth"
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToNext" : 95238,
+    "xpToReach" : 966768
+  },
+  {
+    "buildings" : [
+
+    ],
+    "crops" : [
+      "Grapes"
+    ],
+    "farmland" : 895,
+    "farmlandAdded" : 37,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+
+    ],
+    "level" : 37,
+    "rarerFish" : false,
+    "recipes" : [
+      "Grape Juice"
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToNext" : 102030,
+    "xpToReach" : 1062006
+  },
+  {
+    "buildings" : [
+
+    ],
+    "crops" : [
+      "Prickly Pear"
+    ],
+    "farmland" : 933,
+    "farmlandAdded" : 38,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+
+    ],
+    "level" : 38,
+    "rarerFish" : false,
+    "recipes" : [
+      "Prickly Pear Preserves"
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToNext" : 109161,
+    "xpToReach" : 1164036
+  },
+  {
+    "buildings" : [
+
+    ],
+    "crops" : [
+
+    ],
+    "farmland" : 972,
+    "farmlandAdded" : 39,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+      "Luxury Barn level 3",
+      "Luxury House"
+    ],
+    "level" : 39,
+    "rarerFish" : false,
+    "recipes" : [
+
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToNext" : 116640,
+    "xpToReach" : 1273197
+  },
+  {
+    "buildings" : [
+
+    ],
+    "crops" : [
+      "Coffee"
+    ],
+    "farmland" : 1012,
+    "farmlandAdded" : 40,
+    "fishRarities" : [
+
+    ],
+    "fruitTrees" : [
+
+    ],
+    "homeUpgrades" : [
+
+    ],
+    "level" : 40,
+    "rarerFish" : false,
+    "recipes" : [
+      "Roasted Coffee"
+    ],
+    "toolUpgrades" : [
+
+    ],
+    "xpToReach" : 1389837
   }
 ]

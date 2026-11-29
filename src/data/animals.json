@@ -11,7 +11,7 @@
       "width" : 14
     },
     "eggValue" : 5,
-    "eggXP" : 10,
+    "eggXP" : 0,
     "eggsWaitingPerHen" : 1,
     "growSeconds" : 600,
     "grownSalePrice" : 50,
@@ -32,7 +32,7 @@
       "width" : 12
     },
     "layEverySeconds" : 180,
-    "layWellFedSeconds" : 144,
+    "layHungrySeconds" : 360,
     "roosterColorCount" : 7,
     "roosterColors" : [
       "Brown Rooster",
@@ -57,12 +57,18 @@
     "nextDucklingSeconds" : 1800
   },
   "grazing" : {
-    "biteChancePercent" : 3.3,
-    "biteOddsDenominator" : 30,
-    "restSeconds" : 1440
+    "reachTiles" : 3
   },
   "herdCatchUpDays" : 3,
   "herdCatchUpSeconds" : 259200,
+  "hunger" : {
+    "farmFavorite" : "Wheat",
+    "fedSeconds" : 28800,
+    "hungrySpeedPercent" : 50,
+    "hungryTimeFactor" : 2,
+    "justAteSeconds" : 300,
+    "petFavorite" : "Salmon"
+  },
   "livestock" : [
     {
       "babyIcon" : {
@@ -88,7 +94,7 @@
         "width" : 11
       },
       "givesValue" : 5,
-      "givesXP" : 13,
+      "givesXP" : 0,
       "growSeconds" : 480,
       "home" : "Rabbit Hutch",
       "icon" : {
@@ -99,7 +105,7 @@
       "id" : "rabbit",
       "name" : "Rabbit",
       "tool" : "Bucket",
-      "unlockLevel" : 8
+      "unlockLevel" : 10
     },
     {
       "babyIcon" : {
@@ -155,7 +161,7 @@
         "width" : 24
       },
       "givesValue" : 30,
-      "givesXP" : 19,
+      "givesXP" : 0,
       "growSeconds" : 900,
       "home" : "Sheep Barn",
       "icon" : {
@@ -166,7 +172,7 @@
       "id" : "sheep",
       "name" : "Sheep",
       "tool" : "Scythe",
-      "unlockLevel" : 10
+      "unlockLevel" : 13
     },
     {
       "babyIcon" : {
@@ -190,7 +196,7 @@
         "width" : 12
       },
       "givesValue" : 18,
-      "givesXP" : 16,
+      "givesXP" : 0,
       "growSeconds" : 900,
       "home" : "Goat Barn",
       "icon" : {
@@ -201,7 +207,7 @@
       "id" : "goat",
       "name" : "Goat",
       "tool" : "Bucket",
-      "unlockLevel" : 12
+      "unlockLevel" : 15
     },
     {
       "babyIcon" : {
@@ -226,7 +232,7 @@
         "width" : 11
       },
       "givesValue" : 5,
-      "givesXP" : 19,
+      "givesXP" : 0,
       "growSeconds" : 1200,
       "home" : "Pig Barn",
       "icon" : {
@@ -236,8 +242,9 @@
       },
       "id" : "pig",
       "name" : "Pig",
+      "salePrice" : 50,
       "tool" : "Bucket",
-      "unlockLevel" : 14
+      "unlockLevel" : 20
     },
     {
       "babyIcon" : {
@@ -261,7 +268,7 @@
         "width" : 11
       },
       "givesValue" : 5,
-      "givesXP" : 26,
+      "givesXP" : 0,
       "growSeconds" : 1500,
       "home" : "Stable",
       "icon" : {
@@ -271,8 +278,9 @@
       },
       "id" : "donkey",
       "name" : "Donkey",
+      "salePrice" : 60,
       "tool" : "Bucket",
-      "unlockLevel" : 15
+      "unlockLevel" : 21
     },
     {
       "babyIcon" : {
@@ -297,7 +305,7 @@
         "width" : 12
       },
       "givesValue" : 60,
-      "givesXP" : 19,
+      "givesXP" : 0,
       "growSeconds" : 1800,
       "home" : "Luxury Barn",
       "icon" : {
@@ -308,19 +316,10 @@
       "id" : "cow",
       "name" : "Cow",
       "tool" : "Bucket",
-      "unlockLevel" : 19
+      "unlockLevel" : 27
     }
   ],
   "maxNameLength" : 20,
-  "meal" : {
-    "farmFavorite" : "Wheat",
-    "maxTimeSavedSeconds" : 75,
-    "petFavorite" : "Salmon",
-    "seconds" : 300,
-    "speedMultiplier" : 1.25,
-    "speedUpPercent" : 25,
-    "timeFactor" : 0.8
-  },
   "pets" : {
     "cats" : [
       "Grey Cat",
@@ -354,7 +353,6 @@
         "dwell" : "15 s or more"
       }
     ],
-    "cropRushWellFedMaxPercent" : 3.75,
     "dogBreeds" : [
       "Labrador",
       "German Shepherd",
@@ -568,7 +566,7 @@
       "item" : "Egg",
       "livestockOnly" : false,
       "tool" : "Bucket",
-      "xp" : 10
+      "xp" : 0
     },
     {
       "from" : "Rabbit",
@@ -581,7 +579,7 @@
       "item" : "Fertilizer",
       "livestockOnly" : true,
       "tool" : "Bucket",
-      "xp" : 13
+      "xp" : 0
     },
     {
       "from" : "Sheep",
@@ -594,7 +592,7 @@
       "item" : "Wool",
       "livestockOnly" : true,
       "tool" : "Scythe",
-      "xp" : 19
+      "xp" : 0
     },
     {
       "from" : "Goat",
@@ -607,7 +605,7 @@
       "item" : "Goat Milk",
       "livestockOnly" : true,
       "tool" : "Bucket",
-      "xp" : 16
+      "xp" : 0
     },
     {
       "from" : "Pig",
@@ -620,7 +618,7 @@
       "item" : "Fertilizer",
       "livestockOnly" : true,
       "tool" : "Bucket",
-      "xp" : 19
+      "xp" : 0
     },
     {
       "from" : "Donkey",
@@ -633,7 +631,7 @@
       "item" : "Fertilizer",
       "livestockOnly" : true,
       "tool" : "Bucket",
-      "xp" : 26
+      "xp" : 0
     },
     {
       "from" : "Cow",
@@ -646,7 +644,7 @@
       "item" : "Milk",
       "livestockOnly" : true,
       "tool" : "Bucket",
-      "xp" : 19
+      "xp" : 0
     }
   ]
 }
