@@ -170,7 +170,7 @@
       }
     ],
     "name" : "Rabbit Hutch",
-    "purpose" : "Spawns rabbits that provide fertilizer for crops",
+    "purpose" : "Spawns rabbits that provide fur for cloth",
     "recipes" : [
 
     ],
@@ -207,7 +207,7 @@
       }
     ],
     "name" : "Grain Machine",
-    "purpose" : "Mills wheat into flour and presses juice",
+    "purpose" : "Mills flour, presses juice, makes compost",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
       625,
@@ -217,6 +217,7 @@
     "queueStartingSlots" : 2,
     "recipes" : [
       "Flour",
+      "Fertilizer",
       "Watermelon Juice",
       "Grape Juice"
     ],
@@ -526,7 +527,7 @@
       }
     ],
     "name" : "Pig Barn",
-    "purpose" : "Spawns pigs that provide fertilizer for crops",
+    "purpose" : "Spawns pigs that provide mud for bricks",
     "recipes" : [
 
     ],
@@ -660,7 +661,7 @@
       }
     ],
     "name" : "Tailor Table",
-    "purpose" : "Spins wool and cotton into cloth",
+    "purpose" : "Spins wool, fur and cotton into cloth",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
       2500,
@@ -670,6 +671,7 @@
     "queueStartingSlots" : 2,
     "recipes" : [
       "Wool Cloth",
+      "Fur Cloth",
       "Cloth",
       "Fine Cloth"
     ],
@@ -710,7 +712,7 @@
       }
     ],
     "name" : "DIY Crafting Table",
-    "purpose" : "Makes bricks, polished gems and pickles",
+    "purpose" : "Makes bricks, pots, polished gems and pickles",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
       2750,
@@ -720,6 +722,8 @@
     "queueStartingSlots" : 2,
     "recipes" : [
       "Bricks",
+      "Bricks",
+      "Empty Pot",
       "Polished Ruby",
       "Polished Sapphire",
       "Radish Pickles"

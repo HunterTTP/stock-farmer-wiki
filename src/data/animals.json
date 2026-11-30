@@ -87,13 +87,13 @@
         "White Rabbit"
       ],
       "giveSeconds" : 240,
-      "gives" : "Fertilizer",
+      "gives" : "Fur",
       "givesIcon" : {
-        "height" : 8,
-        "src" : "sprites/goods/fertilizer.png",
-        "width" : 11
+        "height" : 69,
+        "src" : "sprites/goods/fur.png",
+        "width" : 82
       },
-      "givesValue" : 5,
+      "givesValue" : 15,
       "givesXP" : 0,
       "growSeconds" : 480,
       "home" : "Rabbit Hutch",
@@ -104,7 +104,7 @@
       },
       "id" : "rabbit",
       "name" : "Rabbit",
-      "tool" : "Bucket",
+      "tool" : "Scythe",
       "unlockLevel" : 10
     },
     {
@@ -225,13 +225,13 @@
         "Pink Spotted Pig"
       ],
       "giveSeconds" : 360,
-      "gives" : "Fertilizer",
+      "gives" : "Mud",
       "givesIcon" : {
-        "height" : 8,
-        "src" : "sprites/goods/fertilizer.png",
-        "width" : 11
+        "height" : 41,
+        "src" : "sprites/goods/mud.png",
+        "width" : 85
       },
-      "givesValue" : 5,
+      "givesValue" : 10,
       "givesXP" : 0,
       "growSeconds" : 1200,
       "home" : "Pig Barn",
@@ -571,14 +571,14 @@
     {
       "from" : "Rabbit",
       "icon" : {
-        "height" : 8,
-        "src" : "sprites/goods/fertilizer.png",
-        "width" : 11
+        "height" : 69,
+        "src" : "sprites/goods/fur.png",
+        "width" : 82
       },
-      "id" : "fertilizer-rabbit",
-      "item" : "Fertilizer",
+      "id" : "fur",
+      "item" : "Fur",
       "livestockOnly" : true,
-      "tool" : "Bucket",
+      "tool" : "Scythe",
       "xp" : 0
     },
     {
@@ -610,12 +610,12 @@
     {
       "from" : "Pig",
       "icon" : {
-        "height" : 8,
-        "src" : "sprites/goods/fertilizer.png",
-        "width" : 11
+        "height" : 41,
+        "src" : "sprites/goods/mud.png",
+        "width" : 85
       },
-      "id" : "fertilizer-pig",
-      "item" : "Fertilizer",
+      "id" : "mud",
+      "item" : "Mud",
       "livestockOnly" : true,
       "tool" : "Bucket",
       "xp" : 0
@@ -627,7 +627,7 @@
         "src" : "sprites/goods/fertilizer.png",
         "width" : 11
       },
-      "id" : "fertilizer-donkey",
+      "id" : "fertilizer",
       "item" : "Fertilizer",
       "livestockOnly" : true,
       "tool" : "Bucket",

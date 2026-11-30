@@ -14,11 +14,11 @@ A workshop takes goods from Storage, works for a set time and gives back somethi
 
 | Workshop | Unlocks at level | Makes |
 | --- | --- | --- |
-| Grain Machine | <Fact path="buildings.grainMachine.unlockLevel" /> | Flour, Watermelon Juice, Grape Juice |
+| Grain Machine | <Fact path="buildings.grainMachine.unlockLevel" /> | Flour, Watermelon Juice, Grape Juice, Fertilizer (Compost, from Mud) |
 | Stone Oven | <Fact path="buildings.stoneOven.unlockLevel" /> | Bread, preserves, bars, Turnip Soup, Pumpkin Pie, Roasted Coffee |
 | Woodwork Bench | <Fact path="buildings.woodworkBench.unlockLevel" /> | Planks, Furniture |
-| Tailor Table | <Fact path="buildings.tailorTable.unlockLevel" /> | Cloth, Fine Cloth |
-| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks, polished gems, Radish Pickles |
+| Tailor Table | <Fact path="buildings.tailorTable.unlockLevel" /> | Cloth, Wool Cloth, Fur Cloth, Fine Cloth |
+| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks (from Stone or Mud), Empty Pot (from Mud), polished gems, Radish Pickles |
 | Dairy | <Fact path="buildings.dairy.unlockLevel" /> | Cheese, Goat Cheese |
 | Cheese Cellar | <Fact path="buildings.cheeseCellar.unlockLevel" /> | Aged Cheese |
 
@@ -28,7 +28,7 @@ Costs and sizes are in the [Buildings](../) table.
 
 - A workshop makes one batch at a time, of one chosen recipe.
 - Starting a batch takes all its ingredients from Storage at once. It cannot start without enough.
-- Work carries on in real time while the game is closed.
+- Work carries on while the game is closed, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
 - A finished batch waits in the workshop until it is collected. No new batch starts until then.
 - The recipe cannot be changed while a batch is working or waiting.
 - A workshop's first recipe is open as soon as the workshop is. Each other recipe opens at its own level.

@@ -3,7 +3,7 @@
     {
       "building" : "chickenCoop",
       "buildingName" : "Chicken Coop",
-      "cost" : 770,
+      "cost" : 100,
       "holdsAfter" : 4,
       "holdsBefore" : 2,
       "icon" : {
@@ -20,7 +20,7 @@
     {
       "building" : "rabbitHutch",
       "buildingName" : "Rabbit Hutch",
-      "cost" : 950,
+      "cost" : 800,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
@@ -37,7 +37,7 @@
     {
       "building" : "barn1",
       "buildingName" : "Sheep Barn",
-      "cost" : 2200,
+      "cost" : 1200,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
@@ -57,7 +57,7 @@
     {
       "building" : "chickenCoop",
       "buildingName" : "Chicken Coop",
-      "cost" : 1700,
+      "cost" : 135,
       "holdsAfter" : 6,
       "holdsBefore" : 4,
       "icon" : {
@@ -74,7 +74,7 @@
     {
       "building" : "goatBarn",
       "buildingName" : "Goat Barn",
-      "cost" : 2400,
+      "cost" : 1900,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
@@ -98,7 +98,7 @@
     {
       "building" : "rabbitHutch",
       "buildingName" : "Rabbit Hutch",
-      "cost" : 1700,
+      "cost" : 1100,
       "holdsAfter" : 10,
       "holdsBefore" : 7,
       "icon" : {
@@ -115,7 +115,7 @@
     {
       "building" : "barn1",
       "buildingName" : "Sheep Barn",
-      "cost" : 3700,
+      "cost" : 1650,
       "holdsAfter" : 10,
       "holdsBefore" : 7,
       "icon" : {
@@ -163,7 +163,7 @@
     {
       "building" : "goatBarn",
       "buildingName" : "Goat Barn",
-      "cost" : 3600,
+      "cost" : 2600,
       "holdsAfter" : 10,
       "holdsBefore" : 7,
       "icon" : {
@@ -235,7 +235,7 @@
     {
       "building" : "barn2",
       "buildingName" : "Luxury Barn",
-      "cost" : 6300,
+      "cost" : 4800,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
@@ -283,7 +283,7 @@
     {
       "building" : "barn2",
       "buildingName" : "Luxury Barn",
-      "cost" : 7100,
+      "cost" : 6600,
       "holdsAfter" : 10,
       "holdsBefore" : 7,
       "icon" : {
@@ -306,7 +306,7 @@
     }
   ],
   "house" : {
-    "cost" : 50000,
+    "cost" : 25000,
     "height" : 5,
     "materials" : [
       {

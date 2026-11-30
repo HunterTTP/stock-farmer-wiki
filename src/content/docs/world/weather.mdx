@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The weather follows the farm's clock and is the same every day: there are no random rain days. It changes where animals stay, whether butterflies fly and whether afternoon rain waters farmland, never what anything sells for.
+The weather follows the farm's clock and is the same every day: there are no random rain days. It changes where animals stay, and whether butterflies fly, never what anything sells for.
 
 ![Rain falling over the farm in the afternoon, with grey clouds](../../../assets/world/rain.webp)
 
@@ -19,7 +19,6 @@ It rains every day in Spring, Summer and Fall from <Fact path="world.weather.rai
 
 What rain changes:
 
-- Rain automatically waters all farmland for the rest of the farm day, giving crops the <Fact path="terrain.waterSpeedUpPercent" />% watered growth boost (see [Farmland and Water](../../farming/farmland-and-water/)).
 - Animals with a home shelter from <Fact path="world.weather.shelterStart" /> to <Fact path="world.weather.rainEnd" />. Inside, hens lay nothing, nothing can be milked or shorn, pets ripen nothing and nothing eats crops.
 - No new butterflies come while it rains, and set-free butterflies rest.
 - Sprinklers stop spraying. Their growth boost stays.

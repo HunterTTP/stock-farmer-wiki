@@ -80,7 +80,7 @@
       "id" : "log",
       "name" : "Log",
       "price" : 100,
-      "sellsFor" : 0,
+      "sellsFor" : 0.1,
       "unlockLevel" : 1
     },
     {
@@ -93,7 +93,7 @@
       "id" : "stone",
       "name" : "Stone",
       "price" : 100,
-      "sellsFor" : 0,
+      "sellsFor" : 0.1,
       "unlockLevel" : 1
     }
   ],
@@ -385,17 +385,17 @@
       "rare" : 0
     },
     {
-      "basic" : 270000,
+      "basic" : 145000,
       "building" : "house2",
       "buildingName" : "House (upgraded)",
-      "epic" : 1355000,
+      "epic" : 730000,
       "icon" : {
         "height" : 148,
         "src" : "sprites/buildings/house2.png",
         "width" : 124
       },
-      "legendary" : 2710000,
-      "rare" : 680000
+      "legendary" : 1460000,
+      "rare" : 365000
     }
   ],
   "skinTiers" : [

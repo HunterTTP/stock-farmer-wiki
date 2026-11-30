@@ -22,9 +22,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 12,
     "xpToReach" : 0
   },
@@ -49,9 +46,6 @@
     "level" : 2,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 72,
@@ -80,9 +74,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Axe level 2"
-    ],
     "xpToNext" : 168,
     "xpToReach" : 84
   },
@@ -109,9 +100,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Scythe level 2"
-    ],
     "xpToNext" : 330,
     "xpToReach" : 252
   },
@@ -136,9 +124,6 @@
     "level" : 5,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 576,
@@ -167,9 +152,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Watering Can level 2"
-    ],
     "xpToNext" : 924,
     "xpToReach" : 1158
   },
@@ -194,9 +176,6 @@
     "level" : 7,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 1392,
@@ -225,10 +204,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Bucket level 2",
-      "Fishing Rod level 2"
-    ],
     "xpToNext" : 1998,
     "xpToReach" : 3474
   },
@@ -253,9 +228,6 @@
     "level" : 9,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 2760,
@@ -284,9 +256,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Pickaxe level 2"
-    ],
     "xpToNext" : 3696,
     "xpToReach" : 8232
   },
@@ -311,9 +280,6 @@
     "level" : 11,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 4824,
@@ -342,9 +308,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Axe level 3"
-    ],
     "xpToNext" : 6162,
     "xpToReach" : 16752
   },
@@ -354,7 +317,7 @@
       "House"
     ],
     "crops" : [
-      "Leek"
+      "Tomato"
     ],
     "farmland" : 184,
     "farmlandAdded" : 26,
@@ -372,9 +335,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 7728,
     "xpToReach" : 22914
   },
@@ -383,7 +343,7 @@
       "Silo"
     ],
     "crops" : [
-      "Asparagus"
+      "Raspberry"
     ],
     "farmland" : 212,
     "farmlandAdded" : 28,
@@ -400,9 +360,6 @@
     "rarerFish" : false,
     "recipes" : [
 
-    ],
-    "toolUpgrades" : [
-      "Watering Can level 3"
     ],
     "xpToNext" : 9540,
     "xpToReach" : 30642
@@ -430,9 +387,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Scythe level 3"
-    ],
     "xpToNext" : 11616,
     "xpToReach" : 40182
   },
@@ -458,9 +412,6 @@
     "rarerFish" : false,
     "recipes" : [
 
-    ],
-    "toolUpgrades" : [
-      "Fishing Rod level 3"
     ],
     "xpToNext" : 13974,
     "xpToReach" : 51798
@@ -488,9 +439,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Bucket level 3"
-    ],
     "xpToNext" : 16632,
     "xpToReach" : 65772
   },
@@ -499,7 +447,7 @@
       "Stone Oven"
     ],
     "crops" : [
-      "Tomato"
+      "Leek"
     ],
     "farmland" : 344,
     "farmlandAdded" : 36,
@@ -515,9 +463,6 @@
     "level" : 18,
     "rarerFish" : true,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 19608,
@@ -546,9 +491,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-      "Pickaxe level 3"
-    ],
     "xpToNext" : 22920,
     "xpToReach" : 102012
   },
@@ -573,10 +515,7 @@
     "level" : 20,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
-
+      "Fertilizer"
     ],
     "xpToNext" : 25326,
     "xpToReach" : 124932
@@ -602,9 +541,6 @@
     "level" : 21,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 27918,
@@ -633,9 +569,6 @@
     "recipes" : [
       "Banana Preserves"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 30705,
     "xpToReach" : 178176
   },
@@ -660,9 +593,6 @@
     "level" : 23,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 33696,
@@ -693,9 +623,6 @@
       "Iron Bar",
       "Gold Bar"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 36900,
     "xpToReach" : 242577
   },
@@ -722,9 +649,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 40326,
     "xpToReach" : 279477
   },
@@ -733,7 +657,7 @@
 
     ],
     "crops" : [
-      "Raspberry"
+      "Asparagus"
     ],
     "farmland" : 543,
     "farmlandAdded" : 26,
@@ -749,9 +673,6 @@
     "level" : 26,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 43983,
@@ -780,9 +701,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 47880,
     "xpToReach" : 363786
   },
@@ -809,9 +727,6 @@
     "recipes" : [
       "Radish Pickles"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 52026,
     "xpToReach" : 411666
   },
@@ -837,9 +752,6 @@
     "rarerFish" : false,
     "recipes" : [
       "Turnip Soup"
-    ],
-    "toolUpgrades" : [
-
     ],
     "xpToNext" : 56430,
     "xpToReach" : 463692
@@ -868,9 +780,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 61101,
     "xpToReach" : 520122
   },
@@ -895,9 +804,6 @@
     "level" : 31,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 66048,
@@ -926,9 +832,6 @@
     "recipes" : [
       "Pumpkin Pie"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 71280,
     "xpToReach" : 647271
   },
@@ -954,9 +857,6 @@
     "rarerFish" : false,
     "recipes" : [
       "Watermelon Juice"
-    ],
-    "toolUpgrades" : [
-
     ],
     "xpToNext" : 76806,
     "xpToReach" : 718551
@@ -984,9 +884,6 @@
     "recipes" : [
       "Pineapple Preserves"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 82635,
     "xpToReach" : 795357
   },
@@ -1011,9 +908,6 @@
     "level" : 35,
     "rarerFish" : false,
     "recipes" : [
-
-    ],
-    "toolUpgrades" : [
 
     ],
     "xpToNext" : 88776,
@@ -1043,9 +937,6 @@
       "Cloth",
       "Fine Cloth"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 95238,
     "xpToReach" : 966768
   },
@@ -1072,9 +963,6 @@
     "recipes" : [
       "Grape Juice"
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 102030,
     "xpToReach" : 1062006
   },
@@ -1100,9 +988,6 @@
     "rarerFish" : false,
     "recipes" : [
       "Prickly Pear Preserves"
-    ],
-    "toolUpgrades" : [
-
     ],
     "xpToNext" : 109161,
     "xpToReach" : 1164036
@@ -1131,9 +1016,6 @@
     "recipes" : [
 
     ],
-    "toolUpgrades" : [
-
-    ],
     "xpToNext" : 116640,
     "xpToReach" : 1273197
   },
@@ -1159,9 +1041,6 @@
     "rarerFish" : false,
     "recipes" : [
       "Roasted Coffee"
-    ],
-    "toolUpgrades" : [
-
     ],
     "xpToReach" : 1389837
   }

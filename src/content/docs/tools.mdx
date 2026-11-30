@@ -1,6 +1,6 @@
 ---
-title: Tools and Upgrades
-description: The six tools, the seven Harvest implements, what each does, and every implement upgrade with its cost, level and effect.
+title: Tools and Tool Levels
+description: The six tools, the seven Harvest implements, what each does, and the levels each implement reaches by use.
 ---
 import DataTable from '../../components/DataTable.astro';
 
@@ -33,18 +33,48 @@ The Harvest tool holds one implement at a time. Most gather their own kind of th
 | Fishing Rod | [Fishing](../gathering/fishing/) |
 | Net | [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/) |
 
-- Every tool starts on Store, sending what it gathers to Storage, where a full Storage refuses the harvest. The Scythe and the Bucket can be set to Sell instead (see [Storage and Selling](../storage-and-selling/#store-or-sell)).
+- Every tool starts on Store, sending what it gathers to Storage, where a full Storage refuses the harvest. The Scythe and the Bucket can be set to Sell instead with the Sell and Store buttons on the tool's card, or by tapping the word Sell or Store on the held tool's button (see [Storage and Selling](../storage-and-selling/#store-or-sell)).
 - The Fishing Rod asks on each catch whether to sell or keep the fish.
 - The Watering Can waters farmland and refills at any pond when below full.
 
-## Upgrades
+## Tool levels
 
-Each implement except the Net can be upgraded to Level 2 and then Level 3. The Net stays at Level 1. An upgrade costs gold only and unlocks at its own player level.
+Each implement except the Net levels up by use, from Level 1 to Level 4. Levels are free. The Net stays at Level 1.
+
+| Level | Tier |
+| --- | --- |
+| 1 | Stone |
+| 2 | Iron |
+| 3 | Gold |
+| 4 | Eridium |
+
+What counts as a use:
+
+| Implement | One use |
+| --- | --- |
+| Axe | A wild tree felled |
+| Pickaxe | A wild rock or vein broken |
+| Scythe | A crop or wool cut by hand |
+| Bucket | An egg, fruit basket, milk or goat milk collected |
+| Watering Can | A dry farmland tile watered |
+| Fishing Rod | A wild fish landed |
+
+- Planted trees, placed rocks, fences, refills, fish you let go, workshop batches and the Tractor count no uses.
+- The counts below are uses in all, from the first.
+- A tool never loses a level. A level bought with gold in an older build stays.
+- On reaching a level, a card shows once your finger lifts and no menu, Level-up screen or other card is up. Several levels wait their turn.
+- The card pops in the new picture in a glowing ring of its tier's colour, with a chime, the level (such as Level 3), and what the level does (such as 25% chance of harvesting double crops). Level 4 adds Max level and purple Eridium rays. The card stays up until you tap OK (tapping the card or the farm does nothing); the next level's card then shows.
+- The tool's button shows its level and a line that fills in the tier's colour as it gets closer to the next level.
+- The tool's card (the arrow above its button) shows:
+  - its level and tier, such as Level 2 · Iron
+  - a bar with its uses since the last level, such as 121 / 325 crops harvested, or Max level, when the bar turns grey (as does the line under the tool in the bar)
+  - what its level does, such as 10% chance of harvesting double crops (nothing at Level 1)
+  - Sell and Store buttons, on the Scythe and the Bucket only
 
 <DataTable name="tool-upgrades" />
 
-- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, wool, milk, goat milk or fertilizer gathered. The second item pays or stores like the first and earns no XP and is only taken if it fits in Storage.
+- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, wool, fur, milk, goat milk, mud or fertilizer gathered. The second item pays or stores like the first and earns no XP and is only taken if it fits in Storage.
 - Workshop batches, butterflies and fireflies never give a second item, and neither does the Tractor.
-- Any Axe fells any tree and any Pickaxe breaks any rock or vein. A better one takes fewer passes and gives extra logs or stones from wild trees and plain wild rocks. Planted trees and placed rocks give none.
-- Upgrading the Watering Can raises how many tiles it holds (12, 24 and 48 tiles) and adds a 3×3 splash at Level 3.
-- The Fishing Rod's wider catch circle is described on [Fishing](../gathering/fishing/#catching-a-fish).
+- Any Axe fells any tree and any Pickaxe breaks any rock or vein. A higher level takes fewer passes and gives extra logs or stones from wild trees and plain wild rocks. Planted trees and placed rocks give none.
+- Each Watering Can level holds more water (12, 24, 48 and 72 tiles), with a 3×3 splash from Level 3. It fills up on reaching a level.
+- The Fishing Rod's wider catch circle is described on [Fishing](../gathering/fishing/#catching-a-fish). Its levels also bring fish luck: Rare, Epic and Legendary fish turn up more often.

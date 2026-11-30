@@ -203,9 +203,8 @@ export const tables = {
     icon: (r) => r.icon,
     columns: [
       ['Tool', (r) => r.tool],
-      ['Upgrade', (r) => `Level ${r.level}`],
-      ['Unlock level', (r) => level(r.unlockLevel)],
-      ['Cost', (r) => money(r.cost)],
+      ['Level', (r) => `Level ${r.level} · ${r.tier}`],
+      ['Reached at', (r) => `${count(r.uses)} ${r.usesName}`],
       ['What it does', (r) => list(r.effects, '; ')],
     ],
   },
@@ -462,7 +461,6 @@ export const tables = {
       ['Unlocks', (r) => list([
         ...r.crops, ...r.fruitTrees, ...r.buildings,
         ...r.recipes.map((name) => `${name} recipe`),
-        ...r.toolUpgrades.map((name) => `${name} upgrade`),
         ...r.homeUpgrades.map((name) => `${name} upgrade`),
         ...r.fishRarities.map((name) => `${name} fish`),
         r.rarerFish ? 'Rarer fish more often' : '',

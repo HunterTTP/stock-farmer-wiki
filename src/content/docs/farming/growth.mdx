@@ -11,15 +11,15 @@ A crop starts growing when it is planted and takes its grow time from the [crops
 
 ## Real time
 
-- Crops grow on the real clock, also while the game is closed. When you come back, everything that finished is ripe.
-- Seasons and the time of day never change grow time. Afternoon rain in Spring, Summer and Fall waters all farmland for the day (see [Farmland and Water](../farmland-and-water/)).
+- Crops grow while the game is closed too, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
+- Seasons and the time of day never change grow time.
 - [Fruit trees](../fruit-trees/) grow the same way, start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
 
 ## Boosts
 
 | Boost | Effect | Where |
 | --- | --- | --- |
-| Watered soil | <Fact path="terrain.waterSpeedUpPercent" />% faster | Watered by the Watering Can, afternoon rain or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
+| Watered soil | <Fact path="terrain.waterSpeedUpPercent" />% faster | Watered by the Watering Can or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
 | Fertilizer | <Fact path="terrain.fertilizerSpeedUpPercent" />% faster | On the tile, until its crop is harvested (see [Fertilizer and Sprinklers](../fertilizer-and-sprinklers/)) |
 | Scarecrow | <Fact path="terrain.scarecrowSpeedUpPercent" />% faster | Within <Fact path="terrain.scarecrowReach" /> tiles of a Scarecrow |
 | Greenhouse | 15% faster | Across the whole farm (crops and fruit trees) while placed (see [Buildings](../../buildings/#greenhouse)) |
@@ -32,7 +32,7 @@ A crop starts growing when it is planted and takes its grow time from the [crops
 
 ### Example
 
-Tomato has a base grow time of <Fact path="crops.tomato.growSeconds" as="duration" />.
+Leek has a base grow time of <Fact path="crops.leek.growSeconds" as="duration" />.
 
 | Boosts on the tile | Ripe after |
 | --- | --- |

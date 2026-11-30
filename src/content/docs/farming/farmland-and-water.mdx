@@ -5,6 +5,7 @@ sidebar:
   order: 3
 ---
 import Fact from '../../../components/Fact.astro';
+import DataTable from '../../../components/DataTable.astro';
 
 Crops grow only on farmland. Farmland, water and grass are laid with the Terrain tool.
 
@@ -40,21 +41,19 @@ The total for every level is in the [level table](../../levels/#level-table). At
 
 Watered soil grows crops <Fact path="terrain.waterSpeedUpPercent" />% faster (<Fact path="terrain.waterMultiplier" />× speed), while dry crops keep growing at normal speed.
 
-- Hand-watered and rain-watered farmland stays watered for 1 farm day (until the next farm midnight).
-- Afternoon rain in Spring, Summer and Fall automatically waters all farmland for the day (see [Weather](../../world/weather/)). Winter snow never waters farmland.
+- Hand-watered farmland stays watered for 1 farm day (until the next farm midnight).
+- Rain and snow never water farmland.
 - A [Sprinkler](../fertilizer-and-sprinklers/) keeps the farmland in its reach watered every day, whether or not it is spraying.
 - Farmland watered by several sources gets the boost once. The boost does not add up.
 - The boost multiplies with fertilizer, a Scarecrow and a Greenhouse (see [Growth](../growth/)).
 
 ## Watering Can
 
-The Watering Can is one of the Harvest implements (see [Tools and Upgrades](../../tools/)). Tap or drag it over empty farmland or growing crops to water them, and tap or drag over any pond to refill it when it is below full.
+The Watering Can is one of the Harvest implements (see [Tools and Tool Levels](../../tools/)). Tap or drag it over empty farmland or growing crops to water them, and tap or drag over any pond to refill it when it is below full.
 
-| Level | Unlock | Cost | Capacity | Area |
-| --- | --- | --- | --- | --- |
-| Level 1 | Start | Free | 12 tiles | 1×1 |
-| Level 2 | Level 4 | 200 gold | 24 tiles | 1×1 |
-| Level 3 | Level 7 | 900 gold | 48 tiles | 3×3 splash |
+The can starts at Level 1, holding 12 tiles of water and watering one tile per tap. It levels up as it waters dry tiles, and fills up on reaching a level.
+
+<DataTable name="tool-upgrades" where="tool" is="Watering Can" />
 
 - Watering an already-watered tile uses no water from the can.
 - Tapping or dragging the Watering Can on a pond refills it only when it is below full.

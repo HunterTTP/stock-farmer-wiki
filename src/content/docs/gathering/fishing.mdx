@@ -33,13 +33,13 @@ A body of water holds fish if it has interior tiles: water tiles with water on a
 
 - Darkness shortens the wait, by <Fact path="fish.spawning.nightWaitReductionPercent" />% at full night: a <Fact path="fish.spawning.respawnSeconds" as="duration" /> wait that falls wholly in the night takes <Fact path="fish.spawning.nightRespawnSeconds" as="duration" />. See [Day and Night](../../world/day-and-night/) for the night hours.
 - A body of water with no wild fish left refills its first fish in <Fact path="fish.spawning.emptyPondWaitPercent" />% of the usual wait.
-- The timers run on the real clock, so fish also arrive while the game is closed.
+- Fish also arrive while the game is closed, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
 - A new fish appears on a random interior tile of its body of water with no fish swimming there, no other fish within <Fact path="world.waterHabitat.sameKindSpacing" /> tiles, no duck on or next to the tile, and no <Fact path="world.waterHabitat.windowSide" />×<Fact path="world.waterHabitat.windowSide" /> square left holding more than <Fact path="world.waterHabitat.maxInWindow" /> fish.
 - The tutorial's fishing step puts a Common fish of middling weight in the nearest empty fish place if no Common fish is swimming anywhere.
 
 ## Swimming away
 
-- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared. The farm's clock stands still while the game is closed, so fish never swim away while you are away.
+- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared. While the game is closed the farm's clock runs only as far as [Time away](../../world/day-and-night/#time-away) allows, so a fish swims away then only if its day ends within that time.
 - A fish on your line never swims away during the fight.
 - A fish you named or let go never swims away.
 - A fish stays within <Fact path="fish.spawning.roamRadius" /> tiles of where it appeared. It swims left or right <Fact path="fish.spawning.sidewaysPreference" /> times as often as up or down.
@@ -94,7 +94,9 @@ Drag the rod's ring over the fish to fill the catch bar. When the bar is full, t
 - Rarer fish also turn more often and more sharply. Common fish turn least, and <Fact path="fish.contest.commonDoubleBackPercent" />% of turns (1 in <Fact path="fish.contest.commonDoubleBackOddsDenominator" />) double back.
 - The fuller the bar, the harder the fish fights: up to <Fact path="fish.contest.maxFightMultiplier" /> times as fast and with sharper turns when the bar is nearly full.
 - Off the fish, the bar drains by <Fact path="fish.contest.drainPercentPerSecond" />% of its length a second. The fish is not lost.
-- A better Fishing Rod widens the catch circle, the distance the ring can be from the fish and still fill the bar.
+- A higher-level Fishing Rod widens the catch circle, the distance the ring can be from the fish and still fill the bar.
+- Each Rod level also brings fish luck: Rare, Epic and Legendary fish turn up more often. Fish asked for by quests keep their usual share.
+- The Rod levels up as it lands wild fish (see [Tools](../../tools/#tool-levels)).
 - Giving up mid-fight sends the fish away for good, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
 - Storage does not need room to start. With Storage full, a catch can still be sold.
 
@@ -145,5 +147,5 @@ A stored fish can be put back in any free water tile, one fish per tile.
 ## Related pages
 
 - [Fish](../fish/): every kind, rarity and price
-- [Tools](../../tools/): the Fishing Rod and its upgrades
+- [Tools](../../tools/): the Fishing Rod and its levels
 - [Ducks](../../animals/ducks/)

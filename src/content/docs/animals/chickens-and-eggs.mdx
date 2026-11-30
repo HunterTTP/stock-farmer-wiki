@@ -35,7 +35,7 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 
 - A coop holds <Fact path="buildings.chickenCoop.holds" /> chickens at first and <Fact path="buildings.chickenCoop.holdsFullyUpgraded" /> fully upgraded (see [Animal Homes](../../buildings/animal-homes/)).
 - A full coop stops hatching. Its timer starts again when a chicken leaves, so the next chick comes <Fact path="animals.chickens.hatchSeconds" as="duration" /> after that.
-- Chicks hatch while the game is closed too, on the tile in front of the coop.
+- Chicks hatch while the game is closed too, on the tile in front of the coop, and grown hens lay, even through the night (see [Time away](../../world/day-and-night/#time-away)).
 - Chickens follow their coop when it is moved. Destroying the coop removes them.
 
 ## Hens and roosters
@@ -58,7 +58,8 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 - Only the Bucket collects an egg. Any other tool, or an empty hand, is told to use the Bucket. The Scythe still cuts a crop on the same tile.
 - The egg always goes to Storage; sell it from there. A full Storage leaves it on the ground.
 - A Bucket upgrade gives a chance of a second egg, with no extra XP (see [Tools](../../tools/)).
-- An egg blocks its tile: nothing can be planted, built, fertilized or set down there, no terrain can be laid there, and no wild tree or rock grows there.
+- An egg blocks its tile: nothing can be built, fertilized or set down there, no terrain can be laid there, and no wild tree or rock grows there.
+- Crop seeds tapped on an egg are refused. Seeds dragged over it are planted beneath it, and the egg stays to be collected.
 - Eggs never spoil and stay until collected. A moved coop's eggs stay where they lie.
 
 ## Selling and releasing

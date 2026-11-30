@@ -130,7 +130,7 @@
   {
     "growSeconds" : 431,
     "icon" : {
-      "height" : 24,
+      "height" : 26,
       "src" : "sprites/crops/garlic.png",
       "width" : 16
     },
@@ -147,12 +147,12 @@
     "growSeconds" : 571,
     "icon" : {
       "height" : 32,
-      "src" : "sprites/crops/leek.png",
-      "width" : 24
+      "src" : "sprites/crops/tomato.png",
+      "width" : 26
     },
-    "id" : "leek",
-    "name" : "Leek",
-    "plantingName" : "Leek Seeds",
+    "id" : "tomato",
+    "name" : "Tomato",
+    "plantingName" : "Tomato Seeds",
     "seedPrice" : 4.43,
     "sellValue" : 8.86,
     "unlockLevel" : 13,
@@ -162,13 +162,13 @@
   {
     "growSeconds" : 757,
     "icon" : {
-      "height" : 26,
-      "src" : "sprites/crops/asparagus.png",
-      "width" : 8
+      "height" : 32,
+      "src" : "sprites/crops/raspberry.png",
+      "width" : 32
     },
-    "id" : "asparagus",
-    "name" : "Asparagus",
-    "plantingName" : "Asparagus Crowns",
+    "id" : "raspberry",
+    "name" : "Raspberry",
+    "plantingName" : "Raspberry Canes",
     "seedPrice" : 6.16,
     "sellValue" : 12.32,
     "unlockLevel" : 14,
@@ -195,12 +195,12 @@
     "growSeconds" : 1329,
     "icon" : {
       "height" : 32,
-      "src" : "sprites/crops/tomato.png",
-      "width" : 26
+      "src" : "sprites/crops/leek.png",
+      "width" : 24
     },
-    "id" : "tomato",
-    "name" : "Tomato",
-    "plantingName" : "Tomato Seeds",
+    "id" : "leek",
+    "name" : "Leek",
+    "plantingName" : "Leek Seeds",
     "seedPrice" : 11.65,
     "sellValue" : 23.3,
     "unlockLevel" : 18,
@@ -274,13 +274,13 @@
   {
     "growSeconds" : 5433,
     "icon" : {
-      "height" : 32,
-      "src" : "sprites/crops/raspberry.png",
-      "width" : 32
+      "height" : 26,
+      "src" : "sprites/crops/asparagus.png",
+      "width" : 20
     },
-    "id" : "raspberry",
-    "name" : "Raspberry",
-    "plantingName" : "Raspberry Canes",
+    "id" : "asparagus",
+    "name" : "Asparagus",
+    "plantingName" : "Asparagus Crowns",
     "seedPrice" : 53.88,
     "sellValue" : 107.76,
     "unlockLevel" : 26,

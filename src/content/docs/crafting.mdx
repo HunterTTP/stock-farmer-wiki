@@ -25,7 +25,7 @@ Flour, Bread, Planks, Cloth, Bricks and Cheese have set prices. Every other good
 > Artisan good price = sale price of one ingredient × number that go in × <Fact path="mining.artisanStandardMultiplier" />, rounded to whole silver
 
 - A bar or a polished gem uses <Fact path="mining.artisanOreMultiplier" /> in place of <Fact path="mining.artisanStandardMultiplier" />, since ore is scarce.
-- Recipes that make two items (Bread, Bricks, Cloth from Cotton) have set prices.
+- Recipes that make two items (Bread, Bricks, Cloth from Cotton) have set prices. Fertilizer made by Compost and an Empty Pot made from Mud sell for what they always do.
 - A workshop recipe earns no XP. Its profit is the gap between the good's price and its ingredients'.
 
 Worked examples:
@@ -37,7 +37,7 @@ Worked examples:
 
 ## Grain Machine
 
-Mills wheat into flour and presses fruit into juice.
+Mills wheat into flour, presses fruit into juice and turns Mud into Fertilizer (Compost).
 
 <DataTable name="recipes" where="building" is="Grain Machine" />
 
@@ -58,17 +58,19 @@ Saws logs into planks and planks into furniture.
 
 ## Tailor Table
 
-Spins wool and cotton into cloth and cloth into fine cloth.
+Spins wool, fur and cotton into cloth and cloth into fine cloth.
 
 <DataTable name="recipes" where="building" is="Tailor Table" />
 
-- Wool comes from sheep. Cotton is a crop.
+- Wool comes from sheep and Fur from rabbits. Cotton is a crop.
 
 ## DIY Crafting Table
 
-Makes bricks from stones, polished gems from rough gems and pickles from radishes.
+Makes bricks from stones or Mud, an Empty Pot from Mud, polished gems from rough gems and pickles from radishes.
 
 <DataTable name="recipes" where="building" is="DIY Crafting Table" />
+
+- Mud comes from pigs. An Empty Pot goes to Storage like a bought one, ready to set down.
 
 ## Dairy
 
