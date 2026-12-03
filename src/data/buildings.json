@@ -170,7 +170,7 @@
       }
     ],
     "name" : "Rabbit Hutch",
-    "purpose" : "Spawns rabbits that provide fur for cloth",
+    "purpose" : "Spawns rabbits that provide rabbit fur for cloth",
     "recipes" : [
 
     ],
@@ -430,7 +430,7 @@
       "Front",
       "Back"
     ],
-    "unlockLevel" : 17,
+    "unlockLevel" : 16,
     "width" : 2
   },
   {
@@ -491,7 +491,7 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 18,
+    "unlockLevel" : 17,
     "width" : 3
   },
   {
@@ -535,7 +535,7 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 20,
+    "unlockLevel" : 17,
     "width" : 4
   },
   {
@@ -579,7 +579,7 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 21,
+    "unlockLevel" : 18,
     "width" : 6
   },
   {
@@ -628,11 +628,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 22,
+    "unlockLevel" : 18,
     "width" : 3
   },
   {
-    "cost" : 10000,
+    "cost" : 8000,
     "height" : 2,
     "icon" : {
       "height" : 41,
@@ -661,12 +661,12 @@
       }
     ],
     "name" : "Tailor Table",
-    "purpose" : "Spins wool, fur and cotton into cloth",
+    "purpose" : "Spins wool, rabbit fur and cotton into cloth",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
-      2500,
-      6000,
-      12000
+      2000,
+      4800,
+      9600
     ],
     "queueStartingSlots" : 2,
     "recipes" : [
@@ -679,11 +679,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 24,
+    "unlockLevel" : 19,
     "width" : 2
   },
   {
-    "cost" : 11000,
+    "cost" : 8500,
     "height" : 2,
     "icon" : {
       "height" : 37,
@@ -715,9 +715,9 @@
     "purpose" : "Makes bricks, pots, polished gems and pickles",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
-      2750,
-      6600,
-      13200
+      2125,
+      5100,
+      10200
     ],
     "queueStartingSlots" : 2,
     "recipes" : [
@@ -732,12 +732,12 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 25,
+    "unlockLevel" : 19,
     "width" : 2
   },
   {
     "animals" : "Cows",
-    "cost" : 12000,
+    "cost" : 9000,
     "height" : 5,
     "holds" : 4,
     "holdsFullyUpgraded" : 10,
@@ -776,11 +776,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 27,
+    "unlockLevel" : 19,
     "width" : 10
   },
   {
-    "cost" : 13000,
+    "cost" : 9500,
     "height" : 2,
     "icon" : {
       "height" : 37,
@@ -812,9 +812,9 @@
     "purpose" : "Turns milk and goat milk into cheese",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
-      3250,
-      7800,
-      15600
+      2375,
+      5700,
+      11400
     ],
     "queueStartingSlots" : 2,
     "recipes" : [
@@ -825,11 +825,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 29,
+    "unlockLevel" : 20,
     "width" : 3
   },
   {
-    "cost" : 14000,
+    "cost" : 10000,
     "height" : 2,
     "icon" : {
       "height" : 32,
@@ -861,9 +861,9 @@
     "purpose" : "Ages cheese into pricier aged cheese",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
-      3500,
-      8400,
-      16800
+      2500,
+      6000,
+      12000
     ],
     "queueStartingSlots" : 2,
     "recipes" : [
@@ -873,11 +873,11 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 30,
+    "unlockLevel" : 20,
     "width" : 2
   },
   {
-    "cost" : 15000,
+    "cost" : 10500,
     "height" : 4,
     "icon" : {
       "height" : 127,
@@ -914,7 +914,7 @@
     "styles" : [
 
     ],
-    "unlockLevel" : 35,
+    "unlockLevel" : 20,
     "width" : 3
   },
   {

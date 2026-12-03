@@ -1,6 +1,6 @@
 [
   {
-    "gathers" : "Ripe crops, and wool from sheep",
+    "gathers" : "Ripe crops",
     "icon" : {
       "height" : 28,
       "src" : "sprites/tools/scythe-1.png",
@@ -85,7 +85,7 @@
       {
         "effects" : [
           "Fells trees in one swing",
-          "2 more logs from each wild tree"
+          "1 more log from each wild tree"
         ],
         "icon" : {
           "height" : 31,
@@ -93,7 +93,7 @@
           "width" : 23
         },
         "level" : 3,
-        "summary" : "One swing, and 2 extra logs from each wild tree",
+        "summary" : "One swing, and 1 extra log from each wild tree",
         "tier" : "Gold",
         "uses" : 65,
         "usesName" : "wild trees felled"
@@ -101,7 +101,7 @@
       {
         "effects" : [
           "Fells trees in one swing",
-          "3 more logs from each wild tree"
+          "2 more logs from each wild tree"
         ],
         "icon" : {
           "height" : 31,
@@ -109,7 +109,7 @@
           "width" : 23
         },
         "level" : 4,
-        "summary" : "One swing, and 3 extra logs from each wild tree",
+        "summary" : "One swing, and 2 extra logs from each wild tree",
         "tier" : "Eridium",
         "uses" : 90,
         "usesName" : "wild trees felled"
@@ -173,6 +173,63 @@
         "tier" : "Eridium",
         "uses" : 40,
         "usesName" : "wild rocks broken"
+      }
+    ]
+  },
+  {
+    "gathers" : "Wool from sheep and rabbit fur from rabbits",
+    "icon" : {
+      "height" : 29,
+      "src" : "sprites/tools/shears-1.png",
+      "width" : 27
+    },
+    "id" : "shears",
+    "name" : "Shears",
+    "upgrades" : [
+      {
+        "effects" : [
+          "10% chance of a second item"
+        ],
+        "icon" : {
+          "height" : 29,
+          "src" : "sprites/tools/shears-2.png",
+          "width" : 27
+        },
+        "level" : 2,
+        "summary" : "Now and then you get a second wool or rabbit fur (1 in 10)",
+        "tier" : "Iron",
+        "uses" : 20,
+        "usesName" : "wool and fur cut"
+      },
+      {
+        "effects" : [
+          "25% chance of a second item"
+        ],
+        "icon" : {
+          "height" : 29,
+          "src" : "sprites/tools/shears-3.png",
+          "width" : 27
+        },
+        "level" : 3,
+        "summary" : "You get a second wool or rabbit fur more often (1 in 4)",
+        "tier" : "Gold",
+        "uses" : 50,
+        "usesName" : "wool and fur cut"
+      },
+      {
+        "effects" : [
+          "40% chance of a second item"
+        ],
+        "icon" : {
+          "height" : 29,
+          "src" : "sprites/tools/shears-4.png",
+          "width" : 27
+        },
+        "level" : 4,
+        "summary" : "A second wool or rabbit fur even more often (2 in 5)",
+        "tier" : "Eridium",
+        "uses" : 90,
+        "usesName" : "wool and fur cut"
       }
     ]
   },
@@ -326,7 +383,7 @@
           "width" : 27
         },
         "level" : 2,
-        "summary" : "Catch circle half as wide again. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often",
+        "summary" : "Catch circle half as wide again. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often. Better odds of more stars",
         "tier" : "Iron",
         "uses" : 10,
         "usesName" : "wild fish landed"
@@ -342,7 +399,7 @@
           "width" : 27
         },
         "level" : 3,
-        "summary" : "Catch circle more than twice as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often",
+        "summary" : "Catch circle more than twice as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often. Better odds of more stars",
         "tier" : "Gold",
         "uses" : 20,
         "usesName" : "wild fish landed"
@@ -358,7 +415,7 @@
           "width" : 27
         },
         "level" : 4,
-        "summary" : "Catch circle about 2.6× as wide. Fish luck ×1.75",
+        "summary" : "Catch circle about 2.6× as wide. Fish luck ×1.75. Best odds of more stars",
         "tier" : "Eridium",
         "uses" : 30,
         "usesName" : "wild fish landed"

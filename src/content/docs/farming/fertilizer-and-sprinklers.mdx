@@ -59,7 +59,21 @@ The spray is a picture: it never changes the boost.
 - A sprinkler sprays as soon as it is placed, and the land in reach soaks up the water during that first spray.
 - After that every sprinkler sprays together once every <Fact path="world.sprinklerSprayEverySeconds" as="duration" /> (an hour of the farm's clock), for <Fact path="world.sprinklerSprayDurationSeconds" as="duration" /> each time.
 - Sprinklers do not spray while it rains.
-- A sprinkler set to Always On sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved or upgraded, and a new sprinkler starts with it off.
+- A sprinkler in Fountain mode sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved or upgraded, and a new sprinkler starts with it off.
+
+### Fountain patterns
+
+While Fountain mode is on, the Pattern menu picks how that sprinkler sprays. Each sprinkler keeps its own pattern, also while Fountain mode is off. New sprinklers start on Classic.
+
+| Pattern | How it sprays |
+| --- | --- |
+| Classic | A wave of drops to every tile every few seconds, over a steady mist |
+| Steady spray | An even, never-ending stream of drops to every tile |
+| Pulse | Short bursts to every tile at once, the mist swelling with each one |
+| Rotating sweep | One jet turning round and round |
+| Tall jet | A tall column straight up that rains back down around it |
+
+Patterns only change the look. Every pattern waters the same square.
 
 ## Scarecrow
 

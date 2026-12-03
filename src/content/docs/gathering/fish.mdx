@@ -1,13 +1,13 @@
 ---
 title: Fish
-description: Every fish with its rarity, weight range and sale price range, and what each of the five rarities means.
+description: Every fish with its rarity and sale price range, and what each of the five rarities means.
 sidebar:
   order: 2
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of fish has one of five rarities, which sets when it can appear, how often, how hard it is to catch, what it sells for and how much XP it earns.
+Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of fish has one of five rarities, which sets when it can appear, how often, how hard it is to catch and what it sells for.
 
 ## Rarities
 
@@ -23,7 +23,7 @@ Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of
 
 <DataTable name="fish" />
 
-- Weight is the range in pounds a fish of that kind can have. Most are near the middle (see [Fishing](../fishing/#weight)).
-- "Sells for" is what the lightest and the heaviest fish of that kind fetch: <Fact path="fish.lightestPricePercent" />% of its rarity's price at the lightest weight, up to <Fact path="fish.heaviestPricePercent" />% at the heaviest.
+- "Sells for" is what a 1-star and a 5-star fish of that kind fetch: <Fact path="fish.stars.lowestPricePercent" />% and <Fact path="fish.stars.topPricePercent" />% of its rarity's price (see [Fishing](../fishing/#stars)).
+- A 2-star fish sells for its rarity's price.
 - The price is the same when the fish is sold later from [Storage](../../storage-and-selling/#fish).
 - Every fish can also be fed to an animal (see [Feeding](../../animals/feeding/)).

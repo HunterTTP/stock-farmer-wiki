@@ -46,13 +46,13 @@ New veins come with the [midnight wave](../../world/wild-growth/). Each one's or
 
 <DataTable name="ore-shares" />
 
-> Share of a rarer ore = its full share × (<Fact path="mining.rareOreFloor" /> + <Fact path="mining.rareOreGain" /> × progress), where progress runs evenly from 0 at level 1 to 1 at the level it first becomes useful (level 12 for Iron, level <Fact path="mining.processingLevel" /> for Gold, and level <Fact path="buildings.diyTable.unlockLevel" /> for Rough Ruby and Rough Sapphire). Copper takes the rest.
+> Share of a rarer ore = its full share × (<Fact path="mining.rareOreFloor" /> + <Fact path="mining.rareOreGain" /> × progress), where progress runs evenly from 0 at level 1 to 1 at the level it first becomes useful (level 12 for Iron, level <Fact path="mining.processingLevel" /> for Gold, and level <Fact path="recipes.polishedRuby.unlockLevel" /> for Rough Ruby and Rough Sapphire). Copper takes the rest.
 
 These are the base shares. The night then favors an ore the farm has few veins of, and any ore Storage is short of for upcoming buildings (at least a vein's worth of Copper Ore; see [Wild Growth](../../world/wild-growth/#what-the-farm-is-short-of)).
 
 ### Bars and cut gems
 
-Bars are smelted in a Stone Oven from level <Fact path="mining.processingLevel" />. Rough gems are cut at a DIY Crafting Table, which unlocks at level <Fact path="buildings.diyTable.unlockLevel" />. See [Crafting](../../crafting/).
+Bars are smelted in a Stone Oven from level <Fact path="mining.processingLevel" />. Rough gems are cut at a DIY Crafting Table (unlocks at level <Fact path="buildings.diyTable.unlockLevel" />) from level <Fact path="recipes.polishedRuby.unlockLevel" />. See [Crafting](../../crafting/).
 
 <DataTable name="ores" columns="Ore,Made into,Where,Recipe,Sells for" />
 
@@ -70,6 +70,8 @@ A bar or cut gem sells for <Fact path="mining.artisanOreMultiplier" /> times the
 | Stones | At least <Fact path="mining.newMap.minStones" /> in the plain rocks: rocks grow a size at random until there are |
 
 Between them, a new farm's rocks hold enough stones to build every building and decoration once, with a fifth to spare, and its sure veins cover early Copper builds and the first Iron building. Gold only comes later, with the midnight wave, Market Stand supplies or Cave rewards.
+
+A vein a Mining quest needs is guaranteed within about 2 farm days: if none of that ore is on the farm, the next midnight wave grows one (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)).
 
 ## Overnight
 

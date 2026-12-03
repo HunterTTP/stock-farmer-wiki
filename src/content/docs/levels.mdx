@@ -8,7 +8,7 @@ import Fact from '../../components/Fact.astro';
 Your level decides what you can plant, build and craft, and how much farmland you can have. XP raises your level.
 
 - You start at level 1 with 0 XP.
-- Selling crops, fish and goods earns gold. Harvesting crops, collecting animal produce, collecting finished workshop batches, fishing, catching butterflies and fireflies, and finishing quests earn XP.
+- Selling crops, fish and goods earns gold. Harvesting crops, collecting animal produce, collecting finished workshop batches, catching butterflies and fireflies, and finishing quests earn XP.
 - The top level is <Fact path="world.maxLevel" />, where Coffee unlocks. No more XP is earned there, and quests, workshops, animals, fish and butterflies pay none.
 - XP is never lost. Several levels can be gained at once.
 
@@ -20,7 +20,6 @@ Your level decides what you can plant, build and craft, and how much farmland yo
 | Pick a fruit basket with the Bucket | The tree's XP at your level (see [Fruit Trees](../farming/fruit-trees/)) |
 | Collect what an animal made | Static XP by animal kind (see below) |
 | Collect a finished workshop batch | 8 XP per minute of craft time (1.25× for two-step recipes) |
-| Land a fish | Depends on rarity, weight and level |
 | Catch a butterfly or a wild firefly with the Net | Depends on color |
 | Complete a Quest Board quest | Paid for the time the quest takes |
 
@@ -43,18 +42,20 @@ A second item from a tool level earns no XP. See [Animals](../animals/).
 
 Collecting a finished workshop batch pays 8 XP per minute of craft time, multiplied by 1.25 for two-step recipes made from another crafted good (such as Bread, Furniture, Fine Cloth and Aged Cheese). Starting a batch pays no XP until it is collected.
 
-### Fish, butterflies and fireflies
+### Fish
+
+Catching a fish earns no XP. Fish earn XP when you hand them in for Quest Board quests (see [Quests](../quests/#xp)).
+
+### Butterflies and fireflies
 
 These earn a share of the XP needed to leave your level.
 
 | Catch | XP |
 | --- | --- |
-| Fish | XP to leave the level ÷ divisor (<Fact path="fish.xp.levelDivisor" /> through level 15, climbing by 30 per level to 700 at level 29+) × rarity multiplier (1, 2, 4, 7, 10) × weight factor (<Fact path="fish.weight.lightestXPFactor" /> to <Fact path="fish.weight.heaviestXPFactor" />) |
 | Butterfly or wild firefly | XP to leave the level ÷ <Fact path="world.butterflies.xpLevelDivisor" /> × color multiplier (1, 2, 4, 7, 10, or <Fact path="world.butterflies.shiftingXPMultiplier" /> for Shifting) |
 
-- Each catch earns at least 1 XP. One you let go or set free earns nothing when caught again.
-- At level 10, which takes 3,696 XP to leave, an average Common fish earns about 12 XP.
-- See [Fishing](../gathering/fishing/#xp-for-fish) and [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/#xp).
+- Each catch earns at least 1 XP. One you set free earns nothing when caught again.
+- See [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/#xp).
 
 ### Quests
 

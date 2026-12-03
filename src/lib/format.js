@@ -48,7 +48,3 @@ export function materials(items) {
   return list((items ?? []).map((m) => `${m.count} ${m.name}`));
 }
 
-/** A weight range in pounds: "0.3 to 2 lb". */
-export function weight(min, max) {
-  return `${min} to ${max} lb`;
-}

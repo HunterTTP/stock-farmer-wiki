@@ -14,7 +14,7 @@ Crops grow only on farmland. Farmland, water and grass are laid with the Terrain
 | Terrain | Cost | What it does |
 | --- | --- | --- |
 | Farmland | <Fact path="terrain.farmlandCost" as="money" /> | Soil for crops. Limited by level. |
-| Water | <Fact path="terrain.waterCost" as="money" /> | Unlimited. Deep, Medium and Shallow are looks only. Refills the Watering Can. Big enough water holds fish and ducks. |
+| Water | <Fact path="terrain.waterCost" as="money" /> | Unlimited. Its Color (Default, Shallows, Shoal and ten fixed colors) is a look only. Refills the Watering Can. Big enough water holds fish and ducks. |
 | Grass | Free | Clears farmland, water and paths back to grass. |
 
 - Any terrain replaces another at once. Farmland over water removes the water, and water over farmland removes the farmland.
@@ -22,7 +22,8 @@ Crops grow only on farmland. Farmland, water and grass are laid with the Terrain
 - Terrain is refused on a tile with a crop, ripe or growing, or an egg.
 - Terrain is refused under a rock, a tree, a fence, a building or a decoration. Paths and grass are the exception: they can go under or out from under a fence, building or decoration.
 - Water cannot go on the tile in front of an animal home.
-- Laying water in a new look changes every water tile already there.
+- Laying water in a new color recolors only the tiles you lay it on, so one pond can hold several colors.
+- By day, water looks deeper the further it lies from the shore, up to about four tiles in. A single tile or a one-tile strip stays lighter.
 - Water holds fish and ducks when it has a tile with water on all eight sides (see [Fishing](../../gathering/fishing/#where-fish-live) and [Ducks](../../animals/ducks/)).
 - Ponds refill the Watering Can when it is below full, and do not water nearby farmland on their own.
 

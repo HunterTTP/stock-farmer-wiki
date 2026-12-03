@@ -42,99 +42,7 @@
     "outputCount" : 2,
     "outputValue" : 20,
     "seconds" : 300,
-    "unlockLevel" : 18,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 24,
-      "src" : "sprites/goods/applePreserves.png",
-      "width" : 20
-    },
-    "id" : "applePreserves",
-    "input" : "Apple Basket",
-    "inputCount" : 2,
-    "inputIcon" : {
-      "height" : 15,
-      "src" : "sprites/baskets/apple.png",
-      "width" : 15
-    },
-    "output" : "Apple Preserves",
-    "outputCount" : 1,
-    "outputValue" : 4.68,
-    "seconds" : 240,
-    "unlockLevel" : 18,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 24,
-      "src" : "sprites/goods/orangePreserves.png",
-      "width" : 20
-    },
-    "id" : "orangePreserves",
-    "input" : "Orange Basket",
-    "inputCount" : 2,
-    "inputIcon" : {
-      "height" : 17,
-      "src" : "sprites/baskets/orange.png",
-      "width" : 16
-    },
-    "output" : "Orange Preserves",
-    "outputCount" : 1,
-    "outputValue" : 12.51,
-    "seconds" : 240,
-    "unlockLevel" : 18,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 24,
-      "src" : "sprites/goods/peachPreserves.png",
-      "width" : 20
-    },
-    "id" : "peachPreserves",
-    "input" : "Peach Basket",
-    "inputCount" : 2,
-    "inputIcon" : {
-      "height" : 14,
-      "src" : "sprites/baskets/peach.png",
-      "width" : 15
-    },
-    "output" : "Peach Preserves",
-    "outputCount" : 1,
-    "outputValue" : 33.75,
-    "seconds" : 240,
-    "unlockLevel" : 18,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 24,
-      "src" : "sprites/goods/lemonPreserves.png",
-      "width" : 20
-    },
-    "id" : "lemonPreserves",
-    "input" : "Lemon Basket",
-    "inputCount" : 2,
-    "inputIcon" : {
-      "height" : 16,
-      "src" : "sprites/baskets/lemon.png",
-      "width" : 16
-    },
-    "output" : "Lemon Preserves",
-    "outputCount" : 1,
-    "outputValue" : 89.91,
-    "seconds" : 240,
-    "unlockLevel" : 18,
+    "unlockLevel" : 17,
     "xp" : 0
   },
   {
@@ -157,7 +65,99 @@
     "outputCount" : 6,
     "outputValue" : 5,
     "seconds" : 180,
-    "unlockLevel" : 20,
+    "unlockLevel" : 17,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 24,
+      "src" : "sprites/goods/applePreserves.png",
+      "width" : 20
+    },
+    "id" : "applePreserves",
+    "input" : "Apple Basket",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 15,
+      "src" : "sprites/baskets/apple.png",
+      "width" : 15
+    },
+    "output" : "Apple Preserves",
+    "outputCount" : 1,
+    "outputValue" : 4.68,
+    "seconds" : 240,
+    "unlockLevel" : 17,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 24,
+      "src" : "sprites/goods/orangePreserves.png",
+      "width" : 20
+    },
+    "id" : "orangePreserves",
+    "input" : "Orange Basket",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 17,
+      "src" : "sprites/baskets/orange.png",
+      "width" : 16
+    },
+    "output" : "Orange Preserves",
+    "outputCount" : 1,
+    "outputValue" : 12.51,
+    "seconds" : 240,
+    "unlockLevel" : 17,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 24,
+      "src" : "sprites/goods/peachPreserves.png",
+      "width" : 20
+    },
+    "id" : "peachPreserves",
+    "input" : "Peach Basket",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 14,
+      "src" : "sprites/baskets/peach.png",
+      "width" : 15
+    },
+    "output" : "Peach Preserves",
+    "outputCount" : 1,
+    "outputValue" : 33.75,
+    "seconds" : 240,
+    "unlockLevel" : 17,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 24,
+      "src" : "sprites/goods/lemonPreserves.png",
+      "width" : 20
+    },
+    "id" : "lemonPreserves",
+    "input" : "Lemon Basket",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 16,
+      "src" : "sprites/baskets/lemon.png",
+      "width" : 16
+    },
+    "output" : "Lemon Preserves",
+    "outputCount" : 1,
+    "outputValue" : 89.91,
+    "seconds" : 240,
+    "unlockLevel" : 17,
     "xp" : 0
   },
   {
@@ -180,7 +180,7 @@
     "outputCount" : 1,
     "outputValue" : 15,
     "seconds" : 240,
-    "unlockLevel" : 22,
+    "unlockLevel" : 18,
     "xp" : 0
   },
   {
@@ -203,7 +203,191 @@
     "outputCount" : 1,
     "outputValue" : 67.5,
     "seconds" : 600,
-    "unlockLevel" : 22,
+    "unlockLevel" : 18,
+    "xp" : 0
+  },
+  {
+    "building" : "Tailor Table",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 19,
+      "src" : "sprites/goods/woolCloth.png",
+      "width" : 24
+    },
+    "id" : "tailorTable",
+    "input" : "Wool",
+    "inputCount" : 3,
+    "inputIcon" : {
+      "height" : 23,
+      "src" : "sprites/goods/wool.png",
+      "width" : 24
+    },
+    "output" : "Wool Cloth",
+    "outputCount" : 1,
+    "outputValue" : 135,
+    "seconds" : 480,
+    "unlockLevel" : 19,
+    "xp" : 0
+  },
+  {
+    "building" : "DIY Crafting Table",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 19,
+      "src" : "sprites/goods/bricks.png",
+      "width" : 25
+    },
+    "id" : "diyTable",
+    "input" : "Stone",
+    "inputCount" : 6,
+    "inputIcon" : {
+      "height" : 22,
+      "src" : "sprites/rocks/small.png",
+      "width" : 20
+    },
+    "output" : "Bricks",
+    "outputCount" : 2,
+    "outputValue" : 25,
+    "seconds" : 360,
+    "unlockLevel" : 19,
+    "xp" : 0
+  },
+  {
+    "building" : "DIY Crafting Table",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 19,
+      "src" : "sprites/goods/bricks.png",
+      "width" : 25
+    },
+    "id" : "mudBricks",
+    "input" : "Mud",
+    "inputCount" : 3,
+    "inputIcon" : {
+      "height" : 41,
+      "src" : "sprites/goods/mud.png",
+      "width" : 85
+    },
+    "output" : "Bricks",
+    "outputCount" : 2,
+    "outputValue" : 25,
+    "seconds" : 360,
+    "unlockLevel" : 19,
+    "xp" : 0
+  },
+  {
+    "building" : "DIY Crafting Table",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 20,
+      "src" : "sprites/decorations/emptyPot-0.png",
+      "width" : 19
+    },
+    "id" : "mudPot",
+    "input" : "Mud",
+    "inputCount" : 4,
+    "inputIcon" : {
+      "height" : 41,
+      "src" : "sprites/goods/mud.png",
+      "width" : 85
+    },
+    "output" : "Empty Pot",
+    "outputCount" : 1,
+    "outputValue" : 64,
+    "seconds" : 300,
+    "unlockLevel" : 19,
+    "xp" : 0
+  },
+  {
+    "building" : "Tailor Table",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 20,
+      "src" : "sprites/goods/furCloth.png",
+      "width" : 26
+    },
+    "id" : "furCloth",
+    "input" : "Rabbit Fur",
+    "inputCount" : 3,
+    "inputIcon" : {
+      "height" : 69,
+      "src" : "sprites/goods/fur.png",
+      "width" : 82
+    },
+    "output" : "Fur Cloth",
+    "outputCount" : 1,
+    "outputValue" : 67.5,
+    "seconds" : 480,
+    "unlockLevel" : 19,
+    "xp" : 0
+  },
+  {
+    "building" : "Dairy",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 12,
+      "src" : "sprites/goods/cheese.png",
+      "width" : 13
+    },
+    "id" : "dairy",
+    "input" : "Milk",
+    "inputCount" : 3,
+    "inputIcon" : {
+      "height" : 16,
+      "src" : "sprites/goods/milk.png",
+      "width" : 12
+    },
+    "output" : "Cheese",
+    "outputCount" : 1,
+    "outputValue" : 270,
+    "seconds" : 600,
+    "unlockLevel" : 20,
+    "xp" : 0
+  },
+  {
+    "building" : "Dairy",
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 12,
+      "src" : "sprites/goods/goatCheese.png",
+      "width" : 13
+    },
+    "id" : "goatCheese",
+    "input" : "Goat Milk",
+    "inputCount" : 5,
+    "inputIcon" : {
+      "height" : 16,
+      "src" : "sprites/goods/milk.png",
+      "width" : 12
+    },
+    "output" : "Goat Cheese",
+    "outputCount" : 1,
+    "outputValue" : 135,
+    "seconds" : 480,
+    "unlockLevel" : 20,
+    "xp" : 0
+  },
+  {
+    "building" : "Cheese Cellar",
+    "craftDepth" : 2,
+    "icon" : {
+      "height" : 12,
+      "src" : "sprites/goods/agedCheese.png",
+      "width" : 13
+    },
+    "id" : "agedCheese",
+    "input" : "Cheese",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 12,
+      "src" : "sprites/goods/cheese.png",
+      "width" : 13
+    },
+    "output" : "Aged Cheese",
+    "outputCount" : 1,
+    "outputValue" : 810,
+    "seconds" : 1200,
+    "unlockLevel" : 20,
     "xp" : 0
   },
   {
@@ -227,29 +411,6 @@
     "outputValue" : 225.45,
     "seconds" : 240,
     "unlockLevel" : 22,
-    "xp" : 0
-  },
-  {
-    "building" : "Tailor Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 19,
-      "src" : "sprites/goods/woolCloth.png",
-      "width" : 24
-    },
-    "id" : "tailorTable",
-    "input" : "Wool",
-    "inputCount" : 3,
-    "inputIcon" : {
-      "height" : 23,
-      "src" : "sprites/goods/wool.png",
-      "width" : 24
-    },
-    "output" : "Wool Cloth",
-    "outputCount" : 1,
-    "outputValue" : 135,
-    "seconds" : 480,
-    "unlockLevel" : 24,
     "xp" : 0
   },
   {
@@ -322,98 +483,6 @@
     "xp" : 0
   },
   {
-    "building" : "Tailor Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 20,
-      "src" : "sprites/goods/furCloth.png",
-      "width" : 26
-    },
-    "id" : "furCloth",
-    "input" : "Fur",
-    "inputCount" : 3,
-    "inputIcon" : {
-      "height" : 69,
-      "src" : "sprites/goods/fur.png",
-      "width" : 82
-    },
-    "output" : "Fur Cloth",
-    "outputCount" : 1,
-    "outputValue" : 67.5,
-    "seconds" : 480,
-    "unlockLevel" : 24,
-    "xp" : 0
-  },
-  {
-    "building" : "DIY Crafting Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 19,
-      "src" : "sprites/goods/bricks.png",
-      "width" : 25
-    },
-    "id" : "diyTable",
-    "input" : "Stone",
-    "inputCount" : 6,
-    "inputIcon" : {
-      "height" : 22,
-      "src" : "sprites/rocks/small.png",
-      "width" : 20
-    },
-    "output" : "Bricks",
-    "outputCount" : 2,
-    "outputValue" : 25,
-    "seconds" : 360,
-    "unlockLevel" : 25,
-    "xp" : 0
-  },
-  {
-    "building" : "DIY Crafting Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 19,
-      "src" : "sprites/goods/bricks.png",
-      "width" : 25
-    },
-    "id" : "mudBricks",
-    "input" : "Mud",
-    "inputCount" : 3,
-    "inputIcon" : {
-      "height" : 41,
-      "src" : "sprites/goods/mud.png",
-      "width" : 85
-    },
-    "output" : "Bricks",
-    "outputCount" : 2,
-    "outputValue" : 25,
-    "seconds" : 360,
-    "unlockLevel" : 25,
-    "xp" : 0
-  },
-  {
-    "building" : "DIY Crafting Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 20,
-      "src" : "sprites/decorations/emptyPot-0.png",
-      "width" : 19
-    },
-    "id" : "mudPot",
-    "input" : "Mud",
-    "inputCount" : 4,
-    "inputIcon" : {
-      "height" : 41,
-      "src" : "sprites/goods/mud.png",
-      "width" : 85
-    },
-    "output" : "Empty Pot",
-    "outputCount" : 1,
-    "outputValue" : 64,
-    "seconds" : 300,
-    "unlockLevel" : 25,
-    "xp" : 0
-  },
-  {
     "building" : "DIY Crafting Table",
     "craftDepth" : 1,
     "icon" : {
@@ -483,52 +552,6 @@
     "xp" : 0
   },
   {
-    "building" : "Dairy",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 12,
-      "src" : "sprites/goods/cheese.png",
-      "width" : 13
-    },
-    "id" : "dairy",
-    "input" : "Milk",
-    "inputCount" : 3,
-    "inputIcon" : {
-      "height" : 16,
-      "src" : "sprites/goods/milk.png",
-      "width" : 12
-    },
-    "output" : "Cheese",
-    "outputCount" : 1,
-    "outputValue" : 270,
-    "seconds" : 600,
-    "unlockLevel" : 29,
-    "xp" : 0
-  },
-  {
-    "building" : "Dairy",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 12,
-      "src" : "sprites/goods/goatCheese.png",
-      "width" : 13
-    },
-    "id" : "goatCheese",
-    "input" : "Goat Milk",
-    "inputCount" : 5,
-    "inputIcon" : {
-      "height" : 16,
-      "src" : "sprites/goods/milk.png",
-      "width" : 12
-    },
-    "output" : "Goat Cheese",
-    "outputCount" : 1,
-    "outputValue" : 135,
-    "seconds" : 480,
-    "unlockLevel" : 29,
-    "xp" : 0
-  },
-  {
     "building" : "Stone Oven",
     "craftDepth" : 1,
     "icon" : {
@@ -549,29 +572,6 @@
     "outputValue" : 1845.6,
     "seconds" : 180,
     "unlockLevel" : 29,
-    "xp" : 0
-  },
-  {
-    "building" : "Cheese Cellar",
-    "craftDepth" : 2,
-    "icon" : {
-      "height" : 12,
-      "src" : "sprites/goods/agedCheese.png",
-      "width" : 13
-    },
-    "id" : "agedCheese",
-    "input" : "Cheese",
-    "inputCount" : 2,
-    "inputIcon" : {
-      "height" : 12,
-      "src" : "sprites/goods/cheese.png",
-      "width" : 13
-    },
-    "output" : "Aged Cheese",
-    "outputCount" : 1,
-    "outputValue" : 810,
-    "seconds" : 1200,
-    "unlockLevel" : 30,
     "xp" : 0
   },
   {

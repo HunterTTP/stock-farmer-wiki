@@ -589,7 +589,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 18,
+    "availableFromLevel" : 17,
     "cost" : 40,
     "height" : 2,
     "icon" : {
@@ -613,7 +613,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -637,7 +637,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -661,7 +661,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -685,7 +685,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -705,7 +705,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -725,7 +725,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -749,7 +749,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 120,
     "height" : 3,
     "icon" : {
@@ -773,31 +773,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
-    "cost" : 80,
-    "height" : 2,
-    "icon" : {
-      "height" : 22,
-      "src" : "sprites/decorations/fruitCrates.png",
-      "width" : 31
-    },
-    "id" : "fruitCrates",
-    "looks" : 10,
-    "materials" : [
-      {
-        "count" : 2,
-        "name" : "Planks"
-      },
-      {
-        "count" : 2,
-        "name" : "Banana Basket"
-      }
-    ],
-    "name" : "Fruit Crates",
-    "width" : 2
-  },
-  {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 80,
     "height" : 2,
     "icon" : {
@@ -821,7 +797,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 180,
     "height" : 3,
     "icon" : {
@@ -845,7 +821,7 @@
     "width" : 3
   },
   {
-    "availableFromLevel" : 22,
+    "availableFromLevel" : 18,
     "cost" : 240,
     "height" : 3,
     "icon" : {
@@ -871,6 +847,106 @@
     ],
     "name" : "Woodworking Supplies",
     "width" : 4
+  },
+  {
+    "availableFromLevel" : 19,
+    "cost" : 120,
+    "height" : 2,
+    "icon" : {
+      "height" : 46,
+      "src" : "sprites/decorations/pottedFruitTree.png",
+      "width" : 28
+    },
+    "id" : "pottedFruitTree",
+    "looks" : 5,
+    "materials" : [
+      {
+        "count" : 2,
+        "name" : "Bricks"
+      },
+      {
+        "count" : 2,
+        "name" : "Fertilizer"
+      }
+    ],
+    "name" : "Potted Fruit Tree",
+    "width" : 1
+  },
+  {
+    "availableFromLevel" : 19,
+    "cost" : 80,
+    "height" : 2,
+    "icon" : {
+      "height" : 26,
+      "src" : "sprites/decorations/stoneWell.png",
+      "width" : 26
+    },
+    "id" : "stoneWell",
+    "looks" : 1,
+    "materials" : [
+      {
+        "count" : 20,
+        "name" : "Stones"
+      },
+      {
+        "count" : 2,
+        "name" : "Bricks"
+      },
+      {
+        "count" : 1,
+        "name" : "Copper Ore"
+      }
+    ],
+    "name" : "Stone Well",
+    "width" : 2
+  },
+  {
+    "availableFromLevel" : 20,
+    "cost" : 80,
+    "height" : 2,
+    "icon" : {
+      "height" : 32,
+      "src" : "sprites/decorations/cheeseShelf.png",
+      "width" : 32
+    },
+    "id" : "cheeseShelf",
+    "looks" : 5,
+    "materials" : [
+      {
+        "count" : 2,
+        "name" : "Planks"
+      },
+      {
+        "count" : 1,
+        "name" : "Goat Cheese"
+      }
+    ],
+    "name" : "Cheese Shelf",
+    "width" : 2
+  },
+  {
+    "availableFromLevel" : 22,
+    "cost" : 80,
+    "height" : 2,
+    "icon" : {
+      "height" : 22,
+      "src" : "sprites/decorations/fruitCrates.png",
+      "width" : 31
+    },
+    "id" : "fruitCrates",
+    "looks" : 10,
+    "materials" : [
+      {
+        "count" : 2,
+        "name" : "Planks"
+      },
+      {
+        "count" : 2,
+        "name" : "Banana Basket"
+      }
+    ],
+    "name" : "Fruit Crates",
+    "width" : 2
   },
   {
     "availableFromLevel" : 24,
@@ -914,82 +990,6 @@
       }
     ],
     "name" : "Water Trough",
-    "width" : 2
-  },
-  {
-    "availableFromLevel" : 25,
-    "cost" : 120,
-    "height" : 2,
-    "icon" : {
-      "height" : 46,
-      "src" : "sprites/decorations/pottedFruitTree.png",
-      "width" : 28
-    },
-    "id" : "pottedFruitTree",
-    "looks" : 5,
-    "materials" : [
-      {
-        "count" : 2,
-        "name" : "Bricks"
-      },
-      {
-        "count" : 2,
-        "name" : "Fertilizer"
-      }
-    ],
-    "name" : "Potted Fruit Tree",
-    "width" : 1
-  },
-  {
-    "availableFromLevel" : 25,
-    "cost" : 80,
-    "height" : 2,
-    "icon" : {
-      "height" : 26,
-      "src" : "sprites/decorations/stoneWell.png",
-      "width" : 26
-    },
-    "id" : "stoneWell",
-    "looks" : 1,
-    "materials" : [
-      {
-        "count" : 20,
-        "name" : "Stones"
-      },
-      {
-        "count" : 2,
-        "name" : "Bricks"
-      },
-      {
-        "count" : 1,
-        "name" : "Copper Ore"
-      }
-    ],
-    "name" : "Stone Well",
-    "width" : 2
-  },
-  {
-    "availableFromLevel" : 29,
-    "cost" : 80,
-    "height" : 2,
-    "icon" : {
-      "height" : 32,
-      "src" : "sprites/decorations/cheeseShelf.png",
-      "width" : 32
-    },
-    "id" : "cheeseShelf",
-    "looks" : 5,
-    "materials" : [
-      {
-        "count" : 2,
-        "name" : "Planks"
-      },
-      {
-        "count" : 1,
-        "name" : "Goat Cheese"
-      }
-    ],
-    "name" : "Cheese Shelf",
     "width" : 2
   },
   {

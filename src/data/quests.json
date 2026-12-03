@@ -51,10 +51,11 @@
       "Fishing",
       "Crafting",
       "Mining",
-      "Whimsy",
+      "Environment",
       "Bonus"
     ],
-    "craftingFromLevel" : 18,
+    "craftingFromLevel" : 17,
+    "environmentFromLevel" : 10,
     "fishingFromLevel" : 4,
     "grandCrateInterval" : 1,
     "maxPinnedOrders" : 6,
@@ -62,9 +63,7 @@
     "maxStoneOvenSlips" : 1,
     "miningFromLevel" : 8,
     "mostStoragePercentAsked" : 60,
-    "stampsPerCrate" : 10,
-    "swapWaitHours" : 2,
-    "whimsyFromLevel" : 10
+    "stampsPerCrate" : 10
   },
   "questsToUpgrade" : 10,
   "rewardSharePerEffortPercent" : 2,

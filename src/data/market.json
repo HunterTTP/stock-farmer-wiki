@@ -294,69 +294,69 @@
       "rare" : 94000
     },
     {
-      "basic" : 50000,
+      "basic" : 40000,
       "building" : "tailorTable",
       "buildingName" : "Tailor Table",
-      "epic" : 250000,
+      "epic" : 200000,
       "icon" : {
         "height" : 41,
         "src" : "sprites/buildings/tailorTable.png",
         "width" : 48
       },
-      "legendary" : 500000,
-      "rare" : 125000
+      "legendary" : 400000,
+      "rare" : 100000
     },
     {
-      "basic" : 55000,
+      "basic" : 42000,
       "building" : "diyTable",
       "buildingName" : "DIY Crafting Table",
-      "epic" : 275000,
+      "epic" : 210000,
       "icon" : {
         "height" : 37,
         "src" : "sprites/buildings/diyTable.png",
         "width" : 48
       },
-      "legendary" : 550000,
-      "rare" : 140000
+      "legendary" : 425000,
+      "rare" : 105000
     },
     {
-      "basic" : 60000,
+      "basic" : 45000,
       "building" : "barn2",
       "buildingName" : "Luxury Barn",
-      "epic" : 300000,
+      "epic" : 225000,
       "icon" : {
         "height" : 112,
         "src" : "sprites/buildings/barn2.png",
         "width" : 240
       },
-      "legendary" : 600000,
-      "rare" : 150000
+      "legendary" : 450000,
+      "rare" : 110000
     },
     {
-      "basic" : 65000,
+      "basic" : 48000,
       "building" : "dairy",
       "buildingName" : "Dairy",
-      "epic" : 325000,
+      "epic" : 240000,
       "icon" : {
         "height" : 37,
         "src" : "sprites/buildings/dairy.png",
         "width" : 86
       },
-      "legendary" : 650000,
-      "rare" : 160000
+      "legendary" : 475000,
+      "rare" : 120000
     },
     {
-      "basic" : 70000,
+      "basic" : 50000,
       "building" : "cheeseCellar",
       "buildingName" : "Cheese Cellar",
-      "epic" : 350000,
+      "epic" : 250000,
       "icon" : {
         "height" : 32,
         "src" : "sprites/buildings/cheeseCellar.png",
         "width" : 32
       },
-      "legendary" : 700000,
-      "rare" : 175000
+      "legendary" : 500000,
+      "rare" : 125000
     },
     {
       "basic" : 0,

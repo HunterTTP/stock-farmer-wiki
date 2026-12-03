@@ -235,7 +235,7 @@
     {
       "building" : "barn2",
       "buildingName" : "Luxury Barn",
-      "cost" : 4800,
+      "cost" : 3600,
       "holdsAfter" : 7,
       "holdsBefore" : 4,
       "icon" : {
@@ -283,7 +283,7 @@
     {
       "building" : "barn2",
       "buildingName" : "Luxury Barn",
-      "cost" : 6600,
+      "cost" : 4950,
       "holdsAfter" : 10,
       "holdsBefore" : 7,
       "icon" : {

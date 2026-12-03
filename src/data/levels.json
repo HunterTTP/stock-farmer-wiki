@@ -392,7 +392,7 @@
   },
   {
     "buildings" : [
-
+      "Tractor"
     ],
     "crops" : [
       "Zucchini"
@@ -418,7 +418,8 @@
   },
   {
     "buildings" : [
-      "Tractor"
+      "Stone Oven",
+      "Pig Barn"
     ],
     "crops" : [
 
@@ -437,14 +438,15 @@
     "level" : 17,
     "rarerFish" : false,
     "recipes" : [
-
+      "Fertilizer"
     ],
     "xpToNext" : 16632,
     "xpToReach" : 65772
   },
   {
     "buildings" : [
-      "Stone Oven"
+      "Stable",
+      "Woodwork Bench"
     ],
     "crops" : [
       "Leek"
@@ -470,7 +472,9 @@
   },
   {
     "buildings" : [
-
+      "Tailor Table",
+      "DIY Crafting Table",
+      "Luxury Barn"
     ],
     "crops" : [
       "Pepper"
@@ -496,7 +500,9 @@
   },
   {
     "buildings" : [
-      "Pig Barn"
+      "Dairy",
+      "Cheese Cellar",
+      "Greenhouse"
     ],
     "crops" : [
 
@@ -515,14 +521,14 @@
     "level" : 20,
     "rarerFish" : false,
     "recipes" : [
-      "Fertilizer"
+
     ],
     "xpToNext" : 25326,
     "xpToReach" : 124932
   },
   {
     "buildings" : [
-      "Stable"
+
     ],
     "crops" : [
       "Eggplant"
@@ -548,7 +554,7 @@
   },
   {
     "buildings" : [
-      "Woodwork Bench"
+
     ],
     "crops" : [
 
@@ -600,7 +606,7 @@
   },
   {
     "buildings" : [
-      "Tailor Table"
+
     ],
     "crops" : [
       "Strawberry"
@@ -628,7 +634,7 @@
   },
   {
     "buildings" : [
-      "DIY Crafting Table"
+
     ],
     "crops" : [
 
@@ -647,7 +653,8 @@
     "level" : 25,
     "rarerFish" : false,
     "recipes" : [
-
+      "Polished Ruby",
+      "Polished Sapphire"
     ],
     "xpToNext" : 40326,
     "xpToReach" : 279477
@@ -680,7 +687,7 @@
   },
   {
     "buildings" : [
-      "Luxury Barn"
+
     ],
     "crops" : [
       "Blackberry"
@@ -732,7 +739,7 @@
   },
   {
     "buildings" : [
-      "Dairy"
+
     ],
     "crops" : [
       "Turnip"
@@ -758,7 +765,7 @@
   },
   {
     "buildings" : [
-      "Cheese Cellar"
+
     ],
     "crops" : [
 
@@ -889,7 +896,7 @@
   },
   {
     "buildings" : [
-      "Greenhouse"
+
     ],
     "crops" : [
 

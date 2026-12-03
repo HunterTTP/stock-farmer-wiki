@@ -13,10 +13,8 @@
         "width" : 27
       },
       "id" : "bluegill",
-      "maxPrice" : 14,
-      "maxWeight" : 2,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 0.3,
       "name" : "Bluegill",
       "rarity" : "Common",
       "value" : 12
@@ -28,10 +26,8 @@
         "width" : 29
       },
       "id" : "brooktrout",
-      "maxPrice" : 14,
-      "maxWeight" : 5,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 0.5,
       "name" : "Brook Trout",
       "rarity" : "Common",
       "value" : 12
@@ -43,10 +39,8 @@
         "width" : 30
       },
       "id" : "crappie",
-      "maxPrice" : 14,
-      "maxWeight" : 3,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 0.5,
       "name" : "Crappie",
       "rarity" : "Common",
       "value" : 12
@@ -58,10 +52,8 @@
         "width" : 30
       },
       "id" : "rainbowtrout",
-      "maxPrice" : 14,
-      "maxWeight" : 15,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 1,
       "name" : "Rainbow Trout",
       "rarity" : "Common",
       "value" : 12
@@ -73,10 +65,8 @@
         "width" : 27
       },
       "id" : "sunfish",
-      "maxPrice" : 14,
-      "maxWeight" : 2,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 0.2,
       "name" : "Sunfish",
       "rarity" : "Common",
       "value" : 12
@@ -88,10 +78,8 @@
         "width" : 31
       },
       "id" : "yellowperch",
-      "maxPrice" : 14,
-      "maxWeight" : 3,
+      "maxPrice" : 24,
       "minPrice" : 10,
-      "minWeight" : 0.3,
       "name" : "Yellow Perch",
       "rarity" : "Common",
       "value" : 12
@@ -103,10 +91,8 @@
         "width" : 29
       },
       "id" : "bigmouthbass",
-      "maxPrice" : 43,
-      "maxWeight" : 12,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 2,
       "name" : "Bigmouth Bass",
       "rarity" : "Uncommon",
       "value" : 36
@@ -118,10 +104,8 @@
         "width" : 28
       },
       "id" : "carp",
-      "maxPrice" : 43,
-      "maxWeight" : 40,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 5,
       "name" : "Carp",
       "rarity" : "Uncommon",
       "value" : 36
@@ -133,10 +117,8 @@
         "width" : 30
       },
       "id" : "longnosegar",
-      "maxPrice" : 43,
-      "maxWeight" : 35,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 5,
       "name" : "Longnose Gar",
       "rarity" : "Uncommon",
       "value" : 36
@@ -148,10 +130,8 @@
         "width" : 30
       },
       "id" : "northernpike",
-      "maxPrice" : 43,
-      "maxWeight" : 30,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 5,
       "name" : "Northern Pike",
       "rarity" : "Uncommon",
       "value" : 36
@@ -163,10 +143,8 @@
         "width" : 30
       },
       "id" : "pinksalmon",
-      "maxPrice" : 43,
-      "maxWeight" : 10,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 3,
       "name" : "Pink Salmon",
       "rarity" : "Uncommon",
       "value" : 36
@@ -178,10 +156,8 @@
         "width" : 29
       },
       "id" : "salmon",
-      "maxPrice" : 43,
-      "maxWeight" : 30,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 5,
       "name" : "Salmon",
       "rarity" : "Uncommon",
       "value" : 36
@@ -193,10 +169,8 @@
         "width" : 30
       },
       "id" : "sockeyesalmon",
-      "maxPrice" : 43,
-      "maxWeight" : 12,
+      "maxPrice" : 72,
       "minPrice" : 29,
-      "minWeight" : 3,
       "name" : "Sockeye Salmon",
       "rarity" : "Uncommon",
       "value" : 36
@@ -208,10 +182,8 @@
         "width" : 31
       },
       "id" : "dorado",
-      "maxPrice" : 132,
-      "maxWeight" : 50,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 10,
       "name" : "Dorado",
       "rarity" : "Rare",
       "value" : 110
@@ -223,10 +195,8 @@
         "width" : 28
       },
       "id" : "haddock",
-      "maxPrice" : 132,
-      "maxWeight" : 12,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 2,
       "name" : "Haddock",
       "rarity" : "Rare",
       "value" : 110
@@ -238,10 +208,8 @@
         "width" : 24
       },
       "id" : "jellyfish",
-      "maxPrice" : 132,
-      "maxWeight" : 20,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Jellyfish",
       "rarity" : "Rare",
       "value" : 110
@@ -253,10 +221,8 @@
         "width" : 26
       },
       "id" : "lionfish",
-      "maxPrice" : 132,
-      "maxWeight" : 2.5,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 0.5,
       "name" : "Lionfish",
       "rarity" : "Rare",
       "value" : 110
@@ -268,10 +234,8 @@
         "width" : 20
       },
       "id" : "lobster",
-      "maxPrice" : 132,
-      "maxWeight" : 10,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Lobster",
       "rarity" : "Rare",
       "value" : 110
@@ -283,10 +247,8 @@
         "width" : 29
       },
       "id" : "mackerel",
-      "maxPrice" : 132,
-      "maxWeight" : 6,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Mackerel",
       "rarity" : "Rare",
       "value" : 110
@@ -298,10 +260,8 @@
         "width" : 29
       },
       "id" : "piranha",
-      "maxPrice" : 132,
-      "maxWeight" : 4,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Piranha",
       "rarity" : "Rare",
       "value" : 110
@@ -313,10 +273,8 @@
         "width" : 29
       },
       "id" : "plaice",
-      "maxPrice" : 132,
-      "maxWeight" : 8,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Plaice",
       "rarity" : "Rare",
       "value" : 110
@@ -328,10 +286,8 @@
         "width" : 29
       },
       "id" : "pufferfish",
-      "maxPrice" : 132,
-      "maxWeight" : 6,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Pufferfish",
       "rarity" : "Rare",
       "value" : 110
@@ -343,10 +299,8 @@
         "width" : 26
       },
       "id" : "redlionfish",
-      "maxPrice" : 132,
-      "maxWeight" : 2.5,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 0.5,
       "name" : "Red Lionfish",
       "rarity" : "Rare",
       "value" : 110
@@ -358,10 +312,8 @@
         "width" : 29
       },
       "id" : "redporgy",
-      "maxPrice" : 132,
-      "maxWeight" : 8,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Red Porgy",
       "rarity" : "Rare",
       "value" : 110
@@ -373,10 +325,8 @@
         "width" : 30
       },
       "id" : "sharptoothcatfish",
-      "maxPrice" : 132,
-      "maxWeight" : 45,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 5,
       "name" : "Sharptooth Catfish",
       "rarity" : "Rare",
       "value" : 110
@@ -388,10 +338,8 @@
         "width" : 29
       },
       "id" : "spadefish",
-      "maxPrice" : 132,
-      "maxWeight" : 10,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Spadefish",
       "rarity" : "Rare",
       "value" : 110
@@ -403,10 +351,8 @@
         "width" : 28
       },
       "id" : "spotcroacker",
-      "maxPrice" : 132,
-      "maxWeight" : 3,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 0.5,
       "name" : "Spot Croaker",
       "rarity" : "Rare",
       "value" : 110
@@ -418,10 +364,8 @@
         "width" : 29
       },
       "id" : "squid",
-      "maxPrice" : 132,
-      "maxWeight" : 20,
+      "maxPrice" : 220,
       "minPrice" : 88,
-      "minWeight" : 1,
       "name" : "Squid",
       "rarity" : "Rare",
       "value" : 110
@@ -433,10 +377,8 @@
         "width" : 28
       },
       "id" : "angler",
-      "maxPrice" : 396,
-      "maxWeight" : 45,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 8,
       "name" : "Anglerfish",
       "rarity" : "Epic",
       "value" : 330
@@ -448,10 +390,8 @@
         "width" : 30
       },
       "id" : "brownray",
-      "maxPrice" : 396,
-      "maxWeight" : 30,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 5,
       "name" : "Brown Ray",
       "rarity" : "Epic",
       "value" : 330
@@ -463,10 +403,8 @@
         "width" : 30
       },
       "id" : "cod",
-      "maxPrice" : 396,
-      "maxWeight" : 50,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 5,
       "name" : "Cod",
       "rarity" : "Epic",
       "value" : 330
@@ -478,10 +416,8 @@
         "width" : 30
       },
       "id" : "harborpike",
-      "maxPrice" : 396,
-      "maxWeight" : 25,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 3,
       "name" : "Harbor Pike",
       "rarity" : "Epic",
       "value" : 330
@@ -493,10 +429,8 @@
         "width" : 30
       },
       "id" : "kingsalmon",
-      "maxPrice" : 396,
-      "maxWeight" : 60,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 15,
       "name" : "King Salmon",
       "rarity" : "Epic",
       "value" : 330
@@ -508,10 +442,8 @@
         "width" : 30
       },
       "id" : "octopus",
-      "maxPrice" : 396,
-      "maxWeight" : 40,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 5,
       "name" : "Octopus",
       "rarity" : "Epic",
       "value" : 330
@@ -523,10 +455,8 @@
         "width" : 30
       },
       "id" : "pollock",
-      "maxPrice" : 396,
-      "maxWeight" : 25,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 3,
       "name" : "Pollock",
       "rarity" : "Epic",
       "value" : 330
@@ -538,10 +468,8 @@
         "width" : 31
       },
       "id" : "redsnapper",
-      "maxPrice" : 396,
-      "maxWeight" : 25,
+      "maxPrice" : 660,
       "minPrice" : 264,
-      "minWeight" : 3,
       "name" : "Red Snapper",
       "rarity" : "Epic",
       "value" : 330
@@ -553,10 +481,8 @@
         "width" : 29
       },
       "id" : "bluemarlin",
-      "maxPrice" : 1200,
-      "maxWeight" : 500,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 150,
       "name" : "Blue Marlin",
       "rarity" : "Legendary",
       "value" : 1000
@@ -568,10 +494,8 @@
         "width" : 30
       },
       "id" : "sailfish",
-      "maxPrice" : 1200,
-      "maxWeight" : 150,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 40,
       "name" : "Sailfish",
       "rarity" : "Legendary",
       "value" : 1000
@@ -583,10 +507,8 @@
         "width" : 28
       },
       "id" : "sandbarshark",
-      "maxPrice" : 1200,
-      "maxWeight" : 200,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 40,
       "name" : "Sandbar Shark",
       "rarity" : "Legendary",
       "value" : 1000
@@ -598,10 +520,8 @@
         "width" : 28
       },
       "id" : "sturgeon",
-      "maxPrice" : 1200,
-      "maxWeight" : 250,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 50,
       "name" : "Sturgeon",
       "rarity" : "Legendary",
       "value" : 1000
@@ -613,10 +533,8 @@
         "width" : 30
       },
       "id" : "tuna",
-      "maxPrice" : 1200,
-      "maxWeight" : 200,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 30,
       "name" : "Tuna",
       "rarity" : "Legendary",
       "value" : 1000
@@ -628,17 +546,13 @@
         "width" : 32
       },
       "id" : "whitemarlin",
-      "maxPrice" : 1200,
-      "maxWeight" : 180,
+      "maxPrice" : 2000,
       "minPrice" : 800,
-      "minWeight" : 50,
       "name" : "White Marlin",
       "rarity" : "Legendary",
       "value" : 1000
     }
   ],
-  "heaviestPricePercent" : 120,
-  "lightestPricePercent" : 80,
   "maxNameLength" : 20,
   "rarities" : [
     {
@@ -777,48 +691,91 @@
   "spawnRateTopLevel" : 36,
   "spawning" : {
     "emptyPondWaitPercent" : 25,
-    "firstFishSeconds" : 600,
+    "firstFishSeconds" : 480,
     "lifetimeSeconds" : 1440,
-    "nightRespawnSeconds" : 900,
-    "nightWaitReductionPercent" : 50,
-    "respawnSeconds" : 1800,
+    "respawnSeconds" : 1500,
     "roamRadius" : 6,
     "sidewaysPreference" : 4
   },
-  "weight" : {
-    "bands" : [
+  "stars" : {
+    "averagePricePercentByRodLevel" : [
+      107,
+      109.8,
+      112.6,
+      115.4
+    ],
+    "lowestPricePercent" : 80,
+    "lowestSizeFactor" : 0.8,
+    "mostStars" : 5,
+    "rows" : [
       {
-        "color" : "Common (white)",
-        "heavierThan" : "Less than 50%"
+        "oldWeightHeavierThan" : "Less than 35%",
+        "priceFactor" : 0.8,
+        "shareByRodLevel" : [
+          "35%",
+          "31%",
+          "27%",
+          "23%"
+        ],
+        "sizeFactor" : 0.8,
+        "stars" : 1
       },
       {
-        "color" : "Uncommon (green)",
-        "heavierThan" : "50% to 75%"
+        "oldWeightHeavierThan" : "35% to 65%",
+        "priceFactor" : 1,
+        "shareByRodLevel" : [
+          "30%",
+          "30%",
+          "30%",
+          "30%"
+        ],
+        "sizeFactor" : 0.9,
+        "stars" : 2
       },
       {
-        "color" : "Rare (blue)",
-        "heavierThan" : "75% to 90%"
+        "oldWeightHeavierThan" : "65% to 85%",
+        "priceFactor" : 1.25,
+        "shareByRodLevel" : [
+          "20%",
+          "22%",
+          "24%",
+          "26%"
+        ],
+        "sizeFactor" : 1,
+        "stars" : 3
       },
       {
-        "color" : "Epic (purple)",
-        "heavierThan" : "90% to 99%"
+        "oldWeightHeavierThan" : "85% to 97%",
+        "priceFactor" : 1.5,
+        "shareByRodLevel" : [
+          "12%",
+          "13%",
+          "14%",
+          "15%"
+        ],
+        "sizeFactor" : 1.1,
+        "stars" : 4
       },
       {
-        "color" : "Legendary (orange)",
-        "heavierThan" : "99% or more"
+        "oldWeightHeavierThan" : "97% or more",
+        "priceFactor" : 2,
+        "shareByRodLevel" : [
+          "3%",
+          "4%",
+          "5%",
+          "6%"
+        ],
+        "sizeFactor" : 1.2,
+        "stars" : 5
       }
     ],
-    "heaviestSizeFactor" : 1.2,
-    "heaviestXPFactor" : 1.5,
-    "lightestPriceFactor" : 0.8,
-    "lightestSizeFactor" : 0.8,
-    "lightestXPFactor" : 0.5,
-    "priceFactorSpan" : 0.4
+    "topPricePercent" : 200,
+    "topSizeFactor" : 1.2
   },
   "xp" : {
+    "legendaryLevelPercent" : 3.3,
+    "legendaryMultiple" : 10,
     "levelDivisor" : 300,
-    "maxLegendaryLevelPercent" : 5,
-    "maxLegendaryMultiple" : 15,
     "maxLevelDivisor" : 700,
     "rampPerLevel" : 30,
     "rampStartLevel" : 15

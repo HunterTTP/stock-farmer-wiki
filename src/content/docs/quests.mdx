@@ -1,6 +1,6 @@
 ---
 title: Quests and the Market Stand
-description: The Market Stand's daily supplies and skins, and the Quest Board with its quests, season counts, sizes, XP and swaps.
+description: The Market Stand's daily supplies and skins, and the Quest Board with its fixed quest list, the unlock chain, build quests and XP.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
@@ -21,8 +21,8 @@ It unlocks at level <Fact path="quests.marketStandLevel" />.
 
 <DataTable name="market-supplies" />
 
-- Prices are fixed. Each item has its own unlock level and daily limit (shown above), and limits reset each new day.
-- A purchase is limited by your level, what is left today, your gold and the free room in Storage.
+- Prices are fixed. Each item has its own unlock level and limit (shown above). The limits reset 24 minutes of real time after the first purchase since the last reset, counting while the game is closed.
+- A purchase is limited by your level, what is left, your gold and the free room in Storage.
 - Buying supplies never counts toward a quest.
 
 ## Older farms
@@ -32,26 +32,31 @@ It unlocks at level <Fact path="quests.marketStandLevel" />.
 
 ## Quest Board
 
-The Quest Board is built free at level 1. Its quests pay XP only, never gold.
+The Quest Board is free at level 1. Its quests pay XP only, never gold.
 
-- When you skip or switch off the tutorial, or open an older farm without one, the game sets it down for you on the open spot nearest your farmland. That spot has nothing on or over the whole board, its sign or the 2 tiles in front of it, so you can see and tap it.
+- A new farm starts with the Quest Board already up, centred above the starting 2x2 field with one row of grass between them. Its first quest is posted, so its "!" shows from the start. Any wild tree on that spot is cleared, and any wild rock is moved elsewhere on the map.
+- The tutorial goes from harvesting the first Wheat straight to tapping the board.
+- On an older farm without one, the game sets it down for you when you skip or switch off the tutorial, or when you open the farm past the tutorial or at level 2 or higher. It picks the open spot nearest your farmland. That spot has nothing on or over the whole board, its sign or the 2 tiles in front of it, so you can see and tap it.
+- An older farm partway through the tutorial at level 1 without one is shown how to pick it from Build and place it.
 - On a farm with no farmland it goes beside where the starting field was. If no spot is fully open it takes the nearest free ground, clearing a few wild rocks or trees only when nothing else fits.
 - A Quest Board you placed or moved yourself always stays where it is.
 
 ### Categories
 
-| Category | Unlocks |
-| --- | --- |
-| Crops | Level 1 |
-| Fishing | Level <Fact path="quests.questBoard.fishingFromLevel" /> |
-| Animals | Level <Fact path="quests.questBoard.animalsFromLevel" />, with the Chicken Coop |
-| Mining | Level <Fact path="quests.questBoard.miningFromLevel" /> |
-| Whimsy | Level <Fact path="quests.questBoard.whimsyFromLevel" /> |
-| Crafting | Level <Fact path="quests.questBoard.craftingFromLevel" />, once you own a Stone Oven or another workshop |
+A new farm opens its categories one at a time, in a chain (see [The chain](#the-chain)):
+
+| Order | Category | Needs |
+| --- | --- | --- |
+| 1 | Crops | Level 1 |
+| 2 | Fishing | Level <Fact path="quests.questBoard.fishingFromLevel" /> |
+| 3 | Animals | Level <Fact path="quests.questBoard.animalsFromLevel" />, for the Chicken Coop |
+| 4 | Mining | Level <Fact path="quests.questBoard.miningFromLevel" /> |
+| 5 | Environment | Level <Fact path="quests.questBoard.environmentFromLevel" /> |
+| Later | Crafting | Season 7, with its "Build a Grain Machine" quest |
 
 - Until Fishing opens, the board shows Crops quests only.
-- The board lists one quest per unlocked category in a single list, in the order Crops, Animals, Fishing, Crafting, Mining, Whimsy. Locked categories are not shown.
-- Almost every quest is a delivery: it asks for items from Storage. Whimsy quests can also ask for things you do on the farm.
+- The board lists one quest per unlocked category in a single list, in the order Crops, Animals, Fishing, Crafting, Mining, Environment. Locked categories are not shown.
+- Almost every quest is a delivery: it asks for items from Storage. Environment quests can also ask for things you do on the farm, and each season has one [build quest](#build-quests).
 
 ### The board
 
@@ -65,17 +70,21 @@ The Quest Board is built free at level 1. Its quests pay XP only, never gold.
 | ! | A new quest is up that you haven't opened the board to see |
 
 - ? shows first when both apply. Opening the board clears the !. With neither, no mark shows.
-- Each quest is a card named for its category: Crops, Animals, Fishing, Crafting, Mining or Whimsy. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Mining copper and Whimsy pink.
+- A tiny gold ! on an item's picture means an open quest asks for it, tracked or not. It shows on the items bar, the Storage list and the Market Stand's Buy materials.
+- A quest's crop also marks its seed. A fish row marks that fish; in the Storage list only unnamed fish are marked.
+- A decoration to set down is marked until it is down.
+- The ! stays until the item is turned in, even once Storage holds enough.
+- Each quest is a card named for its category: Crops, Animals, Fishing, Crafting, Mining or Environment. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Mining copper and Environment pink.
 - Each item it asks for has its own row: its picture, its name and a button with the count, such as 4/11.
 - A fish row shows that species' own picture, with no ring. Its rarity shows in the color of its name, with no rarity tag after it, so a long name such as Longnose Gar shows in full.
-- The card's footer shows the XP it pays and two round icon buttons: a pin to track the quest and two arrows to swap it.
+- The card's footer shows the XP it pays and a round pin button to track the quest.
 
 ### Turning in
 
 - An item's button turns green and reads Turn in once Storage holds all of that item. Tap it to turn the item in.
 - Turning in takes exactly that many from Storage for good. The item flies into the button, green confetti, the Turn in button's color, bursts out, and the button becomes a checkmark. It can't be taken back.
 - Nothing is ever taken from Storage until you tap a button.
-- Fishing quests take your lightest unnamed fish first and never a fish you named.
+- Fishing quests take your unnamed fish with the fewest stars first and never a fish you named.
 - Turning in the last item completes the quest. The card is stamped Complete, then fades to show the category's next quest, which is posted at once. There is no wait between quests.
 - Once all of a category's quests for the season are done, its card shows a green seal and says All done. The tracker leaves it out. It gets no new quest until the season turns.
 
@@ -97,10 +106,10 @@ The Quest Board is built free at level 1. Its quests pay XP only, never gold.
 - An older, quicker crop asks for about two harvests of the patch you could keep replanting while it grows.
 - From about level 21, once your newest crop takes longer to grow than a third of a season, Crops quests are smaller and a season has 3 of them instead of 1. A crop row then asks for no more than your field grows of your newest crop in that time, such as 80 Turnip at level 30.
 - Every crop you have unlocked can be asked for. Crops unlocked recently are asked for more often.
-- From level 6 a Crops quest can ask for Logs, such as 28 Log: about what two to four wild trees give.
+- From level 6 a Crops quest can ask for Logs, such as 30 Log: about what two to four wild trees give.
 - A Crops quest can ask for 2 to 4 fruit baskets beside another item, from the level you can plant that tree, whether or not you have one yet.
-- An Animals quest asks for 3 to 5 of an animal's Eggs, Fur, Wool, Goat Milk, Mud, Fertilizer or Milk, never more, sized to what your own animals give. It never asks for an animal itself.
-- A quest on an older board that asked for a Rabbit, Pig or Donkey now asks for 3 of its Fur, Mud or Fertilizer, keeping its XP.
+- An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk, never more, sized to what your own animals give. It never asks for an animal itself.
+- A quest on an older board that asked for a Rabbit, Pig or Donkey now asks for 3 of its Rabbit Fur, Mud or Fertilizer, keeping its XP.
 - A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity, but never asks for more than 3.
 - A Mining quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Copper and Iron ask for up to 3, and the rare ores just 1:
 
@@ -117,54 +126,101 @@ The Quest Board is built free at level 1. Its quests pay XP only, never gold.
 - Rough Diamond is never asked for.
 - Logs, Stone and ore count however you got them, including from the Market Stand.
 
-### Whimsy quests
+### Environment quests
 
-- Each Whimsy row says what to do, with the animal's, decoration's or bug's picture beside it.
-- A catch row asks for 1 butterfly of one wing color or 1 plain orange firefly, such as "Catch a Rare Butterfly" or "Catch a Firefly". You catch them with the Net and turn them in from Storage.
+- Each Environment row shows the animal's, decoration's or bug's picture beside it. A pet or place row says what to do; a bug row is just the item.
+- A butterfly or firefly row asks for 1 butterfly of one wing color or 1 plain orange firefly, shown like any other delivery as "Rare Butterfly" or "Firefly" with the count on its button. You catch them with the Net, and ones already in Storage count, however long ago you caught them.
 - A pet row names one kind of animal you have, such as "Pet a cat", "Pet 2 chickens", "Pet 2 sheep" or "Pet a fish". It asks for 1 to 3, never more of that kind than you have. Cats, dogs, chickens, ducks and other livestock (babies too) count, and so does a fish in a pond, petted with Pet in the fish menu.
-- A place row names one decoration, such as "Place a Scarecrow" or "Place 2 Empty Pots", and asks for 1 or 2. A decoration whose name is already plural, such as Buckets, is asked for once ("Place Buckets").
-- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within 20 gold per level. Sprinklers and the Trunk are never asked for.
-- The first Whimsy quest a farm is ever posted asks for one Lantern, "Place a Lantern", so everyone tries one. Whimsy opens at Level 10, so a Spring that ends below Level 10 posts it as the first Whimsy quest of Summer. After it, Whimsy quests are drawn at random. A farm already past its first Spring is not asked.
+- A place row names one decoration, such as "Place a Scarecrow" or "Place Buckets", and always asks for 1.
+- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within 20 gold per level. Sprinklers, the Trunk and rocks are never asked for; trees, such as the Potted Fruit Tree and the Christmas Tree, may be.
+- The first Environment quest on the list asks for one Lantern, "Place a Lantern", so everyone tries one.
 - Each animal or decoration counts once toward the rows that name it. Petting the same animal twice counts once, and each decoration set down counts once. Pet and place rows count up on their button, such as 1/2, and turn in with one tap without taking anything from Storage.
-- A Whimsy quest from an older save that asks you to pet different animals or set down different decorations keeps that wording and counts as before.
+- An Environment quest from an older save that asks you to pet different animals or set down different decorations keeps that wording and counts as before.
 - Butterflies are never asked for in Winter.
-- Whimsy quests pay a little bonus XP, well under the other categories.
-- A completed Whimsy quest's next one is posted at once, like every other category. The season's count of Whimsy quests is what keeps them a small bonus.
+- Environment quests pay a little bonus XP, well under the other categories.
+- A completed Environment quest's next one is posted at once, like every other category. The season's count of Environment quests is what keeps them a small bonus.
 
 ### Quests each season
 
-- Each season, every open category has a set number of quests: about what you would finish of it in 2 hours of play at your own pace. That total is the second number on its card, such as the 12 in Fishing (5 / 12).
-- A category that opens part-way through a season gets its share of the quests still to do that season.
-- The season waits until every quest of every open category is turned in. None is skipped or carried over, so each total is what you would finish in full.
-- The board then shows only the season's end, such as "Spring is done!", and a Start button, such as Start Summer. If that last quest earned a Bonus Reward, its Claim shows under it, so you can claim it before you start. The season turns when you tap Start. See [Seasons](../world/seasons/).
+Quests are a fixed list, the same on every farm, replacing the old random ones. Each season has its own list for every open category, in a set order, with a set XP for each quest. What a quest asks for does not change between farms or runs.
+
+- Each category's total for the season is the second number on its card, such as the 12 in Fishing (5 / 12). A category with no quests that season is not shown.
+- The season waits until every quest of every open category is turned in. None is skipped or carried over.
+- The board then shows only the season's end, such as "Summer is done!", and a Start button, such as Start Fall. If that last quest earned a Bonus Reward, its Claim shows under it, so you can claim it before you start. The season turns when you tap Start. See [Seasons](../world/seasons/).
 - You can close the board and keep playing in the old season, but you earn no XP until you start the next one. The Level display says XP paused.
+- A quest only asks for what you can get at that point: its crop, fish, ore, recipe, decoration or building is already open, and an animal's home was built in an earlier quest. No quest is impossible.
+- The list is written through season 38. From season 39 quests are rolled and sized to your farm, as before.
+- A farm saved mid-season moves onto the list the first time it opens. Quests already on its board stay as they are.
+
+### The chain
+
+- On a new farm's first season, categories open one after another: Crops, Fishing, Animals, Mining, Environment.
+- A category opens once the one before it has a quest done and your level is high enough for its first quest. Animals waits for the Chicken Coop's level.
+- Crafting is not in the chain. It opens in season 7 with the "Build a Grain Machine" quest.
+- From the second season, every category the list has quests for that season is open.
+- A farm that already has a category keeps it.
+
+### Build quests
+
+- Each season from the first to the seventeenth has one build quest: a single row such as "Build a Sheep Barn", with the building's own picture.
+- It sits in the building's category: animal homes in Animals, workshops in Crafting, the Tractor and Greenhouse in Crops and the House in Environment. It is one extra quest on top of that category's count.
+- Its button shows 0/1, then turns to Turn in once the building stands on your farm. Nothing is taken from Storage. A farm that already has the building can turn it in at once.
+- Quests for what the building gives, such as an animal's Eggs or Wool, come later in the season, so a baby animal has time to grow.
+- The Shed, Market Stand, Silo and Pet House have no build quest.
+
+| Season | Build quest |
+| --- | --- |
+| 1 | Chicken Coop |
+| 2 | Rabbit Hutch |
+| 3 | Sheep Barn |
+| 4 | House |
+| 5 | Goat Barn |
+| 6 | Tractor |
+| 7 | Grain Machine |
+| 8 | Stone Oven |
+| 9 | Pig Barn |
+| 10 | Stable |
+| 11 | Woodwork Bench |
+| 12 | Tailor Table |
+| 13 | DIY Crafting Table |
+| 14 | Luxury Barn |
+| 15 | Dairy |
+| 16 | Cheese Cellar |
+| 17 | Greenhouse |
+
+### Rare finds and the 2-day guarantee
+
+- While an open quest needs a fish species, butterfly colour, firefly or ore that is not around, 80% of the new ones that appear are the one it needs.
+- A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, a butterfly flies in at the next dry daylight moment, an ore vein appears that night.
+- Appearing is guaranteed, catching is not. If a fish gets away or a butterfly leaves, the next one is boosted and guaranteed the same way.
+- Sleeping skips the clock forward, so it can bring the guarantee sooner.
+- A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment. Only dry daylight counts toward its 2 days.
+- A vein it needs can appear on a farm with few veins, and a fish appears in any pond or lake.
 
 ### XP
 
-- Each quest of the season pays a set XP: what that category's quests take on average at your level, paid for their time (growing time, hands-on work or catching fish) with no bonus on top.
-- When you level up, the quests still to come that season are set afresh for your new level. A quest already on the board keeps its XP.
-- What a quest asks for can vary from one to the next, but its XP stays the one set for it.
+- Each quest on the list pays a set XP, paid for its work (growing time, hands-on work or catching fish) with no bonus on top. A quest's XP is held close to what its own items are worth.
 - XP is set so each level takes a steady amount of play time across all levels.
+- Quests do not change when you level up. Each pays the XP set for it.
 
 ### Bonus Reward
 
 - Under the quests, a purple tracker counts completed quests toward the next Bonus Reward, such as 3/10 Quests Completed.
-- Each Bonus Reward is a Rare, Epic or Legendary skin you don't own yet for something already on your farm: a building you have placed or the Trunk. Once none of those are left, it can be any building or Trunk skin you don't own. The tracker shows complete once you own every one of those.
+- Each Bonus Reward is a Rare, Epic or Legendary skin you don't own yet for something already on your farm: a building you have placed or the Trunk. Once none of those are left, it can be any building or Trunk skin you don't own. The card board shows up to 8 different skin styles, picked evenly from all the styles you don't own, each on a random building or the Trunk that doesn't have it yet (Paw Prints on another building is the same style), so Paw Prints, the only Rare style, is one style among many. It avoids the building and the skin style of the last Bonus Reward you won; when too few cards are left to do that, it offers any of them. With fewer than 8 styles left it shows one card for each, and a single style left is offered on every building that can still get it. The tracker shows complete once you own every one of those.
 - A Bonus Reward earned by a season's last quest can be claimed under the season's end, before you tap Start.
 - A Bonus Reward is never a Shroom Crew skin. Crew skins can be bought on a crew kind's card in the Cave or won from the Cave's Random Skin roulette (see [Boss rewards](../world/cave/#boss-rewards)).
 
-### Swaps
+### Next quest
 
-- There is no wait between quests: a completed quest's next one is posted at once. The only wait is Swap's.
-- The swap button, with two arrows, changes what a quest asks for after you confirm, right away. The quest keeps its XP and its place in the season's count. Items you already turned in for it are lost, and nothing is refunded.
-- After a swap, that category can't be swapped again for <Fact path="quests.questBoard.swapWaitHours" /> hours of real time, even with the game closed. Its swap button is greyed out, with a small badge counting down the wait. Other categories keep their own Swap.
+- There is no wait between quests: a completed quest's next one is posted at once.
+- There is no Swap: a quest can't be swapped or skipped. It stays on the board until you complete it.
 - The board always has a quest to work on until a category's quests for the season are done.
 
 ### Older farms
 
 - Action quests, such as catching fish, chopping trees, watering, Cave runs, selling animals and stock quests, are gone.
 - One saved on an older farm becomes a delivery the next time the board opens, for free: catching fish asks for the fish, wood asks for Logs and rocks ask for Stone. Others become a new quest of the same category. A finished one pays its XP.
-- A Farming quest from before Crops and Animals split becomes whichever its first item belongs to, keeping the items you turned in, its tracking and its Swap wait.
+- A Farming quest from before Crops and Animals split becomes whichever its first item belongs to, keeping the items you turned in and its tracking.
 
 ## Related pages
 

@@ -23,7 +23,7 @@ Ducks live on water and have no building. A big enough pond gets ducklings on it
 | Color | One of <Fact path="animals.ducks.colorCount" />, each equally likely |
 
 - A duck gives nothing. Its only use is selling.
-- Ducklings arrive while the game is closed too, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
+- Ducklings arrive while the game is closed too, but only for the first <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, however long it is (see [Time away](../../world/day-and-night/#time-away)).
 
 ## Room
 
@@ -58,7 +58,7 @@ Each pond on a new farm starts with a random number of grown ducks, from none up
 
 ## Selling
 
-A duck or duckling sells for <Fact path="animals.livestock.duck.salePrice" as="money" /> at any age. The sale counts in the day's earnings and frees room for the pond's next duckling.
+A grown duck sells for <Fact path="animals.livestock.duck.salePrice" as="money" />. A duckling can't be sold until it grows up, only released. The sale counts in the day's earnings and frees room for the pond's next duckling.
 
 ## Related pages
 

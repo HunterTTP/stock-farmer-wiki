@@ -39,7 +39,7 @@ Livestock are the farm animals that live in barns and similar homes: rabbits, sh
 4. The next countdown starts the moment you collect.
 
 - Every animal here but a duck counts down at half speed while hungry. A ready item stays ready.
-- Births, growth and items carry on while the game is closed, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
+- Births, growth and items carry on while the game is closed, but only for the first <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, however long it is (see [Time away](../../world/day-and-night/#time-away)).
 
 ## Collecting
 
@@ -51,8 +51,8 @@ Livestock are the farm animals that live in barns and similar homes: rabbits, sh
 - A Scythe or Bucket upgrade gives a chance of a second item, with no extra XP (see [Tools](../../tools/)).
 - Animals inside at night or in heavy rain cannot be milked or shorn.
 - A sheared sheep has no wool until its next fleece is ready.
-- Rabbits give Fur, cut with the Scythe like wool. Pigs give Mud, scooped up with the Bucket. Donkeys are the only animals that give Fertilizer.
-- Fur and Mud go into recipes (see [Workshops](../../buildings/workshops/)).
+- Rabbits give Rabbit Fur, cut with the Shears like wool. Pigs give Mud, scooped up with the Bucket. Donkeys are the only animals that give Fertilizer.
+- Rabbit Fur and Mud go into recipes (see [Workshops](../../buildings/workshops/)).
 - Fertilizer can be spread from Storage (see [Fertilizer and Sprinklers](../../farming/fertilizer-and-sprinklers/)).
 
 ## Colors
@@ -98,8 +98,8 @@ On rare clear nights, a UFO saucer can visit a farm that has at least one grown 
 
 | Animal | What you can do |
 | --- | --- |
-| Pig | Sell for <Fact path="animals.livestock.pig.salePrice" as="money" /> at any age |
-| Donkey | Sell for <Fact path="animals.livestock.donkey.salePrice" as="money" /> at any age |
+| Pig | Sell for <Fact path="animals.livestock.pig.salePrice" as="money" /> once grown. A piglet can only be released. |
+| Donkey | Sell for <Fact path="animals.livestock.donkey.salePrice" as="money" /> once grown. A foal can only be released. |
 | Other livestock | Release, for no gold or XP |
 
 - A sale counts in the day's earnings.

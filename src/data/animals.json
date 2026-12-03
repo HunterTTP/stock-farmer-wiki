@@ -31,8 +31,8 @@
       "src" : "sprites/chickens/hen-brown.png",
       "width" : 12
     },
-    "layEverySeconds" : 180,
-    "layHungrySeconds" : 360,
+    "layEverySeconds" : 340,
+    "layHungrySeconds" : 680,
     "roosterColorCount" : 7,
     "roosterColors" : [
       "Brown Rooster",
@@ -87,7 +87,7 @@
         "White Rabbit"
       ],
       "giveSeconds" : 240,
-      "gives" : "Fur",
+      "gives" : "Rabbit Fur",
       "givesIcon" : {
         "height" : 69,
         "src" : "sprites/goods/fur.png",
@@ -104,7 +104,7 @@
       },
       "id" : "rabbit",
       "name" : "Rabbit",
-      "tool" : "Scythe",
+      "tool" : "Shears",
       "unlockLevel" : 10
     },
     {
@@ -171,7 +171,7 @@
       },
       "id" : "sheep",
       "name" : "Sheep",
-      "tool" : "Scythe",
+      "tool" : "Shears",
       "unlockLevel" : 13
     },
     {
@@ -244,7 +244,7 @@
       "name" : "Pig",
       "salePrice" : 50,
       "tool" : "Bucket",
-      "unlockLevel" : 20
+      "unlockLevel" : 17
     },
     {
       "babyIcon" : {
@@ -280,7 +280,7 @@
       "name" : "Donkey",
       "salePrice" : 60,
       "tool" : "Bucket",
-      "unlockLevel" : 21
+      "unlockLevel" : 18
     },
     {
       "babyIcon" : {
@@ -316,7 +316,7 @@
       "id" : "cow",
       "name" : "Cow",
       "tool" : "Bucket",
-      "unlockLevel" : 27
+      "unlockLevel" : 19
     }
   ],
   "maxNameLength" : 20,
@@ -576,9 +576,9 @@
         "width" : 82
       },
       "id" : "fur",
-      "item" : "Fur",
+      "item" : "Rabbit Fur",
       "livestockOnly" : true,
-      "tool" : "Scythe",
+      "tool" : "Shears",
       "xp" : 0
     },
     {
@@ -591,7 +591,7 @@
       "id" : "wool",
       "item" : "Wool",
       "livestockOnly" : true,
-      "tool" : "Scythe",
+      "tool" : "Shears",
       "xp" : 0
     },
     {

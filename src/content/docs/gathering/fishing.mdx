@@ -1,6 +1,6 @@
 ---
 title: Fishing
-description: Where fish live, when they appear and swim away, the odds of each rarity by level, weight and price, how hard each fish is to catch, XP, numbering and letting fish go.
+description: Where fish live, when they appear and swim away, the odds of each rarity by level, stars and price, how hard each fish is to catch, XP, numbering and letting fish go.
 sidebar:
   order: 1
 ---
@@ -31,15 +31,15 @@ A body of water holds fish if it has interior tiles: water tiles with water on a
 | A fish place is made (new water, or water joined) | <Fact path="fish.spawning.firstFishSeconds" as="duration" /> |
 | A fish is caught, given up, released or swims away | <Fact path="fish.spawning.respawnSeconds" as="duration" /> |
 
-- Darkness shortens the wait, by <Fact path="fish.spawning.nightWaitReductionPercent" />% at full night: a <Fact path="fish.spawning.respawnSeconds" as="duration" /> wait that falls wholly in the night takes <Fact path="fish.spawning.nightRespawnSeconds" as="duration" />. See [Day and Night](../../world/day-and-night/) for the night hours.
+- The wait is the same by day and by night.
 - A body of water with no wild fish left refills its first fish in <Fact path="fish.spawning.emptyPondWaitPercent" />% of the usual wait.
-- Fish also arrive while the game is closed, as far as the farm's clock runs while you are away (see [Time away](../../world/day-and-night/#time-away)).
+- Fish also arrive while the game is closed, for as long as the farm carries on while you are away (see [Time away](../../world/day-and-night/#time-away)).
 - A new fish appears on a random interior tile of its body of water with no fish swimming there, no other fish within <Fact path="world.waterHabitat.sameKindSpacing" /> tiles, no duck on or next to the tile, and no <Fact path="world.waterHabitat.windowSide" />×<Fact path="world.waterHabitat.windowSide" /> square left holding more than <Fact path="world.waterHabitat.maxInWindow" /> fish.
-- The tutorial's fishing step puts a Common fish of middling weight in the nearest empty fish place if no Common fish is swimming anywhere.
+- The tutorial's fishing step puts a 2-star Common fish in the nearest empty fish place if no Common fish is swimming anywhere.
 
 ## Swimming away
 
-- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared. While the game is closed the farm's clock runs only as far as [Time away](../../world/day-and-night/#time-away) allows, so a fish swims away then only if its day ends within that time.
+- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared. The farm's clock stands still while the game is closed ([Time away](../../world/day-and-night/#time-away)), and a [sleep](../../world/day-and-night/#sleep) moves a wild fish's day on with the clock, so neither makes it swim away sooner.
 - A fish on your line never swims away during the fight.
 - A fish you named or let go never swims away.
 - A fish stays within <Fact path="fish.spawning.roamRadius" /> tiles of where it appeared. It swims left or right <Fact path="fish.spawning.sidewaysPreference" /> times as often as up or down.
@@ -58,32 +58,37 @@ The odds shift every <Fact path="fish.spawnRateStep" /> levels and stay put from
 
 ### Quests change the odds
 
-While a Fishing quest on the Quest Board asks for a species and none of it swims wild on your map, about three in every four new fish that appear in ponds and lakes are that species (split evenly if several quests each need one). The rest, and every new fish once one of it is on the map, lean toward the quest's rarity: about three in every five are of that rarity, plus that rarity's usual share of the rest. The rarity one tier above it is likelier too, about one in four, since the next Fishing quest may ask for it; this only counts once Fishing quests can ask for that tier at your level. The rest are drawn by the usual odds above.
+While a Fishing quest on the Quest Board asks for a species and none of it swims wild on your map, about four in every five new fish that appear in ponds and lakes are that species (split evenly if several quests each need one). The rest, and every new fish once one of it is on the map, lean toward the quest's rarity: about three in every five are of that rarity, plus that rarity's usual share of the rest. The rarity one tier above it is likelier too, about one in four, since the next Fishing quest may ask for it; this only counts once Fishing quests can ask for that tier at your level. The rest are drawn by the usual odds above.
 
+- A quest never waits on bad luck: if its species has not appeared 2 farm days after the quest opened, one appears at once (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Catching it is still up to you.
 - The boost stops as soon as Storage holds every fish the quest still needs, or the row is turned in.
 - It never brings in a rarity that could not appear anyway, and it does not change the fish a new farm starts with.
 
-## Weight
+## Stars
 
-- Each fish gets a weight in pounds within its kind's range (see [Fish](../fish/)), to one decimal place.
-- The weight is the average of two random picks across the range, so middling fish are common and very light or very heavy ones rare. Three fish in four sit in the middle half of the range. Only 1 fish in 50 is in the heaviest tenth, and 1 in 50 in the lightest tenth.
-- The weight is set when the fish appears and never changes.
+- Each fish has 1 to 5 stars, set when it appears and never changed. 5 stars show as diamond stars, as in the [Cave](../../world/cave/#stars).
+- Stars set what the fish sells for and how big it is drawn.
+- A better Fishing Rod gives better odds of more stars. It changes only fish that appear after it levels up.
+- The catch card shows the fish's name, rarity and stars, then its number and price.
 
-Where a weight falls in its kind's range (0% for the lightest, 100% for the heaviest) sets three things:
+The share of new fish with each rating, by the Fishing Rod's level, and what the rating does:
 
-| | Lightest | Middling | Heaviest |
-| --- | --- | --- | --- |
-| Price | <Fact path="fish.lightestPricePercent" />% of the rarity's price | 100% | <Fact path="fish.heaviestPricePercent" />% |
-| XP | <Fact path="fish.weight.lightestXPFactor" /> times | 1 times | <Fact path="fish.weight.heaviestXPFactor" /> times |
-| Size drawn | <Fact path="fish.weight.lightestSizeFactor" /> times | 1 times | <Fact path="fish.weight.heaviestSizeFactor" /> times |
+<DataTable name="fish-stars" />
 
-> Price = rarity's price × (<Fact path="fish.weight.lightestPriceFactor" /> + <Fact path="fish.weight.priceFactorSpan" /> × place in range), rounded to the nearest whole gold
+> Price = rarity's price × the stars' price factor, rounded to the nearest whole gold
 
-The rarity prices are on [Fish](../fish/#rarities). For example, a Rare fish (middling price <Fact path="fish.rarities.Rare.fishValue" as="money" />) at the very top of its range sells for 132 gold, and at the bottom for 88 gold.
+Each kind's 1-star and 5-star prices are on [Fish](../fish/#all-fish). The average fish sells for a little more than its rarity's price, and more with a better rod:
 
-The catch card says what share of that kind weighs less, colored by how rare that is:
+<DataTable name="fish-star-income" />
 
-<DataTable name="fish-weight-bands" />
+### Fish from older versions
+
+A fish caught before stars had a weight. It is rated once, by how heavy it was for its kind, with the Level 1 rod's odds:
+
+<DataTable name="fish-old-weights" />
+
+- From then on its stars set its price like any other fish's. A heavy fish sells for more than before and a light one for less.
+- Progress records convert the same way.
 
 ## Catching a fish
 
@@ -96,6 +101,7 @@ Drag the rod's ring over the fish to fill the catch bar. When the bar is full, t
 - Off the fish, the bar drains by <Fact path="fish.contest.drainPercentPerSecond" />% of its length a second. The fish is not lost.
 - A higher-level Fishing Rod widens the catch circle, the distance the ring can be from the fish and still fill the bar.
 - Each Rod level also brings fish luck: Rare, Epic and Legendary fish turn up more often. Fish asked for by quests keep their usual share.
+- Each Rod level also gives better odds of more stars (see [Stars](#stars)).
 - The Rod levels up as it lands wild fish (see [Tools](../../tools/#tool-levels)).
 - Giving up mid-fight sends the fish away for good, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
 - Storage does not need room to start. With Storage full, a catch can still be sold.
@@ -104,14 +110,7 @@ Drag the rod's ring over the fish to fill the catch bar. When the bar is full, t
 
 ## XP for fish
 
-> Fish XP = XP to leave your level ÷ <Fact path="fish.xp.levelDivisor" /> × rarity multiplier × weight factor (<Fact path="fish.weight.lightestXPFactor" /> to <Fact path="fish.weight.heaviestXPFactor" />), rounded, at least 1
-
-<DataTable name="fish-xp-multipliers" />
-
-- An average Common fish is worth 1/<Fact path="fish.xp.levelDivisor" /> of a level at every level. At level 10, which takes 3,696 XP to leave, that is about 12 XP.
-- A Legendary fish at the top of its weight range is worth <Fact path="fish.xp.maxLegendaryMultiple" /> times an average Common one: <Fact path="fish.xp.maxLegendaryLevelPercent" />% of a level.
-- No XP is earned at the top level.
-- A fish you let go earns nothing when caught again.
+Catching a fish earns no XP. Fish earn XP when you hand them in for Quest Board quests (see [Quests](../../quests/#xp)).
 
 ## Your fish
 
@@ -121,9 +120,9 @@ Every caught fish is kept as its own fish.
 | --- | --- |
 | Number | The first time it is landed it gets the next number of its kind, such as "King Salmon #5". It keeps that number for good. |
 | Name | Up to <Fact path="fish.maxNameLength" /> characters. A named fish never swims away. |
-| Weight | Fixed for that fish. It sets its price and size. |
+| Stars | Fixed for that fish. They set its price and size. |
 
-- The first catch of a kind counts it in [Progress](../../progress/), keeping the heaviest weight caught.
+- The first catch of a kind counts it in [Progress](../../progress/), keeping the most stars caught of that kind.
 - A stored fish sells for its own price at any time (see [Storage and Selling](../../storage-and-selling/#fish)).
 - Releasing a wild fish from the pond sends it away for good, for no gold or XP, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
 
@@ -131,10 +130,10 @@ Every caught fish is kept as its own fish.
 
 A stored fish can be put back in any free water tile, one fish per tile.
 
-- It keeps its weight, number and name.
+- It keeps its stars, number and name.
 - It never swims away by itself and is not replaced when caught.
 - It does not count toward the fish limits, and there is no limit on how many you let go.
-- Catching it again earns no XP and does not count in [Progress](../../progress/).
+- Catching it again does not count in [Progress](../../progress/).
 - Fish can also be fed to animals (see [Feeding](../../animals/feeding/)).
 
 ## A new farm's fish

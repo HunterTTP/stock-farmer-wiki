@@ -13,7 +13,7 @@ The farm has its own clock. A real second is a minute on it, so one farm day las
 
 ## The clock
 
-- The farm's clock runs while the game is open. While it is closed, it runs only as far as [Time away](#time-away) allows.
+- The farm's clock runs while the game is open and stands still while it is closed (see [Time away](#time-away)).
 - Crops, animals, workshops and fish timers run with the farm's clock, so they move as far as it does while you are away.
 - The clock decides the light, the rain, the fireflies, when animals shelter and when wild fish swim away.
 
@@ -27,19 +27,30 @@ Seasons don't follow the clock: each one turns once its Quest Board quests are d
 
 ## Time away
 
-When you come back to a closed game, the farm lives through part of the time you were away, then waits for you.
+The farm's clock stands still while the game is closed: you come back to the same time of day you left, and no night or new day passes while you are away.
 
-| You left | What passes while away |
+- Crops and watering, sprinklers, births, chicks and ducklings, milk, wool and fertilizer, egg laying, hunger, workshop batches, a Tractor run already started and wild fish arriving carry on for at most <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, whatever the hour you left, then wait for you.
+- [Fruit trees](../../farming/fruit-trees/) are the exception: they ripen on through the whole time away, however long it is.
+- The Cave gate and the Market Stand's Supplies restock wait in real time, so they run on while you are away.
+- The field-ready notification comes only for a field whose crops ripen within that time.
+
+## Sleep
+
+The House's Sleep tab sets the farm's clock forward to one of its preset wake times (see [House](../../buildings/house/#sleep)). Only the clock moves: every crop, animal, workshop and pond timer runs on real time and stays as it was.
+
+| Preset | Wakes at |
 | --- | --- |
-| At night, from <Fact path="world.dayNight.fullDarkStart" /> to <Fact path="world.dayNight.morningHalfDark" /> | Farm time runs with real time until <Fact path="world.dayNight.awayWakeTime" />, then stops. Come back once the night is over and you wake at <Fact path="world.dayNight.awayWakeTime" />. |
-| In the day | Farm time runs with real time for up to <Fact path="world.dayNight.awayDayLimitFarmHours" /> farm hours, then stops, even if that is in the night. |
+| 6 AM | 6 AM |
+| 5 PM | 5 PM |
+| 9 PM | 9 PM |
 
-- At most one night passes, however long you stay away. A day away gives the same as coming back as the night ends.
-- Everything timed moves only as far as the farm's clock did: crops and watering, sprinklers, fruit regrowth, births, chicks and ducklings, milk, wool and fertilizer, egg laying, hunger, workshop batches, a Tractor run already started and wild fish arriving.
-- Hens lay through the night while you are away, though they sleep indoors at night while you play.
-- A midnight passed while away begins the next day at once, with no wave: its wild trees, rocks and ore veins are already on the map, Market Shop limits reset, and the day summary shows when you come back.
-- The Quest Board swap and the Cave gate wait in real time, so they run on while you are away.
-- The field-ready notification comes only for a field that ripens before the farm stops.
+- A preset whose hour is under way is not offered, such as 6 AM at 6:30 AM.
+- The tab starts on the soonest preset offered.
+- A time earlier in the day than now is on the next day.
+- The base House then rests for 4 real hours before the next sleep; the upgraded House never rests.
+- Sleeping past midnight begins the next day once, with its day summary and no wave. Its wild trees, rocks and ore veins grow at once, unless the wild already grew a short while of play before (see [Wild growth](../wild-growth/)).
+- Wild fish keep the time they have left, so none swims away during a sleep.
+- Sleeping from before 9 PM to past it gives that night's [UFO visit](../../animals/livestock/#nighttime-ufo-visits) one chance.
 
 ## Night
 
@@ -52,10 +63,10 @@ What darkness changes:
 | Effect | When |
 | --- | --- |
 | Animals with a home go inside | From <Fact path="world.dayNight.shelterDarknessPercent" />% dark: <Fact path="world.dayNight.eveningHalfDark" /> to <Fact path="world.dayNight.morningHalfDark" /> |
-| Fish arrive sooner | The wait for the next fish shortens with the dark, by <Fact path="fish.spawning.nightWaitReductionPercent" />% at full night (see [Fishing](../../gathering/fishing/#when-fish-appear)) |
 | Butterflies | Only in full daylight |
 | Fireflies | <Fact path="world.fireflies.windowStart" /> to <Fact path="world.fireflies.windowEnd" /> (see [Butterflies and Fireflies](../../gathering/butterflies-and-fireflies/#fireflies)) |
 | Windows, lanterns and lights glow | At night and in the rain. Looks only. |
+| Water shows its clear blue day look, deeper toward the middle of each pond | By day. Gives way to the night look as the starry sky fades in, and comes back as it fades out. Looks only. |
 | Ponds and water reflect the starry sky, and swimming ducks send ripples across it | Fades in from 8:35 PM to 9:35 PM, stays overnight, and fades out from 4:00 AM to 5:00 AM. Looks only. |
 | Northern lights over the farm's corners and the woods | Winter nights only (see [Winter aurora](#winter-aurora)). Looks only. |
 | Nighttime UFO visits | Rare clear nights, 9 PM to 3 AM, on farms with grown cows (see [Livestock](../../animals/livestock/#nighttime-ufo-visits)) |

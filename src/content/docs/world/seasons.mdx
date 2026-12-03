@@ -6,7 +6,7 @@ sidebar:
 ---
 import Fact from '../../../components/Fact.astro';
 
-The year runs Spring, Summer, Fall and Winter, then starts again. Seasons follow the Quest Board: each one lasts until you finish its quests, about 2 hours of play at any level, not a set number of days. A new farm starts in the Starting Season you pick when you make it, Spring unless you change it. From level 1 in Spring, Summer comes at about level 10.
+A new farm's year runs Summer, Fall, Winter and Spring, then starts again with a new Year. Seasons follow the Quest Board: each one lasts until you finish its quests, about 2 hours of play at any level, not a set number of days. A new farm starts in Summer, and Fall comes at about level 10. Farms started before this change keep a year that runs Spring, Summer, Fall and Winter (see [Years](#years)).
 
 ![The farm in Winter, covered in snow](../../../assets/world/winter.webp)
 ![The farm in Fall, with golden grass](../../../assets/world/fall.webp)
@@ -15,23 +15,23 @@ The year runs Spring, Summer, Fall and Winter, then starts again. Seasons follow
 
 Crops, animals, prices, fish and every other rule are the same in every season. A season changes only these:
 
-| | Spring | Summer | Fall | Winter |
+| | Summer | Fall | Winter | Spring |
 | --- | --- | --- | --- | --- |
-| Weather | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Light snow flurries all day, full snowfall <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> |
-| Thunder | Yes | Yes | Yes | No |
-| Butterflies | Yes | Yes | Yes | None |
-| Night crickets | Yes | Yes | Yes | None |
-| Looks | Spring grass, wildflowers, petals on the wind, all trees a lively green | The original look, little grass tufts, all trees green | Autumn foliage, leaves on the wind, fallen leaves on the grass, thickest under oaks and birches | Snow on the ground, trees, roofs, fences and rocks |
-| Music | Its own songs, matched to morning (5 AM to 11 AM), midday (11 AM to 7 PM) and night (7 PM to 5 AM) on the farm clock with a rolling no-repeat cooldown | The same, with Summer songs | The same, with Fall songs | The same, with Winter songs |
+| Weather | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Light snow flurries all day, full snowfall <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> | Rain <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> |
+| Thunder | Yes | Yes | No | Yes |
+| Butterflies | Yes | Yes | None | Yes |
+| Night crickets | Yes | Yes | None | Yes |
+| Looks | The original look, little grass tufts, all trees green | Autumn foliage, leaves on the wind, fallen leaves on the grass, thickest under oaks and birches | Snow on the ground, trees, roofs, fences and rocks | Spring grass, wildflowers, petals on the wind, all trees a lively green |
+| Music | Its own songs, matched to morning (5 AM to 11 AM), midday (11 AM to 7 PM) and night (7 PM to 5 AM) on the farm clock with a rolling no-repeat cooldown | The same, with Fall songs | The same, with Winter songs | The same, with Spring songs |
 
 Animals shelter at the same times in Winter as in other seasons: at night and in the <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> storm. See [Weather](../weather/). Time-of-day music picking is on by default for every season; tapping shuffle by a season in Settings → Sound → Songs switches that season to sequential list order.
 
 ## When a season turns
 
 - A season is done once every quest of every open Quest Board category is turned in. No quest is skipped or carried over. See [Quests each season](../../quests/#quests-each-season).
-- The Quest Board then shows "Spring is done!" (or that season's name) and a Start button for the next season, such as Start Summer. The season turns when you tap it.
+- The Quest Board then shows "Summer is done!" (or that season's name) and a Start button for the next season, such as Start Fall. The season turns when you tap it.
 - Until you tap Start you can keep playing in the old season, but you earn no XP, and the Level display says XP paused.
-- A category that isn't open yet doesn't count. Each new season gets a fresh set of quests.
+- A category that isn't open yet doesn't count. Each new season gets a fresh set of quests. The quest tracker hides while the season's title shows, then fades back in with the new quests.
 - Seasons only pass while you play, since quests are only done while you play. A season's quests take about 2 hours of play at any level.
 - A season that comes due while a menu, a level-up, the day summary or fishing is on screen turns once that is closed.
 - A new farm opens with its first season sweeping in over it, and the tutorial starts once the season's title has gone.
@@ -39,11 +39,15 @@ Animals shelter at the same times in Winter as in other seasons: at night and in
 
 ## Picking seasons
 
-- The Time menu shows the season and year with the day, such as Spring · Year 1 · Day 8, and the clock. Seasons can't be picked by hand or kept from changing: they turn with the quests.
+- The Time menu shows the season and year with the day, such as Summer · Year 1 · Day 8, and the clock. Seasons can't be picked by hand or kept from changing: they turn with the quests.
 
 ## Years
 
-- A farm starts in Year 1. A new year begins each time Winter turns to Spring.
+- A farm starts in Year 1. On a new farm a new year begins each time Spring turns to Summer, so a year runs Summer, Fall, Winter, Spring.
+- When a new year begins, the season's title on screen shows the new Year under the season's name, such as Year 2 · Day 85.
+- A farm started before this change keeps a year that runs Spring, Summer, Fall and Winter, and a new year begins each time Winter turns to Spring.
+- Each farm remembers the season its year begins in, so a year always ends in the season before it.
+- When a year is complete, the YEAR COMPLETE screen says which season is next, such as "Year 1 is done · Summer is next".
 - A farm from before years were counted begins in the year its level puts it in: levels 1 to 15 are Year 1, and level 16 is Spring of Year 2.
 
 ## Older farms

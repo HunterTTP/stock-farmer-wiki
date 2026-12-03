@@ -15,7 +15,7 @@ The farm has pets, chickens, six kinds of farm animal and ducks. Each lives in a
 | --- | --- | --- | --- |
 | Cat, Dog | Pet House | Nothing (may ripen crops) | [Pets](pets/) |
 | Chicken | Chicken Coop | Eggs | [Chickens and Eggs](chickens-and-eggs/) |
-| Rabbit | Rabbit Hutch | Fur | [Livestock](livestock/) |
+| Rabbit | Rabbit Hutch | Rabbit Fur | [Livestock](livestock/) |
 | Sheep | Sheep Barn | Wool | [Livestock](livestock/) |
 | Goat | Goat Barn | Goat Milk | [Livestock](livestock/) |
 | Pig | Pig Barn | Mud | [Livestock](livestock/) |
@@ -32,7 +32,7 @@ Homes, their size and their upgrades are on [Animal Homes](../buildings/animal-h
 ## Time
 
 - Chickens and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat, then grow and give their items at half speed until fed (see [Feeding](feeding/)).
-- Babies grow up, homes have babies, grown animals make their items and get hungry while the game is closed too, as far as the farm's clock runs while you are away (see [Time away](../world/day-and-night/#time-away)).
+- Babies grow up, homes have babies, grown animals make their items and get hungry while the game is closed too, but only for the first <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, however long it is (see [Time away](../world/day-and-night/#time-away)).
 - Hens lay eggs, pets ripen crops and animals eat crops only while the game is open.
 
 ## Animal menu
@@ -46,7 +46,7 @@ Tapping an animal opens its menu. A baby or grown animal that makes something ha
 | Hen | Next egg in about a time, with no bar (laying is random, and the time is longer while hungry) |
 | Pet, rooster, grown duck | None |
 
-From level <Fact path="quests.questBoard.whimsyFromLevel" />, a Whimsy quest on the [Quest Board](../quests/#whimsy-quests) can ask you to pet one kind of animal you have, such as "Pet a cat", "Pet 2 chickens" or "Pet 2 sheep", never more than you have. Use Pet in the animal's menu. Each animal counts once, however often you pet it. A fish in a pond counts too ("Pet a fish"), petted from the fish menu.
+From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../quests/#environment-quests) can ask you to pet one kind of animal you have, such as "Pet a cat", "Pet 2 chickens" or "Pet 2 sheep", never more than you have. Use Pet in the animal's menu. Each animal counts once, however often you pet it. A fish in a pond counts too ("Pet a fish"), petted from the fish menu.
 
 ## Moving around
 
@@ -62,6 +62,7 @@ From level <Fact path="quests.questBoard.whimsyFromLevel" />, a Whimsy quest on 
 - Animals with a home go in once it is <Fact path="world.dayNight.shelterDarknessPercent" />% dark (from <Fact path="world.dayNight.eveningHalfDark" />) or once the rain is half built up (<Fact path="world.weather.shelterDelayFarmMinutes" /> farm minutes after it starts at <Fact path="world.weather.rainStart" />). They come out when the night or the rain is over.
 - They walk back to the tile in front of their home, then disappear inside.
 - An animal indoors cannot be tapped and does nothing for the farm: hens lay no eggs, nothing can be milked or shorn, pets ripen nothing and nothing eats crops.
+- Eggs already on the ground can still be collected with the Bucket while the hens are inside.
 - Ducks have no home and stay out.
 - In Winter, snow falls all day, but animals only shelter for the night and the rain hours. See [Weather](../world/weather/).
 
@@ -78,12 +79,12 @@ Hungry chickens and farm animals out on the land walk to a ripe crop within <Fac
 
 | Animal | What you can do | What happens |
 | --- | --- | --- |
-| Duck or duckling | Sell for <Fact path="animals.livestock.duck.salePrice" as="money" /> at any age | The gold counts as a sale in the day's earnings. The pond grows a new duckling in its own time. |
-| Pig or Donkey, any age | Sell for <Fact path="animals.livestock.pig.salePrice" as="money" /> (Pig) or <Fact path="animals.livestock.donkey.salePrice" as="money" /> (Donkey) | The gold counts as a sale in the day's earnings. Its home has a replacement baby in its own time. |
-| Chicken or other farm animal | Release | It leaves for good, for no gold or XP. Its home has a replacement baby in its own time. |
+| Grown duck | Sell for <Fact path="animals.livestock.duck.salePrice" as="money" /> | The gold counts as a sale in the day's earnings. The pond grows a new duckling in its own time. |
+| Grown Pig or Donkey | Sell for <Fact path="animals.livestock.pig.salePrice" as="money" /> (Pig) or <Fact path="animals.livestock.donkey.salePrice" as="money" /> (Donkey) | The gold counts as a sale in the day's earnings. Its home has a replacement baby in its own time. |
+| Chicken, baby or other farm animal | Release | It leaves for good, for no gold or XP. Its home has a replacement baby in its own time. |
 | Cat or dog | Release | It leaves for good, for no gold or refund. Its Pet House stays empty until you choose a new pet. |
 
-Ducks, Pigs and Donkeys are the only animals that can be sold.
+Ducks, Pigs and Donkeys are the only animals that can be sold, and only once grown. A duckling, piglet or foal can only be released.
 
 ## Related pages
 

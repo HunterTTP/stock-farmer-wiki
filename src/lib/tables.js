@@ -1,7 +1,7 @@
 // Every generated table the pages can ask for by name: <DataTable name="crops" />. The rows come from src/data, which the game's
 // catalogs write; nothing here types a game number. Columns are [heading, row => text]. `icon` gives a row's picture from the game
 // (shown in a first column) and `cellIcons` a small picture for the cell under a heading.
-import { money, duration, count, list, size, materials, weight } from './format.js';
+import { money, duration, count, list, size, materials } from './format.js';
 
 const files = import.meta.glob('../data/*.json', { eager: true, import: 'default' });
 export const data = Object.fromEntries(
@@ -95,7 +95,6 @@ export const tables = {
     columns: [
       ['Fish', (r) => r.name],
       ['Rarity', (r) => r.rarity],
-      ['Weight', (r) => weight(r.minWeight, r.maxWeight)],
       ['Sells for', (r) => `${money(r.minPrice)} to ${money(r.maxPrice)}`],
     ],
   },
@@ -105,7 +104,7 @@ export const tables = {
       ['Rarity', (r) => r.name],
       ['Bites from level', (r) => level(r.fishFromLevel)],
       ['Kinds of fish', (r) => count(r.species)],
-      ['Middling weight sells for', (r) => money(r.fishValue)],
+      ['2-star fish sells for', (r) => money(r.fishValue)],
     ],
   },
   ores: {
@@ -359,7 +358,6 @@ export const tables = {
     columns: [
       ['Rarity', (r) => r.name],
       ['Color', (r) => r.colorName],
-      ['XP multiplier', (r) => count(r.xpMultiplier)],
       ['Time on the fish to catch it', (r) => `${r.fillSeconds} s`],
     ],
   },
@@ -382,18 +380,27 @@ export const tables = {
       ['Speed against a Common fish', (r) => `${r.speedVsCommon} times`],
     ],
   },
-  'fish-weight-bands': {
-    rows: () => data.fish.weight.bands,
+  'fish-stars': {
+    rows: () => data.fish.stars.rows,
     columns: [
-      ['Heavier than', (r) => r.heavierThan],
-      ['Color', (r) => r.color],
+      ['Stars', (r) => `${r.stars}`],
+      ...data.fish.stars.rows[0].shareByRodLevel.map((_, i) => [`Rod level ${i + 1}`, (r) => r.shareByRodLevel[i]]),
+      ['Price', (r) => `${r.priceFactor} times`],
+      ['Size drawn', (r) => `${r.sizeFactor} times`],
     ],
   },
-  'fish-xp-multipliers': {
-    rows: () => data.fish.rarities,
+  'fish-old-weights': {
+    rows: () => data.fish.stars.rows,
     columns: [
-      ['Rarity', (r) => r.name],
-      ['Multiplier', (r) => count(r.xpMultiplier)],
+      ['Heavier than this share of its kind', (r) => r.oldWeightHeavierThan],
+      ['Stars', (r) => `${r.stars}`],
+    ],
+  },
+  'fish-star-income': {
+    rows: () => data.fish.stars.averagePricePercentByRodLevel.map((percent, i) => ({ level: i + 1, percent })),
+    columns: [
+      ['Fishing Rod level', (r) => `${r.level}`],
+      ["Average fish sells for, against its rarity's price", (r) => `${r.percent}%`],
     ],
   },
   'ore-shares': {
@@ -489,4 +496,4 @@ export function fact(path) {
   return value;
 }
 
-export const formats = { money, duration, count, list, size, materials, weight };
+export const formats = { money, duration, count, list, size, materials };

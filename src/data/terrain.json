@@ -82,7 +82,7 @@
         "src" : "sprites/trees/pine-medium.png",
         "width" : 50
       },
-      "logsWhenWild" : 7,
+      "logsWhenWild" : 6,
       "name" : "Medium Pine",
       "size" : "Medium",
       "species" : "Pine",
@@ -121,7 +121,7 @@
         "src" : "sprites/trees/pine-big.png",
         "width" : 57
       },
-      "logsWhenWild" : 15,
+      "logsWhenWild" : 10,
       "name" : "Big Pine",
       "size" : "Big",
       "species" : "Pine",
@@ -140,7 +140,7 @@
         "src" : "sprites/trees/oak-medium.png",
         "width" : 61
       },
-      "logsWhenWild" : 7,
+      "logsWhenWild" : 6,
       "name" : "Medium Oak",
       "size" : "Medium",
       "species" : "Oak",
@@ -160,7 +160,7 @@
         "src" : "sprites/trees/pine-huge.png",
         "width" : 64
       },
-      "logsWhenWild" : 30,
+      "logsWhenWild" : 20,
       "name" : "Huge Pine",
       "size" : "Huge",
       "species" : "Pine",
@@ -179,7 +179,7 @@
         "src" : "sprites/trees/oak-big.png",
         "width" : 79
       },
-      "logsWhenWild" : 15,
+      "logsWhenWild" : 10,
       "name" : "Big Oak",
       "size" : "Big",
       "species" : "Oak",
@@ -198,7 +198,7 @@
         "src" : "sprites/trees/oak-huge.png",
         "width" : 103
       },
-      "logsWhenWild" : 30,
+      "logsWhenWild" : 20,
       "name" : "Huge Oak",
       "size" : "Huge",
       "species" : "Oak",
@@ -236,7 +236,7 @@
         "src" : "sprites/trees/birch-medium.png",
         "width" : 43
       },
-      "logsWhenWild" : 7,
+      "logsWhenWild" : 6,
       "name" : "Medium Birch",
       "size" : "Medium",
       "species" : "Birch",
@@ -255,7 +255,7 @@
         "src" : "sprites/trees/birch-big.png",
         "width" : 47
       },
-      "logsWhenWild" : 15,
+      "logsWhenWild" : 10,
       "name" : "Big Birch",
       "size" : "Big",
       "species" : "Birch",
@@ -274,7 +274,7 @@
         "src" : "sprites/trees/birch-huge.png",
         "width" : 58
       },
-      "logsWhenWild" : 30,
+      "logsWhenWild" : 20,
       "name" : "Huge Birch",
       "size" : "Huge",
       "species" : "Birch",
