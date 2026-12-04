@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Pickaxe, one of the [Harvest implements](../../tools/), breaks rocks into stones and mines ore veins for ore. Stones and ore go into [Storage](../../storage-and-selling/). Any Pickaxe breaks any rock and mines any vein. Ore is also sold in the [Market Stand](../../quests/#supplies) and earned as first-clear rewards in the [Cave](../../world/cave/). From level <Fact path="quests.questBoard.miningFromLevel" />, Mining quests on the [Quest Board](../../quests/#order-sizes) ask for Stone and ore.
+The Pickaxe, one of the [Harvest implements](../../tools/), breaks rocks into stones and mines ore veins for ore. Stones and ore go into [Storage](../../storage-and-selling/). Any Pickaxe breaks any rock and mines any vein. Ore is also sold in the [Market Stand](../../quests/#supplies) and mined from big veins in the [Cave](../../world/cave/), the only place Rough Diamond comes from. From level <Fact path="quests.questBoard.miningFromLevel" />, Mining quests on the [Quest Board](../../quests/#order-sizes) ask for Stone and ore.
 
 ![Rocks and ore veins standing on the grass](../../../assets/gathering/rocks-and-veins.webp)
 
@@ -34,7 +34,8 @@ One pass is one stroke across a rock or vein. Lift your finger, or leave the til
 - Extra stones come only from wild plain rocks. A vein always gives its usual ore.
 - A rock breaks only if Storage can hold everything it gives. Otherwise it stays.
 - Starting on another rock drops the passes counted on the first.
-- The Pickaxe levels up as it breaks wild rocks and veins (see [Tools](../../tools/#tool-levels)).
+- The Pickaxe levels up as it breaks wild rocks and veins, and rocks and veins in the Cave (see [Tools](../../tools/#tool-levels)).
+- In the Cave, a higher Pickaxe level does more damage with each swing instead (see [Cave](../../world/cave/#mining)).
 
 ## Ore
 
@@ -69,7 +70,7 @@ A bar or cut gem sells for <Fact path="mining.artisanOreMultiplier" /> times the
 | Other veins | Copper or Iron, half and half |
 | Stones | At least <Fact path="mining.newMap.minStones" /> in the plain rocks: rocks grow a size at random until there are |
 
-Between them, a new farm's rocks hold enough stones to build every building and decoration once, with a fifth to spare, and its sure veins cover early Copper builds and the first Iron building. Gold only comes later, with the midnight wave, Market Stand supplies or Cave rewards.
+Between them, a new farm's rocks hold enough stones to build every building and decoration once, with a fifth to spare, and its sure veins cover early Copper builds and the first Iron building. Gold only comes later, with the midnight wave, Market Stand supplies or the Cave's big veins.
 
 A vein a Mining quest needs is guaranteed within about 2 farm days: if none of that ore is on the farm, the next midnight wave grows one (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)).
 

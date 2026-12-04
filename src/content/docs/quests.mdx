@@ -110,21 +110,32 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - A Crops quest can ask for 2 to 4 fruit baskets beside another item, from the level you can plant that tree, whether or not you have one yet.
 - An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk, never more, sized to what your own animals give. It never asks for an animal itself.
 - A quest on an older board that asked for a Rabbit, Pig or Donkey now asks for 3 of its Rabbit Fur, Mud or Fertilizer, keeping its XP.
-- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity, but never asks for more than 3.
+- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity, never a Cave fish, and never asks for more than 3.
+- Every season's list has one Fishing quest for a Cave fish (see [Cave fish quests](#cave-fish-quests)).
 - A Mining quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Copper and Iron ask for up to 3, and the rare ores just 1:
 
 | Ore | Asked for from | How many |
 | --- | --- | --- |
 | Stone | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
 | Copper | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
-| Iron | Level 15, or once you clear Cave level 1 | 2 or 3 |
-| Gold | Level 24, or once you clear Cave level 2 | 1 |
-| Ruby and Sapphire | Level 25, or once you clear Cave levels 3 and 4 | 1 |
+| Iron | Level 15, or once you reach Cave level <Fact path="cave.veinOres.iron.firstLevel" /> | 2 or 3 |
+| Gold | Level 24, or once you reach Cave level <Fact path="cave.veinOres.gold.firstLevel" /> | 1 |
+| Ruby and Sapphire | Level 25, or once you reach Cave level <Fact path="cave.veinOres.ruby.firstLevel" /> (Ruby) or <Fact path="cave.veinOres.sapphire.firstLevel" /> (Sapphire) | 1 |
 
 - A Crops or Mining quest already on your board from before is set to these amounts when you open the game. It keeps its XP and anything you turned in.
 
 - Rough Diamond is never asked for.
 - Logs, Stone and ore count however you got them, including from the Market Stand.
+
+### Cave fish quests
+
+Each season's Fishing quests include one that asks for a [Cave fish](../gathering/fish/#cave-fish), caught in its own biome's streams in the [Cave](../world/cave/). It asks for one biome's fish, starting at Earth and going a biome deeper every <Fact path="fish.cave.questSeasonsPerBiome" /> seasons, then starting again at Earth after Space.
+
+<DataTable name="caveFishQuests" />
+
+- Only that Cave fish counts. A fish you have given a name is never taken.
+- The fish is only in a biome you have reached in the Cave, and only 1 is asked for, since a biome brings 1 fish at a time.
+- Cave fish never come to ponds, and the 2-day guarantee does not apply to them: each biome brings its next fish on its own clock (see [Fishing in the Cave](../gathering/fishing/#fishing-in-the-cave)).
 
 ### Environment quests
 
@@ -192,6 +203,7 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 
 - While an open quest needs a fish species, butterfly colour, firefly or ore that is not around, 80% of the new ones that appear are the one it needs.
 - A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, a butterfly flies in at the next dry daylight moment, an ore vein appears that night.
+- Cave fish are left out: they appear only in their own Cave biome.
 - Appearing is guaranteed, catching is not. If a fish gets away or a butterfly leaves, the next one is boosted and guaranteed the same way.
 - Sleeping skips the clock forward, so it can bring the guarantee sooner.
 - A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment. Only dry daylight counts toward its 2 days.
@@ -208,7 +220,6 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 - Under the quests, a purple tracker counts completed quests toward the next Bonus Reward, such as 3/10 Quests Completed.
 - Each Bonus Reward is a Rare, Epic or Legendary skin you don't own yet for something already on your farm: a building you have placed or the Trunk. Once none of those are left, it can be any building or Trunk skin you don't own. The card board shows up to 8 different skin styles, picked evenly from all the styles you don't own, each on a random building or the Trunk that doesn't have it yet (Paw Prints on another building is the same style), so Paw Prints, the only Rare style, is one style among many. It avoids the building and the skin style of the last Bonus Reward you won; when too few cards are left to do that, it offers any of them. With fewer than 8 styles left it shows one card for each, and a single style left is offered on every building that can still get it. The tracker shows complete once you own every one of those.
 - A Bonus Reward earned by a season's last quest can be claimed under the season's end, before you tap Start.
-- A Bonus Reward is never a Shroom Crew skin. Crew skins can be bought on a crew kind's card in the Cave or won from the Cave's Random Skin roulette (see [Boss rewards](../world/cave/#boss-rewards)).
 
 ### Next quest
 

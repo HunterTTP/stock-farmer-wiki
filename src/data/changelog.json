@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-03",
+    "lines": [
+      "New Cave music: each of the Cave's 50 levels now has a song of its own, which loops while you are there and cross-fades into the next level's as you move",
+      "The Cave's floor is now the farm's dirt path in dark chocolate, with a softer light in the middle of the room and only a faint shade toward the walls. Each biome tints it in its own colour.",
+      "The Cave is now a mine: with the Pickaxe in hand, tap its rocks and big ore veins to break them, their Stone and ore flying straight into Storage at the tool button. Every rock and vein always makes its break sound, however fast you tap. The farm's tool button and toolbar work there just as on the farm, though nothing can be placed in the Cave. Break each level's secret rock to open the stone steps down to the next, which fade into the top wall; until then a level's only door is the way back in the bottom wall. Each of the 10 biomes has 5 levels, every level you reach stays open, and broken rocks never come back. A level holds only rocks and big ore veins you can break: the crystal ore and the big rocks that couldn't be broken are gone. The first time you go in, a tip says how. When Storage is full, Make room opens the farm's usual Storage list to sell or trash things, and closing it takes you back to the Cave.",
+      "The Shroom Crew, enemies, bosses and waves have left the Cave, and Cave progress starts again from Earth - Level 1 of 5.",
+      "Each biome's fifth level hides a chest under its secret rock, in a Trunk look and glow of its own (Earth's is the plain Trunk with an amber glow): it drops into the middle of the room and gives a Random Skin (or 5,000 gold once you own every skin), and the next biome opens 2 hours later, even while the game is closed. Coming back after that takes you straight into the next biome. Space's chest completes the Cave.",
+      "An upgraded Pickaxe does more damage with each swing in the Cave, and Cave rocks count towards the Pickaxe's next level.",
+      "Shroom Crew skins are gone.",
+      "The Cave's top bar shows the biome and level in the biome's colour, such as Water - Level 2 of 5, over the rocks left, Cleared, or how long until the next biome opens. Levels lists every level you have reached with its rocks left and takes you to any of them. After a chest, a card with a ring counts down to the next biome: close it to keep mining, tap Exit to Farm to leave the Cave, or tap the open chest to see it again. Coming back in from the farm while it counts down shows the card straight away.",
+      "Cave rooms are calmer: the ants, the small bats, the floating dust specks and the glow bugs are gone, and the moths now circle just 2 of a room's lanterns, fading out every 30 seconds and back in at 2 others. The dark bats, the spider, the snail and the inchworm stay.",
+      "The Cave's inchworm and snail now crawl steadily across the floor until a wall, a rock, a pool or a door stops them, then turn round and crawl back, always facing the way they go, instead of jumping back to where they started. Break a rock in their way and they go further.",
+      "The cave entrance on the farm is a plain cave mouth again: no purple glow or sparkles. Tapping it still takes you in.",
+      "Going into the Cave, up its steps, back through the bottom mouth, out to the farm and on to a new biome now plays one quick door: a black circle closes to the middle of the screen and opens on where you're going, with soft footsteps on stairs. It replaces the long purple sweep and its whoosh. With Reduce Motion on, the two just cross-fade.",
+      "The Cave's lanterns are now the farm Lantern's size and stand in the middle of their corner steps.",
+      "The quiet hum that looped under the Cave's music is gone: each level now plays only its own song.",
+      "Breaking a Cave level's secret rock now plays a short plucked-strings jingle and sweeps a \"Switch found!\" ribbon across the room as the steps appear (\"Chest found!\" on a biome's fifth level). With Reduce Motion on, the ribbon just fades in and out.",
+      "Each Cave biome's rocks now take a slight tint in its own colour, such as umber in Earth, sea blue in Water and deep red in Lava, with their own contrast and colour strength. Big veins share the tint on their stone, apart from Earth's, and the ore in them is never tinted: it is only lightly darkened and keeps its own colour in every biome, so Copper, Gold and the gems look like themselves.",
+      "Each Cave biome hides a lost animal on level 2, 3 or 4, tinted in the biome's colour, wandering near where it was found. Tap it to pet it, or send it to its farm building once you have one, where it takes an extra place and shows \"Rescued from the Cave\" in its menu. Levels marks the levels where one still waits.",
+      "Earth levels now have mud streams, pools and falls.",
+      "Fish in the Cave's streams with the Fishing Rod: tap a stream's fish, or drag the rod onto it as in a pond. Each biome hides one Cave fish, 10 in all. It turns up on one of the biome's levels every 8 hours, and the Levels list marks where."
+    ]
+  },
+  {
     "date": "2026-12-02",
     "lines": [
       "Fruit trees keep ripening the whole time the game is closed or in the background, so a tree left for an hour comes back an hour further on. Crops, animals and everything else still carry on for only the first few minutes away.",

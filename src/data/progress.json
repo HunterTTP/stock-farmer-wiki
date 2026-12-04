@@ -1,0 +1,53 @@
+{
+  "animalsRescued" : 10,
+  "caveFish" : 10,
+  "collections" : [
+    {
+      "entries" : 34,
+      "id" : "crops",
+      "name" : "Crops"
+    },
+    {
+      "entries" : 52,
+      "id" : "fish",
+      "name" : "Fish"
+    },
+    {
+      "entries" : 81,
+      "id" : "animals",
+      "name" : "Animals"
+    },
+    {
+      "entries" : 36,
+      "id" : "buildings",
+      "name" : "Buildings"
+    },
+    {
+      "entries" : 89,
+      "id" : "decorations",
+      "name" : "Decorations"
+    },
+    {
+      "entries" : 21,
+      "id" : "terrain",
+      "name" : "Terrain"
+    },
+    {
+      "entries" : 33,
+      "id" : "recipes",
+      "name" : "Recipes"
+    },
+    {
+      "entries" : 18,
+      "id" : "environment",
+      "name" : "Environment"
+    },
+    {
+      "entries" : 29,
+      "id" : "tools",
+      "name" : "Tools"
+    }
+  ],
+  "farmFish" : 42,
+  "perfectionTotal" : 393
+}

@@ -1,6 +1,6 @@
 ---
 title: Progress
-description: What the farm's records count, and what collects each entry in the nine collections.
+description: What the farm's records count, what collects each entry in the nine collections, and what Perfection counts.
 ---
 import Fact from '../../components/Fact.astro';
 
@@ -24,8 +24,8 @@ The best day of earnings and of stock profit are kept too. Charts follow time pl
 | Collection | An entry is collected when you | Grouped by |
 | --- | --- | --- |
 | Crops | Plant it | None |
-| Fish | Catch one wild (the most stars caught is kept) | Rarity |
-| Animals | Chickens: raise one until it grows up, or collect an egg from one. Livestock: gather from one, or sell one (ducks). Pets: move one in. | Chickens, each livestock animal, Pets |
+| Fish | Catch one wild (the most stars caught is kept). The Cave fish are caught in the Cave's streams. | Rarity, then Cave Fish |
+| Animals | Chickens: raise one until it grows up, or collect an egg from one. Livestock: gather from one, or sell one (ducks). Pets: move one in. Animals Rescued: send a Cave biome's lost animal to the farm. | Chickens, each livestock animal, Pets, Animals Rescued |
 | Buildings | Build one. Each upgrade level of an animal home counts too. | Buildings, Building Upgrades |
 | Decorations | Place one. Every tree color at every size counts when you plant it at that size. | Decorations, each tree kind |
 | Terrain | Lay a tile (grass, farmland, each water look, each ground cover), break a wild rock or mine a wild vein | Tiles, Rocks, Ore Veins |
@@ -40,10 +40,23 @@ The best day of earnings and of stock profit are kept too. Charts follow time pl
 
 ## Perfection
 
-Perfection tracks the share of every collection entry and all <Fact path="cave.levels" /> playable Cave levels you have completed.
+Perfection tracks the share of every collection entry you have collected, <Fact path="progress.perfectionTotal" /> in all. The Cave counts through its <Fact path="progress.caveFish" /> Cave fish in Fish and its <Fact path="progress.animalsRescued" /> lost animals in Animals Rescued (see [Cave](../world/cave/)). Cave levels and chests don't count.
 
-- Reaching 100% Perfection triggers a one-time twilight celebration over the farm with fireworks, a right-facing parade of farm animals, pets, Shroom Crew and Cave enemies, and scrolling lifetime stats across five chapters.
+| Collection | Entries |
+| --- | --- |
+| Crops | <Fact path="progress.collections.crops.entries" /> |
+| Fish | <Fact path="progress.collections.fish.entries" /> |
+| Animals | <Fact path="progress.collections.animals.entries" /> |
+| Buildings | <Fact path="progress.collections.buildings.entries" /> |
+| Decorations | <Fact path="progress.collections.decorations.entries" /> |
+| Terrain | <Fact path="progress.collections.terrain.entries" /> |
+| Recipes | <Fact path="progress.collections.recipes.entries" /> |
+| Environment | <Fact path="progress.collections.environment.entries" /> |
+| Tools | <Fact path="progress.collections.tools.entries" /> |
+
+- Reaching 100% Perfection triggers a one-time twilight celebration over the farm with fireworks, a right-facing parade of farm animals and pets, and scrolling lifetime stats across five chapters.
 - You can skip the celebration at any time and replay it from the Perfection card in Progress.
+- The celebration plays once per farm. A farm that saw it and later drops below 100%, such as one from before the Cave fish, does not see it again on getting back to 100%.
 
 ## Related pages
 

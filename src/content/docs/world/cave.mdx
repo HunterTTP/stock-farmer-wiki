@@ -1,6 +1,6 @@
 ---
 title: Cave
-description: The Cave's biomes, rooms and doors, its enemies and bosses, waves and walls, the Shroom Crew and their upgrade cards, first-clear rewards and biome cooldowns.
+description: The Cave's biomes and rooms, mining its rocks and big ore veins, the secret rock and the steps down, fishing its streams, its lost animals, the biome chests and their Random Skins, and the wait between biomes.
 sidebar:
   order: 6
 ---
@@ -8,338 +8,125 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Cave is tower defence in a room of rock. Enemies come out of the doors and follow the paths to a chest in the middle. You set down your Shroom Crew before Start, and they fight on their own. There are <Fact path="cave.levels" /> playable levels across 10 biomes of <Fact path="cave.room.zoneLevels" /> levels each, with the boss on every 5th level. Every level has a guaranteed first-clear reward, and each level pays the rewards of two old levels.
-
-Pinch to zoom in on the room and back out to see all of it, and drag to pan around the room just like on the farm.
-
-## Controls
-
-- The Cave has no tool bar. You pick crew from the crew list down the left, which reads "Recruited" with how many crew you have set down out of the level's crew slots.
-- The crew list shows up to five and a half crew. With more, swipe it up or down to see the rest.
-- Drag a crew sideways off the list to set it down. It leaves the list at once. If it can't stand where you let go, it goes back to its place.
-- Drag a placed crew back onto the list to take it off.
-- Start sits at the bottom centre.
-- The wave bar at the top shows the biome and level position (such as Earth · 4/5 or Earth · Boss), with the red Exit door at its left end and the purple Levels button at its right end.
-- In setup, Levels opens the 5-level biome section grid, and tapping the wave bar between Exit and Levels opens the detail card for the level you are on: its first-clear rewards (two lots, with the boss's crew and skin roulette on a boss level), its enemies and Play (or free Replay on a beaten level). Tapping Play, Replay or the x closes it with your crew as they were.
-- In a fight or after a win, Levels is greyed out and the bar between Exit and Levels takes no taps.
-- In a fight, Exit pauses it (Resume, Restart or Exit to Farm). Restarting returns your Shroom Crew to the sidebar so you can place them fresh. In setup or after a win, Exit leaves the Cave at once.
+The Cave is a mine under the farm, reached through the cave entrance in the map's top-right corner. It has <Fact path="cave.levels" /> levels in <Fact path="cave.biomes" /> biomes of <Fact path="cave.levelsEach" /> levels each. Every level is a room of rocks and big ore veins to break with the Pickaxe. One of them is the secret rock: breaking it opens the way to the next level, and on a biome's last level it reveals a chest with a Random Skin. The next biome opens <Fact path="cave.cooldownHours" /> real hours after its chest is opened. Each biome has a Cave fish of its own in its streams and a lost animal to send to the farm.
 
 ## Biomes
 
-Every <Fact path="cave.room.zoneLevels" /> levels the Cave changes to a new biome, with its own look, liquid, enemies and boss. Each biome ends on its boss level.
+Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, with its own look, liquid and big vein ore.
 
 <DataTable name="caveZones" />
 
-- A biome's liquid pours from a fall in the back wall and runs as a river to another wall. Some rivers widen into one big pool, and a few rooms have big pools instead.
-- Paths cross the liquid on small bridges, never more than <Fact path="cave.room.longestBridge" /> tiles long.
-- No crew stand on liquid or on a bridge.
-- Crystal and standing rock fill some floor tiles in the Ice, Eridium, Radioactive, Lava and Prism biomes. No crew stand on them. Prism's crystals come in ruby, sapphire and diamond.
-- Prism has rainbow water, glitter and rainbow glints. Circuit has a data stream, circuit traces on the floor under a pulsing grid, and data bits that rise. Space has void, a starry nebula floor with twinkling stars, spirals, shooting stars, and rocks that float over their shadows.
-- The lanterns in the corners match the biome. Prism's are cool white, Circuit's cyan and Space's star blue.
-- Small bats, ants, inchworms, spiders and other cave life wander the room. They are only scenery: they never go on the paths and can't be hit.
+- Earth's liquid is mud, in streams, pools and falls.
+- A biome's liquid pours from a fall in the back wall and runs as a river to another wall. Some rivers widen into one big pool, and a few rooms have big pools instead. Small bridges cross it.
+- A room holds only rocks and big veins you can break: its only ore is in its big veins.
+- The lanterns in the corners match the biome.
+- Bats, an inchworm, and in most biomes a spider and a snail live in the room, and moths circle two of the lanterns, moving to two others every 30 seconds. They are only scenery and can't be hit.
 
-## The room and its doors
+## Levels
 
-Every level has its own room and paths. The layout of each level is fixed and the same in every game.
+- Each level has its own room, the same in every game. Its rocks and veins are set for each farm and are the same on every visit.
+- A level is mined once. Its rocks never come back.
+- A level shows one door at first: the way back, in the middle of the bottom wall. The rest of the walls are solid rock.
+- The way on is in the middle of the top wall, hidden in the rock until the level's secret rock is broken. Then stone steps going down fade in there, with a warm glow. Tap the steps to go to the next level, which counts as reached from then on. The steps stay.
+- The way back is the dark mouth in the bottom wall. Tapping it goes back to the level before (from a biome's first level, the fifth level of the biome before). On Earth's first level there is no level before, so the way back leads out to the farm.
+- Every level reached stays open for good, so you can go back and mine what is left. Levels shows each biome's levels: a level reached shows how many rocks are left, or Cleared once none are, and tapping it goes there. A paw marks the level where the biome's lost animal still waits, and a small fish the level where its Cave fish waits.
+- Going through any door, in from the farm, or out to it, a black circle closes to the middle of the screen and opens on where you are going, with soft footsteps. With Reduce Motion on, the two just cross-fade.
+- Coming in from the farm takes you to the furthest level reached, or to the next biome's first level once its wait has ended (see [Waiting for the next biome](#waiting-for-the-next-biome)).
+- The first time you come in, a tip says to tap a rock to mine it, and that one of them hides the door.
 
-- The room grows with the biomes, from 11×11 tiles up to <Fact path="cave.room.largestRoom" />×<Fact path="cave.room.largestRoom" />. A ring of rock closes it in, and the chest stands in the middle.
-- A door is a dark mouth in the wall. Every enemy comes out of a door and follows its path to the chest. The biomes table gives each biome's doors.
-- Every path is in plain view from its door to the chest.
-- Paths never cross. Paths that meet share the rest of the way to the chest.
-- From Level <Fact path="cave.room.threePathsFrom" /> every room has at least 3 doors, and the paths meet in at least <Fact path="cave.room.fewestJoins" /> places before the chest, so one crew member can guard two paths where they join.
-- From Level <Fact path="cave.room.threePathsFrom" /> each door's path runs on its own for its first tiles (the biomes' rooms keep 2 or 3) before it joins another, so two doors never look like one path.
-- Deeper levels have longer, windier paths.
-- Every room keeps enough open floor beside the paths for the level's crew.
+## What a level holds
 
-## Enemies
+<DataTable name="caveRooms" />
 
-The Cave's creatures are its enemies. Every small enemy falls to one hit. Golems and bosses take many.
+- Each level has <Fact path="cave.veinsMin" /> to <Fact path="cave.veinsMax" /> big veins, with equal chances, counted among its rocks and veins. The rest are plain rocks, small, medium or big by the room's shares.
+- Rocks stand on open floor, never on liquid or a bridge, or right in front of the middle of a wall, where the doors are. On a biome's fifth level the middle of the room is kept clear for the chest.
+- A big vein is larger and darker than a farm vein. Its ore is the biome's (see [Biomes](#biomes)). In a biome with two, each vein is either one, with equal chances.
+- Rough Diamond comes only from the <Fact path="cave.veinOres.diamond.biome" /> biome's big veins.
 
-- Every enemy stays on its door's path. Walkers walk it, flyers fly along it and Moles leap along it.
-- Each biome leads with a new enemy. A level sends two to four kinds of small enemy: the biome's new one and a few earlier ones that suit it.
-- Golems come only in the Ice, Lava and Space biomes, and as bosses. No more than 3 golems are out at once.
+## Mining
 
-### Earth
+With the Pickaxe in hand, a tap on a rock or vein is one swing, and there is no limit on how fast you tap. With another tool in hand, a tap on a rock says to use the Pickaxe.
 
-The first biome is Earth (Levels 1 to 5). Its early levels introduce one enemy at a time before ramping up to the first boss.
+- Every rock and vein has health, and its counter shows the health mined out of its full health, such as 24/60.
+- A swing takes off health equal to your Pickaxe's level. On the farm a higher level takes fewer passes instead (see [Mining](../../gathering/mining/#breaking-a-rock)).
+- Health is kept for every rock. A rock you leave half mined is still half mined when you come back.
+- Each broken rock or vein counts as one use of the Pickaxe toward its next level (see [Tools](../../tools/#tool-levels)). Cave rocks don't count in Progress's Terrain collection.
 
-| Level | What comes | What it teaches |
-| --- | --- | --- |
-| 1 | Pebbles only | Set down the crew. The Sword hits and the Shield holds a path. |
-| 2 | Moles with a few Pebbles | Moles dig under Shields. Hit them when they pop up. |
-| 3 | Bats with a few Pebbles | Bats fly over Shields. The Bow reaches them. |
-| 4 | All three together | Place crew where paths join. |
-| 5 | Two waves of all three, then the Stone Boss | The first boss. |
+<DataTable name="caveDamage" />
 
-The Water biome (Levels 6 to 10) sends Moles with Pebbles beside them, ending with the Mole Chief on Level 10.
+### Health
 
-### Small enemies
+Each biome is sized for the Pickaxe level you are likely to have by then. A deeper biome's rocks have more health, so a level takes about as long at the expected level.
 
-Speed is in tiles a second on the easiest levels.
+<DataTable name="caveHealth" />
 
-<DataTable name="caveEnemies" />
+For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /> health: <Fact path="cave.zones.earth.smallTaps" /> swings with a Level <Fact path="cave.zones.earth.expectedPickaxe" /> Pickaxe, twice as many at Level 1 and half as many at Level 4.
 
-- A Mole leaps along its path and dips underground between leaps. It can't be hit underground, and it leaps past Shields. In a Lantern's light it walks like any walker, so a Shield holds it and the crew can hit it.
-- A Glow Bug's shell: every hit bounces off it, and the Bow and the Sniper never aim at it, until acid melts the shell (see [Shells and acid](#shells-and-acid)).
-- A Geode hides among the crystals. The crew only aim at it in a Lantern's light. A Shield still holds it, and a bomb or acid still hits it in the dark. Away from the light it fades into the crystals.
-- A Glare Slime flashes every few seconds. Crew right beside it are dazzled and stop for a few seconds. A Mender's ring keeps them clear, and a frozen Glare Slime doesn't flash.
-- A Glitch Newt blinks a few tiles ahead every few seconds and steals <Fact path="cave.glitchNewtTheft" /> hearts instead of <Fact path="cave.chestTheft" />. A Shield stops it. See [Thieves](#thieves).
-- Ember Bats are Bats that come in big flocks.
-- A split puts the two Mini Slimes on the spot, as many as the room has places for.
-- Small enemies move faster on deeper levels, as a multiple of the speeds above: 1 on Levels 1 and 2, 1.45 on Level 5, 1.75 on Level 25 and 1.9 on Level 50, rising between. Golems and bosses keep their own pace.
+### Drops
 
-### New enemies
+<DataTable name="caveRocks" />
 
-- A level's detail card marks an enemy you have not met yet as NEW.
-- After Play, a card in the room names the new enemy and says in one line how it behaves and what stops it. Tap it to close it and set down your crew.
-- Each enemy gets its card once.
+- Nothing drops until a rock breaks.
+- What a rock gives goes straight into [Storage](../../storage-and-selling/), whatever the Pickaxe's Sell or Store setting. The extra stones a Pickaxe level gives on the farm don't apply in the Cave.
+- A vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, with equal chances.
+- If what a rock gives doesn't fit in Storage, the rock stays at 1 health and "Storage is full" shows with Make room, which opens the farm's usual Storage list, where you can sell or trash items. Close it to go back to the Cave. The rock breaks on the next swing once there is room.
 
-### Lean levels and their doors
+## Fishing
 
-Most levels lean to one of their biome's kinds of small enemy, which comes in bigger numbers. The level list labels a level by its lean: Swarm (Slimes), Rush (Glitch Newts), Wing (Bats), Burrow (Moles) or Stone (golems and Glow Bugs). A biome's tough level and its boss level are Mixed.
+Each biome holds one fish at a time, its own Cave fish, found nowhere else, caught with the Fishing Rod as in a pond. It waits in the stream, pool or fall of one of the biome's reached levels, never the lost animal's, and the Levels list marks which. The next one comes <Fact path="fish.cave.streamWaitSeconds" as="duration" /> after a catch or giving up, on a level drawn again. The rules are on [Fishing in the Cave](../../gathering/fishing/#fishing-in-the-cave) and every Cave fish is on [Fish](../../gathering/fish/#cave-fish).
 
-- On a lean level the lean kind comes out of one door only, two from Level <Fact path="cave.room.twoLeanDoorsFrom" /> in a room with 3 or more doors.
-- A level that sends just a few Bats sends them out of one door.
-- Every other kind comes out of every door.
+## Lost animals
 
-### Golems
+Each biome has one lost animal, standing on one of its levels <Fact path="cave.lostAnimalLevelMin" /> to <Fact path="cave.lostAnimalLevelMax" />. Which of those levels is set for each farm and never changes, and so is its color. The animal is the same in every game:
 
-Golems come in three sizes: small, medium and large. Deeper levels send more and bigger golems, and they take more hits to beat.
+<DataTable name="caveLostAnimals" />
 
-- Ice Golems (Ice biome) and Void Golems (Space) are golems in the biome's colours.
-- A Void Golem slowly heals unless it is burning.
-- Whatever the path's length, a golem reaches the chest the time below after it steps out.
+- Tapping it, with any tool in hand, offers Pet and Send to Farm. A Pickaxe swing never hits it.
+- Pet counts once toward an open Environment quest to pet that kind of animal (see [Quests](../../quests/#environment-quests)).
+- Send to Farm needs at least one of its building placed on the farm. Until then it is greyed out and names the building it needs.
+- With more than one such building, it goes to the one holding the fewest animals.
+- It arrives grown and fed, under its kind's usual name, on a free tile in front of the building. If no building of its kind has a free tile in front, it stays in the Cave until one does.
+- A rescued animal does not take one of its building's places: the building still holds its usual number besides it, and still has babies until those places are full (see [Animal Homes](../../buildings/animal-homes/#rescued-animals)).
+- On the farm it is an ordinary animal: it is fed, gives its items, and can be sold or released. Once it leaves the farm, by being sold, released or lost with its building, it does not come back.
+- Once sent, it is gone from the Cave for good. Each sent animal counts once in [Progress](../../progress/), under Animals Rescued.
+- The animal waits on its level until it is sent, so a level passed before its building was built can be visited again.
 
-<DataTable name="caveGolems" />
+## The secret rock
 
-Level 1 and the level before each biome boss:
+- One rock or big vein on every level is the secret rock, picked at random for each level. Nothing marks it.
+- On a biome's first four levels, breaking it opens the stone steps to the next level in the middle of the top wall.
+- On a biome's fifth level, breaking it reveals the biome's chest in the middle of the room.
+- When it breaks, a "Switch found!" ribbon sweeps across the room with a short jingle ("Chest found!" on a biome's fifth level). It shows only once, when the rock breaks. With Reduce Motion on, the ribbon just fades in and out.
+- You can keep mining a level after its secret rock is found.
 
-<DataTable name="caveLevels" />
+## Biome chests
 
-## Waves
+Each biome has one chest, <Fact path="cave.chests" /> in all. Tap it to open it. It opens once. Each biome's chest is a Trunk in a look of its own with a glow to match (Earth's is the plain Trunk with an amber glow); it is only a look, and opens the same whether or not you own that Trunk skin.
 
-Enemies come in waves. The wave bar at the top shows the biome and level, the wave you are on and the time to the next one. The tables give each level's waves.
+- The chest gives a Random Skin. Its board shows up to <Fact path="cave.skinBoardSize" /> skins you don't own, Rare, Epic or Legendary, only for things already on your farm (buildings you have placed and the Trunk). Each card is a different look, picked evenly from all the looks you don't own, on a random building or Trunk that doesn't have it yet. A look such as Paw Prints counts once however many buildings could wear it. With fewer looks left the board shows one card for each.
+- Once none of those are left, the board picks from every skin in the game you don't own, of any rarity, the same way.
+- The skin won is yours as soon as the chest opens, so leaving early never loses it (see [Skins](../../buildings/skins/)).
+- If you already own every skin in the game, the chest gives <Fact path="cave.allSkinsOwnedGold" as="money" /> instead.
 
-- A new wave starts 6 seconds after the last enemy of the one before has come out, whether or not its enemies are beaten.
-- While the next wave waits, its small enemies trickle in one at a time: the first after 1 second, then one every 2.5 seconds.
-- Golems never trickle in. They come with their own wave.
-- A boss gives warning before it steps out: the paths turn red from its door, the room shakes harder and a low rumble ends in a thud. The paths stay red until the boss is beaten, then fade back.
-- Each step a walking boss takes lands with a soft thud, a puff of dust and a tiny shake of the room (no shake with Reduce Motion).
-- The level is won once every wave has come and every enemy is beaten or has run off.
+## Waiting for the next biome
 
-## The chest
+- Opening a biome's chest starts a wait of <Fact path="cave.cooldownHours" /> real hours before the next biome opens.
+- The wait runs on real time, also while the game is closed. Time away from the farm doesn't change it, and setting the device clock back never makes it longer than <Fact path="cave.cooldownHours" /> hours.
+- The wait can't be skipped.
+- While you wait, every level reached stays open for mining what is left. The time left shows at the top of the Cave and in Levels.
+- When the wait ends, stone steps to the next biome's first level fade into the middle of the fifth level's top wall. Coming in from the farm after it has ended takes you straight there.
+- The <Fact path="cave.zones.space.name" /> biome's chest starts no wait. Once it is open the Cave is complete: there are no more levels or chests, and every level stays open for what is left.
 
-- The chest is the orange Trunk on standard levels, and the gunmetal grey Trunk on boss levels.
-- The chest has <Fact path="cave.chestHealth" /> health on every level.
-- A small enemy that reaches the chest steals <Fact path="cave.chestTheft" /> health, once, then turns and runs back out along its path. Your crew can still beat it on the way out. Once it is out of its door it is gone.
-- A golem or a boss that reaches the chest stays and takes <Fact path="cave.chestDrainPerSecond" /> health a second until it is beaten, whatever its size. The Glitch Boss is the exception: it grabs and runs (see [Thieves](#thieves)).
-- Stolen hearts stay lost even if your crew beats the thief on its way out.
-- At 0 health the level is lost. A loss pays nothing and does not count as cleared. Retries and replays are always free (see [First-clear rewards and replays](#first-clear-rewards-and-replays)).
+## Older farms
 
-## Boss levels and walls
+- A farm from before the Cave was a mine starts the Cave again at Earth's first level.
+- Shroom Crew skins are gone, with no refund.
 
-Every fifth level (5, 10 and so on through <Fact path="cave.levels" />) is a boss level and a wall, marked as Hard on the level list. The boss comes in the last wave with a few small enemies of its own kind. The waves before it send the level's usual mix. Each boss is a giant of a small enemy you already know, with that enemy's one trick. Level <Fact path="cave.levels" /> ends on the Moss Boss.
+## Related pages
 
-<DataTable name="caveBosses" />
-
-- Until Start, the door the boss will come out of shows the boss's small picture. On a replay the boss can come out of another door, and the picture is always at the one it uses.
-- When a boss enters, a lower-third intro card shows its picture, biome and level, name and a one-line tip (tap to dismiss, or it clears on its own after a couple of seconds).
-- Every boss except the Glitch Boss stays at the chest and pounds it until it is beaten. The Great Bat lands on the chest, where the Sword can reach it.
-- A boss's health is its share of the level's boss hits, shown in the table below.
-- Once the boss is beaten, the small enemies still to come stay away.
-- A Sword barely moves a boss.
-- The first clear of a boss level grants two rewards: a new crew kind (Levels 5 to 45) and a Random Skin roulette of up to 8 Rare, Epic or Legendary skins for things on your farm, or <Fact path="cave.rewards.roughDiamond" /> Rough Diamond and a Random Skin roulette on Level <Fact path="cave.levels" /> (see [Boss rewards](#boss-rewards)).
-
-<DataTable name="caveBossLevels" />
-
-Unbeaten non-boss levels in each 5-level biome show 1 to 4 flames as the section climbs (1 flame on position 1, 2 on position 2, 3 on position 3 and 4 on position 4). Every fifth level shows a boss crown.
-
-## Shroom Crew
-
-Your crew are Shrooms set down on the floor before Start. They are the only way to fight: they hit the enemies on their own. A crew member's hit is one plain hit.
-
-- Crew are free to set down. A level takes one of each kind unlocked, up to its crew slots below.
-- Every crew member the level takes must be set down before Start.
-- A Shield stands on a path tile, never in a doorway or on a bridge. Every other kind stands on open floor beside the paths. No crew stand on rocks, crystal, liquid, the chest or each other.
-- A Mender can stand anywhere on the floor.
-- Crew can be moved or taken back until Start.
-- Crew never level up. Crew upgrade cards make a kind stronger for good (see [Crew upgrade cards](#crew-upgrade-cards)).
-- Crew skins change only how a crew looks (see [Skins](../../buildings/skins/)). You can buy them on a crew kind's card in the Cave or win them from the Random Skin roulette. A Quest Board Bonus Reward is never a crew skin.
-
-<DataTable name="caveCrewSlots" />
-
-<DataTable name="caveCrew" />
-
-Every crew member that aims picks from the enemies in its range in this order: the boss within 3 tiles of the chest, any other enemy within 3 tiles of the chest, the boss anywhere, then the rest. Within each group it keeps its own order below, and it picks again before every attack.
-
-- Sword: hits the nearest ground enemy in reach, never a flyer, and pushes it back.
-- Shield: holds walkers on its path until its shield breaks.
-- Bow: shoots an enemy in range, flyers first. It never aims at an enemy with a live shell.
-- Frost: freezes every enemy near it on each pulse. It does no damage.
-- Bomber: throws a bomb at the biggest crowd of ground enemies in range (best against Slimes and ground crowds). The bomb lands where the crowd was and goes off a moment later. The blast hits every ground enemy in its spread, skips flying Bats, and bounces off unmelted Glow Bugs.
-- Sniper: hits one enemy anywhere in the room, a golem or boss first, and of those the one nearest the chest. It never misses, and never aims at an enemy with a live shell.
-- Lantern: Moles in its light can't dig, so they walk, and a Geode in its light can be aimed at.
-- Alchemist: splashes acid on a shelled enemy, hitting ground enemies in the splash and skipping flyers. It doesn't speed up other crew.
-- Puffball: puffs spores that hit every flyer near it.
-- Mender: crew in its ring can't be dazzled. It doesn't heal the chest.
-- Trapper: sets snares on the path that hold walkers.
-- Torch: sets an enemy alight, and a burning enemy can't heal.
-
-Each crew type is for one job. The sections below say how its power works.
-
-### Crew powers
-
-- **Frost** (the Frost Shroom) freezes enemies near it every few seconds, for a couple of seconds each time. Golems and bosses stay frozen half as long. A frozen enemy stands still, and it can't chew a Shield, pound the chest or steal. Frost freezes flyers and Moles above ground, and a Mole underground is out of its reach. Cards add freeze time and reach.
-- **Puffball** puffs spores every few seconds. They hit every flyer near it and leave ground enemies alone. Cards widen the cloud and speed up the spores.
-- **Trapper** sets snares on the path near it, and never more than 2 out at once. A snare holds the first walker that steps on it, coming in or running off with a theft, and then goes. Golems and bosses are held half as long. Flyers and Moles that are digging pass over. Cards hold snares longer and set them sooner.
-- **Torch** sets the enemy nearest the chest alight every few seconds. A burning enemy keeps losing health for a few seconds and can't heal. Cards burn longer and reach further.
-- **Mender** has a green ring on the floor. Crew inside it are never dazzled.
-
-### Shells and acid
-
-- A Glow Bug and the Pill Bug Queen wear a shell. Every hit bounces off it, the Torch's fire too, and the Bow and the Sniper don't aim at them. A bounce shows as "bounce".
-- The Alchemist splashes acid every few seconds on the shelled enemy nearest the chest. It melts the shell for good and gives every ground enemy in the splash a small hit, skipping flyers. Cards make it splash sooner.
-- Once a shell is melted, anything can hurt that enemy, and the Bow and the Sniper aim at it. Acid also hits a Geode in the dark.
-
-### Thieves
-
-- A thief is a small enemy that steals from the chest and runs back out. Your crew can still hit it on its way out, and a snare can catch it.
-- Stolen hearts never come back, even if your crew beats the thief on its way out.
-- The Glitch Newt steals <Fact path="cave.glitchNewtTheft" /> hearts. The Glitch Boss steals <Fact path="cave.glitchBossHeartGrabPercent" />% of the chest's hearts and runs. If it gets out the level goes on, with those hearts lost.
-
-### Tutorial
-
-The Cave tutorial runs across Levels 1 to 4 and the Level 5 boss in a reserved top guide slot, using short story callouts, hands-on setup steps and brief time-paused spotlights during fights.
-
-- Level 1 introduces the chest and its hearts, highlights the door and path enemies follow, guides dragging Sword, Shield and Bow into place with live range rings and lit covered path tiles, shows the crew stat card (`>`), and pauses briefly when an enemy first enters range, hits a Shield or steals a chest heart.
-- Levels 2 to 4 and Level 5 each teach one new mechanic: two doors and Moles digging under Shields on Level 2, Bow range coverage and Bats flying over Shields on Level 3, joining paths on Level 4 and the ringed boss door on Level 5.
-- Dragging any Shroom Crew member highlights the path tiles covered inside its range ring in both the tutorial and normal play.
-- Tapping Exit Tutorial turns off the Cave tutorial (and resumes time if paused on a spotlight) without changing the farm tutorial.
-- Settings → Gameplay → Replay Cave Tutorial replays the Cave tutorial from Earth Level 1 on your next visit.
-- The first time you have a Lantern, and the first time a level takes a fourth crew member, a short hint says what it is for.
-
-### Misses
-
-The Sword, the Bow and the Bomber sometimes miss. The table's Hits row is the share of swings, shots or blasts that land.
-
-- A miss still uses up the swing, shot or blast. A tiny "miss" shows beside the enemy.
-- A Bomber's miss is a dud: the bomb lands and fizzles, and does nothing.
-- The Sniper never misses. The Alchemist, Puffball and Torch always land. The Shield, Frost, Lantern, Mender and Trapper don't hit, so they never miss.
-- Accuracy cards raise the Hits share (see [Crew upgrade cards](#crew-upgrade-cards)).
-
-### The Shield
-
-- A walker on the Shield's path stops at the edge of the Shield's tile and chews its health each second: any small enemy 1, and a golem by its size (see [Golems](#golems)). A boss chews hardest.
-- Flyers go straight over a Shield, and Moles leap past under it unless a Lantern lights them.
-- A broken Shield lets walkers by and grows back with full health after <Fact path="cave.shield.regrowSeconds" /> seconds.
-- A Sword's push moves golems less than small enemies (see [Golems](#golems)).
-
-## Crew upgrade cards
-
-Each 5-level biome awards 2 Shroom Crew upgrade cards as guaranteed first-clear rewards, on its 2nd and 5th levels (<Fact path="cave.rewards.upgradeCards" /> cards across all <Fact path="cave.levels" /> levels).
-
-- Each card adds one rank to an upgrade of a crew kind you have unlocked. An upgrade holds up to <Fact path="cave.upgradeMaxRank" /> ranks, and an upgrade at <Fact path="cave.upgradeMaxRank" /> ranks never comes up.
-- Each upgrade is named for the stat it raises, such as Knockback, Range, Accuracy, Attack Speed or Attack Power (see the table below).
-- If every upgrade of your unlocked crew is already at <Fact path="cave.upgradeMaxRank" /> ranks, 4 Gold Ore is awarded instead.
-- Ranks last for good and work on every level.
-
-### New crew kinds
-
-- The first time you beat a boss level from Level 5 to Level 45, you unlock the next crew kind in order alongside a Random Skin roulette (up to 8 Rare, Epic or Legendary skins for things on your farm, fewer when fewer are left): Frost (Level 5), Bomber (Level 10), Sniper (Level 15), Lantern (Level 20), Alchemist (Level 25), Puffball (Level 30), Mender (Level 35), Trapper (Level 40), then Torch (Level 45).
-- Each biome's boss unlocks the crew type that suits the biome after it.
-- Replays give no bonus. On Level <Fact path="cave.levels" />, all crew are already unlocked, so Space's boss awards <Fact path="cave.rewards.roughDiamond" /> Rough Diamond alongside a Random Skin roulette.
-- Crew kinds unlock only this way. The Sword, the Shield and the Bow are unlocked from the start.
-
-<DataTable name="caveUpgrades" />
-
-## Winning a level
-
-When the last enemy falls:
-
-1. Your crew jump for joy where they stand (or bob gently with Reduce Motion).
-2. On a first clear, the chest lid opens with a glow, and each earned reward pops out one by one in its own unlock card (ore, crew upgrade stat card, new crew card or the Random Skin roulette, with up to 8 skins). Tap OK inside each card to move on.
-3. After your rewards are claimed (or straight away on a replay), the clear summary card shows the biome and level badge, animated star rating, fight stats (time, chest hearts kept and score) and a recap of what you won.
-4. Tapping OK returns to the 5-level biome grid, where newly earned stars pop onto the cleared tile and the padlock drops off the next level.
-
-- Rewards are stored with the farm at the win, so leaving early never loses them.
-- Won skins apply to your collection at once.
-- An ore or gem reward goes into [Storage](../../storage-and-selling/). If it doesn't fit, "Storage is full" appears with Make room to open the Storage page (see [Making room](#making-room)).
-
-### Making room
-
-The Storage page opens from Make room while an ore or gem reward doesn't fit in Storage.
-
-- A red card at the top reads "Make room for 6 Copper Ore", with a slot for each piece. It counts down as the ore goes in and turns green with "All 6 stored".
-- Under it are how full Storage is and every stored item, sorted by value or count. Each item has Sell 1 and Sell All with what they pay, or Trash 1 and Trash All for things that can't be sold, as in Storage.
-- Each time you make room, a waiting ore flies from its slot into its row, one at a time.
-- OK closes the page and returns to the summary. Ore that still doesn't fit keeps waiting until you make room.
-
-## First-clear rewards and replays
-
-Every playable level (1 to <Fact path="cave.levels" />) has a fixed first-clear reward of two lots, the rewards of the two old levels it replaces, and a boss level adds its crew kind and a Random Skin roulette, for <Fact path="cave.rewards.totalRewards" /> total first-clear rewards across all 10 biomes.
-
-Within each 5-level biome, the first-clear rewards follow a set pattern:
-
-| Position in biome | First-clear reward |
-| --- | --- |
-| 1 | Copper Ore and Iron Ore |
-| 2 | Gold Ore and a Shroom Crew upgrade card |
-| 3 | Copper Ore and Rough Ruby |
-| 4 | Gold Ore and Rough Sapphire |
-| 5 (Boss) | A Shroom Crew upgrade card, a new Shroom Crew (Levels 5 to 45) or Rough Diamond (Level 50), plus a Random Skin roulette of up to 8 Rare, Epic or Legendary skins |
-
-Total fixed first-clear rewards across all <Fact path="cave.levels" /> levels:
-
-- **Copper Ore:** <Fact path="cave.rewards.copperOre" /> pieces
-- **Iron Ore:** <Fact path="cave.rewards.ironOre" /> pieces
-- **Gold Ore:** <Fact path="cave.rewards.goldOre" /> pieces
-- **Rough gems:** <Fact path="cave.rewards.roughRuby" /> Rough Ruby, <Fact path="cave.rewards.roughSapphire" /> Rough Sapphire and <Fact path="cave.rewards.roughDiamond" /> Rough Diamond
-- **Shroom Crew upgrade cards:** <Fact path="cave.rewards.upgradeCards" /> cards
-- **Boss unlocks and skins:** 9 Shroom Crew unlocks and 10 Random Skin roulettes
-
-### Boss rewards
-
-<DataTable name="caveBossRewards" />
-
-- Every boss skin roulette picks up to 8 unowned Rare, Epic and Legendary skins, only for things already on your farm (buildings you have placed, the Trunk and the Shroom Crew). Each card is a different look, picked evenly from all the looks you don't own, on a random building, Trunk or crew that doesn't have it yet. A look such as Paw Prints counts once however many buildings could wear it, and a Shroom Crew skin is a look of its own. With fewer than 8 looks left the roulette shows one card for each. Once none of those are left, it picks from every unowned skin in the game, of any rarity, the same way.
-- Shroom Crew skins can be won in this roulette or bought on a crew kind's card. The roulette offers them only for crew kinds you have unlocked.
-- If you already own every skin in the game when you clear a boss, the boss awards 5,000 gold instead.
-
-### Replays
-
-- Every try on a new level is free, and a loss uses nothing up, so you can retry until you win.
-- Replaying any cleared level is always free for 5-star diamond mastery, with no repeat drops.
-- Replays shuffle which doors the boss, golems and marked enemies come out of on the same paths with the same enemies. Restart keeps the shuffled doors.
-
-## Biome cooldowns
-
-New levels come in 5-level biomes: Levels 1 to 5, 6 to 10, and so on through Level <Fact path="cave.levels" />. Each biome ends on a boss level.
-
-- Within a biome, each level opens as soon as you clear the one before it.
-- After you clear a biome's boss level for the first time (Levels 5 to 45), a biome cooldown holds the next biome for 1 real hour. The hour counts down while the game is closed too. There is no cooldown after Level <Fact path="cave.levels" />.
-- Replays and losses don't start or reset the hour.
-- You can wait out the hour for free or spend gold via Open Now to open the next biome immediately. The Open Now price decreases by whole minutes remaining (rounded up to the nearest 10 gold) from each biome's full 1-hour price below.
-
-<DataTable name="caveGates" />
-
-- While a biome cooldown is active, entering the Cave shows the next biome room with the live countdown and Open Now card, and future locked biomes stay collapsed in the Levels grid until you reach them.
-- Level <Fact path="cave.levels" /> is the deepest playable level.
-
-## Stars
-
-A win is rated from 1 to 5 stars in half steps (5 is a diamond) out of 100 points, and the level keeps its best rating. Replays are rated too. Stars pay nothing.
-
-- Up to 55 points are for the chest's health kept. Full marks need 70% of the health kept on Level 1, and a little more on each deeper level.
-- Up to 45 points are for speed: how soon the last enemy is beaten once the last one has come out. Deeper levels ask for a quicker finish.
-
-| Points | Stars |
-| --- | --- |
-| 92 or more | 5 |
-| 80 | 4.5 |
-| 70 | 4 |
-| 60 | 3.5 |
-| 50 | 3 |
-| 40 | 2.5 |
-| 30 | 2 |
-| 20 | 1.5 |
-| Less | 1 |
+- [Mining](../../gathering/mining/)
+- [Tools](../../tools/)
+- [Skins](../../buildings/skins/)
+- [Progress](../../progress/)
+- [Fishing](../../gathering/fishing/#fishing-in-the-cave)
+- [Animal Homes](../../buildings/animal-homes/)

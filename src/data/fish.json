@@ -1,4 +1,324 @@
 {
+  "cave" : {
+    "count" : 10,
+    "fish" : [
+      {
+        "biome" : "Earth",
+        "icon" : {
+          "height" : 17,
+          "src" : "sprites/fish/copperveinbass.png",
+          "width" : 31
+        },
+        "id" : "copperveinbass",
+        "maxPrice" : 440,
+        "minPrice" : 176,
+        "name" : "Copper-Vein Bass",
+        "rarity" : "Rare",
+        "value" : 220
+      },
+      {
+        "biome" : "Water",
+        "icon" : {
+          "height" : 21,
+          "src" : "sprites/fish/abyssalangler.png",
+          "width" : 28
+        },
+        "id" : "abyssalangler",
+        "maxPrice" : 440,
+        "minPrice" : 176,
+        "name" : "Abyssal Angler",
+        "rarity" : "Rare",
+        "value" : 220
+      },
+      {
+        "biome" : "Slime",
+        "icon" : {
+          "height" : 32,
+          "src" : "sprites/fish/oozejelly.png",
+          "width" : 28
+        },
+        "id" : "oozejelly",
+        "maxPrice" : 1320,
+        "minPrice" : 528,
+        "name" : "Ooze Jelly",
+        "rarity" : "Epic",
+        "value" : 660
+      },
+      {
+        "biome" : "Ice",
+        "icon" : {
+          "height" : 19,
+          "src" : "sprites/fish/aurorachar.png",
+          "width" : 32
+        },
+        "id" : "aurorachar",
+        "maxPrice" : 1320,
+        "minPrice" : 528,
+        "name" : "Aurora Char",
+        "rarity" : "Epic",
+        "value" : 660
+      },
+      {
+        "biome" : "Eridium",
+        "icon" : {
+          "height" : 25,
+          "src" : "sprites/fish/violetray.png",
+          "width" : 32
+        },
+        "id" : "violetray",
+        "maxPrice" : 1320,
+        "minPrice" : 528,
+        "name" : "Violet Ray",
+        "rarity" : "Epic",
+        "value" : 660
+      },
+      {
+        "biome" : "Radioactive",
+        "icon" : {
+          "height" : 14,
+          "src" : "sprites/fish/radgar.png",
+          "width" : 32
+        },
+        "id" : "radgar",
+        "maxPrice" : 1320,
+        "minPrice" : 528,
+        "name" : "Rad Gar",
+        "rarity" : "Epic",
+        "value" : 660
+      },
+      {
+        "biome" : "Lava",
+        "icon" : {
+          "height" : 20,
+          "src" : "sprites/fish/embertrout.png",
+          "width" : 32
+        },
+        "id" : "embertrout",
+        "maxPrice" : 4000,
+        "minPrice" : 1600,
+        "name" : "Ember Trout",
+        "rarity" : "Legendary",
+        "value" : 2000
+      },
+      {
+        "biome" : "Prism",
+        "icon" : {
+          "height" : 23,
+          "src" : "sprites/fish/rainbowprismfish.png",
+          "width" : 31
+        },
+        "id" : "rainbowprismfish",
+        "maxPrice" : 4000,
+        "minPrice" : 1600,
+        "name" : "Rainbow Prismfish",
+        "rarity" : "Legendary",
+        "value" : 2000
+      },
+      {
+        "biome" : "Circuit",
+        "icon" : {
+          "height" : 18,
+          "src" : "sprites/fish/lasermarlin.png",
+          "width" : 32
+        },
+        "id" : "lasermarlin",
+        "maxPrice" : 4000,
+        "minPrice" : 1600,
+        "name" : "Laser Marlin",
+        "rarity" : "Legendary",
+        "value" : 2000
+      },
+      {
+        "biome" : "Space",
+        "icon" : {
+          "height" : 18,
+          "src" : "sprites/fish/abyssgulper.png",
+          "width" : 29
+        },
+        "id" : "abyssgulper",
+        "maxPrice" : 4000,
+        "minPrice" : 1600,
+        "name" : "Abyss Gulper",
+        "rarity" : "Legendary",
+        "value" : 2000
+      }
+    ],
+    "priceMultiple" : 2,
+    "questSeasons" : 38,
+    "questSeasonsPerBiome" : 2,
+    "quests" : [
+      {
+        "biome" : "Earth",
+        "icon" : {
+          "height" : 17,
+          "src" : "sprites/fish/copperveinbass.png",
+          "width" : 31
+        },
+        "id" : "copperveinbass",
+        "name" : "Copper-Vein Bass",
+        "rarity" : "Rare",
+        "seasons" : [
+          1,
+          2,
+          21,
+          22
+        ]
+      },
+      {
+        "biome" : "Water",
+        "icon" : {
+          "height" : 21,
+          "src" : "sprites/fish/abyssalangler.png",
+          "width" : 28
+        },
+        "id" : "abyssalangler",
+        "name" : "Abyssal Angler",
+        "rarity" : "Rare",
+        "seasons" : [
+          3,
+          4,
+          23,
+          24
+        ]
+      },
+      {
+        "biome" : "Slime",
+        "icon" : {
+          "height" : 32,
+          "src" : "sprites/fish/oozejelly.png",
+          "width" : 28
+        },
+        "id" : "oozejelly",
+        "name" : "Ooze Jelly",
+        "rarity" : "Epic",
+        "seasons" : [
+          5,
+          6,
+          25,
+          26
+        ]
+      },
+      {
+        "biome" : "Ice",
+        "icon" : {
+          "height" : 19,
+          "src" : "sprites/fish/aurorachar.png",
+          "width" : 32
+        },
+        "id" : "aurorachar",
+        "name" : "Aurora Char",
+        "rarity" : "Epic",
+        "seasons" : [
+          7,
+          8,
+          27,
+          28
+        ]
+      },
+      {
+        "biome" : "Eridium",
+        "icon" : {
+          "height" : 25,
+          "src" : "sprites/fish/violetray.png",
+          "width" : 32
+        },
+        "id" : "violetray",
+        "name" : "Violet Ray",
+        "rarity" : "Epic",
+        "seasons" : [
+          9,
+          10,
+          29,
+          30
+        ]
+      },
+      {
+        "biome" : "Radioactive",
+        "icon" : {
+          "height" : 14,
+          "src" : "sprites/fish/radgar.png",
+          "width" : 32
+        },
+        "id" : "radgar",
+        "name" : "Rad Gar",
+        "rarity" : "Epic",
+        "seasons" : [
+          11,
+          12,
+          31,
+          32
+        ]
+      },
+      {
+        "biome" : "Lava",
+        "icon" : {
+          "height" : 20,
+          "src" : "sprites/fish/embertrout.png",
+          "width" : 32
+        },
+        "id" : "embertrout",
+        "name" : "Ember Trout",
+        "rarity" : "Legendary",
+        "seasons" : [
+          13,
+          14,
+          33,
+          34
+        ]
+      },
+      {
+        "biome" : "Prism",
+        "icon" : {
+          "height" : 23,
+          "src" : "sprites/fish/rainbowprismfish.png",
+          "width" : 31
+        },
+        "id" : "rainbowprismfish",
+        "name" : "Rainbow Prismfish",
+        "rarity" : "Legendary",
+        "seasons" : [
+          15,
+          16,
+          35,
+          36
+        ]
+      },
+      {
+        "biome" : "Circuit",
+        "icon" : {
+          "height" : 18,
+          "src" : "sprites/fish/lasermarlin.png",
+          "width" : 32
+        },
+        "id" : "lasermarlin",
+        "name" : "Laser Marlin",
+        "rarity" : "Legendary",
+        "seasons" : [
+          17,
+          18,
+          37,
+          38
+        ]
+      },
+      {
+        "biome" : "Space",
+        "icon" : {
+          "height" : 18,
+          "src" : "sprites/fish/abyssgulper.png",
+          "width" : 29
+        },
+        "id" : "abyssgulper",
+        "name" : "Abyss Gulper",
+        "rarity" : "Legendary",
+        "seasons" : [
+          19,
+          20
+        ]
+      }
+    ],
+    "streamWaitHours" : 8,
+    "streamWaitSeconds" : 28800
+  },
   "contest" : {
     "commonDoubleBackOddsDenominator" : 5,
     "commonDoubleBackPercent" : 20,

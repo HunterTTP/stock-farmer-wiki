@@ -140,7 +140,7 @@
         "summary" : "Half the swings, and 1 extra stone from each wild rock",
         "tier" : "Iron",
         "uses" : 20,
-        "usesName" : "wild rocks broken"
+        "usesName" : "wild and Cave rocks broken"
       },
       {
         "effects" : [
@@ -156,7 +156,7 @@
         "summary" : "One swing, and 2 extra stones from each wild rock",
         "tier" : "Gold",
         "uses" : 30,
-        "usesName" : "wild rocks broken"
+        "usesName" : "wild and Cave rocks broken"
       },
       {
         "effects" : [
@@ -172,7 +172,7 @@
         "summary" : "One swing, and 3 extra stones from each wild rock",
         "tier" : "Eridium",
         "uses" : 40,
-        "usesName" : "wild rocks broken"
+        "usesName" : "wild and Cave rocks broken"
       }
     ]
   },
