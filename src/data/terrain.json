@@ -56,17 +56,18 @@
         "Blue",
         "Blue Green"
       ],
-      "cost" : 20,
       "icon" : {
         "height" : 58,
         "src" : "sprites/trees/pine-small.png",
         "width" : 43
       },
+      "id" : "pine-small",
       "logsWhenWild" : 3,
       "name" : "Small Pine",
+      "quotaLogsWhenWild" : 2,
       "size" : "Small",
       "species" : "Pine",
-      "swings" : 3,
+      "swings" : 2,
       "wild" : true
     },
     {
@@ -76,17 +77,18 @@
         "Blue",
         "Blue Green"
       ],
-      "cost" : 40,
       "icon" : {
         "height" : 72,
         "src" : "sprites/trees/pine-medium.png",
         "width" : 50
       },
+      "id" : "pine-medium",
       "logsWhenWild" : 6,
       "name" : "Medium Pine",
+      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
       "species" : "Pine",
-      "swings" : 7,
+      "swings" : 5,
       "wild" : true
     },
     {
@@ -95,17 +97,18 @@
         "Brown",
         "Blue Green"
       ],
-      "cost" : 60,
       "icon" : {
         "height" : 63,
         "src" : "sprites/trees/oak-small.png",
         "width" : 54
       },
+      "id" : "oak-small",
       "logsWhenWild" : 3,
       "name" : "Small Oak",
+      "quotaLogsWhenWild" : 2,
       "size" : "Small",
       "species" : "Oak",
-      "swings" : 3,
+      "swings" : 2,
       "wild" : true
     },
     {
@@ -115,17 +118,18 @@
         "Blue",
         "Blue Green"
       ],
-      "cost" : 60,
       "icon" : {
         "height" : 85,
         "src" : "sprites/trees/pine-big.png",
         "width" : 57
       },
+      "id" : "pine-big",
       "logsWhenWild" : 10,
       "name" : "Big Pine",
+      "quotaLogsWhenWild" : 7,
       "size" : "Big",
       "species" : "Pine",
-      "swings" : 15,
+      "swings" : 10,
       "wild" : true
     },
     {
@@ -134,17 +138,18 @@
         "Brown",
         "Blue Green"
       ],
-      "cost" : 120,
       "icon" : {
         "height" : 74,
         "src" : "sprites/trees/oak-medium.png",
         "width" : 61
       },
+      "id" : "oak-medium",
       "logsWhenWild" : 6,
       "name" : "Medium Oak",
+      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
       "species" : "Oak",
-      "swings" : 7,
+      "swings" : 5,
       "wild" : true
     },
     {
@@ -154,17 +159,18 @@
         "Blue",
         "Blue Green"
       ],
-      "cost" : 80,
       "icon" : {
         "height" : 92,
         "src" : "sprites/trees/pine-huge.png",
         "width" : 64
       },
-      "logsWhenWild" : 20,
+      "id" : "pine-huge",
+      "logsWhenWild" : 18,
       "name" : "Huge Pine",
+      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
       "species" : "Pine",
-      "swings" : 30,
+      "swings" : 20,
       "wild" : true
     },
     {
@@ -173,17 +179,18 @@
         "Brown",
         "Blue Green"
       ],
-      "cost" : 180,
       "icon" : {
         "height" : 92,
         "src" : "sprites/trees/oak-big.png",
         "width" : 79
       },
+      "id" : "oak-big",
       "logsWhenWild" : 10,
       "name" : "Big Oak",
+      "quotaLogsWhenWild" : 7,
       "size" : "Big",
       "species" : "Oak",
-      "swings" : 15,
+      "swings" : 10,
       "wild" : true
     },
     {
@@ -192,94 +199,99 @@
         "Brown",
         "Blue Green"
       ],
-      "cost" : 240,
       "icon" : {
         "height" : 114,
         "src" : "sprites/trees/oak-huge.png",
         "width" : 103
       },
-      "logsWhenWild" : 20,
+      "id" : "oak-huge",
+      "logsWhenWild" : 18,
       "name" : "Huge Oak",
+      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
       "species" : "Oak",
-      "swings" : 30,
+      "swings" : 20,
       "wild" : true
     },
     {
       "colors" : [
         "Green",
-        "Brown",
-        "Yellow"
+        "Red",
+        "Orange"
       ],
-      "cost" : 40,
       "icon" : {
-        "height" : 52,
-        "src" : "sprites/trees/birch-small.png",
-        "width" : 39
+        "height" : 60,
+        "src" : "sprites/trees/maple-small.png",
+        "width" : 45
       },
+      "id" : "maple-small",
       "logsWhenWild" : 3,
-      "name" : "Small Birch",
+      "name" : "Small Maple",
+      "quotaLogsWhenWild" : 2,
       "size" : "Small",
-      "species" : "Birch",
-      "swings" : 3,
-      "wild" : false
+      "species" : "Maple",
+      "swings" : 2,
+      "wild" : true
     },
     {
       "colors" : [
         "Green",
-        "Brown",
-        "Yellow"
+        "Red",
+        "Orange"
       ],
-      "cost" : 80,
       "icon" : {
-        "height" : 63,
-        "src" : "sprites/trees/birch-medium.png",
-        "width" : 43
+        "height" : 73,
+        "src" : "sprites/trees/maple-medium.png",
+        "width" : 56
       },
+      "id" : "maple-medium",
       "logsWhenWild" : 6,
-      "name" : "Medium Birch",
+      "name" : "Medium Maple",
+      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
-      "species" : "Birch",
-      "swings" : 7,
-      "wild" : false
+      "species" : "Maple",
+      "swings" : 5,
+      "wild" : true
     },
     {
       "colors" : [
         "Green",
-        "Brown",
-        "Yellow"
+        "Red",
+        "Orange"
       ],
-      "cost" : 120,
       "icon" : {
-        "height" : 80,
-        "src" : "sprites/trees/birch-big.png",
-        "width" : 47
+        "height" : 90,
+        "src" : "sprites/trees/maple-big.png",
+        "width" : 70
       },
+      "id" : "maple-big",
       "logsWhenWild" : 10,
-      "name" : "Big Birch",
+      "name" : "Big Maple",
+      "quotaLogsWhenWild" : 7,
       "size" : "Big",
-      "species" : "Birch",
-      "swings" : 15,
-      "wild" : false
+      "species" : "Maple",
+      "swings" : 10,
+      "wild" : true
     },
     {
       "colors" : [
         "Green",
-        "Brown",
-        "Yellow"
+        "Red",
+        "Orange"
       ],
-      "cost" : 160,
       "icon" : {
-        "height" : 125,
-        "src" : "sprites/trees/birch-huge.png",
-        "width" : 58
+        "height" : 114,
+        "src" : "sprites/trees/maple-huge.png",
+        "width" : 89
       },
-      "logsWhenWild" : 20,
-      "name" : "Huge Birch",
+      "id" : "maple-huge",
+      "logsWhenWild" : 18,
+      "name" : "Huge Maple",
+      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
-      "species" : "Birch",
-      "swings" : 30,
-      "wild" : false
+      "species" : "Maple",
+      "swings" : 20,
+      "wild" : true
     }
   ],
   "waterCost" : 0,

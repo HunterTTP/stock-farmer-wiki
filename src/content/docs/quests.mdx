@@ -1,29 +1,21 @@
 ---
 title: Quests and the Market Stand
-description: The Market Stand's daily supplies and skins, and the Quest Board with its fixed quest list, the unlock chain, build quests and XP.
+description: The Market Stand (Stock Market and skins) and the Quest Board with its fixed quest list, the unlock chain, build quests and XP.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 import Infobox from '../../components/Infobox.astro';
 
-The Market Stand sells supplies. It offers no quests: every quest is on the [Quest Board](#quest-board). Its menu has two tabs:
+The Market Stand opens the [Stock Market](../stock-market/). It offers no quests: every quest is on the [Quest Board](#quest-board). Its menu has two tabs:
 
 | Tab | What it holds |
 | --- | --- |
-| Supplies | Ore, gems, Logs and Stone for sale at fixed prices |
+| Stock Market | The Stocks card, owned stocks and Buy Stock (see [Stock Market](../stock-market/)) |
 | Skins | The stand's own skins (see [Skins](../buildings/skins/)) |
 
 It unlocks at level <Fact path="quests.marketStandLevel" />.
 
 <Infobox kind="building" id="marketStand" />
-
-## Supplies
-
-<DataTable name="market-supplies" />
-
-- Prices are fixed. Each item has its own unlock level and limit (shown above). The limits reset 24 minutes of real time after the first purchase since the last reset, counting while the game is closed.
-- A purchase is limited by your level, what is left, your gold and the free room in Storage.
-- Buying supplies never counts toward a quest.
 
 ## Older farms
 
@@ -32,7 +24,7 @@ It unlocks at level <Fact path="quests.marketStandLevel" />.
 
 ## Quest Board
 
-The Quest Board is free at level 1. Its quests pay XP only, never gold.
+The Quest Board is free at level 1. Its quests pay XP only, never money.
 
 - A new farm starts with the Quest Board already up, centred above the starting 2x2 field with one row of grass between them. Its first quest is posted, so its "!" shows from the start. Any wild tree on that spot is cleared, and any wild rock is moved elsewhere on the map.
 - The tutorial goes from harvesting the first Wheat straight to tapping the board.
@@ -50,12 +42,12 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 | 1 | Crops | Level 1 |
 | 2 | Fishing | Level <Fact path="quests.questBoard.fishingFromLevel" /> |
 | 3 | Animals | Level <Fact path="quests.questBoard.animalsFromLevel" />, for the Chicken Coop |
-| 4 | Mining | Level <Fact path="quests.questBoard.miningFromLevel" /> |
+| 4 | Cave | Level <Fact path="quests.questBoard.miningFromLevel" /> |
 | 5 | Environment | Level <Fact path="quests.questBoard.environmentFromLevel" /> |
-| Later | Crafting | Season 7, with its "Build a Grain Machine" quest |
+| Later | Crafting | Level <Fact path="quests.questBoard.craftingFromLevel" />, with the "Build a Stone Oven" quest |
 
 - Until Fishing opens, the board shows Crops quests only.
-- The board lists one quest per unlocked category in a single list, in the order Crops, Animals, Fishing, Crafting, Mining, Environment. Locked categories are not shown.
+- The board lists one card per unlocked category in a single list, in the order Crops, Animals, Fishing, Crafting, Cave, Environment. Locked categories are hidden. The Cave card holds the season's Stone and ore quests alongside the [Cave](#cave-quests) Clear, Fish and Rescue tasks.
 - Almost every quest is a delivery: it asks for items from Storage. Environment quests can also ask for things you do on the farm, and each season has one [build quest](#build-quests).
 
 ### The board
@@ -66,16 +58,19 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 
 | Mark | When |
 | --- | --- |
-| ? | A quest is ready to turn in, or a Bonus Reward is ready to open |
+| ? | A quest is ready to turn in, a Bonus Reward is ready to open, or the finished season is waiting for you to start the next one |
 | ! | A new quest is up that you haven't opened the board to see |
 
 - ? shows first when both apply. Opening the board clears the !. With neither, no mark shows.
-- A tiny gold ! on an item's picture means an open quest asks for it, tracked or not. It shows on the items bar, the Storage list and the Market Stand's Buy materials.
+- A tiny gold ! on an item's picture means an open quest asks for it, tracked or not. It shows on the items bar and the Storage list.
 - A quest's crop also marks its seed. A fish row marks that fish; in the Storage list only unnamed fish are marked.
 - A decoration to set down is marked until it is down.
 - The ! stays until the item is turned in, even once Storage holds enough.
-- Each quest is a card named for its category: Crops, Animals, Fishing, Crafting, Mining or Environment. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Mining copper and Environment pink.
+- Each quest category is a card named Crops, Animals, Fishing, Crafting, Cave or Environment. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Cave copper and Environment pink.
 - Each item it asks for has its own row: its picture, its name and a button with the count, such as 4/11.
+- Tap an item's picture or name to show, under its name, one short line on how to get it, in the words its [Progress](../progress/) entry uses. Tap it again to hide it.
+- A fish, butterfly or colored firefly adds your chance of one turning up, for your level and Fishing Rod now, such as "Each new fish has a 1 in 61 chance of being one." The chance counts the boost an open quest gives, so a fish the quest still needs often reads "a 4 in 5 chance". A Cave fish says it comes 1 a day on each level of its biome, and an ore names the Cave biome where it is mined.
+- Eggs, milk, wool, fur, mud, logs, stones, pet rows and the Cave chest row have no Progress entry, so tapping them does nothing. Honey and Honeycomb show the [Beehive](../buildings/beehive/)'s line.
 - A fish row shows that species' own picture, with no ring. Its rarity shows in the color of its name, with no rarity tag after it, so a long name such as Longnose Gar shows in full.
 - The card's footer shows the XP it pays and a round pin button to track the quest.
 
@@ -96,56 +91,65 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - A long list scrolls inside the card. While the tutorial's steps show, the tracker sits under them.
 - Tap a quest on the tracker to open the Quest Board on it. On the board, its pin button shows a gold pin while it is tracked; tap the pin to stop tracking it. It stays untracked, and the next quest in its slot is tracked. Tap the pin again to track it once more.
 
-### Order sizes
+### Quest sizes
 
 - What a quest asks for is sized to its set XP, so no quest pays much more or less than its work is worth. A quest that would be too small asks for more, or gets another item, up to 3 items, always within the limits below.
 - Crop rows come in round amounts: 10, 20, 30 and so on, never fewer than 10. Fruit baskets and Logs keep their own counts.
 - Once you have 20 or more farmland tiles, a crop row never asks for more than half your unlocked farmland, rounded to the nearest 10 and never under 10, such as 10 with 22 tiles or 20 with 34. A crop row already on your board is lowered to fit when you open the game, keeping its XP.
-- A crop order for your newest crop asks for about two full harvests of your farmland, rounded to tens and never more than two harvests, such as 20 Potato at level 3 or 60 Cabbage at level 8.
+- A crop quest for your newest crop asks for about two full harvests of your farmland, rounded to tens and never more than two harvests, such as 20 Potato at level 3 or 60 Cabbage at level 8.
 - If two harvests would be more than <Fact path="quests.questBoard.mostStoragePercentAsked" />% of your Storage, it asks for one harvest, or as much as fits.
 - An older, quicker crop asks for about two harvests of the patch you could keep replanting while it grows.
 - From about level 21, once your newest crop takes longer to grow than a third of a season, Crops quests are smaller and a season has 3 of them instead of 1. A crop row then asks for no more than your field grows of your newest crop in that time, such as 80 Turnip at level 30.
 - Every crop you have unlocked can be asked for. Crops unlocked recently are asked for more often.
 - From level 6 a Crops quest can ask for Logs, such as 30 Log: about what two to four wild trees give.
 - A Crops quest can ask for 2 to 4 fruit baskets beside another item, from the level you can plant that tree, whether or not you have one yet.
-- An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk, never more, sized to what your own animals give. It never asks for an animal itself.
+- An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk (6 to 8 Eggs in the first season), sized to what your own animals give. It never asks for an animal itself. Once a [Beehive](../buildings/beehive/) stands on the farm, it can also ask for 1 or 2 Honey or Honeycomb.
 - A quest on an older board that asked for a Rabbit, Pig or Donkey now asks for 3 of its Rabbit Fur, Mud or Fertilizer, keeping its XP.
-- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity, never a Cave fish, and never asks for more than 3.
-- Every season's list has one Fishing quest for a Cave fish (see [Cave fish quests](#cave-fish-quests)).
-- A Mining quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Copper and Iron ask for up to 3, and the rare ores just 1:
+- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity and never asks for more than 3. Fishing quests never ask for or take a Cave fish: Cave fish are asked for only in the [Cave](#cave-quests) section. A Fishing quest for a Cave fish saved by an older version asks for a pond fish instead, of the same rarity or the highest open at your level, with the same XP.
+- A Cave ore quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Coal, Raw Copper and Raw Iron ask for up to 3, and the rare ores just 1. An ore row only asks for an ore once you have reached its Cave biome (otherwise it asks for Raw Copper or Stone):
 
 | Ore | Asked for from | How many |
 | --- | --- | --- |
 | Stone | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
-| Copper | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
-| Iron | Level 15, or once you reach Cave level <Fact path="cave.veinOres.iron.firstLevel" /> | 2 or 3 |
-| Gold | Level 24, or once you reach Cave level <Fact path="cave.veinOres.gold.firstLevel" /> | 1 |
-| Ruby and Sapphire | Level 25, or once you reach Cave level <Fact path="cave.veinOres.ruby.firstLevel" /> (Ruby) or <Fact path="cave.veinOres.sapphire.firstLevel" /> (Sapphire) | 1 |
+| Coal | Level <Fact path="quests.questBoard.miningFromLevel" /> | Up to 3 |
+| Raw Copper | Level <Fact path="quests.questBoard.miningFromLevel" /> | 3 |
+| Raw Iron | Cave level <Fact path="cave.veinOres.iron.firstLevel" /> | 2 or 3 |
+| Raw Gold | Cave level <Fact path="cave.veinOres.gold.firstLevel" /> | 1 |
+| Diamond | Cave level <Fact path="cave.veinOres.diamond.firstLevel" /> | 1 |
+| Eridium | Cave level <Fact path="cave.veinOres.eridium.firstLevel" /> | 1 |
 
-- A Crops or Mining quest already on your board from before is set to these amounts when you open the game. It keeps its XP and anything you turned in.
+- Season 2 includes the first smelting quest, asking for 3 Copper Bars after the Stone Oven is built in Season 1.
+- A Crops or Cave ore quest already on your board from before is set to these amounts when you open the game. It keeps its XP and anything you turned in.
+- Logs, Stone and ore count however you got them.
 
-- Rough Diamond is never asked for.
-- Logs, Stone and ore count however you got them, including from the Market Stand.
+### Cave quests
 
-### Cave fish quests
+Once the Cave category opens in the first season (or right away from season 2 on), the **Cave** card lists the season's Stone and ore quests first, followed by Clear, Fish and Rescue rows for the [Cave](../world/cave/). Those Cave rows work through the <Fact path="quests.questBoard.caveBiomes" /> biomes in dig order, one biome per season, from Earth to Space.
 
-Each season's Fishing quests include one that asks for a [Cave fish](../gathering/fish/#cave-fish), caught in its own biome's streams in the [Cave](../world/cave/). It asks for one biome's fish, starting at Earth and going a biome deeper every <Fact path="fish.cave.questSeasonsPerBiome" /> seasons, then starting again at Earth after Space.
+<DataTable name="caveQuests" />
 
-<DataTable name="caveFishQuests" />
-
-- Only that Cave fish counts. A fish you have given a name is never taken.
-- The fish is only in a biome you have reached in the Cave, and only 1 is asked for, since a biome brings 1 fish at a time.
-- Cave fish never come to ponds, and the 2-day guarantee does not apply to them: each biome brings its next fish on its own clock (see [Fishing in the Cave](../gathering/fishing/#fishing-in-the-cave)).
+- **Clear**: open that biome's chest.
+- **Fish**: hand in 1 unnamed [Cave fish](../gathering/fish/#cave-fish) of that biome from Storage. Your lowest-rated unnamed fish of that species is taken first, and a named fish is never taken.
+- **Rescue**: send that biome's [lost animal](../world/cave/#lost-animals) to the farm. A rescue quest posts once the Clear and Fish rows have reached that biome and your level is high enough to buy the animal's building, at most one rescue per season. Each lost animal appears in the Cave once its rescue quest is on the board.
+- Rows name the biome and never a level number.
+- Anything already done (the biome's chest opened, its lost animal sent, or its Cave fish in Storage) shows ready to turn in at once, one biome per season.
+- Clear and Fish move to the next biome at the start of a new season once both are turned in. An unfinished biome carries into the next season.
+- Clear, Fish and Rescue rows never block the season from turning.
+- Each turn-in pays a normal-size quest's XP for the season (no money) and counts 1 toward the Bonus Reward.
+- Once Space's Clear and Fish and all <Fact path="quests.questBoard.caveBiomes" /> rescues are turned in, those rows leave the Cave card and only the season's Stone and ore quests stay.
 
 ### Environment quests
 
-- Each Environment row shows the animal's, decoration's or bug's picture beside it. A pet or place row says what to do; a bug row is just the item.
+- Each Environment row shows the animal's, decoration's or bug's picture beside it, or a name tag for a name row. A pet, place or name row says what to do; a bug row is just the item.
 - A butterfly or firefly row asks for 1 butterfly of one wing color or 1 plain orange firefly, shown like any other delivery as "Rare Butterfly" or "Firefly" with the count on its button. You catch them with the Net, and ones already in Storage count, however long ago you caught them.
+- A pinecone row asks for a few Pinecones from Storage, which a pine drops when chopped down and the Bucket picks up (see [Pinecones](../gathering/pinecones/)). From Fall in Year 1, each season has one Environment quest that asks only for <Fact path="world.pinecones.questTurnIn" /> Pinecones, just before its last.
 - A pet row names one kind of animal you have, such as "Pet a cat", "Pet 2 chickens", "Pet 2 sheep" or "Pet a fish". It asks for 1 to 3, never more of that kind than you have. Cats, dogs, chickens, ducks and other livestock (babies too) count, and so does a fish in a pond, petted with Pet in the fish menu.
 - A place row names one decoration, such as "Place a Scarecrow" or "Place Buckets", and always asks for 1.
-- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within 20 gold per level. Sprinklers, the Trunk and rocks are never asked for; trees, such as the Potted Fruit Tree and the Christmas Tree, may be.
-- The first Environment quest on the list asks for one Lantern, "Place a Lantern", so everyone tries one.
-- Each animal or decoration counts once toward the rows that name it. Petting the same animal twice counts once, and each decoration set down counts once. Pet and place rows count up on their button, such as 1/2, and turn in with one tap without taking anything from Storage.
+- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within $20 per level. Sprinklers, the Trunk and rocks are never asked for; trees, such as the Potted Fruit Tree and the Christmas Tree, may be.
+- A name row, "Name an animal", asks you to give a name to 1 animal that has none yet: a pet, chicken or other farm animal still called by its kind, or a fish, in a pond or in Storage, with no name of its own. Renaming one that already has a name does not count, and a blank name leaves it unnamed.
+- Every season's Environment quests ask you to pet a fish and to name an animal at least once.
+- The first Environment quest on the list asks for one Lantern, "Place a Lantern", so everyone tries one, along with petting a fish and naming an animal.
+- Each animal or decoration counts once toward the rows that name it. Petting the same animal twice counts once, and each decoration set down counts once. Pet, place and name rows count up on their button, such as 1/2, and turn in with one tap without taking anything from Storage.
 - An Environment quest from an older save that asks you to pet different animals or set down different decorations keeps that wording and counts as before.
 - Butterflies are never asked for in Winter.
 - Environment quests pay a little bonus XP, well under the other categories.
@@ -155,40 +159,40 @@ Each season's Fishing quests include one that asks for a [Cave fish](../gatherin
 
 Quests are a fixed list, the same on every farm, replacing the old random ones. Each season has its own list for every open category, in a set order, with a set XP for each quest. What a quest asks for does not change between farms or runs.
 
-- Each category's total for the season is the second number on its card, such as the 12 in Fishing (5 / 12). A category with no quests that season is not shown.
+- Each category's total for the season is the second number on its card, such as the 10 in Crops (5 / 10). Every season on the list has 10 Crops quests and 8 Animals quests (including a build quest when that season's building belongs to Crops or Animals). A category with no quests that season is not shown.
 - The season waits until every quest of every open category is turned in. None is skipped or carried over.
 - The board then shows only the season's end, such as "Summer is done!", and a Start button, such as Start Fall. If that last quest earned a Bonus Reward, its Claim shows under it, so you can claim it before you start. The season turns when you tap Start. See [Seasons](../world/seasons/).
 - You can close the board and keep playing in the old season, but you earn no XP until you start the next one. The Level display says XP paused.
 - A quest only asks for what you can get at that point: its crop, fish, ore, recipe, decoration or building is already open, and an animal's home was built in an earlier quest. No quest is impossible.
-- The list is written through season 38. From season 39 quests are rolled and sized to your farm, as before.
+- The list is written through season 44, the end of Year 11. From season 45 the board repeats Year 11's four seasons in a loop: the same quests, amounts and XP every year.
+- A farm saved in season 45 or later with older random quests keeps the quests already on its board and moves onto the loop for the rest of that season.
 - A farm saved mid-season moves onto the list the first time it opens. Quests already on its board stay as they are.
 
 ### The chain
 
-- On a new farm's first season, categories open one after another: Crops, Fishing, Animals, Mining, Environment.
+- On a new farm's first season, categories open one after another: Crops, Fishing, Animals, Cave, Environment.
 - A category opens once the one before it has a quest done and your level is high enough for its first quest. Animals waits for the Chicken Coop's level.
-- Crafting is not in the chain. It opens in season 7 with the "Build a Grain Machine" quest.
+- Crafting opens at level <Fact path="quests.questBoard.craftingFromLevel" /> with the "Build a Stone Oven" quest in Season 1.
 - From the second season, every category the list has quests for that season is open.
 - A farm that already has a category keeps it.
 
 ### Build quests
 
-- Each season from the first to the seventeenth has one build quest: a single row such as "Build a Sheep Barn", with the building's own picture.
-- It sits in the building's category: animal homes in Animals, workshops in Crafting, the Tractor and Greenhouse in Crops and the House in Environment. It is one extra quest on top of that category's count.
+- Seasons 1 to 17 carry build quests: a single row such as "Build a Sheep Barn", with the building's own picture.
+- Each sits in the building's category: animal homes in Animals, workshops and the Stone Oven in Crafting or Cave, the Tractor and Greenhouse in Crops and the House in Environment. In Crops and Animals it counts inside the season's 10 or 8 quests.
 - Its button shows 0/1, then turns to Turn in once the building stands on your farm. Nothing is taken from Storage. A farm that already has the building can turn it in at once.
-- Quests for what the building gives, such as an animal's Eggs or Wool, come later in the season, so a baby animal has time to grow.
+- Quests for what the building gives, such as an animal's Eggs or Wool or smelted Copper Bars, come after its build quest, so a baby animal has time to grow or ore can be smelted.
 - The Shed, Market Stand, Silo and Pet House have no build quest.
 
 | Season | Build quest |
 | --- | --- |
-| 1 | Chicken Coop |
+| 1 | Chicken Coop, Stone Oven |
 | 2 | Rabbit Hutch |
 | 3 | Sheep Barn |
 | 4 | House |
 | 5 | Goat Barn |
 | 6 | Tractor |
 | 7 | Grain Machine |
-| 8 | Stone Oven |
 | 9 | Pig Barn |
 | 10 | Stable |
 | 11 | Woodwork Bench |
@@ -201,13 +205,13 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 
 ### Rare finds and the 2-day guarantee
 
-- While an open quest needs a fish species, butterfly colour, firefly or ore that is not around, 80% of the new ones that appear are the one it needs.
-- A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, a butterfly flies in at the next dry daylight moment, an ore vein appears that night.
-- Cave fish are left out: they appear only in their own Cave biome.
+- While an open quest needs a fish species, butterfly colour or firefly that is not around, 80% of the new ones that appear are the one it needs.
+- A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, and a butterfly flies in at the next dry daylight moment.
+- Cave fish appear only in their own Cave biome, and Cave ore quests only ask for ores from Cave biomes you have reached (whose rocks and veins refill every midnight).
 - Appearing is guaranteed, catching is not. If a fish gets away or a butterfly leaves, the next one is boosted and guaranteed the same way.
 - Sleeping skips the clock forward, so it can bring the guarantee sooner.
 - A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment. Only dry daylight counts toward its 2 days.
-- A vein it needs can appear on a farm with few veins, and a fish appears in any pond or lake.
+- A fish appears in any pond or lake.
 
 ### XP
 

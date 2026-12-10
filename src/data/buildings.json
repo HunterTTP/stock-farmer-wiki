@@ -23,7 +23,7 @@
       },
       {
         "count" : 1,
-        "name" : "Copper Ore"
+        "name" : "Raw Copper"
       }
     ],
     "name" : "Pet House",
@@ -35,6 +35,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 2,
     "width" : 1
   },
@@ -71,6 +72,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 5,
     "width" : 1
   },
@@ -105,6 +107,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 6,
     "width" : 2
   },
@@ -130,16 +133,79 @@
       }
     ],
     "name" : "Market Stand",
-    "purpose" : "Sells ore, gems, logs and stone daily",
+    "purpose" : "Trade pretend shares at real prices",
     "recipes" : [
 
     ],
+    "stockSlots" : 5,
     "stones" : 4,
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 7,
     "width" : 2
+  },
+  {
+    "cost" : 1500,
+    "height" : 2,
+    "icon" : {
+      "height" : 51,
+      "src" : "sprites/buildings/stoneOven.png",
+      "width" : 80
+    },
+    "id" : "stoneOven",
+    "limit" : 1,
+    "logs" : 63,
+    "materials" : [
+      {
+        "count" : 63,
+        "name" : "Logs"
+      },
+      {
+        "count" : 9,
+        "name" : "Stones"
+      },
+      {
+        "count" : 16,
+        "name" : "Raw Copper"
+      }
+    ],
+    "name" : "Stone Oven",
+    "purpose" : "Smelts ore, bakes bread and cooks preserves",
+    "queueMaxSlots" : 6,
+    "queueSlotCosts" : [
+      375,
+      900,
+      1800
+    ],
+    "queueStartingSlots" : 3,
+    "recipes" : [
+      "Copper Bar",
+      "Iron Bar",
+      "Gold Bar",
+      "Bread",
+      "Apple Preserves",
+      "Orange Preserves",
+      "Peach Preserves",
+      "Lemon Preserves",
+      "Honey",
+      "Banana Preserves",
+      "Banana Preserves (with Honey)",
+      "Turnip Soup",
+      "Pumpkin Pie",
+      "Pumpkin Pie (with Honey)",
+      "Pineapple Preserves",
+      "Prickly Pear Preserves",
+      "Roasted Coffee"
+    ],
+    "stones" : 9,
+    "styles" : [
+
+    ],
+    "takesCoal" : true,
+    "unlockLevel" : 9,
+    "width" : 3
   },
   {
     "animals" : "Rabbits",
@@ -166,7 +232,7 @@
       },
       {
         "count" : 12,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ],
     "name" : "Rabbit Hutch",
@@ -178,6 +244,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 10,
     "width" : 3
   },
@@ -203,7 +270,7 @@
       },
       {
         "count" : 12,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ],
     "name" : "Grain Machine",
@@ -225,6 +292,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 11,
     "width" : 2
   },
@@ -253,7 +321,7 @@
       },
       {
         "count" : 18,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ],
     "name" : "Sheep Barn",
@@ -265,6 +333,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 13,
     "width" : 4
   },
@@ -290,19 +359,19 @@
       },
       {
         "count" : 18,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ],
     "name" : "House",
-    "purpose" : "Allows access to the Stock Market",
+    "purpose" : "Sleep to set the farm clock forward",
     "recipes" : [
 
     ],
-    "stockSlots" : 5,
     "stones" : 8,
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 13,
     "width" : 4
   },
@@ -328,7 +397,7 @@
       },
       {
         "count" : 4,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ],
     "name" : "Silo",
@@ -342,6 +411,7 @@
       "Tower",
       "Tower and Shed"
     ],
+    "takesCoal" : false,
     "unlockLevel" : 14,
     "width" : 2
   },
@@ -370,11 +440,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Goat Barn",
@@ -386,12 +456,13 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 15,
     "width" : 4
   },
   {
     "cost" : 5500,
-    "height" : 1,
+    "height" : 2,
     "icon" : {
       "height" : 57,
       "src" : "sprites/buildings/tractor1.png",
@@ -411,11 +482,11 @@
       },
       {
         "count" : 16,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 7,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Tractor",
@@ -430,69 +501,9 @@
       "Front",
       "Back"
     ],
+    "takesCoal" : true,
     "unlockLevel" : 16,
     "width" : 2
-  },
-  {
-    "cost" : 6250,
-    "height" : 2,
-    "icon" : {
-      "height" : 51,
-      "src" : "sprites/buildings/stoneOven.png",
-      "width" : 80
-    },
-    "id" : "stoneOven",
-    "limit" : 1,
-    "logs" : 63,
-    "materials" : [
-      {
-        "count" : 63,
-        "name" : "Logs"
-      },
-      {
-        "count" : 9,
-        "name" : "Stones"
-      },
-      {
-        "count" : 16,
-        "name" : "Copper Ore"
-      },
-      {
-        "count" : 7,
-        "name" : "Iron Ore"
-      }
-    ],
-    "name" : "Stone Oven",
-    "purpose" : "Bakes bread, smelts ore and cooks preserves",
-    "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      1563,
-      3750,
-      7500
-    ],
-    "queueStartingSlots" : 3,
-    "recipes" : [
-      "Bread",
-      "Apple Preserves",
-      "Orange Preserves",
-      "Peach Preserves",
-      "Lemon Preserves",
-      "Banana Preserves",
-      "Copper Bar",
-      "Iron Bar",
-      "Gold Bar",
-      "Turnip Soup",
-      "Pumpkin Pie",
-      "Pineapple Preserves",
-      "Prickly Pear Preserves",
-      "Roasted Coffee"
-    ],
-    "stones" : 9,
-    "styles" : [
-
-    ],
-    "unlockLevel" : 17,
-    "width" : 3
   },
   {
     "animals" : "Pigs",
@@ -519,11 +530,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Pig Barn",
@@ -535,6 +546,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 17,
     "width" : 4
   },
@@ -563,11 +575,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Stable",
@@ -579,6 +591,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 18,
     "width" : 6
   },
@@ -604,11 +617,11 @@
       },
       {
         "count" : 20,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 9,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Woodwork Bench",
@@ -628,6 +641,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 18,
     "width" : 3
   },
@@ -653,11 +667,11 @@
       },
       {
         "count" : 20,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 9,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Tailor Table",
@@ -679,6 +693,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 19,
     "width" : 2
   },
@@ -704,15 +719,15 @@
       },
       {
         "count" : 20,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 9,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "DIY Crafting Table",
-    "purpose" : "Makes bricks, pots, polished gems and pickles",
+    "purpose" : "Makes bricks, pots and pickles",
     "queueMaxSlots" : 5,
     "queueSlotCosts" : [
       2125,
@@ -724,14 +739,13 @@
       "Bricks",
       "Bricks",
       "Empty Pot",
-      "Polished Ruby",
-      "Polished Sapphire",
       "Radish Pickles"
     ],
     "stones" : 12,
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 19,
     "width" : 2
   },
@@ -760,11 +774,11 @@
       },
       {
         "count" : 60,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 30,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Luxury Barn",
@@ -776,6 +790,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 19,
     "width" : 10
   },
@@ -801,11 +816,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Dairy",
@@ -825,6 +840,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 20,
     "width" : 3
   },
@@ -850,11 +866,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Cheese Cellar",
@@ -873,6 +889,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : true,
     "unlockLevel" : 20,
     "width" : 2
   },
@@ -898,11 +915,11 @@
       },
       {
         "count" : 24,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 12,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "name" : "Greenhouse",
@@ -914,6 +931,7 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 20,
     "width" : 3
   },
@@ -940,7 +958,38 @@
     "styles" : [
 
     ],
+    "takesCoal" : false,
     "unlockLevel" : 1,
     "width" : 2
+  },
+  {
+    "cost" : 120,
+    "height" : 2,
+    "icon" : {
+      "height" : 43,
+      "src" : "sprites/buildings/beehive.png",
+      "width" : 32
+    },
+    "id" : "beehive",
+    "limit" : 4,
+    "logs" : 10,
+    "materials" : [
+      {
+        "count" : 10,
+        "name" : "Logs"
+      }
+    ],
+    "name" : "Beehive",
+    "purpose" : "Bees make honey, faster near flowering crops",
+    "recipes" : [
+
+    ],
+    "stones" : 0,
+    "styles" : [
+
+    ],
+    "takesCoal" : false,
+    "unlockLevel" : 5,
+    "width" : 1
   }
 ]

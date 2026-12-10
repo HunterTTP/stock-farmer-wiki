@@ -143,181 +143,7 @@
         "value" : 2000
       }
     ],
-    "priceMultiple" : 2,
-    "questSeasons" : 38,
-    "questSeasonsPerBiome" : 2,
-    "quests" : [
-      {
-        "biome" : "Earth",
-        "icon" : {
-          "height" : 17,
-          "src" : "sprites/fish/copperveinbass.png",
-          "width" : 31
-        },
-        "id" : "copperveinbass",
-        "name" : "Copper-Vein Bass",
-        "rarity" : "Rare",
-        "seasons" : [
-          1,
-          2,
-          21,
-          22
-        ]
-      },
-      {
-        "biome" : "Water",
-        "icon" : {
-          "height" : 21,
-          "src" : "sprites/fish/abyssalangler.png",
-          "width" : 28
-        },
-        "id" : "abyssalangler",
-        "name" : "Abyssal Angler",
-        "rarity" : "Rare",
-        "seasons" : [
-          3,
-          4,
-          23,
-          24
-        ]
-      },
-      {
-        "biome" : "Slime",
-        "icon" : {
-          "height" : 32,
-          "src" : "sprites/fish/oozejelly.png",
-          "width" : 28
-        },
-        "id" : "oozejelly",
-        "name" : "Ooze Jelly",
-        "rarity" : "Epic",
-        "seasons" : [
-          5,
-          6,
-          25,
-          26
-        ]
-      },
-      {
-        "biome" : "Ice",
-        "icon" : {
-          "height" : 19,
-          "src" : "sprites/fish/aurorachar.png",
-          "width" : 32
-        },
-        "id" : "aurorachar",
-        "name" : "Aurora Char",
-        "rarity" : "Epic",
-        "seasons" : [
-          7,
-          8,
-          27,
-          28
-        ]
-      },
-      {
-        "biome" : "Eridium",
-        "icon" : {
-          "height" : 25,
-          "src" : "sprites/fish/violetray.png",
-          "width" : 32
-        },
-        "id" : "violetray",
-        "name" : "Violet Ray",
-        "rarity" : "Epic",
-        "seasons" : [
-          9,
-          10,
-          29,
-          30
-        ]
-      },
-      {
-        "biome" : "Radioactive",
-        "icon" : {
-          "height" : 14,
-          "src" : "sprites/fish/radgar.png",
-          "width" : 32
-        },
-        "id" : "radgar",
-        "name" : "Rad Gar",
-        "rarity" : "Epic",
-        "seasons" : [
-          11,
-          12,
-          31,
-          32
-        ]
-      },
-      {
-        "biome" : "Lava",
-        "icon" : {
-          "height" : 20,
-          "src" : "sprites/fish/embertrout.png",
-          "width" : 32
-        },
-        "id" : "embertrout",
-        "name" : "Ember Trout",
-        "rarity" : "Legendary",
-        "seasons" : [
-          13,
-          14,
-          33,
-          34
-        ]
-      },
-      {
-        "biome" : "Prism",
-        "icon" : {
-          "height" : 23,
-          "src" : "sprites/fish/rainbowprismfish.png",
-          "width" : 31
-        },
-        "id" : "rainbowprismfish",
-        "name" : "Rainbow Prismfish",
-        "rarity" : "Legendary",
-        "seasons" : [
-          15,
-          16,
-          35,
-          36
-        ]
-      },
-      {
-        "biome" : "Circuit",
-        "icon" : {
-          "height" : 18,
-          "src" : "sprites/fish/lasermarlin.png",
-          "width" : 32
-        },
-        "id" : "lasermarlin",
-        "name" : "Laser Marlin",
-        "rarity" : "Legendary",
-        "seasons" : [
-          17,
-          18,
-          37,
-          38
-        ]
-      },
-      {
-        "biome" : "Space",
-        "icon" : {
-          "height" : 18,
-          "src" : "sprites/fish/abyssgulper.png",
-          "width" : 29
-        },
-        "id" : "abyssgulper",
-        "name" : "Abyss Gulper",
-        "rarity" : "Legendary",
-        "seasons" : [
-          19,
-          20
-        ]
-      }
-    ],
-    "streamWaitHours" : 8,
-    "streamWaitSeconds" : 28800
+    "priceMultiple" : 2
   },
   "contest" : {
     "commonDoubleBackOddsDenominator" : 5,
@@ -1019,71 +845,71 @@
   },
   "stars" : {
     "averagePricePercentByRodLevel" : [
-      107,
-      109.8,
-      112.6,
-      115.4
+      127.9,
+      131.8,
+      135.3,
+      139.5
     ],
     "lowestPricePercent" : 80,
     "lowestSizeFactor" : 0.8,
     "mostStars" : 5,
     "rows" : [
       {
-        "oldWeightHeavierThan" : "Less than 35%",
+        "oldWeightHeavierThan" : "Less than 8%",
         "priceFactor" : 0.8,
         "shareByRodLevel" : [
-          "35%",
-          "31%",
-          "27%",
-          "23%"
+          "8%",
+          "6%",
+          "5%",
+          "4%"
         ],
         "sizeFactor" : 0.8,
         "stars" : 1
       },
       {
-        "oldWeightHeavierThan" : "35% to 65%",
+        "oldWeightHeavierThan" : "8% to 28%",
         "priceFactor" : 1,
         "shareByRodLevel" : [
-          "30%",
-          "30%",
-          "30%",
-          "30%"
+          "20%",
+          "17%",
+          "14%",
+          "11%"
         ],
         "sizeFactor" : 0.9,
         "stars" : 2
       },
       {
-        "oldWeightHeavierThan" : "65% to 85%",
+        "oldWeightHeavierThan" : "28% to 66%",
         "priceFactor" : 1.25,
         "shareByRodLevel" : [
-          "20%",
-          "22%",
-          "24%",
-          "26%"
+          "38%",
+          "38%",
+          "37%",
+          "35%"
         ],
         "sizeFactor" : 1,
         "stars" : 3
       },
       {
-        "oldWeightHeavierThan" : "85% to 97%",
+        "oldWeightHeavierThan" : "66% to 94%",
         "priceFactor" : 1.5,
         "shareByRodLevel" : [
-          "12%",
-          "13%",
-          "14%",
-          "15%"
+          "28%",
+          "31%",
+          "34%",
+          "37%"
         ],
         "sizeFactor" : 1.1,
         "stars" : 4
       },
       {
-        "oldWeightHeavierThan" : "97% or more",
+        "oldWeightHeavierThan" : "94% or more",
         "priceFactor" : 2,
         "shareByRodLevel" : [
-          "3%",
-          "4%",
-          "5%",
-          "6%"
+          "6%",
+          "8%",
+          "10%",
+          "13%"
         ],
         "sizeFactor" : 1.2,
         "stars" : 5

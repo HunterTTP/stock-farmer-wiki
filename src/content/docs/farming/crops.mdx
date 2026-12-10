@@ -31,10 +31,10 @@ Every crop's numbers follow from its place in the unlock order.
 | Seed price (Potato on) | Half the sale price, so a harvest pays back <Fact path="world.cropEconomy.rewardPerSeedMultiplier" /> times the seed |
 | Grow time (Potato to Blackberry) | Potato takes <Fact path="world.cropEconomy.potatoGrowSeconds" as="duration" />. Each crop after it takes about <Fact path="world.cropEconomy.growTimeStep" /> times as long as the one before, up to <Fact path="world.cropEconomy.slowestGrowSeconds" as="duration" /> for Blackberry |
 | Grow time (Blackberry on) | <Fact path="world.cropEconomy.slowestGrowSeconds" as="duration" /> for every crop |
-| Gold per minute of growing | <Fact path="world.cropEconomy.earningsStepPercent" />% more than the crop before, up to <Fact path="world.cropEconomy.lastFullGrowthCrop" />. <Fact path="world.cropEconomy.lateEarningsStepPercent" />% more for each crop after <Fact path="world.cropEconomy.lastFullGrowthCrop" /> |
+| Money per minute of growing | <Fact path="world.cropEconomy.earningsStepPercent" />% more than the crop before, up to <Fact path="world.cropEconomy.lastFullGrowthCrop" />. <Fact path="world.cropEconomy.lateEarningsStepPercent" />% more for each crop after <Fact path="world.cropEconomy.lastFullGrowthCrop" /> |
 | XP | Unlock level plus one (Wheat 1, Carrot 3, Potato 4), whatever the grow time |
 
-Prices are rounded to whole silver, so the earliest crops sit a little off the <Fact path="world.cropEconomy.earningsStepPercent" />% step.
+Prices are rounded to whole cents, so the earliest crops sit a little off the <Fact path="world.cropEconomy.earningsStepPercent" />% step.
 
 ## Planting
 
@@ -67,7 +67,7 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 - With the Scythe on Sell the crop sells at once and needs no storage room. On Store it goes to [Storage](../../storage-and-selling/), which needs one free slot.
 - A Scythe upgrade gives a chance of a second crop from the tile (see [Tools](../../tools/)). The second crop earns no XP and is only taken if it fits in Storage.
 - The [Tractor](../../buildings/tractor/) can harvest ripe crops for you.
-- Destroying a crop removes it for no gold or XP. The seed cost is not refunded, and fertilizer on the tile stays for the next crop.
+- Destroying a crop removes it for no money or XP. The seed cost is not refunded, and fertilizer on the tile stays for the next crop.
 
 ## Animals and pets
 

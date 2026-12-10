@@ -1,47 +1,50 @@
 ---
 title: Trees, Logs and Stones
-description: How many logs each wild tree gives, how many Axe passes it takes, what logs and stones are for, and how wild trees grow and spread overnight.
+description: How many logs each tree gives, how many Axe passes it takes, what logs and stones are for, and why wild trees stay fixed on the farm.
 sidebar:
   order: 4
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Wild trees are felled with the Axe for logs, and rocks are broken with the Pickaxe for stones (see [Mining](../mining/)). Logs and stones sell for 10 silver each. Buildings and many decorations need them from [Storage](../../storage-and-selling/) as well as gold.
+Wild trees are felled with the Axe for logs, and rocks are broken with the Pickaxe for stones (see [Mining](../mining/)). Logs and stones sell for $0.10 each. Buildings and many decorations need them from [Storage](../../storage-and-selling/) as well as money.
 
 ## Wild trees
 
-Wild trees are Pines and Oaks in four sizes: Small, Medium, Big and Huge. Each stands on the one tile under its trunk, and its picture rises above it.
+Wild trees are Pines, Oaks and Maples in four sizes: Small, Medium, Big and Huge. New farms grow about 57% Oaks, 33% Maples and 10% Pines, and the [Forest](../../world/forest/) 72 Oaks, 14 Maples and 10 Pines. Each stands on the one tile under its trunk, and its picture rises above it.
+
+- A new farm starts with about <Fact path="world.newFarm.trees" /> wild trees, with smaller yields: <Fact path="terrain.trees.pine-small.quotaLogsWhenWild" /> logs for Small, <Fact path="terrain.trees.pine-medium.quotaLogsWhenWild" /> for Medium, <Fact path="terrain.trees.pine-big.quotaLogsWhenWild" /> for Big and <Fact path="terrain.trees.pine-huge.quotaLogsWhenWild" /> for Huge.
+- Together they hold about 1,380 logs, not enough for every building. The rest comes from the [Forest](../../world/forest/), planted trees and seeds that plant themselves.
+- Existing farms and the [Forest](../../world/forest/) give the standard wild yields below.
 
 <DataTable name="trees" where="wild" is="true" columns="Tree,Logs from a wild one" />
 
-| Axe level | Passes for each tree | Extra logs |
-| --- | --- | --- |
-| 1 | 3 Small, 7 Medium, 15 Big, 30 Huge | None |
-| 2 | Half as many, rounded up | 1 more from each wild tree |
-| 3 | One | 1 more from each wild tree |
-| 4 | One | 2 more from each wild tree |
+Every tree has full health by size: <Fact path="terrain.trees.pine-small.swings" /> Small, <Fact path="terrain.trees.pine-medium.swings" /> Medium, <Fact path="terrain.trees.pine-big.swings" /> Big and <Fact path="terrain.trees.pine-huge.swings" /> Huge, shown in full on its counter (such as 4/10). A Level 1 Axe deals 1 damage per swing, so a Huge tree takes <Fact path="terrain.trees.pine-huge.swings" /> swings.
 
-- One pass is one stroke across any part of the tree's picture, leaves included. Lift your finger or leave the tree and come back for the next pass.
-- A tree falls only if Storage can hold all its logs. Otherwise it stays.
-- Any Axe fells any tree. The Axe levels up as it fells wild trees (see [Tools](../../tools/#tool-levels)).
+| Axe level | Damage per swing | Extra logs |
+| --- | --- | --- |
+| 1 | 1 | None |
+| 2 | 2 (half the swings, rounded up) | 1 more from each tree |
+| 3 | Full health (one swing) | 1 more from each tree |
+| 4 | Full health (one swing) | 2 more from each tree |
+
+- One swing is one tap or one stroke across any part of the tree's picture, leaves included. Lift your finger or leave the tree and come back for the next swing.
+- A tree falls only if Storage can hold all its logs (and its seed, when the seed cannot lie on the ground). Otherwise it stays.
+- Any Axe fells any tree. The Axe levels up as it fells trees (see [Tools](../../tools/#tool-levels)).
 - The Axe also takes a fence or a decoration down into Storage in one pass. It passes sprinklers by.
+
+The Forest is a room of wild trees that fills again every midnight (see [Forest](../../world/forest/)).
 
 ## Planted trees
 
-Trees you plant from the Decorate tool give no logs when felled, whatever their size, and never grow. See [Planted Trees](../../decorations/planted-trees/).
+Tree seeds planted from the Decorate tool (or from Storage) start as saplings and grow into a full Pine, Oak or Maple after 1 real hour, then keep that size. Once grown, they give the same logs as a wild tree of their size when felled, and every felled tree drops one seed (see [Pinecones](../pinecones/)). Chopping a sapling returns its seed to Storage with no logs. See [Planted Trees](../../decorations/planted-trees/).
 
 ## Logs and stones
 
-- Logs and stones sell for 10 silver each from Storage. They cannot be trashed, since anything that can be sold is sold instead.
+- Logs and stones sell for $0.10 each from Storage. They cannot be trashed, since anything that can be sold is sold instead.
 - Buildings and decorations take them when placed, and destroying one returns <Fact path="terrain.refundPercent" />% of them (see [Buildings](../../buildings/#destroying)).
 - The tutorial's Pet House step adds small pines, small rocks or a Copper Vein near you if the farm has none of the first-level kind to gather.
 
 ## Overnight
 
-The midnight wave grows wild trees and brings new ones. See [Wild Growth](../../world/wild-growth/).
-
-- Each wild tree smaller than Huge has a 1 in <Fact path="world.wildGrowth.growthOddsDenominator" /> chance each night to grow one size, if the bigger tree's picture has bare grass to spread over.
-- New wild trees appear on empty grass anywhere outside the clearing around the starting farmland and the <Fact path="world.newFarm.caveMouthClearingTiles" /> tiles in front of the cave entrance, until the farm has <Fact path="world.wildGrowth.treeCap" /> wild trees.
-- A farm short of trees, or with too few logs in Storage for its next buildings, gets more of them.
-- Trees you planted never grow and do not count toward the limit.
+Wild trees on the farm stay as they are overnight: they never grow a size or appear on their own at midnight. For more logs after your farm's trees are felled, visit the [Forest](../../world/forest/), which refills with <Fact path="world.forest.trees" /> trees every midnight (see [Wild Growth](../../world/wild-growth/)).

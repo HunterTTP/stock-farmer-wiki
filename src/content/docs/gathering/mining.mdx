@@ -1,13 +1,13 @@
 ---
 title: Mining
-description: Rocks and ore veins, what each gives, how many passes the Pickaxe needs, the odds of each ore by level, and smelting ore into bars and cut gems.
+description: Rocks, the six ores, what each gives, how many passes the Pickaxe needs, and smelting Copper, Iron and Gold into bars at the Stone Oven.
 sidebar:
   order: 3
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Pickaxe, one of the [Harvest implements](../../tools/), breaks rocks into stones and mines ore veins for ore. Stones and ore go into [Storage](../../storage-and-selling/). Any Pickaxe breaks any rock and mines any vein. Ore is also sold in the [Market Stand](../../quests/#supplies) and mined from big veins in the [Cave](../../world/cave/), the only place Rough Diamond comes from. From level <Fact path="quests.questBoard.miningFromLevel" />, Mining quests on the [Quest Board](../../quests/#order-sizes) ask for Stone and ore.
+The Pickaxe, one of the [Harvest implements](../../tools/), breaks rocks into stones and mines ore veins for ore. Stones and ore go into [Storage](../../storage-and-selling/). Any Pickaxe breaks any rock and mines any vein. Ore is also mined from veins in the [Cave](../../world/cave/). From level <Fact path="quests.questBoard.miningFromLevel" />, Cave quests on the [Quest Board](../../quests/#quest-sizes) ask for Stone and ore.
 
 ![Rocks and ore veins standing on the grass](../../../assets/gathering/rocks-and-veins.webp)
 
@@ -17,64 +17,80 @@ Every rock and vein stands on one tile and blocks buildings, fences, trees and a
 
 <DataTable name="rocks" />
 
-- Stones sell for 10 silver each and are used for building (see [Buildings](../../buildings/)). Ore sells, is used for building and upgrades (Copper and Iron Ore), and is made into bars and cut gems.
-- A Small Iron Vein gives half an Iron Vein's ore, rounded up. Half of all new Iron Veins are small.
-- Rocks you place with the Decorate tool give nothing when broken and never grow.
+- Stones sell for $0.10 each and are used for building (see [Buildings](../../buildings/)).
+- No wild rock or vein gives more than <Fact path="mining.mostPerBreak" /> stones or ore as its base drop on any farm. Pickaxe upgrade extras add on top for wild plain rocks and can take a break above <Fact path="mining.mostPerBreak" />.
+- Existing farms from before the rework keep their standing rocks and veins. Medium rocks give <Fact path="mining.rocks.medium.oldFarmGives" /> stones instead of <Fact path="mining.rocks.medium.gives" />, while Big rocks and Copper Veins cap at <Fact path="mining.mostPerBreak" />. Coal Veins give <Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" /> Coal on every farm.
+- Rocks you place with the Decorate tool give nothing when broken.
 
 ## Breaking a rock
 
-One pass is one stroke across a rock or vein. Lift your finger, or leave the tile and come back, for the next pass.
+Every rock and vein has health shown in full on its counter (such as 4/15). On the farm, each pass of a Level 1 Pickaxe deals 1 damage (Copper and Coal Veins take <Fact path="mining.rocks.copper.hits" /> passes). One swing is one tap or one stroke across the rock or vein; lift your finger, or leave the tile and come back, for the next swing.
 
-| Pickaxe level | Passes for each rock or vein | Extra stones |
+| Pickaxe level | Damage per swing | Extra stones |
 | --- | --- | --- |
-| 1 | One for each stone or piece of ore it gives | None |
-| 2 | Half as many, rounded up | 1 more from each wild plain rock |
-| 3 | One | 2 more from each wild plain rock |
+| 1 | 1 | None |
+| 2 | 2 (half the swings, rounded up) | 1 more from each wild plain rock |
+| 3 | Full health (one swing) | 2 more from each wild plain rock |
+| 4 | Full health (one swing) | 3 more from each wild plain rock |
 
-- Extra stones come only from wild plain rocks. A vein always gives its usual ore.
-- A rock breaks only if Storage can hold everything it gives. Otherwise it stays.
-- Starting on another rock drops the passes counted on the first.
+- Extra stones from Pickaxe levels apply only to wild plain rocks, added on top of the <Fact path="mining.mostPerBreak" />-stone base cap (so a Big rock gives up to 13 stones with a Level 4 Pickaxe). A vein always gives its usual ore.
+- A rock breaks only if Storage can hold everything it gives (unless the Pickaxe is set to Sell). Otherwise it stays.
+- Starting on another rock drops the damage counted on the first.
 - The Pickaxe levels up as it breaks wild rocks and veins, and rocks and veins in the Cave (see [Tools](../../tools/#tool-levels)).
-- In the Cave, a higher Pickaxe level does more damage with each swing instead (see [Cave](../../world/cave/#mining)).
+- In the Cave, each swing deals damage equal to the Pickaxe's level (1 to 4; see [Cave](../../world/cave/#mining)).
 
-## Ore
+## The six ores
+
+The six ores, from common to rare, are Coal, Copper, Iron, Gold, Diamond and Eridium.
 
 <DataTable name="ores" columns="Ore,Vein,Pieces per vein,Each sells for" />
 
-### Odds of each ore
+- **Raw metals:** Copper, Iron and Gold are mined raw (Raw Copper, Raw Iron, Raw Gold) and smelted into bars at the Stone Oven.
+- **Final items:** Coal, Diamond and Eridium come out ready to use or sell.
+- **Coal** fuels the Tractor and every workshop (see [Workshops](../../buildings/workshops/#coal-fuel)), and crafts Lanterns.
+- **Raw Copper** is used for the Pet House, the Stone Oven, sprinklers and all metal decorations.
+- **Copper Bars and Iron Bars** are used for buildings and upgrades from level 10 up.
+- **Gold, Diamond and Eridium** are sold for money or asked for by quests.
 
-New veins come with the [midnight wave](../../world/wild-growth/). Each one's ore is drawn by these shares, which shift toward the rarer ores as you near the level where each ore becomes useful:
+### Where each ore comes from
 
-<DataTable name="ore-shares" />
+| Ore | On a new farm | In the Cave |
+| --- | --- | --- |
+| Coal | <Fact path="mining.newMap.coalVeins" /> Coal Veins (<Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" /> each, <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> total) | <Fact path="cave.veinOres.coal.biome" /> to Slime (levels 1 to 15): <Fact path="cave.coalDropMin" /> to <Fact path="cave.coalDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 3 |
+| Raw Copper | <Fact path="mining.newMap.copperVeins" /> Copper Veins (<Fact path="mining.ores.copper.piecesPerVein" /> each, <Fact path="mining.newMap.totalCopper" /> total) | <Fact path="cave.veinOres.copper.biome" /> and Water (levels 1 to 10): <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 5 |
+| Raw Iron | None | <Fact path="cave.veinOres.iron.biome" /> to Ice (levels <Fact path="cave.veinOres.iron.firstLevel" /> to 20), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Raw Gold | None | <Fact path="cave.veinOres.gold.biome" /> to Radioactive (levels <Fact path="cave.veinOres.gold.firstLevel" /> to 30), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Diamond | None | <Fact path="cave.veinOres.diamond.biome" /> to Prism (levels <Fact path="cave.veinOres.diamond.firstLevel" /> to 40), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Eridium | None | <Fact path="cave.veinOres.eridium.biome" /> to Space (levels <Fact path="cave.veinOres.eridium.firstLevel" /> to 50), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
 
-> Share of a rarer ore = its full share × (<Fact path="mining.rareOreFloor" /> + <Fact path="mining.rareOreGain" /> × progress), where progress runs evenly from 0 at level 1 to 1 at the level it first becomes useful (level 12 for Iron, level <Fact path="mining.processingLevel" /> for Gold, and level <Fact path="recipes.polishedRuby.unlockLevel" /> for Rough Ruby and Rough Sapphire). Copper takes the rest.
+- Every reached Cave level refills its rocks and veins at each midnight (see [Cave](../../world/cave/#midnight-refill)).
+- After a farm's first <Fact path="mining.newMap.totalCopper" /> Raw Copper and <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> Coal, further Copper and Coal come from the Cave.
+- Iron, Gold, Diamond and Eridium come only from the Cave.
 
-These are the base shares. The night then favors an ore the farm has few veins of, and any ore Storage is short of for upcoming buildings (at least a vein's worth of Copper Ore; see [Wild Growth](../../world/wild-growth/#what-the-farm-is-short-of)).
+### Smelting bars
 
-### Bars and cut gems
+Copper, Iron and Gold are smelted into bars in a Stone Oven from level <Fact path="mining.processingLevel" />. See [Crafting](../../crafting/).
 
-Bars are smelted in a Stone Oven from level <Fact path="mining.processingLevel" />. Rough gems are cut at a DIY Crafting Table (unlocks at level <Fact path="buildings.diyTable.unlockLevel" />) from level <Fact path="recipes.polishedRuby.unlockLevel" />. See [Crafting](../../crafting/).
+<DataTable name="ores" where="madeAt" is="Stone Oven" columns="Ore,Made into,Where,Recipe,Sells for" />
 
-<DataTable name="ores" columns="Ore,Made into,Where,Recipe,Sells for" />
-
-A bar or cut gem sells for <Fact path="mining.artisanOreMultiplier" /> times the ore that goes into it.
+- Each bar takes 1 Raw ore and <Fact path="mining.coalPerRun" /> Coal and finishes in <Fact path="mining.smeltSeconds" as="duration" />.
+- One Stone Oven queue slot smelts up to <Fact path="mining.smeltMaxBatch" /> bars of one metal together (fewer if less ore is held), burning 1 Coal as each bar begins.
+- A bar sells for <Fact path="mining.artisanOreMultiplier" /> times the price of one piece of its raw ore.
 
 ## A new farm's rocks and veins
 
-| | Value |
+| | Starting stock |
 | --- | --- |
-| Rocks scattered | <Fact path="mining.rocksOnANewMap.min" /> to <Fact path="mining.rocksOnANewMap.max" />, thinly over the whole map, away from the starting farmland |
-| Rock sizes | Small <Fact path="mining.newMap.smallRockPercent" />%, Medium <Fact path="mining.newMap.mediumRockPercent" />%, Big <Fact path="mining.newMap.bigRockPercent" />% |
-| Veins | <Fact path="mining.veinsOnANewMap.min" /> to <Fact path="mining.veinsOnANewMap.max" />, made from some of those rocks |
-| Sure veins | <Fact path="mining.newMap.sureVeinsSummary" />, at random spots |
-| Other veins | Copper or Iron, half and half |
-| Stones | At least <Fact path="mining.newMap.minStones" /> in the plain rocks: rocks grow a size at random until there are |
+| Plain rocks | <Fact path="mining.newMap.plainRocks" /> (<Fact path="mining.newMap.smallRocks" /> Small, <Fact path="mining.newMap.mediumRocks" /> Medium, <Fact path="mining.newMap.bigRocks" /> Big), giving <Fact path="mining.newMap.totalStones" /> stones before Pickaxe extras |
+| Copper Veins | <Fact path="mining.newMap.copperVeins" />, giving <Fact path="mining.newMap.totalCopper" /> Raw Copper in all (one stands near the start for the tutorial) |
+| Coal Veins | <Fact path="mining.newMap.coalVeins" />, each giving <Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" /> Coal (<Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> in all) |
+| Iron, Gold, Diamond, Eridium veins | None (mined in the Cave) |
 
-Between them, a new farm's rocks hold enough stones to build every building and decoration once, with a fifth to spare, and its sure veins cover early Copper builds and the first Iron building. Gold only comes later, with the midnight wave, Market Stand supplies or the Cave's big veins.
+A new farm supplies the first <Fact path="mining.newMap.totalCopper" /> Raw Copper and <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> Coal, plus <Fact path="mining.newMap.totalStones" /> starting stones. Further Stone, Raw Copper, Coal and all rarer ores come from the [Cave](../../world/cave/). Wild rocks, trees and veins never spawn or grow overnight on any farm (see [Wild Growth](../../world/wild-growth/)).
 
-A vein a Mining quest needs is guaranteed within about 2 farm days: if none of that ore is on the farm, the next midnight wave grows one (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)).
+## Older farms
 
-## Overnight
-
-- Each night every wild Small or Medium rock and every Small Iron Vein has a 1 in <Fact path="world.wildGrowth.growthOddsDenominator" /> chance to grow one size. Other veins stay as they are.
-- New rocks and veins appear up to the farm's limits: <Fact path="world.wildGrowth.rockCap" /> wild plain rocks and <Fact path="world.wildGrowth.veinCap" /> wild veins. See [Wild Growth](../../world/wild-growth/).
+- Existing farms keep the rocks and veins standing on their map. Every wild rock and vein caps its base drop at <Fact path="mining.mostPerBreak" /> (Big rocks and Copper Veins give <Fact path="mining.mostPerBreak" />, Coal Veins <Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" />; Medium rocks give <Fact path="mining.rocks.medium.oldFarmGives" />), with Pickaxe upgrade extras added on top for plain rocks.
+- Older farms from before the rework receive up to <Fact path="mining.newMap.oldSaveCoalVeins" /> Coal Veins on open grass once on load.
+- Saved Ruby and Polished Ruby become Diamond (1 for 1). Saved Sapphire, Polished Sapphire and old Rough Diamond become Eridium (1 for 1).
+- Placed Ruby and Sapphire veins become Diamond and Eridium veins until mined.

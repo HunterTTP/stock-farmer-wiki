@@ -7,24 +7,25 @@ sidebar:
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 
-[Workshops](../buildings/workshops/) turn goods from storage into goods worth more. A recipe takes a number of one ingredient and gives one or more of its product after a set time.
+[Workshops](../buildings/workshops/) turn goods from storage into goods worth more. A recipe takes a number of one ingredient, or of two for the few made with Honey, and gives one or more of its product after a set time.
 
 ## All recipes
 
 <DataTable name="recipes" />
 
 - **From** is taken from Storage when the batch starts.
+- **Coal** fuels every run: <Fact path="mining.coalPerRun" /> Coal from the workshop's Coal slot per recipe run (for smelting, 1 Coal per bar).
 - **Each sells for** is the sale price of one item made.
-- **Unlock level** is the level of the workshop or of the crop that goes in, whichever is higher. Bars open at level <Fact path="mining.processingLevel" />.
-- Collect finished goods with the Bucket. Batch rules are on [Workshops](../buildings/workshops/).
+- **Unlock level** is the level of the workshop or of the crop that goes in, whichever is higher. Bars open with the Stone Oven at level <Fact path="mining.processingLevel" />, and Stone Oven food recipes open from level <Fact path="mining.stoneOvenFoodLevel" />.
+- Collect finished goods with the Bucket. Batch and Coal slot rules are on [Workshops](../buildings/workshops/).
 
 ## How artisan goods are priced
 
 Flour, Bread, Planks, Cloth, Bricks and Cheese have set prices. Every other good is an artisan good, and its price comes from what goes into it:
 
-> Artisan good price = sale price of one ingredient × number that go in × <Fact path="mining.artisanStandardMultiplier" />, rounded to whole silver
+> Artisan good price = sale price of one ingredient × number that go in × <Fact path="mining.artisanStandardMultiplier" />, rounded to whole cents
 
-- A bar or a polished gem uses <Fact path="mining.artisanOreMultiplier" /> in place of <Fact path="mining.artisanStandardMultiplier" />, since ore is scarce.
+- A bar uses <Fact path="mining.artisanOreMultiplier" /> in place of <Fact path="mining.artisanStandardMultiplier" />.
 - Recipes that make two items (Bread, Bricks, Cloth from Cotton) have set prices. Fertilizer made by Compost and an Empty Pot made from Mud sell for what they always do.
 - A workshop recipe earns no XP. Its profit is the gap between the good's price and its ingredients'.
 
@@ -33,7 +34,7 @@ Worked examples:
 | Good | Calculation |
 | --- | --- |
 | Pumpkin Pie | <Fact path="recipes.pumpkinPie.inputCount" /> Pumpkins at <Fact path="crops.pumpkin.sellValue" as="money" /> each, times 1.5, is <Fact path="recipes.pumpkinPie.outputValue" as="money" /> |
-| Copper Bar | <Fact path="recipes.copperBar.inputCount" /> Copper Ore at <Fact path="mining.ores.copper.value" as="money" /> each, times 2, is <Fact path="recipes.copperBar.outputValue" as="money" /> |
+| Copper Bar | <Fact path="recipes.copperBar.inputCount" /> Raw Copper at <Fact path="mining.ores.copper.value" as="money" /> each, times <Fact path="mining.artisanOreMultiplier" />, is <Fact path="recipes.copperBar.outputValue" as="money" /> |
 
 ## Grain Machine
 
@@ -43,12 +44,14 @@ Mills wheat into flour, presses fruit into juice and turns Mud into Fertilizer (
 
 ## Stone Oven
 
-Bakes bread, cooks fruit and vegetables, roasts coffee and smelts ore into bars.
+Smelts raw copper, iron and gold into bars (from level <Fact path="mining.processingLevel" />, up to <Fact path="mining.smeltMaxBatch" /> bars per queue slot, <Fact path="mining.smeltSeconds" as="duration" /> per bar), and bakes bread, cooks fruit and vegetables and roasts coffee (from level <Fact path="mining.stoneOvenFoodLevel" />).
 
 <DataTable name="recipes" where="building" is="Stone Oven" />
 
 - Preserves take baskets from fruit trees.
 - Bars take ore from [Mining](../gathering/mining/).
+- Honey from Honeycomb takes Honeycomb from a [Beehive](../buildings/beehive/).
+- Pumpkin Pie (with Honey) and Banana Preserves (with Honey) take one Honey in place of one Pumpkin or Banana Basket. They are in the table above beside the plain recipes.
 
 ## Woodwork Bench
 
@@ -66,7 +69,7 @@ Spins wool, rabbit fur and cotton into cloth and cloth into fine cloth.
 
 ## DIY Crafting Table
 
-Makes bricks from stones or Mud, an Empty Pot from Mud, polished gems from rough gems and pickles from radishes.
+Makes bricks from stones or Mud, an Empty Pot from Mud and pickles from radishes.
 
 <DataTable name="recipes" where="building" is="DIY Crafting Table" />
 

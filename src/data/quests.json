@@ -1,47 +1,5 @@
 {
-  "cropDrawWeight" : 1,
-  "effort" : [
-    {
-      "effort" : "Amount ÷ harvest base × (1 + the crop's grow minutes ÷ 10)",
-      "part" : "Harvest"
-    },
-    {
-      "effort" : "Batches × (1 + the first recipe's minutes ÷ 5)",
-      "part" : "Workshop"
-    },
-    {
-      "effort" : "Feedings ÷ 10",
-      "part" : "Feed favorites"
-    },
-    {
-      "effort" : "Eggs × 0.25, other produce × 0.375, ore pieces × 1, bars or cut gems × 4",
-      "part" : "Collect"
-    },
-    {
-      "effort" : "Trees ÷ 4",
-      "part" : "Plant trees"
-    },
-    {
-      "effort" : "2.5",
-      "part" : "Stock profit"
-    }
-  ],
-  "eggQuestLevel" : 5,
-  "harvestBaseMin" : 8,
-  "harvestCropLevelLag" : 3,
-  "harvestFieldDivisor" : 5,
-  "harvestLargeMultiplier" : 3,
-  "largeRewardMaxPercent" : 20,
-  "largeRewardMinPercent" : 8,
-  "lateFromLevel" : 10,
-  "lateLargeRewardMaxPercent" : 16.5,
-  "lateLargeRewardMinPercent" : 8.5,
-  "lateSmallRewardMaxPercent" : 6,
-  "lateSmallRewardMinPercent" : 2,
   "marketStandLevel" : 7,
-  "marketStandQuests" : 4,
-  "mostCropsAsked" : 100,
-  "nonCropDrawWeight" : 2,
   "oreQuestsFromLevel" : 24,
   "questBoard" : {
     "animalsFromLevel" : 5,
@@ -50,10 +8,204 @@
       "Animals",
       "Fishing",
       "Crafting",
-      "Mining",
+      "Cave",
       "Environment",
       "Bonus"
     ],
+    "caveBiomes" : 10,
+    "caveQuests" : [
+      {
+        "animal" : "Chicken",
+        "animalIcon" : {
+          "height" : 14,
+          "src" : "sprites/chickens/hen-brown.png",
+          "width" : 12
+        },
+        "biome" : "Earth",
+        "building" : "Chicken Coop",
+        "buildingUnlockLevel" : 5,
+        "fish" : "Copper-Vein Bass",
+        "fishIcon" : {
+          "height" : 17,
+          "src" : "sprites/fish/copperveinbass.png",
+          "width" : 31
+        },
+        "fishRarity" : "Rare",
+        "id" : "earth"
+      },
+      {
+        "animal" : "Rabbit",
+        "animalIcon" : {
+          "height" : 16,
+          "src" : "sprites/animals/rabbit.png",
+          "width" : 18
+        },
+        "biome" : "Water",
+        "building" : "Rabbit Hutch",
+        "buildingUnlockLevel" : 10,
+        "fish" : "Abyssal Angler",
+        "fishIcon" : {
+          "height" : 21,
+          "src" : "sprites/fish/abyssalangler.png",
+          "width" : 28
+        },
+        "fishRarity" : "Rare",
+        "id" : "water"
+      },
+      {
+        "animal" : "Sheep",
+        "animalIcon" : {
+          "height" : 17,
+          "src" : "sprites/animals/sheep.png",
+          "width" : 26
+        },
+        "biome" : "Slime",
+        "building" : "Sheep Barn",
+        "buildingUnlockLevel" : 13,
+        "fish" : "Ooze Jelly",
+        "fishIcon" : {
+          "height" : 32,
+          "src" : "sprites/fish/oozejelly.png",
+          "width" : 28
+        },
+        "fishRarity" : "Epic",
+        "id" : "slime"
+      },
+      {
+        "animal" : "Goat",
+        "animalIcon" : {
+          "height" : 26,
+          "src" : "sprites/animals/goat.png",
+          "width" : 27
+        },
+        "biome" : "Ice",
+        "building" : "Goat Barn",
+        "buildingUnlockLevel" : 15,
+        "fish" : "Aurora Char",
+        "fishIcon" : {
+          "height" : 19,
+          "src" : "sprites/fish/aurorachar.png",
+          "width" : 32
+        },
+        "fishRarity" : "Epic",
+        "id" : "ice"
+      },
+      {
+        "animal" : "Pig",
+        "animalIcon" : {
+          "height" : 16,
+          "src" : "sprites/animals/pig.png",
+          "width" : 27
+        },
+        "biome" : "Eridium",
+        "building" : "Pig Barn",
+        "buildingUnlockLevel" : 17,
+        "fish" : "Violet Ray",
+        "fishIcon" : {
+          "height" : 25,
+          "src" : "sprites/fish/violetray.png",
+          "width" : 32
+        },
+        "fishRarity" : "Epic",
+        "id" : "eridium"
+      },
+      {
+        "animal" : "Donkey",
+        "animalIcon" : {
+          "height" : 25,
+          "src" : "sprites/animals/donkey.png",
+          "width" : 36
+        },
+        "biome" : "Radioactive",
+        "building" : "Stable",
+        "buildingUnlockLevel" : 18,
+        "fish" : "Rad Gar",
+        "fishIcon" : {
+          "height" : 14,
+          "src" : "sprites/fish/radgar.png",
+          "width" : 32
+        },
+        "fishRarity" : "Epic",
+        "id" : "radioactive"
+      },
+      {
+        "animal" : "Cow",
+        "animalIcon" : {
+          "height" : 27,
+          "src" : "sprites/animals/cow.png",
+          "width" : 45
+        },
+        "biome" : "Lava",
+        "building" : "Luxury Barn",
+        "buildingUnlockLevel" : 19,
+        "fish" : "Ember Trout",
+        "fishIcon" : {
+          "height" : 20,
+          "src" : "sprites/fish/embertrout.png",
+          "width" : 32
+        },
+        "fishRarity" : "Legendary",
+        "id" : "lava"
+      },
+      {
+        "animal" : "Rabbit",
+        "animalIcon" : {
+          "height" : 16,
+          "src" : "sprites/animals/rabbit.png",
+          "width" : 18
+        },
+        "biome" : "Prism",
+        "building" : "Rabbit Hutch",
+        "buildingUnlockLevel" : 10,
+        "fish" : "Rainbow Prismfish",
+        "fishIcon" : {
+          "height" : 23,
+          "src" : "sprites/fish/rainbowprismfish.png",
+          "width" : 31
+        },
+        "fishRarity" : "Legendary",
+        "id" : "prism"
+      },
+      {
+        "animal" : "Goat",
+        "animalIcon" : {
+          "height" : 26,
+          "src" : "sprites/animals/goat.png",
+          "width" : 27
+        },
+        "biome" : "Circuit",
+        "building" : "Goat Barn",
+        "buildingUnlockLevel" : 15,
+        "fish" : "Laser Marlin",
+        "fishIcon" : {
+          "height" : 18,
+          "src" : "sprites/fish/lasermarlin.png",
+          "width" : 32
+        },
+        "fishRarity" : "Legendary",
+        "id" : "circuit"
+      },
+      {
+        "animal" : "Cow",
+        "animalIcon" : {
+          "height" : 27,
+          "src" : "sprites/animals/cow.png",
+          "width" : 45
+        },
+        "biome" : "Space",
+        "building" : "Luxury Barn",
+        "buildingUnlockLevel" : 19,
+        "fish" : "Abyss Gulper",
+        "fishIcon" : {
+          "height" : 18,
+          "src" : "sprites/fish/abyssgulper.png",
+          "width" : 29
+        },
+        "fishRarity" : "Legendary",
+        "id" : "space"
+      }
+    ],
+    "caveSection" : "Cave",
     "craftingFromLevel" : 17,
     "environmentFromLevel" : 10,
     "fishingFromLevel" : 4,
@@ -64,55 +216,5 @@
     "miningFromLevel" : 8,
     "mostStoragePercentAsked" : 60,
     "stampsPerCrate" : 10
-  },
-  "questsToUpgrade" : 10,
-  "rewardSharePerEffortPercent" : 2,
-  "smallRewardMaxPercent" : 7,
-  "smallRewardMinPercent" : 1,
-  "stockEffort" : 2.5,
-  "stockLargeRewardPercent" : 8,
-  "stockLargeTargetPercent" : 0.6,
-  "stockQuestsFromLevel" : 13,
-  "stockSignificantFigures" : 2,
-  "stockSmallRewardPercent" : 5,
-  "stockSmallTargetPercent" : 0.2,
-  "targets" : [
-    {
-      "kind" : "Harvest",
-      "standard" : "A random amount from the base to 1.5 times the base",
-      "upgraded" : "3 times as much"
-    },
-    {
-      "kind" : "Workshop",
-      "standard" : "1 or 2 batches",
-      "upgraded" : "3 to 5 batches"
-    },
-    {
-      "kind" : "Feed favorites",
-      "standard" : "8 to 15",
-      "upgraded" : "25 to 40"
-    },
-    {
-      "kind" : "Collect produce",
-      "standard" : "3 to 6",
-      "upgraded" : "10 to 16"
-    },
-    {
-      "kind" : "Collect ore",
-      "standard" : "3 to 5 pieces",
-      "upgraded" : "6 to 9 pieces"
-    },
-    {
-      "kind" : "Collect bars or cut gems",
-      "standard" : "1 or 2",
-      "upgraded" : "2 or 3"
-    },
-    {
-      "kind" : "Plant trees",
-      "standard" : "2 to 4",
-      "upgraded" : "6 to 9"
-    }
-  ],
-  "upgradeCost" : 10000,
-  "upgradedQuests" : 6
+  }
 }

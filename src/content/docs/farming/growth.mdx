@@ -11,9 +11,10 @@ A crop starts growing when it is planted and takes its grow time from the [crops
 
 ## Real time
 
-- Crops grow while the game is closed too, but only for the first <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, however long it is (see [Time away](../../world/day-and-night/#time-away)).
+- Crops grow while the game is closed too, for the whole time away (see [Time away](../../world/day-and-night/#time-away)).
 - Seasons and the time of day never change grow time.
-- [Fruit trees](../fruit-trees/) grow the same way, except that they ripen on through the whole time the game is closed. They start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
+- [Fruit trees](../fruit-trees/) grow the same way. They start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
+- Planted [tree saplings](../../decorations/planted-trees/#saplings) also grow in real time, open or closed, taking 1 real hour to become a full Pine, Oak or Maple. Sleeping, watering, fertilizer, Scarecrows and the Greenhouse do not speed them up.
 
 ## Boosts
 
@@ -66,7 +67,7 @@ Hungry chickens and farm animals out in the open eat ripe crops (see [Feeding](.
 | Reach | The nearest ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles, counting diagonals, that it can walk to |
 
 - The animal walks to the crop and eats it as soon as it stands on it.
-- The eaten crop gives no gold or XP and counts toward no quest. The farmland stays and its fertilizer is gone.
+- The eaten crop gives no money or XP and counts toward no quest. The farmland stays and its fertilizer is gone.
 - The crop feeds the animal for <Fact path="animals.hunger.fedSeconds" as="duration" />, so it leaves crops alone for that time.
 - Animals never cross a fence to reach a crop, so a fenced field is safe (see [Fences and Paths](../../decorations/fences-and-paths/)). Harvest ripe crops near hungry animals to keep them.
 - It happens only while the game is open.

@@ -1,11 +1,87 @@
 [
   {
-    "building" : "Grain Machine",
+    "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
+      "height" : 15,
+      "src" : "sprites/goods/copperBar.png",
+      "width" : 29
+    },
+    "id" : "copperBar",
+    "input" : "Raw Copper",
+    "inputCount" : 1,
+    "inputIcon" : {
+      "height" : 24,
+      "src" : "sprites/ores/copper.png",
+      "width" : 24
+    },
+    "maxBatchSize" : 10,
+    "output" : "Copper Bar",
+    "outputCount" : 1,
+    "outputValue" : 7.2,
+    "seconds" : 12,
+    "unlockLevel" : 9,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "coal" : 1,
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 15,
+      "src" : "sprites/goods/ironBar.png",
+      "width" : 29
+    },
+    "id" : "ironBar",
+    "input" : "Raw Iron",
+    "inputCount" : 1,
+    "inputIcon" : {
+      "height" : 24,
+      "src" : "sprites/ores/iron.png",
+      "width" : 24
+    },
+    "maxBatchSize" : 10,
+    "output" : "Iron Bar",
+    "outputCount" : 1,
+    "outputValue" : 12,
+    "seconds" : 12,
+    "unlockLevel" : 9,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "coal" : 1,
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 15,
+      "src" : "sprites/goods/goldBar.png",
+      "width" : 29
+    },
+    "id" : "goldBar",
+    "input" : "Raw Gold",
+    "inputCount" : 1,
+    "inputIcon" : {
       "height" : 25,
+      "src" : "sprites/ores/gold.png",
+      "width" : 24
+    },
+    "maxBatchSize" : 10,
+    "output" : "Gold Bar",
+    "outputCount" : 1,
+    "outputValue" : 21.6,
+    "seconds" : 12,
+    "unlockLevel" : 9,
+    "xp" : 0
+  },
+  {
+    "building" : "Grain Machine",
+    "coal" : 1,
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 27,
       "src" : "sprites/goods/flour.png",
-      "width" : 22
+      "width" : 24
     },
     "id" : "grainMachine",
     "input" : "Wheat",
@@ -15,6 +91,7 @@
       "src" : "sprites/crops/wheat.png",
       "width" : 32
     },
+    "maxBatchSize" : 1,
     "output" : "Flour",
     "outputCount" : 1,
     "outputValue" : 8,
@@ -24,6 +101,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 2,
     "icon" : {
       "height" : 17,
@@ -34,10 +112,11 @@
     "input" : "Flour",
     "inputCount" : 3,
     "inputIcon" : {
-      "height" : 25,
+      "height" : 27,
       "src" : "sprites/goods/flour.png",
-      "width" : 22
+      "width" : 24
     },
+    "maxBatchSize" : 1,
     "output" : "Bread",
     "outputCount" : 2,
     "outputValue" : 20,
@@ -47,6 +126,7 @@
   },
   {
     "building" : "Grain Machine",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 8,
@@ -57,10 +137,11 @@
     "input" : "Mud",
     "inputCount" : 2,
     "inputIcon" : {
-      "height" : 41,
+      "height" : 23,
       "src" : "sprites/goods/mud.png",
-      "width" : 85
+      "width" : 27
     },
+    "maxBatchSize" : 1,
     "output" : "Fertilizer",
     "outputCount" : 6,
     "outputValue" : 5,
@@ -70,6 +151,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -84,6 +166,7 @@
       "src" : "sprites/baskets/apple.png",
       "width" : 15
     },
+    "maxBatchSize" : 1,
     "output" : "Apple Preserves",
     "outputCount" : 1,
     "outputValue" : 4.68,
@@ -93,6 +176,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -107,6 +191,7 @@
       "src" : "sprites/baskets/orange.png",
       "width" : 16
     },
+    "maxBatchSize" : 1,
     "output" : "Orange Preserves",
     "outputCount" : 1,
     "outputValue" : 12.51,
@@ -116,6 +201,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -130,6 +216,7 @@
       "src" : "sprites/baskets/peach.png",
       "width" : 15
     },
+    "maxBatchSize" : 1,
     "output" : "Peach Preserves",
     "outputCount" : 1,
     "outputValue" : 33.75,
@@ -139,6 +226,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -153,6 +241,7 @@
       "src" : "sprites/baskets/lemon.png",
       "width" : 16
     },
+    "maxBatchSize" : 1,
     "output" : "Lemon Preserves",
     "outputCount" : 1,
     "outputValue" : 89.91,
@@ -161,7 +250,33 @@
     "xp" : 0
   },
   {
+    "building" : "Stone Oven",
+    "coal" : 1,
+    "craftDepth" : 1,
+    "icon" : {
+      "height" : 36,
+      "src" : "sprites/goods/honey.png",
+      "width" : 37
+    },
+    "id" : "honeyFromComb",
+    "input" : "Honeycomb",
+    "inputCount" : 2,
+    "inputIcon" : {
+      "height" : 36,
+      "src" : "sprites/goods/honeycomb.png",
+      "width" : 38
+    },
+    "maxBatchSize" : 1,
+    "output" : "Honey",
+    "outputCount" : 3,
+    "outputValue" : 40,
+    "seconds" : 300,
+    "unlockLevel" : 17,
+    "xp" : 0
+  },
+  {
     "building" : "Woodwork Bench",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 19,
@@ -176,6 +291,7 @@
       "src" : "sprites/goods/log.png",
       "width" : 17
     },
+    "maxBatchSize" : 1,
     "output" : "Planks",
     "outputCount" : 1,
     "outputValue" : 15,
@@ -185,6 +301,7 @@
   },
   {
     "building" : "Woodwork Bench",
+    "coal" : 1,
     "craftDepth" : 2,
     "icon" : {
       "height" : 10,
@@ -199,6 +316,7 @@
       "src" : "sprites/goods/planks.png",
       "width" : 25
     },
+    "maxBatchSize" : 1,
     "output" : "Furniture",
     "outputCount" : 1,
     "outputValue" : 67.5,
@@ -208,6 +326,7 @@
   },
   {
     "building" : "Tailor Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 19,
@@ -222,6 +341,7 @@
       "src" : "sprites/goods/wool.png",
       "width" : 24
     },
+    "maxBatchSize" : 1,
     "output" : "Wool Cloth",
     "outputCount" : 1,
     "outputValue" : 135,
@@ -231,6 +351,7 @@
   },
   {
     "building" : "DIY Crafting Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 19,
@@ -241,10 +362,11 @@
     "input" : "Stone",
     "inputCount" : 6,
     "inputIcon" : {
-      "height" : 22,
-      "src" : "sprites/rocks/small.png",
-      "width" : 20
+      "height" : 24,
+      "src" : "sprites/goods/stone.png",
+      "width" : 25
     },
+    "maxBatchSize" : 1,
     "output" : "Bricks",
     "outputCount" : 2,
     "outputValue" : 25,
@@ -254,6 +376,7 @@
   },
   {
     "building" : "DIY Crafting Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 19,
@@ -264,10 +387,11 @@
     "input" : "Mud",
     "inputCount" : 3,
     "inputIcon" : {
-      "height" : 41,
+      "height" : 23,
       "src" : "sprites/goods/mud.png",
-      "width" : 85
+      "width" : 27
     },
+    "maxBatchSize" : 1,
     "output" : "Bricks",
     "outputCount" : 2,
     "outputValue" : 25,
@@ -277,6 +401,7 @@
   },
   {
     "building" : "DIY Crafting Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 20,
@@ -287,10 +412,11 @@
     "input" : "Mud",
     "inputCount" : 4,
     "inputIcon" : {
-      "height" : 41,
+      "height" : 23,
       "src" : "sprites/goods/mud.png",
-      "width" : 85
+      "width" : 27
     },
+    "maxBatchSize" : 1,
     "output" : "Empty Pot",
     "outputCount" : 1,
     "outputValue" : 64,
@@ -300,6 +426,7 @@
   },
   {
     "building" : "Tailor Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 20,
@@ -314,6 +441,7 @@
       "src" : "sprites/goods/fur.png",
       "width" : 82
     },
+    "maxBatchSize" : 1,
     "output" : "Fur Cloth",
     "outputCount" : 1,
     "outputValue" : 67.5,
@@ -323,6 +451,7 @@
   },
   {
     "building" : "Dairy",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 12,
@@ -337,6 +466,7 @@
       "src" : "sprites/goods/milk.png",
       "width" : 12
     },
+    "maxBatchSize" : 1,
     "output" : "Cheese",
     "outputCount" : 1,
     "outputValue" : 270,
@@ -346,6 +476,7 @@
   },
   {
     "building" : "Dairy",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 12,
@@ -360,6 +491,7 @@
       "src" : "sprites/goods/milk.png",
       "width" : 12
     },
+    "maxBatchSize" : 1,
     "output" : "Goat Cheese",
     "outputCount" : 1,
     "outputValue" : 135,
@@ -369,6 +501,7 @@
   },
   {
     "building" : "Cheese Cellar",
+    "coal" : 1,
     "craftDepth" : 2,
     "icon" : {
       "height" : 12,
@@ -383,6 +516,7 @@
       "src" : "sprites/goods/cheese.png",
       "width" : 13
     },
+    "maxBatchSize" : 1,
     "output" : "Aged Cheese",
     "outputCount" : 1,
     "outputValue" : 810,
@@ -392,6 +526,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -406,6 +541,7 @@
       "src" : "sprites/baskets/banana.png",
       "width" : 15
     },
+    "maxBatchSize" : 1,
     "output" : "Banana Preserves",
     "outputCount" : 1,
     "outputValue" : 225.45,
@@ -415,121 +551,34 @@
   },
   {
     "building" : "Stone Oven",
-    "craftDepth" : 1,
+    "coal" : 1,
+    "craftDepth" : 2,
+    "extraInput" : "Honey",
+    "extraInputCount" : 1,
     "icon" : {
-      "height" : 15,
-      "src" : "sprites/goods/copperBar.png",
-      "width" : 29
+      "height" : 24,
+      "src" : "sprites/goods/bananaPreserves.png",
+      "width" : 20
     },
-    "id" : "copperBar",
-    "input" : "Copper Ore",
-    "inputCount" : 5,
-    "inputIcon" : {
-      "height" : 22,
-      "src" : "sprites/ores/copper.png",
-      "width" : 26
-    },
-    "output" : "Copper Bar",
-    "outputCount" : 1,
-    "outputValue" : 60,
-    "seconds" : 360,
-    "unlockLevel" : 24,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 15,
-      "src" : "sprites/goods/ironBar.png",
-      "width" : 29
-    },
-    "id" : "ironBar",
-    "input" : "Iron Ore",
-    "inputCount" : 5,
-    "inputIcon" : {
-      "height" : 22,
-      "src" : "sprites/ores/iron.png",
-      "width" : 26
-    },
-    "output" : "Iron Bar",
-    "outputCount" : 1,
-    "outputValue" : 100,
-    "seconds" : 480,
-    "unlockLevel" : 24,
-    "xp" : 0
-  },
-  {
-    "building" : "Stone Oven",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 15,
-      "src" : "sprites/goods/goldBar.png",
-      "width" : 29
-    },
-    "id" : "goldBar",
-    "input" : "Gold Ore",
-    "inputCount" : 4,
-    "inputIcon" : {
-      "height" : 22,
-      "src" : "sprites/ores/gold.png",
-      "width" : 26
-    },
-    "output" : "Gold Bar",
-    "outputCount" : 1,
-    "outputValue" : 144,
-    "seconds" : 600,
-    "unlockLevel" : 24,
-    "xp" : 0
-  },
-  {
-    "building" : "DIY Crafting Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 23,
-      "src" : "sprites/goods/polishedRuby.png",
-      "width" : 27
-    },
-    "id" : "polishedRuby",
-    "input" : "Rough Ruby",
+    "id" : "honeyBananaPreserves",
+    "input" : "Banana Basket",
     "inputCount" : 1,
     "inputIcon" : {
-      "height" : 27,
-      "src" : "sprites/ores/ruby.png",
-      "width" : 27
+      "height" : 15,
+      "src" : "sprites/baskets/banana.png",
+      "width" : 15
     },
-    "output" : "Polished Ruby",
+    "maxBatchSize" : 1,
+    "output" : "Banana Preserves",
     "outputCount" : 1,
-    "outputValue" : 80,
-    "seconds" : 300,
-    "unlockLevel" : 25,
+    "outputValue" : 225.45,
+    "seconds" : 240,
+    "unlockLevel" : 22,
     "xp" : 0
   },
   {
     "building" : "DIY Crafting Table",
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 23,
-      "src" : "sprites/goods/polishedSapphire.png",
-      "width" : 27
-    },
-    "id" : "polishedSapphire",
-    "input" : "Rough Sapphire",
-    "inputCount" : 1,
-    "inputIcon" : {
-      "height" : 27,
-      "src" : "sprites/ores/sapphire.png",
-      "width" : 27
-    },
-    "output" : "Polished Sapphire",
-    "outputCount" : 1,
-    "outputValue" : 100,
-    "seconds" : 300,
-    "unlockLevel" : 25,
-    "xp" : 0
-  },
-  {
-    "building" : "DIY Crafting Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -544,6 +593,7 @@
       "src" : "sprites/crops/radish.png",
       "width" : 54
     },
+    "maxBatchSize" : 1,
     "output" : "Radish Pickles",
     "outputCount" : 1,
     "outputValue" : 1800.48,
@@ -553,6 +603,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 25,
@@ -567,6 +618,7 @@
       "src" : "sprites/crops/turnip.png",
       "width" : 58
     },
+    "maxBatchSize" : 1,
     "output" : "Turnip Soup",
     "outputCount" : 1,
     "outputValue" : 1845.6,
@@ -576,6 +628,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 18,
@@ -590,6 +643,34 @@
       "src" : "sprites/crops/pumpkin.png",
       "width" : 44
     },
+    "maxBatchSize" : 1,
+    "output" : "Pumpkin Pie",
+    "outputCount" : 1,
+    "outputValue" : 969.48,
+    "seconds" : 300,
+    "unlockLevel" : 32,
+    "xp" : 0
+  },
+  {
+    "building" : "Stone Oven",
+    "coal" : 1,
+    "craftDepth" : 2,
+    "extraInput" : "Honey",
+    "extraInputCount" : 1,
+    "icon" : {
+      "height" : 18,
+      "src" : "sprites/goods/pumpkinPie.png",
+      "width" : 28
+    },
+    "id" : "honeyPumpkinPie",
+    "input" : "Pumpkin",
+    "inputCount" : 3,
+    "inputIcon" : {
+      "height" : 58,
+      "src" : "sprites/crops/pumpkin.png",
+      "width" : 44
+    },
+    "maxBatchSize" : 1,
     "output" : "Pumpkin Pie",
     "outputCount" : 1,
     "outputValue" : 969.48,
@@ -599,6 +680,7 @@
   },
   {
     "building" : "Grain Machine",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 28,
@@ -613,6 +695,7 @@
       "src" : "sprites/crops/watermelon.png",
       "width" : 46
     },
+    "maxBatchSize" : 1,
     "output" : "Watermelon Juice",
     "outputCount" : 1,
     "outputValue" : 993.72,
@@ -622,6 +705,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -636,6 +720,7 @@
       "src" : "sprites/crops/pineapple.png",
       "width" : 31
     },
+    "maxBatchSize" : 1,
     "output" : "Pineapple Preserves",
     "outputCount" : 1,
     "outputValue" : 1018.56,
@@ -645,6 +730,7 @@
   },
   {
     "building" : "Tailor Table",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 19,
@@ -659,6 +745,7 @@
       "src" : "sprites/crops/cotton.png",
       "width" : 54
     },
+    "maxBatchSize" : 1,
     "output" : "Cloth",
     "outputCount" : 2,
     "outputValue" : 392,
@@ -668,6 +755,7 @@
   },
   {
     "building" : "Tailor Table",
+    "coal" : 1,
     "craftDepth" : 2,
     "icon" : {
       "height" : 24,
@@ -682,6 +770,7 @@
       "src" : "sprites/goods/cloth.png",
       "width" : 24
     },
+    "maxBatchSize" : 1,
     "output" : "Fine Cloth",
     "outputCount" : 1,
     "outputValue" : 1176,
@@ -691,6 +780,7 @@
   },
   {
     "building" : "Grain Machine",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 28,
@@ -705,6 +795,7 @@
       "src" : "sprites/crops/grapes.png",
       "width" : 33
     },
+    "maxBatchSize" : 1,
     "output" : "Grape Juice",
     "outputCount" : 1,
     "outputValue" : 802.53,
@@ -714,6 +805,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 24,
@@ -728,6 +820,7 @@
       "src" : "sprites/crops/prickly_pear.png",
       "width" : 29
     },
+    "maxBatchSize" : 1,
     "output" : "Prickly Pear Preserves",
     "outputCount" : 1,
     "outputValue" : 1096.8,
@@ -737,6 +830,7 @@
   },
   {
     "building" : "Stone Oven",
+    "coal" : 1,
     "craftDepth" : 1,
     "icon" : {
       "height" : 25,
@@ -751,6 +845,7 @@
       "src" : "sprites/crops/coffee.png",
       "width" : 46
     },
+    "maxBatchSize" : 1,
     "output" : "Roasted Coffee",
     "outputCount" : 1,
     "outputValue" : 1124.28,

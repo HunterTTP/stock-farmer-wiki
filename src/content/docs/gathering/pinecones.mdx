@@ -1,0 +1,54 @@
+---
+title: Pinecones
+description: How every felled tree drops one seed, how seeds on the farm plant themselves at midnight, picking them up with the Bucket and the quests that ask for Pinecones.
+sidebar:
+  order: 6
+---
+import Fact from '../../../components/Fact.astro';
+import Sprite from '../../../components/Sprite.astro';
+
+<Sprite path="world.pinecones.icon" alt="A pinecone" />
+
+Every tree you chop down on the farm or in the [Forest](../../world/forest/) drops one seed: a pine drops a Pinecone, an oak an Acorn and a maple a Maple Seed. Pick seeds up with the Bucket to plant them from Storage as saplings, sell them, or hand Pinecones in for [Environment quests](../../quests/#environment-quests).
+
+## Dropping
+
+| | Value |
+| --- | --- |
+| Which trees | Every grown tree felled on the farm (wild or planted) or in the [Forest](../../world/forest/), of any size |
+| How many | Exactly 1 per tree |
+| Where | On the tile where the trunk stood |
+| Most on the farm | <Fact path="world.pinecones.mostOnFarm" /> lying at once |
+| Sells for | <Fact path="world.pinecones.sellValue" as="money" /> each, any kind |
+
+- The seed falls from near the top of the tree's crown as the logs pop out, from higher up for a bigger tree, and lands on the trunk's tile.
+- A Pinecone or an Acorn drops straight down and hops once as it lands.
+- A Maple Seed spins down like a helicopter, drifting a little from side to side, and takes 1.5 to 2.5 seconds to land. The same tree always sends it down the same way.
+- With Reduce Motion on, every seed just drops a short way straight down.
+- On the farm, it goes straight into Storage instead (or is sold, if the Axe is set to Sell) when that tile is not bare grass, already holds a seed or an egg, or the farm already has <Fact path="world.pinecones.mostOnFarm" /> lying. The tree then falls only if Storage can hold its logs and the seed.
+- In the [Forest](../../world/forest/), each felled tree leaves its seed lying where it stood for the Bucket, and any seeds left lying are cleared when the Forest refills at midnight.
+- A Pinecone lies tipped 60 to 90 degrees to one side, at its own angle, and has two looks. An Acorn and a Maple Seed are both drawn at 85% of a Pinecone's size. The Acorn lies on its side and the Maple Seed at its own angle.
+- Trees drop nothing on their own. In the Forest, seeds stay until picked up or cleared at the refill.
+- Dragging a tool over a seed passes it by, and anything that covers its grass, such as a building, a path or a decoration, clears it away.
+
+## Planting themselves
+
+- On the farm, every seed still lying at midnight turns into a sapling of its kind as the midnight sweep passes over its tile.
+- It is the same sapling as one you plant yourself: free, grown after 1 real hour and counted in Progress only once it has grown (see [Planted Trees](../../decorations/planted-trees/)).
+- A seed stays lying where you could not plant a sapling yourself, for example while an animal stands on its tile, in front of an animal home or where the grown tree would hide the cave entrance. It tries again the next midnight.
+- The farm clock stops while the game is closed, so seeds plant only once however long you were away.
+- Seeds in the [Forest](../../world/forest/) never plant themselves.
+
+## Picking up
+
+- Only the Bucket picks them up, the same as eggs: tap one or drag across it. Tapping one with anything else says to use the Bucket.
+- Each goes into [Storage](../../storage-and-selling/) as its own item (Pinecone, Acorn or Maple Seed), or is sold if the Bucket is set to Sell. Storage must have room.
+- Picking one up earns no XP. A better Bucket can give a second seed, as it does for eggs (see [Tools](../../tools/)).
+
+## Uses
+
+- Equip a Pinecone, Acorn or Maple Seed from Storage to plant a sapling on the farm for free (see [Planted Trees](../../decorations/planted-trees/)).
+- No recipe takes them. Quests ask only for Pinecones.
+- From Fall in Year 1 on, every season's Environment quests include one that asks only for <Fact path="world.pinecones.questTurnIn" /> Pinecones, just before the season's last Environment quest.
+- Two other Environment quests ask for a few beside other things: the first Environment quest of Fall in Year 1 (3) and of Fall in Year 2 (4).
+- Pinecones already in Storage count.

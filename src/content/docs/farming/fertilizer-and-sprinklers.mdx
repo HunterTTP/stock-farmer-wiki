@@ -21,8 +21,8 @@ Fertilizer makes the crop on its tile grow <Fact path="terrain.fertilizerSpeedUp
 - Fertilize a tile before planting it. A planted tile cannot be fertilized.
 - Destroying a crop leaves the fertilizer on the tile for the next one.
 - Fertilizer is lost when water, a path or grass is laid over the tile, or when an animal eats the crop (see [Growth](../growth/#animals-eating-crops)).
-- Fertilizer on a tile with no crop can be thrown away for no gold back.
-- Donkeys give Fertilizer (see [Livestock](../../animals/livestock/)), and the Grain Machine makes it from Mud (see [Workshops](../../buildings/workshops/)). Each one spread from Storage fertilizes one tile and costs no gold.
+- Fertilizer on a tile with no crop can be thrown away for no money back.
+- Donkeys give Fertilizer (see [Livestock](../../animals/livestock/)), and the Grain Machine makes it from Mud (see [Workshops](../../buildings/workshops/)). Each one spread from Storage fertilizes one tile and costs no money.
 
 ## Sprinklers
 
@@ -31,26 +31,26 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 | | Small Sprinkler | Medium Sprinkler | Large Sprinkler |
 | --- | --- | --- | --- |
 | Cost | <Fact path="decorations.smallSprinkler.cost" as="money" /> | <Fact path="decorations.sprinkler.cost" as="money" /> | <Fact path="decorations.bigSprinkler.cost" as="money" /> |
-| Materials | <Fact path="decorations.smallSprinkler.materials.Copper Ore.count" /> Copper Ore, <Fact path="decorations.smallSprinkler.materials.Stones.count" /> Stones | <Fact path="decorations.sprinkler.materials.Copper Ore.count" /> Copper Ore, <Fact path="decorations.sprinkler.materials.Stones.count" /> Stones | <Fact path="decorations.bigSprinkler.materials.Copper Ore.count" /> Copper Ore, <Fact path="decorations.bigSprinkler.materials.Stones.count" /> Stones |
+| Materials | <Fact path="decorations.smallSprinkler.materials" as="materials" /> | <Fact path="decorations.sprinkler.materials" as="materials" /> | <Fact path="decorations.bigSprinkler.materials" as="materials" /> |
 | Reach | 1 tile (3×3) | 2 tiles (5×5) | 3 tiles (7×7) |
 | Does | <Fact path="decorations.smallSprinkler.effect" /> | <Fact path="decorations.sprinkler.effect" /> | <Fact path="decorations.bigSprinkler.effect" /> |
 
-- No level is needed, only gold and materials from Storage.
+- No level is needed, only money and materials from Storage.
 - Reach is a square around the sprinkler, diagonals included.
 - A sprinkler stands on one tile of any terrain.
 - The boost lasts as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can gets the boost once.
 - A moved sprinkler waters its new land, and its old land dries out tile by tile.
-- Destroying a sprinkler returns <Fact path="terrain.refundPercent" />% of its gold and materials.
+- Destroying a sprinkler returns <Fact path="terrain.refundPercent" />% of its money and materials.
 
 ### Upgrading
 
 Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Upgrade and Sell. The Axe never takes a sprinkler down.
 
 - Upgrade turns a Small Sprinkler into a Medium one, or a Medium into a Large one, on the same tile.
-- It costs the bigger sprinkler's gold and materials minus the smaller one's. A Small Sprinkler upgraded to Medium costs the same in total as buying a Medium one.
+- It costs the bigger sprinkler's money and materials minus the smaller one's. A Small Sprinkler upgraded to Medium costs the same in total as buying a Medium one.
 - The Large Sprinkler has no Upgrade.
 - The upgraded sprinkler sprays at once. Its new land soaks up the water during that spray, and the land it already watered stays watered.
-- Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of the bigger sprinkler's gold and materials.
+- Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of the bigger sprinkler's money and materials.
 
 ### Spray schedule
 
@@ -72,8 +72,30 @@ While Fountain mode is on, the Pattern menu picks how that sprinkler sprays. Eac
 | Pulse | Short bursts to every tile at once, the mist swelling with each one |
 | Rotating sweep | One jet turning round and round |
 | Tall jet | A tall column straight up that rains back down around it |
+| Arc | A fan of drops swinging from one side over the top to the other and back |
+| Fountain burst | Every few seconds a column shoots up and opens like an umbrella, splashing where it lands |
+| Misty pulse | A mist that breathes out with a ring of fine pale spray, and fine spray drifting down between |
 
 Patterns only change the look. Every pattern waters the same square.
+
+### Sprinkler skins
+
+A sprinkler's menu has Info and Skins tabs. The Skins tab lists its skins like a building's, with the same All | Owned | Not owned switch.
+
+| Tier | Skins |
+| --- | --- |
+| Default (free) | Original |
+| Common | Copper, Brass, Cast iron, Painted green, Stone fountain, Verdigris |
+| Rare | Gold, Eridium |
+| Epic | Golden water, Eridium sparkle |
+| Legendary | Rainbow mist, Moonlit glow |
+
+- Each skin costs its tier's lowest building skin price (see [Skins](../../buildings/skins/#tiers)). No level is needed.
+- A skin is bought once for every sprinkler of every size.
+- Tapping a skin opens a preview, like a building skin's: that sprinkler in the skin on a patch of grass, spraying all the time in its Fountain pattern, with the four seasons, Day and Night, and a swipe to the next skin. Its button buys the skin (asking first) and puts it on, or equips an owned skin on that one sprinkler.
+- A sprinkler keeps its skin when it is moved or upgraded.
+- The Common and Rare skins recolour the sprinkler. The Epic and Legendary skins also colour its water, with sparkles round it, in any pattern.
+- Skins only change the look. Sprinkler skins are not won from chests or Bonus Rewards.
 
 ## Scarecrow
 

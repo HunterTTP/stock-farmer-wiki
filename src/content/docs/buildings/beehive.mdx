@@ -1,0 +1,57 @@
+---
+title: Beehive
+description: The Beehive makes Honey over time, faster near ripe flowering crops, and sometimes a Honeycomb.
+sidebar:
+  order: 6
+---
+import Fact from '../../../components/Fact.astro';
+import Infobox from '../../../components/Infobox.astro';
+
+The Beehive is a wooden box hive. Its bees make Honey on their own, even while the game is closed.
+
+<Infobox kind="building" id="beehive" />
+
+It unlocks at level <Fact path="buildings.beehive.unlockLevel" /> for <Fact path="buildings.beehive.cost" as="money" /> and <Fact path="buildings.beehive.materials" as="materials" />. It stands one tile wide, and up to <Fact path="buildings.beehive.limit" /> can be placed.
+
+## Honey
+
+- Each hive makes 1 Honey every 4 hours.
+- Up to 3 Honey wait in the hive. A full hive stops until it is collected.
+- Each Honey has a 1 in 4 chance to come with a Honeycomb.
+- In Winter, hives work at half speed.
+- Time away counts the same as time with the game open.
+
+Tap the hive to collect, or tap or sweep the Bucket over it, as with a fruit tree. Its Honey and Honeycomb lift off the hive and go straight into Storage. Anything that doesn't fit stays in the hive.
+
+- The Bucket takes the same Honey and Honeycomb as a tap: always stored, even on Sell, with no second item and no Bucket use counted.
+- The Bucket passes over a hive with nothing ready. Tapping such a hive opens its menu. A bubble over the hive shows the Honey waiting, or the Honeycomb once only that is left.
+
+## Flowers
+
+Ripe flowering crops near the hive make it faster.
+
+- The flowering crops are Zucchini, Pumpkin, Strawberry, Raspberry, Blackberry, Tomato and Cotton.
+- A crop counts once it is fully grown, while it stays planted.
+- It must stand within 20 tiles of the hive in every direction.
+- Each one adds 5% speed, up to 50% with 10 or more.
+
+The boost stacks with Winter's half speed.
+
+## Bees
+
+Each hive has 6 bees. They pop out of the hive's entrance and vanish inside when they get home.
+
+- 4 foragers fly to the ripe flowering crops in range, hover over one and fly home. With nothing in bloom, they stay in.
+- 2 roamers fly around the hive's range and back.
+
+Bees stay in the hive at night, in the rain and in Winter. At dusk each bee finishes its trip and goes in, and the entrance glows warm all night. Bees never sting.
+
+## Skins
+
+The Beehive has six skins on its menu's Skins tab: Painted White, Verdigris Copper, Cherry Blossom, Ember Glow, Frost Crystal and Eridium Glow. Each skin's entrance glows in its own colour at night, and the three Legendary ones also recolour that hive's bees. See [Skins](../skins/#the-beehive).
+
+## Uses
+
+- The Stone Oven turns Honeycomb into Honey. It also bakes Honey into Pumpkin Pie (with Honey) and Banana Preserves (with Honey), in place of one Pumpkin or Banana Basket. See [Crafting](../../crafting/).
+- Animals quests on the Quest Board can ask for 1 or 2 Honey or Honeycomb once a hive stands on the farm. See [Quests](../../quests/).
+- Both sell from Storage.

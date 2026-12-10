@@ -2,6 +2,8 @@
   "allSkinsOwnedGold" : 5000,
   "biomes" : 10,
   "chests" : 10,
+  "coalDropMax" : 10,
+  "coalDropMin" : 6,
   "cooldownHours" : 2,
   "cooldownSeconds" : 7200,
   "damage" : [
@@ -152,32 +154,44 @@
       "id" : "space"
     }
   ],
-  "oreDropMax" : 3,
-  "oreDropMin" : 1,
+  "oreDropMax" : 4,
+  "oreDropMin" : 2,
   "rocks" : [
     {
-      "drop" : "1 Stone",
+      "drop" : "3 to 6 Stone",
       "healthInSmallRocks" : 1,
       "id" : "small",
       "name" : "Small rock"
     },
     {
-      "drop" : "2 Stone",
+      "drop" : "3 to 6 Stone",
       "healthInSmallRocks" : 2,
       "id" : "medium",
       "name" : "Medium rock"
     },
     {
-      "drop" : "3 Stone",
+      "drop" : "3 to 6 Stone",
       "healthInSmallRocks" : 3,
       "id" : "big",
       "name" : "Big rock"
     },
     {
-      "drop" : "1 to 3 of its ore",
+      "drop" : "2 to 4 of its ore (Coal included)",
+      "healthInSmallRocks" : 1,
+      "id" : "smallVein",
+      "name" : "Small vein (Earth)"
+    },
+    {
+      "drop" : "2 to 4 of its ore",
       "healthInSmallRocks" : 5,
       "id" : "vein",
       "name" : "Big vein"
+    },
+    {
+      "drop" : "6 to 10 Coal",
+      "healthInSmallRocks" : 5,
+      "id" : "coalVein",
+      "name" : "Big coal vein"
     }
   ],
   "rooms" : [
@@ -229,42 +243,62 @@
     }
   ],
   "skinBoardSize" : 8,
+  "smallVeinDropMax" : 4,
+  "smallVeinDropMin" : 2,
+  "smallVeins" : [
+    {
+      "biome" : "Earth",
+      "coal" : 1,
+      "copper" : 4,
+      "id" : "earth-1-3",
+      "levels" : "1 to 3"
+    },
+    {
+      "biome" : "Earth",
+      "coal" : 0,
+      "copper" : 4,
+      "id" : "earth-4-5",
+      "levels" : "4 to 5"
+    }
+  ],
+  "stoneDropMax" : 6,
+  "stoneDropMin" : 3,
   "veinOres" : [
     {
       "biome" : "Earth",
       "firstLevel" : 1,
+      "id" : "coal",
+      "name" : "Coal"
+    },
+    {
+      "biome" : "Earth",
+      "firstLevel" : 1,
       "id" : "copper",
-      "name" : "Copper Ore"
+      "name" : "Raw Copper"
     },
     {
       "biome" : "Water",
       "firstLevel" : 6,
       "id" : "iron",
-      "name" : "Iron Ore"
+      "name" : "Raw Iron"
     },
     {
       "biome" : "Ice",
       "firstLevel" : 16,
       "id" : "gold",
-      "name" : "Gold Ore"
+      "name" : "Raw Gold"
     },
     {
       "biome" : "Radioactive",
       "firstLevel" : 26,
-      "id" : "ruby",
-      "name" : "Rough Ruby"
+      "id" : "diamond",
+      "name" : "Diamond"
     },
     {
       "biome" : "Prism",
       "firstLevel" : 36,
-      "id" : "sapphire",
-      "name" : "Rough Sapphire"
-    },
-    {
-      "biome" : "Space",
-      "firstLevel" : 46,
-      "id" : "diamond",
-      "name" : "Rough Diamond"
+      "id" : "eridium",
+      "name" : "Eridium"
     }
   ],
   "veinsMax" : 3,
@@ -285,7 +319,8 @@
       "smallTaps" : 8,
       "veinHealth" : 80,
       "veinOres" : [
-        "Copper Ore"
+        "Coal",
+        "Raw Copper"
       ]
     },
     {
@@ -303,8 +338,9 @@
       "smallTaps" : 7,
       "veinHealth" : 105,
       "veinOres" : [
-        "Copper Ore",
-        "Iron Ore"
+        "Coal",
+        "Raw Copper",
+        "Raw Iron"
       ]
     },
     {
@@ -322,7 +358,8 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Iron Ore"
+        "Coal",
+        "Raw Iron"
       ]
     },
     {
@@ -340,8 +377,8 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Iron Ore",
-        "Gold Ore"
+        "Raw Iron",
+        "Raw Gold"
       ]
     },
     {
@@ -359,7 +396,7 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Gold Ore"
+        "Raw Gold"
       ]
     },
     {
@@ -377,8 +414,8 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Gold Ore",
-        "Rough Ruby"
+        "Raw Gold",
+        "Diamond"
       ]
     },
     {
@@ -396,7 +433,7 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Rough Ruby"
+        "Diamond"
       ]
     },
     {
@@ -414,8 +451,8 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Rough Ruby",
-        "Rough Sapphire"
+        "Diamond",
+        "Eridium"
       ]
     },
     {
@@ -433,7 +470,7 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Rough Sapphire"
+        "Eridium"
       ]
     },
     {
@@ -451,7 +488,7 @@
       "smallTaps" : 6,
       "veinHealth" : 120,
       "veinOres" : [
-        "Rough Diamond"
+        "Eridium"
       ]
     }
   ]

@@ -2,101 +2,6 @@
   "animatedSkins" : 19,
   "basicColours" : 16,
   "goldLeafPrice" : 500000,
-  "materialDailyLimit" : 50,
-  "oreDailyLimit" : 3,
-  "shop" : [
-    {
-      "dailyLimit" : 3,
-      "icon" : {
-        "height" : 22,
-        "src" : "sprites/ores/copper.png",
-        "width" : 26
-      },
-      "id" : "ore-copper",
-      "name" : "Copper Ore",
-      "price" : 100,
-      "sellsFor" : 6,
-      "unlockLevel" : 1
-    },
-    {
-      "dailyLimit" : 2,
-      "icon" : {
-        "height" : 22,
-        "src" : "sprites/ores/iron.png",
-        "width" : 26
-      },
-      "id" : "ore-iron",
-      "name" : "Iron Ore",
-      "price" : 250,
-      "sellsFor" : 10,
-      "unlockLevel" : 15
-    },
-    {
-      "dailyLimit" : 2,
-      "icon" : {
-        "height" : 22,
-        "src" : "sprites/ores/gold.png",
-        "width" : 26
-      },
-      "id" : "ore-gold",
-      "name" : "Gold Ore",
-      "price" : 450,
-      "sellsFor" : 18,
-      "unlockLevel" : 24
-    },
-    {
-      "dailyLimit" : 1,
-      "icon" : {
-        "height" : 27,
-        "src" : "sprites/ores/ruby.png",
-        "width" : 27
-      },
-      "id" : "ore-ruby",
-      "name" : "Rough Ruby",
-      "price" : 700,
-      "sellsFor" : 40,
-      "unlockLevel" : 24
-    },
-    {
-      "dailyLimit" : 1,
-      "icon" : {
-        "height" : 27,
-        "src" : "sprites/ores/sapphire.png",
-        "width" : 27
-      },
-      "id" : "ore-sapphire",
-      "name" : "Rough Sapphire",
-      "price" : 1000,
-      "sellsFor" : 50,
-      "unlockLevel" : 24
-    },
-    {
-      "dailyLimit" : 50,
-      "icon" : {
-        "height" : 11,
-        "src" : "sprites/goods/log.png",
-        "width" : 17
-      },
-      "id" : "log",
-      "name" : "Log",
-      "price" : 100,
-      "sellsFor" : 0.1,
-      "unlockLevel" : 1
-    },
-    {
-      "dailyLimit" : 50,
-      "icon" : {
-        "height" : 22,
-        "src" : "sprites/rocks/small.png",
-        "width" : 20
-      },
-      "id" : "stone",
-      "name" : "Stone",
-      "price" : 100,
-      "sellsFor" : 0.1,
-      "unlockLevel" : 1
-    }
-  ],
   "skinPrices" : [
     {
       "basic" : 1250,
@@ -149,6 +54,19 @@
       },
       "legendary" : 50000,
       "rare" : 12000
+    },
+    {
+      "basic" : 7500,
+      "building" : "stoneOven",
+      "buildingName" : "Stone Oven",
+      "epic" : 38000,
+      "icon" : {
+        "height" : 51,
+        "src" : "sprites/buildings/stoneOven.png",
+        "width" : 80
+      },
+      "legendary" : 75000,
+      "rare" : 19000
     },
     {
       "basic" : 10000,
@@ -240,19 +158,6 @@
       },
       "legendary" : 275000,
       "rare" : 69000
-    },
-    {
-      "basic" : 31000,
-      "building" : "stoneOven",
-      "buildingName" : "Stone Oven",
-      "epic" : 155000,
-      "icon" : {
-        "height" : 51,
-        "src" : "sprites/buildings/stoneOven.png",
-        "width" : 80
-      },
-      "legendary" : 310000,
-      "rare" : 78000
     },
     {
       "basic" : 32000,
@@ -383,6 +288,19 @@
       },
       "legendary" : 0,
       "rare" : 0
+    },
+    {
+      "basic" : 1250,
+      "building" : "beehive",
+      "buildingName" : "Beehive",
+      "epic" : 5000,
+      "icon" : {
+        "height" : 43,
+        "src" : "sprites/buildings/beehive.png",
+        "width" : 32
+      },
+      "legendary" : 7500,
+      "rare" : 2500
     },
     {
       "basic" : 145000,

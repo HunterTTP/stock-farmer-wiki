@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A skin changes how a building looks and nothing else. Skins are bought with gold and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Supplies and Skins tabs, and the House's has Stock Market and Skins. Every other building's menu has Info and Skins tabs.
+A skin changes how a building looks and nothing else. Skins are bought with money and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Stock Market and Skins tabs, and the House's has Sleep and Skins. Every other building's menu has Info and Skins tabs.
 
 Every Skins tab has an All | Owned | Not owned switch under its tabs. All lists every skin, Owned only the ones you have bought or wear (a building's original look always counts), and Not owned only the ones still for sale. A menu says so in one line when nothing matches. The choice is remembered on your device and shared by every Skins tab.
 
@@ -15,12 +15,12 @@ Every Skins tab has an All | Owned | Not owned switch under its tabs. All lists 
 
 | Tier | Price | Animated |
 | --- | --- | --- |
-| Common | 5 times the building's cost, at least 1,250 gold | No |
-| Rare | 12.5 times the cost, at least 2,500 gold | Paw Prints |
-| Epic | 25 times the cost, at least 5,000 gold | Always |
-| Legendary | 50 times the cost, at least 7,500 gold | Always |
+| Common | 5 times the building's cost, at least $1,250 | No |
+| Rare | 12.5 times the cost, at least $2,500 | Paw Prints |
+| Epic | 25 times the cost, at least $5,000 | Always |
+| Legendary | 50 times the cost, at least $7,500 | Always |
 
-- Prices are rounded to the nearest 500 gold below 10,000 gold, to 1,000 gold below 100,000 gold and to 5,000 gold above that.
+- Prices are rounded to the nearest $500 below $10,000, to $1,000 below $100,000 and to $5,000 above that.
 - The Luxury House is priced from its upgraded cost.
 - Gold Leaf is a flat <Fact path="market.goldLeafPrice" as="money" />.
 
@@ -30,7 +30,7 @@ Every Skins tab has an All | Owned | Not owned switch under its tabs. All lists 
 
 ## Common skins
 
-Every building except the Greenhouse comes in <Fact path="market.basicColours" /> plain colours, and the Market Stand also has Classic Yellow. The Trunk has the same <Fact path="market.basicColours" /> colours.
+Every building except the Greenhouse and the Beehive comes in <Fact path="market.basicColours" /> plain colours, and the Market Stand also has Classic Yellow. The Trunk has the same <Fact path="market.basicColours" /> colours.
 
 ## Animated skins
 
@@ -56,6 +56,31 @@ Every building except the Greenhouse comes in <Fact path="market.basicColours" /
 ## The Trunk
 
 The Trunk (see [Decorations](../../decorations/)) has its own menu with Info and Skins tabs, and 35 skins: the <Fact path="market.basicColours" /> colours, Paw Prints, ten Epic and eight Legendary skins, priced like the Pet House's. Its lid opens in the skin's colours and stays open while its menu is up.
+
+## The Beehive
+
+The [Beehive](../beehive/) has its own six skins instead of the shared set, each at its tier's lowest price.
+
+| Skin | Tier | Price | Look |
+| --- | --- | --- | --- |
+| Painted White | Common | $1,250.00 | White box, sage-green roof |
+| Verdigris Copper | Rare | $2,500.00 | Copper box, verdigris roof |
+| Cherry Blossom | Epic | $5,000.00 | Pink roof, rosewood box, drifting petals |
+| Ember Glow | Legendary | $7,500.00 | Charred wood, orange seams, orange bees |
+| Frost Crystal | Legendary | $7,500.00 | Ice roof, slate wood, cyan seams, cyan bees |
+| Eridium Glow | Legendary | $7,500.00 | Violet wood, pink seams, pink bees |
+
+- Each skin's entrance glows at night in the skin's own colour.
+- Legendary skins glow at night: their seams light up and a halo shines around the hive.
+- A Legendary skin also recolours the bees flying around that hive.
+
+## The Lantern
+
+The Lantern's colours are its skins: Candle yellow free, then Common, Rare, Epic and Legendary colours. See [Lantern skins](../../decorations/#lantern-skins).
+
+## Sprinklers
+
+Sprinklers have their own skins, bought once for every sprinkler of every size: Original free, then Common, Rare, Epic and Legendary skins. See [Sprinkler skins](../../farming/fertilizer-and-sprinklers/#sprinkler-skins).
 
 ## Related pages
 

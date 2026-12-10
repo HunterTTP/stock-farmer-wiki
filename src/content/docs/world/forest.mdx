@@ -1,0 +1,90 @@
+---
+title: Forest
+description: The Forest, a room of wild trees through the entrance in the farm's top-left corner, free from Level 1, with its size, trees, logs, seeds, daily decoration chest and the full refill at every midnight.
+sidebar:
+  order: 7
+---
+
+import DataTable from '../../../components/DataTable.astro';
+import Fact from '../../../components/Fact.astro';
+
+The Forest is a room of wild trees to chop for logs, reached through the Forest entrance in the Deep Woods at the map's top-left corner. It is open from Level 1 and costs nothing. Every midnight it fills with a fresh set of trees.
+
+## The room
+
+| | |
+| --- | --- |
+| Room | <Fact path="world.forest.roomSize" />×<Fact path="world.forest.roomSize" /> tiles, all of it floor to chop |
+| Around it | The same woods as around the farm, about 57% Oaks, 33% Maples and 10% Pines, in the season's colors |
+| Way back | A <Fact path="world.forest.exitGapTiles" />-tile gap in the woods in the middle of the bottom edge |
+| Path | A Dark Dirt Path down the gap, <Fact path="world.forest.pathTiles" /> tiles out through the woods |
+
+- The woods around the room are uncuttable. Only the floor holds trees.
+- The floor has grass only, with no rocks, ore or fish. Rocks and ore come from [the Cave](../cave/) and the farm.
+- The room opens at the farm's zoom, with the way back at the bottom of the screen. Drag to look around and pinch to zoom, as on the farm.
+- Tap anywhere on the gap to go back to the farm.
+
+## Trees
+
+Each fill holds <Fact path="world.forest.trees" /> wild trees: <Fact path="world.forest.oaks" /> Oaks, <Fact path="world.forest.pines" /> Pines and <Fact path="world.forest.maples" /> Maples.
+
+| Size | Trees per fill |
+| --- | --- |
+| Medium | <Fact path="world.forest.mediumTrees" /> |
+| Big | <Fact path="world.forest.bigTrees" /> |
+| Huge | <Fact path="world.forest.hugeTrees" /> |
+
+- No Small trees grow there.
+- The trees stand clear of the way back and of the chest's clearing.
+- A fill is the same for a farm on a given day and different on the next day.
+
+## Logs
+
+The trees give the same logs as wild trees on the farm.
+
+<DataTable name="trees" where="wild" is="true" columns="Tree,Logs from a wild one" />
+
+- Each tree gives logs and drops one seed of its species (a Pinecone, an Acorn, or a Maple Seed). The [chest](#chest) gives a decoration.
+- Every fill holds <Fact path="world.forest.logsPerRefill" /> logs before the Axe's extra logs.
+- The Axe's extra logs come from every tree, as on the farm (see [Trees, Logs and Stones](../../gathering/trees-logs-and-stones/#wild-trees)).
+
+## Chopping
+
+The Forest uses the farm's Axe rules.
+
+- Only the Axe chops there. A tree takes the same swings by Axe level as a wild tree on the farm, and one swing is one tap or one stroke across it.
+- A tree falls only if Storage can hold all its logs. Otherwise it stays as it was.
+- The Axe's Store or Sell setting applies to the logs.
+- Each tree felled counts as a use of the Axe toward its next level (see [Tools](../../tools/#tool-levels)).
+- Each felled tree leaves one seed of its species lying where it stood: a Pinecone from a pine, an Acorn from an oak, or a Maple Seed from a maple.
+- Pick up lying seeds with the Bucket by tapping or sweeping over them. The Bucket's Store or Sell setting, extra-drop bonus and tool uses apply as on the farm; a full Storage leaves the seed on the ground when storing.
+- Logs from the Forest count toward log quests, and Forest pinecones count toward pinecone quests.
+
+## Chest
+
+A chest stands in a small clearing of bare grass in the middle of the room, with no trees around it.
+
+| | |
+| --- | --- |
+| Holds | 1 random decoration a day |
+| Refills | With the trees, at each midnight |
+| Prize | Sent to Storage, to place for free from there |
+
+- Tap the full chest to open it. The lid lifts in a beam of light and a card shows the decoration.
+- The decoration is one you could buy at your level from the Decorate list, in any of its sizes. Sprinklers and the Trunk never come from it.
+- The decoration is the same for a farm on a given day and level, and a repeat on another day is possible.
+- If Storage is full the chest stays shut and full. Make room and tap it again.
+- Once opened, the chest stays open and empty until the next refill. Tapping it then says it refills with the trees tomorrow.
+- While it is empty, a blue ring over the open chest counts down to midnight in minutes and seconds (such as 4:05), filling as the day runs out. It goes once the chest is full again.
+
+## Refill
+
+At each midnight the Forest fills again, whatever is left in it.
+
+- Felled trees return as a new set of <Fact path="world.forest.trees" /> trees and every tree's damage is cleared.
+- Any seeds still lying on the floor are cleared when the new trees return.
+- The chest is full again.
+- The refill happens at a played midnight and at a midnight slept through.
+- Opening the game in the middle of a midnight wave does not refill it for that day.
+- A farm that never entered the Forest finds it full.
+- Every reached [Cave](../cave/) level also refills at midnight, while wild trees, rocks and ore veins on the farm stay as they are (see [Wild Growth](../wild-growth/)).

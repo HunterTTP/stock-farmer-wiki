@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Decorations are objects that stand on the farm. Most are for show, and a few have an effect on crops. They are set down with the Decorate tool, which also places [fences](fences-and-paths/) and [planted trees](planted-trees/).
+Decorations are objects that stand on the farm. Most are for show, and a few have an effect on crops. They are set down with the Decorate tool, which also places [fences](fences-and-paths/) and plants [tree seeds](planted-trees/).
 
 ![The House with a wooden table, a well, lanterns, a pumpkin and a dirt path in front of it](../../../assets/decorations/house-and-decorations.webp)
 
@@ -15,7 +15,7 @@ Decorations are objects that stand on the farm. Most are for show, and a few hav
 
 <DataTable name="decorations" />
 
-- No level unlocks a decoration. Each costs gold plus materials from Storage, such as Logs, Stones, Wheat, Planks or a fish.
+- No level unlocks a decoration. Each costs money plus materials from Storage, such as Logs, Stones, Wheat, Planks, Raw Copper, Coal or a fish. Every decoration that uses metal takes Raw Copper (Lanterns also take Coal).
 - Sprinklers are placed with the Fertilize tool (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - Looks change only the picture.
 
@@ -28,7 +28,7 @@ Decorations are objects that stand on the farm. Most are for show, and a few hav
 | Medium Sprinkler | <Fact path="decorations.sprinkler.effect" /> |
 | Large Sprinkler | <Fact path="decorations.bigSprinkler.effect" /> |
 
-Every other decoration, the Lantern and the Christmas Tree included, changes only how the farm looks. See [Growth](../farming/growth/) for how the boosts combine.
+Every other decoration, the Lantern, the Campfire and the Christmas Tree included, changes only how the farm looks. See [Growth](../farming/growth/) for how the boosts combine.
 
 ## Rules
 
@@ -38,31 +38,65 @@ Every other decoration, the Lantern and the Christmas Tree included, changes onl
 - The Trunk is built from the Build list, listed after the Pet House. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
 - A Rock is set down as a real rock. The Pickaxe breaks it for no stones, and it never grows (see [Mining](../gathering/mining/)).
 - The Christmas Tree stands on one tile at every size.
+- Any decoration but the Weathercock, which always turns into the wind, can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
 - A Lantern keeps its light settings when it is taken down into Storage and set out again.
-- A Lantern can also sit on top of a fence post, one per post (see [Fences](fences-and-paths/#fences)). It keeps its own color, brightness and range there, sits at the same spot on every post and has no nudge. Moving it onto a post sets it on the post, and moving it off stands it on the grass.
-- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose price is within 20 gold per level. It never asks for a sprinkler or the Trunk.
+- A Lantern can also sit on top of a fence post, one per post (see [Fences](fences-and-paths/#fences)). It keeps its own skin, brightness and range there, sits at the same spot on every post and has no nudge. Moving it onto a post sets it on the post, and moving it off stands it on the grass.
+- A Lantern can be placed on water too: tap a pond or any water tile with nothing on it, or move one there, and it stands still on a small dark brown raft. It keeps its own skin, brightness, range, nudge and Flip there and glows at night like any other. No other decoration goes on water. Moving it off the water, or painting grass or a path over its tile, stands it on the ground.
+- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose price is within $20 per level. It never asks for a sprinkler or the Trunk.
 
 ## Lantern settings
 
-Tap a Lantern with any tool to open its menu. It opens at half height with the farm undimmed above it, and the camera keeps the Lantern in view while it is open. Drag the farm to look elsewhere. Changes are free and show at once. The menu closes if its Lantern is taken down or moved.
+Tap a Lantern with any tool to open its menu. It opens at half height with the farm undimmed above it, and the camera keeps the Lantern in view while it is open. Drag the farm to look elsewhere. The menu has Info and Skins tabs. Changes on Info are free and show at once. The menu closes if its Lantern is taken down or moved.
 
 | Setting | Choices |
 | --- | --- |
-| Color | Candle yellow (default), Warm amber, Soft white, Pale blue, Rose, Leaf green |
+| Glow | Flicker (default), Steady, Deep Pulse, Warm Candle, Sparkles |
 | Brightness | Low (default), Medium, High |
 | Range | Short (default), Medium, Long |
 | Power | Auto (default, lit at night and in rain), Always on, Always off |
-| Effect | Flicker (default), Steady |
 | Nudge | Moves it within its tile. Not on a fence post. |
 
 - Each Brightness step makes the glow stronger, and each Range step makes it reach further.
+- Glow is free and works with every skin. Deep Pulse slowly swells and fades, Warm Candle wavers like a flame, and Sparkles adds small motes of the light's colour drifting round the glass. With Reduce Motion on, every Glow burns steadily.
+
+### Lantern skins
+
+A Lantern's colour is its skin: it tints the glass and lights the farm round it in that colour. The Skins tab lists them like a building's, with the same All | Owned | Not owned switch.
+
+| Tier | Skins |
+| --- | --- |
+| Default (free) | Candle yellow |
+| Common | Warm amber, Soft white, Pale blue, Rose, Leaf green |
+| Rare | Lavender, Warm peach, Deep teal, Crimson |
+| Epic | Soft mint, Ice blue, Magenta |
+| Legendary | Bright gold |
+
+- Each skin costs its tier's lowest building skin price (see [Skins](../buildings/skins/#tiers)). No level is needed.
+- A skin is bought once for every Lantern. Tapping an owned skin puts it on that Lantern; tapping one for sale asks to buy it and puts it on.
+- Lantern skins are not won from chests or Bonus Rewards.
+- The colours Lanterns could once pick for free are yours for free on any farm where a Lantern wore them.
+
+## Campfire
+
+The Campfire is a 2×2 stone fire pit for <Fact path="decorations.campfire.cost" as="money" />, <Fact path="decorations.campfire.materials.Logs.count" /> Logs and <Fact path="decorations.campfire.materials.Stones.count" /> Stones. Its fire burns with smoke rising from it and a warm glow round it, and rain never puts it out.
+
+Tap a Campfire with any tool to open a menu like a Lantern's Info tab. It has no tabs, skins or Nudge, and its Effect is Flicker or Steady.
+
+| Setting | Choices |
+| --- | --- |
+| Brightness | Low, Medium (default), High |
+| Range | Short, Medium (default), Long |
+| Power | At night (lit at dusk, at night and in rain), Always burning (default), Always out |
+| Effect | Flicker (default), Steady |
+
+- A Campfire keeps its settings when it is moved or flipped, and when it is taken down into Storage and set out again.
 
 ## Storing and destroying
 
 | To do this | What happens |
 | --- | --- |
 | Take it down with the Axe | One pass puts it in Storage with its look. Storage needs a free slot. The Axe passes sprinklers by. |
-| Set a stored one | Uses one from Storage and costs no gold. |
+| Set a stored one | Uses one from Storage and costs no money. |
 | Sell a stored one | Pays <Fact path="terrain.refundPercent" />% of its price. |
 | Destroy it | Returns <Fact path="terrain.refundPercent" />% of its price and of each material. |
 

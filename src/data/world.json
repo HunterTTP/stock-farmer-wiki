@@ -63,7 +63,6 @@
     "auroraEnd" : "3 AM",
     "auroraPalettes" : 5,
     "auroraStart" : "9 PM",
-    "awayLimitRealMinutes" : 9,
     "dawnStart" : "4:30 AM",
     "dayStart" : "5:30 AM",
     "duskStart" : "8 PM",
@@ -136,6 +135,20 @@
     "windowStart" : "9 PM"
   },
   "firefliesPerNight" : 10,
+  "forest" : {
+    "bigTrees" : 52,
+    "exitGapTiles" : 2,
+    "floorSize" : 26,
+    "hugeTrees" : 12,
+    "logsPerRefill" : 928,
+    "maples" : 14,
+    "mediumTrees" : 32,
+    "oaks" : 72,
+    "pathTiles" : 10,
+    "pines" : 10,
+    "roomSize" : 26,
+    "trees" : 96
+  },
   "gridLineFade" : {
     "defaultZoom" : 3,
     "maxZoom" : 8,
@@ -151,10 +164,24 @@
     "pondClearance" : 8,
     "pondEdgeGap" : 3,
     "pondSpacing" : 5,
-    "startTime" : "8 AM"
+    "startTime" : "8 AM",
+    "trees" : 190
   },
   "nightEndsHour" : 5,
   "nightStartsHour" : 21,
+  "pinecones" : {
+    "growSeconds" : 3600,
+    "icon" : {
+      "height" : 28,
+      "src" : "sprites/goods/pinecone.png",
+      "width" : 20
+    },
+    "mostOnFarm" : 60,
+    "questTurnIn" : 4,
+    "seedPrice" : 10,
+    "seedsPerTree" : 1,
+    "sellValue" : 0.25
+  },
   "progressCharts" : {
     "maxSamples" : 300,
     "sampleIntervalSeconds" : 300
@@ -168,7 +195,6 @@
     "rotatingBackups" : 3,
     "slots" : 10
   },
-  "seasonTurnsAtHour" : 6,
   "seasons" : [
     "Spring",
     "Summer",
@@ -245,39 +271,6 @@
     "shelterDelayFarmMinutes" : 10,
     "shelterStart" : "2:10 PM",
     "winterSnowFloorPercent" : 8
-  },
-  "wildGrowth" : {
-    "buildingLookaheadLevels" : 2,
-    "copperShortageTarget" : 12,
-    "growthChancePercent" : 20,
-    "growthOddsDenominator" : 5,
-    "nightlyMaxRocks" : 4,
-    "nightlyMaxTrees" : 8,
-    "nightlyMaxVeins" : 1,
-    "nightlyRocks" : {
-      "max" : 3,
-      "min" : 2
-    },
-    "nightlyTotal" : {
-      "max" : 10,
-      "min" : 7
-    },
-    "nightlyTrees" : {
-      "max" : 6,
-      "min" : 4
-    },
-    "nightlyVeins" : {
-      "max" : 1,
-      "min" : 1
-    },
-    "rockCap" : 40,
-    "rockShare" : 2.5,
-    "scarcityFloor" : 0.1,
-    "shortageBoost" : 1,
-    "treeCap" : 390,
-    "treeShare" : 5,
-    "veinCap" : 12,
-    "veinShare" : 1
   },
   "wind" : {
     "directionPercent" : 50,

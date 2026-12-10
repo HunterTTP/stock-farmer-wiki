@@ -18,12 +18,12 @@
       "name" : "Animals"
     },
     {
-      "entries" : 36,
+      "entries" : 37,
       "id" : "buildings",
       "name" : "Buildings"
     },
     {
-      "entries" : 89,
+      "entries" : 54,
       "id" : "decorations",
       "name" : "Decorations"
     },
@@ -33,7 +33,7 @@
       "name" : "Terrain"
     },
     {
-      "entries" : 33,
+      "entries" : 34,
       "id" : "recipes",
       "name" : "Recipes"
     },
@@ -49,5 +49,5 @@
     }
   ],
   "farmFish" : 42,
-  "perfectionTotal" : 393
+  "perfectionTotal" : 360
 }

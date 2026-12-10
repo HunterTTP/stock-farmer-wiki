@@ -15,20 +15,33 @@ A workshop takes goods from Storage, works for a set time and gives back somethi
 | Workshop | Unlocks at level | Makes |
 | --- | --- | --- |
 | Grain Machine | <Fact path="buildings.grainMachine.unlockLevel" /> | Flour, Watermelon Juice, Grape Juice, Fertilizer (Compost, from Mud) |
-| Stone Oven | <Fact path="buildings.stoneOven.unlockLevel" /> | Bread, preserves, bars, Turnip Soup, Pumpkin Pie, Roasted Coffee |
+| Stone Oven | <Fact path="buildings.stoneOven.unlockLevel" /> | Copper, Iron and Gold Bars (from level <Fact path="mining.processingLevel" />); Bread, preserves, Turnip Soup, Pumpkin Pie, Roasted Coffee (from level <Fact path="mining.stoneOvenFoodLevel" />) |
 | Woodwork Bench | <Fact path="buildings.woodworkBench.unlockLevel" /> | Planks, Furniture |
 | Tailor Table | <Fact path="buildings.tailorTable.unlockLevel" /> | Cloth, Wool Cloth, Fur Cloth, Fine Cloth |
-| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks (from Stone or Mud), Empty Pot (from Mud), polished gems, Radish Pickles |
+| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks (from Stone or Mud), Empty Pot (from Mud), Radish Pickles |
 | Dairy | <Fact path="buildings.dairy.unlockLevel" /> | Cheese, Goat Cheese |
 | Cheese Cellar | <Fact path="buildings.cheeseCellar.unlockLevel" /> | Aged Cheese |
 
 Costs and sizes are in the [Buildings](../) table.
 
+## Coal fuel
+
+Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fact path="mining.coalSlotMax" /> Coal, one per tick on its gauge.
+
+- **+** adds one Coal and **Add max** fills the slot from Storage, or adds all the Coal in Storage if that is less.
+- A slot that already holds more than <Fact path="mining.coalSlotMax" /> Coal from an older save keeps it; adding is blocked until it burns below the limit.
+- Each recipe run burns <Fact path="mining.coalPerRun" /> Coal as it begins, whatever it outputs.
+- Smelting at the Stone Oven burns <Fact path="mining.coalPerRun" /> Coal per bar as each bar begins.
+- A workshop finishes the item or bar already in hand if its Coal slot empties, then stops until Coal is added.
+- While the game is closed, offline progress stops once the Coal in the slot is spent.
+- Moving a workshop keeps its Coal slot. Destroying it drops any Coal held in the slot.
+
 ## Batches
 
 - A workshop makes one batch at a time, of one chosen recipe.
-- Starting a batch takes all its ingredients from Storage at once. It cannot start without enough.
-- Work carries on while the game is closed, but only for the first <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, however long it is (see [Time away](../../world/day-and-night/#time-away)).
+- One Stone Oven smelting queue slot holds up to <Fact path="mining.smeltMaxBatch" /> bars of one metal together (fewer if less ore is held), smelting one bar every <Fact path="mining.smeltSeconds" as="duration" />.
+- Starting a batch takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). It cannot start without enough.
+- Work carries on while the game is closed, for the whole time away, until the tray is full or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
 - A finished batch waits in the workshop until it is collected. No new batch starts until then.
 - The recipe cannot be changed while a batch is working or waiting.
 - A workshop's first recipe is open as soon as the workshop is. Each other recipe opens at its own level.

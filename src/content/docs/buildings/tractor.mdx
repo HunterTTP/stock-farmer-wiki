@@ -13,21 +13,23 @@ The Tractor drives out, harvests the ripe tiles of one crop and brings them home
 
 ## Looks
 
-The Tractor faces one of four ways: <Fact path="buildings.tractor1.styles" />. Facing Right or Left it covers 2×1 tiles, facing Front or Back 1×2 tiles. It drives out from the front, and a parked Tractor reserves both of its tiles.
+The Tractor faces one of four ways: <Fact path="buildings.tractor1.styles" />. Facing Right or Left it covers 2×2 tiles. Facing Front or Back it stands 2 tiles tall on one column, with its sides hanging over the tiles beside it. It drives out from the front, and a parked Tractor reserves all of its tiles.
 
 While placing or moving the Tractor, the Rotate button turns it a quarter turn clockwise: Right, Front, Left, Back. It keeps that facing once placed.
 
 ## Harvesting
 
 1. Pick one crop to harvest.
-2. The Tractor drives to each fully grown tile of that crop, one after another, and takes it.
+2. The Tractor drives up to each fully grown tile of that crop, one after another, and takes it from the tile just in front of it.
 3. When it has taken them all, it drives home.
 
+- The Tractor menu lists only ground crops. Ground crops blocked from its path appear greyed out at the bottom under Unreachable.
 - It takes only ripe tiles and leaves the rest. One crop is harvested per trip.
+- A crop with water, a fence, a rock, a tree, a building or anything else standing on its tile is left where it is and counts as unreachable.
 - It cannot harvest fruit trees.
 - An active trip keeps going while you are away; come back to the Tractor parked with the load, or finishing up where it would be.
 - A trip can be cancelled. The Tractor then drives home with what it has.
-- If it cannot reach the crops left, it goes home. If it cannot reach home, it stops where it is and that spot becomes its home.
+- If it cannot reach the crops left, it goes home. If it cannot reach home, it stops where it is and that spot becomes its home, unless another building stands there, when it is put back home.
 - Farm animals and chickens keep out of its way.
 
 ## Unloading
@@ -41,6 +43,13 @@ Gathered crops ride in the Tractor until it is unloaded.
 - Unloading works at any time, even while the Tractor is driving.
 - A new trip cannot start until the load is fully unloaded.
 - The Tractor never gives a second crop from a tile, whatever the Scythe's level.
+
+## Coal fuel
+
+The Tractor has a Fuel card in its menu with a Coal slot that holds up to <Fact path="mining.coalSlotMax" /> Coal. **Add max** fills it from Storage.
+
+- Each harvest trip burns <Fact path="mining.coalPerTractorRun" /> Coal when it starts.
+- If the slot is empty, a new trip waits until Coal is added. A trip already under way finishes normally.
 
 ## Moving and destroying
 

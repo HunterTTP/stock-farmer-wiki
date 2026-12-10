@@ -227,9 +227,9 @@
       "giveSeconds" : 360,
       "gives" : "Mud",
       "givesIcon" : {
-        "height" : 41,
+        "height" : 23,
         "src" : "sprites/goods/mud.png",
-        "width" : 85
+        "width" : 27
       },
       "givesValue" : 10,
       "givesXP" : 0,
@@ -610,9 +610,9 @@
     {
       "from" : "Pig",
       "icon" : {
-        "height" : 41,
+        "height" : 23,
         "src" : "sprites/goods/mud.png",
-        "width" : 85
+        "width" : 27
       },
       "id" : "mud",
       "item" : "Mud",

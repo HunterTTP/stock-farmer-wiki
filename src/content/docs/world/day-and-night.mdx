@@ -29,26 +29,40 @@ Seasons don't follow the clock: each one turns once its Quest Board quests are d
 
 The farm's clock stands still while the game is closed: you come back to the same time of day you left, and no night or new day passes while you are away.
 
-- Crops and watering, sprinklers, births, chicks and ducklings, milk, wool and fertilizer, egg laying, hunger, workshop batches, a Tractor run already started and wild fish arriving carry on for at most <Fact path="world.dayNight.awayLimitRealMinutes" /> min of the time away, whatever the hour you left, then wait for you.
-- [Fruit trees](../../farming/fruit-trees/) are the exception: they ripen on through the whole time away, however long it is.
-- The Cave's wait for the next biome and the Market Stand's Supplies restock wait in real time, so they run on while you are away.
-- The field-ready notification comes only for a field whose crops ripen within that time.
+Everything else carries on for the whole time away, however long, as if the game had stayed open with nobody touching it:
+
+| Carries on while away | Where it stops |
+| --- | --- |
+| Crops, [fruit trees](../../farming/fruit-trees/), watering and sprinklers | Ripe, waiting to be picked |
+| Planted [tree saplings](../../decorations/planted-trees/#saplings) | Grown into a full tree after 1 real hour |
+| Births, chicks and ducklings | The home or pond is full |
+| Milk, wool, fur, mud and fertilizer | One item waits on each animal |
+| Egg laying | One egg waits for each hen |
+| Hunger | Animals go hungry and work at half speed; none starve |
+| Workshop batches | The output tray is full |
+| A Tractor run already started | It parks with its load |
+| Wild fish arriving | Every fish place is full |
+| The Cave's next biome and the sleep wait | Ready |
+
+- Wild fish don't swim away while you are away, since the clock stands still.
+- Hungry animals don't eat crops while you are away, and pets don't tend them.
+- The field-ready notification comes when the whole field is ripe.
 
 ## Sleep
 
-The House's Sleep tab sets the farm's clock forward to one of its preset wake times (see [House](../../buildings/house/#sleep)). Only the clock moves: every crop, animal, workshop and pond timer runs on real time and stays as it was.
+The House's Sleep tab sets the farm's clock forward (see [House](../../buildings/house/#sleep)). Only the clock moves: every crop, sapling, animal, workshop and pond timer runs on real time and stays as it was.
 
-| Preset | Wakes at |
+| Preset (base House) | Wakes at |
 | --- | --- |
 | 6 AM | 6 AM |
 | 5 PM | 5 PM |
 | 9 PM | 9 PM |
 
-- A preset whose hour is under way is not offered, such as 6 AM at 6:30 AM.
-- The tab starts on the soonest preset offered.
+- On the base House, a preset whose hour is under way is left out (such as 6 AM at 6:30 AM), and the tab starts on the soonest preset offered.
+- On the Luxury House, a slider lets you choose any whole hour from 1 to 23 hours ahead (every hour except the one under way). It defaults to next morning's 6 AM (or 7 AM during the 6 AM hour).
 - A time earlier in the day than now is on the next day.
-- The base House then rests for 4 real hours before the next sleep; the upgraded House never rests.
-- Sleeping past midnight begins the next day once, with its day summary and no wave. Its wild trees, rocks and ore veins grow at once, unless the wild already grew a short while of play before (see [Wild growth](../wild-growth/)).
+- After a sleep, the House rests before the next sleep: 8 real hours on the base House, or 2 real hours on the Luxury House.
+- Sleeping past midnight begins the next day once, with its day summary and no wave. It refills the [Forest](../forest/) and every reached [Cave](../cave/) level; wild trees, rocks and ore veins on the farm stay as they are.
 - Wild fish keep the time they have left, so none swims away during a sleep.
 - Sleeping from before 9 PM to past it gives that night's [UFO visit](../../animals/livestock/#nighttime-ufo-visits) one chance.
 
@@ -87,8 +101,10 @@ On every winter night the northern lights shine over the farm's corners and the 
 
 At midnight on the farm's clock the day ends and the next one begins.
 
-- A wave of light rolls out over the map for about <Fact path="world.dayNight.midnightWaveSeconds" as="duration" />. As it passes each tile, wild trees, rocks and ore veins grow and appear (see [Wild Growth](../wild-growth/)).
-- A midnight passed while the game is closed begins the day at once, with no wave (see [Time away](#time-away)). Opening the game in the middle of a wave that had already begun its day does not start it again.
+- A wave of light rolls out over the map for about <Fact path="world.dayNight.midnightWaveSeconds" as="duration" />.
+- The [Forest](../forest/) and every reached [Cave](../cave/) level fill with a fresh set of trees, rocks and veins at every midnight, including one slept through.
+- Wild trees, rocks and ore veins on the farm never spawn or grow at midnight (see [Wild Growth](../wild-growth/)).
+- No midnight passes while the game is closed (see [Time away](#time-away)). Opening the game in the middle of a wave that had already begun its day does not start it again.
 
 ## Day summary
 

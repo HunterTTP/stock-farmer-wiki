@@ -68,7 +68,7 @@
     "upgrades" : [
       {
         "effects" : [
-          "Fells trees in half the swings",
+          "Deals 2 damage per swing",
           "1 more log from each wild tree"
         ],
         "icon" : {
@@ -77,14 +77,14 @@
           "width" : 23
         },
         "level" : 2,
-        "summary" : "Half the swings, and 1 extra log from each wild tree",
+        "summary" : "Deals 2 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Iron",
         "uses" : 35,
         "usesName" : "wild trees felled"
       },
       {
         "effects" : [
-          "Fells trees in one swing",
+          "Fells any tree in one swing",
           "1 more log from each wild tree"
         ],
         "icon" : {
@@ -93,14 +93,14 @@
           "width" : 23
         },
         "level" : 3,
-        "summary" : "One swing, and 1 extra log from each wild tree",
+        "summary" : "Fells any tree in one swing, and 1 extra log from each wild tree",
         "tier" : "Gold",
         "uses" : 65,
         "usesName" : "wild trees felled"
       },
       {
         "effects" : [
-          "Fells trees in one swing",
+          "Fells any tree in one swing",
           "2 more logs from each wild tree"
         ],
         "icon" : {
@@ -109,7 +109,7 @@
           "width" : 23
         },
         "level" : 4,
-        "summary" : "One swing, and 2 extra logs from each wild tree",
+        "summary" : "Fells any tree in one swing, and 2 extra logs from each wild tree",
         "tier" : "Eridium",
         "uses" : 90,
         "usesName" : "wild trees felled"
@@ -128,7 +128,7 @@
     "upgrades" : [
       {
         "effects" : [
-          "Breaks rocks in half the swings",
+          "Deals 2 damage per swing",
           "1 more stone from each wild rock"
         ],
         "icon" : {
@@ -137,14 +137,14 @@
           "width" : 28
         },
         "level" : 2,
-        "summary" : "Half the swings, and 1 extra stone from each wild rock",
+        "summary" : "Deals 2 damage per swing, and 1 extra stone from each wild rock",
         "tier" : "Iron",
-        "uses" : 20,
+        "uses" : 80,
         "usesName" : "wild and Cave rocks broken"
       },
       {
         "effects" : [
-          "Breaks rocks in one swing",
+          "Breaks any farm rock in one swing",
           "2 more stones from each wild rock"
         ],
         "icon" : {
@@ -153,14 +153,14 @@
           "width" : 28
         },
         "level" : 3,
-        "summary" : "One swing, and 2 extra stones from each wild rock",
+        "summary" : "Breaks any farm rock in one swing, and 2 extra stones from each wild rock",
         "tier" : "Gold",
-        "uses" : 30,
+        "uses" : 120,
         "usesName" : "wild and Cave rocks broken"
       },
       {
         "effects" : [
-          "Breaks rocks in one swing",
+          "Breaks any farm rock in one swing",
           "3 more stones from each wild rock"
         ],
         "icon" : {
@@ -169,9 +169,9 @@
           "width" : 28
         },
         "level" : 4,
-        "summary" : "One swing, and 3 extra stones from each wild rock",
+        "summary" : "Breaks any farm rock in one swing, and 3 extra stones from each wild rock",
         "tier" : "Eridium",
-        "uses" : 40,
+        "uses" : 160,
         "usesName" : "wild and Cave rocks broken"
       }
     ]
@@ -234,7 +234,7 @@
     ]
   },
   {
-    "gathers" : "Fruit, eggs, milk, goat milk, fertilizer and workshop goods",
+    "gathers" : "Fruit, eggs, milk, goat milk, fertilizer, honey and workshop goods",
     "icon" : {
       "height" : 27,
       "src" : "sprites/tools/bucket-1.png",

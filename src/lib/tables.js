@@ -105,14 +105,15 @@ export const tables = {
       ['Sells for', (r) => `${money(r.minPrice)} to ${money(r.maxPrice)}`],
     ],
   },
-  caveFishQuests: {
-    rows: () => data.fish.cave.quests,
-    icon: (r) => r.icon,
+  caveQuests: {
+    rows: () => data.quests.questBoard.caveQuests,
+    icon: (r) => r.fishIcon,
+    cellIcons: { 'Lost animal': (r) => r.animalIcon },
     columns: [
-      ['Fish', (r) => r.name],
       ['Biome', (r) => r.biome],
-      ['Rarity', (r) => r.rarity],
-      ['Asked for in season', (r) => list(r.seasons.map(String))],
+      ['Cave fish', (r) => r.fish],
+      ['Lost animal', (r) => r.animal],
+      ['Rescue building', (r) => `${r.building} (Level ${r.buildingUnlockLevel})`],
     ],
   },
   caveLostAnimals: {
@@ -140,12 +141,12 @@ export const tables = {
     columns: [
       ['Ore', (r) => r.name],
       ['Vein', (r) => r.vein],
-      ['Pieces per vein', (r) => count(r.piecesPerVein)],
+      ['Pieces per vein', (r) => (r.piecesPerVeinMax > r.piecesPerVein ? `${r.piecesPerVein} to ${r.piecesPerVeinMax}` : count(r.piecesPerVein))],
       ['Each sells for', (r) => money(r.value)],
       ['Made into', (r) => r.product],
       ['Where', (r) => r.madeAt],
-      ['Recipe', (r) => `${r.piecesPerProduct} → 1 in ${r.minutes} min`],
-      ['Sells for', (r) => money(r.productValue)],
+      ['Recipe', (r) => (r.product ? `${r.piecesPerProduct} + ${r.coalPerProduct ?? 1} Coal → 1 in ${duration(r.seconds ?? (r.minutes * 60))}` : '')],
+      ['Sells for', (r) => money(r.productValue, { zero: '' })],
     ],
   },
   rocks: {
@@ -153,7 +154,7 @@ export const tables = {
     icon: (r) => r.icon,
     columns: [
       ['Rock or vein', (r) => r.name],
-      ['Gives', (r) => `${count(r.gives)} ${r.what === 'Stone' ? 'Stones' : r.what}`],
+      ['Gives', (r) => `${r.givesMax > r.gives ? `${r.gives} to ${r.givesMax}` : count(r.gives)} ${r.what === 'Stone' ? 'Stones' : r.what}`],
     ],
   },
   recipes: {
@@ -163,7 +164,7 @@ export const tables = {
     columns: [
       ['Makes', (r) => (r.outputCount > 1 ? `${r.outputCount} ${r.output}` : r.output)],
       ['Workshop', (r) => r.building],
-      ['From', (r) => `${r.inputCount} ${r.input}`],
+      ['From', (r) => `${r.inputCount} ${r.input}` + (r.extraInput ? ` and ${r.extraInputCount} ${r.extraInput}` : '')],
       ['Takes', (r) => duration(r.seconds)],
       ['Each sells for', (r) => money(r.outputValue)],
       ['XP', (r) => count(r.xp)],
@@ -180,17 +181,6 @@ export const tables = {
       ['Size (tiles)', (r) => size(r.width, r.height)],
       ['Looks', (r) => count(r.looks)],
       ['Does', (r) => r.effect ?? ''],
-    ],
-  },
-  'market-supplies': {
-    rows: () => data.market.shop,
-    icon: (r) => r.icon,
-    columns: [
-      ['Item', (r) => r.name],
-      ['Unlock level', (r) => level(r.unlockLevel)],
-      ['Price', (r) => money(r.price)],
-      ['Most per day', (r) => count(r.dailyLimit)],
-      ['Sells for', (r) => money(r.sellsFor)],
     ],
   },
   'skin-prices': {
@@ -217,7 +207,6 @@ export const tables = {
     icon: (r) => r.icon,
     columns: [
       ['Tree', (r) => r.name],
-      ['Cost to plant', (r) => money(r.cost)],
       ['Colors', (r) => list(r.colors)],
       ['Grows wild', (r) => yes(r.wild)],
       ['Logs from a wild one', (r) => (r.wild ? count(r.logsWhenWild) : '')],
@@ -364,17 +353,6 @@ export const tables = {
       ["Average fish sells for, against its rarity's price", (r) => `${r.percent}%`],
     ],
   },
-  'ore-shares': {
-    rows: () => data.mining.oreShares,
-    columns: [
-      ['Your level', (r) => r.levels],
-      ['Copper', (r) => r.copper],
-      ['Iron', (r) => r.iron],
-      ['Gold', (r) => r.gold],
-      ['Ruby', (r) => r.ruby],
-      ['Sapphire', (r) => r.sapphire],
-    ],
-  },
   'firefly-colors': {
     rows: () => data.world.fireflies.colors,
     columns: [
@@ -388,21 +366,6 @@ export const tables = {
     columns: [
       ['Wings or glow', (r) => r.glow],
       ['Multiplier', (r) => count(r.multiplier)],
-    ],
-  },
-  'quest-targets': {
-    rows: () => data.quests.targets,
-    columns: [
-      ['Kind', (r) => r.kind],
-      ['Market Stand', (r) => r.standard],
-      ['Upgraded stand', (r) => r.upgraded],
-    ],
-  },
-  'quest-effort': {
-    rows: () => data.quests.effort,
-    columns: [
-      ['Part', (r) => r.part],
-      ['Effort', (r) => r.effort],
     ],
   },
   'darkness-timeline': {

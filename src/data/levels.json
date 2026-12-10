@@ -105,7 +105,8 @@
   },
   {
     "buildings" : [
-      "Chicken Coop"
+      "Chicken Coop",
+      "Beehive"
     ],
     "crops" : [
       "Beetroot"
@@ -209,7 +210,7 @@
   },
   {
     "buildings" : [
-
+      "Stone Oven"
     ],
     "crops" : [
       "Broccoli"
@@ -418,7 +419,6 @@
   },
   {
     "buildings" : [
-      "Stone Oven",
       "Pig Barn"
     ],
     "crops" : [
@@ -438,7 +438,13 @@
     "level" : 17,
     "rarerFish" : false,
     "recipes" : [
-      "Fertilizer"
+      "Bread",
+      "Fertilizer",
+      "Apple Preserves",
+      "Orange Preserves",
+      "Peach Preserves",
+      "Lemon Preserves",
+      "Honey"
     ],
     "xpToNext" : 16632,
     "xpToReach" : 65772
@@ -573,7 +579,8 @@
     "level" : 22,
     "rarerFish" : false,
     "recipes" : [
-      "Banana Preserves"
+      "Banana Preserves",
+      "Banana Preserves (with Honey)"
     ],
     "xpToNext" : 30705,
     "xpToReach" : 178176
@@ -625,9 +632,7 @@
     "level" : 24,
     "rarerFish" : true,
     "recipes" : [
-      "Copper Bar",
-      "Iron Bar",
-      "Gold Bar"
+
     ],
     "xpToNext" : 36900,
     "xpToReach" : 242577
@@ -653,8 +658,7 @@
     "level" : 25,
     "rarerFish" : false,
     "recipes" : [
-      "Polished Ruby",
-      "Polished Sapphire"
+
     ],
     "xpToNext" : 40326,
     "xpToReach" : 279477
@@ -837,7 +841,8 @@
     "level" : 32,
     "rarerFish" : false,
     "recipes" : [
-      "Pumpkin Pie"
+      "Pumpkin Pie",
+      "Pumpkin Pie (with Honey)"
     ],
     "xpToNext" : 71280,
     "xpToReach" : 647271
@@ -910,7 +915,7 @@
 
     ],
     "homeUpgrades" : [
-
+      "Luxury Barn level 3"
     ],
     "level" : 35,
     "rarerFish" : false,
@@ -1015,7 +1020,6 @@
 
     ],
     "homeUpgrades" : [
-      "Luxury Barn level 3",
       "Luxury House"
     ],
     "level" : 39,

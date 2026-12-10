@@ -49,7 +49,7 @@
       "materials" : [
         {
           "count" : 6,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         }
       ],
       "unlockLevel" : 15
@@ -86,11 +86,11 @@
       "materials" : [
         {
           "count" : 8,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 4,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 18
@@ -127,11 +127,11 @@
       "materials" : [
         {
           "count" : 15,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 8,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 20
@@ -151,11 +151,11 @@
       "materials" : [
         {
           "count" : 8,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 4,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 21
@@ -175,11 +175,11 @@
       "materials" : [
         {
           "count" : 15,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 8,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 23
@@ -199,11 +199,11 @@
       "materials" : [
         {
           "count" : 10,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 5,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 25
@@ -223,11 +223,11 @@
       "materials" : [
         {
           "count" : 18,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 10,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 26
@@ -247,11 +247,11 @@
       "materials" : [
         {
           "count" : 24,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 13,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 30
@@ -271,11 +271,11 @@
       "materials" : [
         {
           "count" : 18,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 10,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
       "unlockLevel" : 30
@@ -295,14 +295,14 @@
       "materials" : [
         {
           "count" : 36,
-          "name" : "Copper Ore"
+          "name" : "Copper Bar"
         },
         {
           "count" : 20,
-          "name" : "Iron Ore"
+          "name" : "Iron Bar"
         }
       ],
-      "unlockLevel" : 39
+      "unlockLevel" : 35
     }
   ],
   "house" : {
@@ -311,11 +311,11 @@
     "materials" : [
       {
         "count" : 36,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       },
       {
         "count" : 20,
-        "name" : "Iron Ore"
+        "name" : "Iron Bar"
       }
     ],
     "stockSlotsAfter" : 10,
@@ -328,7 +328,7 @@
     "materials" : [
       {
         "count" : 12,
-        "name" : "Copper Ore"
+        "name" : "Copper Bar"
       }
     ]
   }

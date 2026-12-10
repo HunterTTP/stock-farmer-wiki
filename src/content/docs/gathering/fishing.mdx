@@ -33,7 +33,7 @@ A body of water holds fish if it has interior tiles: water tiles with water on a
 
 - The wait is the same by day and by night.
 - A body of water with no wild fish left refills its first fish in <Fact path="fish.spawning.emptyPondWaitPercent" />% of the usual wait.
-- Fish also arrive while the game is closed, for as long as the farm carries on while you are away (see [Time away](../../world/day-and-night/#time-away)).
+- Fish also arrive while the game is closed, for the whole time away, so ponds come back full (see [Time away](../../world/day-and-night/#time-away)).
 - A new fish appears on a random interior tile of its body of water with no fish swimming there, no other fish within <Fact path="world.waterHabitat.sameKindSpacing" /> tiles, no duck on or next to the tile, and no <Fact path="world.waterHabitat.windowSide" />×<Fact path="world.waterHabitat.windowSide" /> square left holding more than <Fact path="world.waterHabitat.maxInWindow" /> fish.
 - The tutorial's fishing step puts a 2-star Common fish in the nearest empty fish place if no Common fish is swimming anywhere.
 
@@ -63,7 +63,7 @@ While a Fishing quest on the Quest Board asks for a pond species and none of it 
 - A quest never waits on bad luck: if its species has not appeared 2 farm days after the quest opened, one appears at once (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Catching it is still up to you.
 - The boost stops as soon as Storage holds every fish the quest still needs, or the row is turned in.
 - It never brings in a rarity that could not appear anyway, and it does not change the fish a new farm starts with.
-- A quest asking for a Cave fish changes nothing in ponds. That fish swims only in its own Cave biome.
+- Fishing quests ask for pond fish only. The Cave section's Cave fish quest changes nothing in ponds: that fish swims only in its own Cave biome.
 
 ## Stars
 
@@ -76,7 +76,7 @@ The share of new fish with each rating, by the Fishing Rod's level, and what the
 
 <DataTable name="fish-stars" />
 
-> Price = rarity's price × the stars' price factor, rounded to the nearest whole gold
+> Price = rarity's price × the stars' price factor, rounded to the nearest whole dollar
 
 Each kind's 1-star and 5-star prices are on [Fish](../fish/#all-fish). The average fish sells for a little more than its rarity's price, and more with a better rod:
 
@@ -111,27 +111,27 @@ Drag the rod's ring over the fish to fill the catch bar. When the bar is full, t
 
 ## Fishing in the Cave
 
-Each biome of the [Cave](../../world/cave/) has one fish at a time, always that biome's own Cave fish, waiting in the stream, pool or fall of one of its levels. It is caught with the Fishing Rod the same way as a pond fish, with the same catch bar, stars and catch card.
+Every level of the [Cave](../../world/cave/) has one fish a day, always its biome's own Cave fish, waiting in the level's stream, pool or fall. It is caught with the Fishing Rod the same way as a pond fish, with the same catch bar, stars and catch card.
 
 | Rule | Cave fish |
 | --- | --- |
-| Fish at a time | One per biome |
-| Where | One of the biome's levels you have reached, never the level of its [lost animal](../../world/cave/#lost-animals) |
-| First fish | Waiting as soon as you reach the biome's first level |
-| Next fish after a catch or giving up | <Fact path="fish.cave.streamWaitSeconds" as="duration" /> of real time, also while the game is closed |
+| Fish at a time | One per level |
+| Where | Every level you have reached, the level of the biome's [lost animal](../../world/cave/#lost-animals) included |
+| First fish | Waiting as soon as you reach the level |
+| Next fish after a catch or giving up | At midnight on your device's calendar, also while the game is closed |
 | Swims away | Never |
 
 - Each fish is always the biome's own Cave fish. Pond fish never appear in the Cave. Every biome's Cave fish and its price are on [Fish](../fish/#cave-fish).
-- Which level it waits on is drawn when it comes, among the biome's reached levels with a stream, pool or fall. It stays there until it is caught or you give up on it. With only a biome's first level reached, it is always there.
-- The Levels list marks the level holding a biome's fish with a small fish in the corner: its own picture once you have caught one, its dark shape before (see [Cave](../../world/cave/#levels)).
-- The lost animal's level never holds the fish, even after the animal is sent to the farm.
+- Each level's fish has its own day: catching one leaves the biome's other levels' fish where they are.
+- A fish stays until it is caught or you give up on it.
+- Days you miss don't add up: a level never holds more than one fish.
 - Its stars are set when it comes, by your Fishing Rod then.
 - Tap the fish with the Fishing Rod in hand, or drag the Fishing Rod out of the toolbar onto it, as with a pond fish.
 - A biome's Cave fish is caught only in that biome. It never appears in a pond on its own.
-- Setting the device clock back never makes a biome's wait longer than <Fact path="fish.cave.streamWaitSeconds" as="duration" />.
+- Setting the device clock back never strands a level: its next fish still comes within about a day.
 - Catching a fish in the Cave counts toward the Fishing Rod's level like any other.
 - With Storage full, a Cave catch can still be sold.
-- A Fishing quest that asks for any fish of a rarity never takes a Cave fish. A quest that names a Cave fish takes only that fish (see [Quests](../../quests/#cave-fish-quests)).
+- A Fishing quest that asks for any fish of a rarity never takes a Cave fish. Cave fish are asked for in the Quest Board's Cave section (see [Quests](../../quests/#cave-quests)).
 
 ## XP for fish
 
@@ -149,7 +149,7 @@ Every caught fish is kept as its own fish.
 
 - The first catch of a kind counts it in [Progress](../../progress/), keeping the most stars caught of that kind.
 - A stored fish sells for its own price at any time (see [Storage and Selling](../../storage-and-selling/#fish)).
-- Releasing a wild fish from the pond sends it away for good, for no gold or XP, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
+- Releasing a wild fish from the pond sends it away for good, for no money or XP, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
 
 ## Letting a fish go
 
