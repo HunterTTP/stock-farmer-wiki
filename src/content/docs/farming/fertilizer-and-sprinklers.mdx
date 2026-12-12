@@ -14,7 +14,7 @@ Fertilizer makes the crop on its tile grow <Fact path="terrain.fertilizerSpeedUp
 
 | | Fertilizer |
 | --- | --- |
-| Cost | <Fact path="terrain.fertilizerCost" as="money" /> per tile, or one Fertilizer from Storage |
+| Cost | One Fertilizer from Storage per tile |
 | Goes on | Farmland with no crop on it, and not already fertilized |
 | Lasts | One crop: it is used up when that crop is harvested |
 
@@ -22,11 +22,15 @@ Fertilizer makes the crop on its tile grow <Fact path="terrain.fertilizerSpeedUp
 - Destroying a crop leaves the fertilizer on the tile for the next one.
 - Fertilizer is lost when water, a path or grass is laid over the tile, or when an animal eats the crop (see [Growth](../growth/#animals-eating-crops)).
 - Fertilizer on a tile with no crop can be thrown away for no money back.
-- Donkeys give Fertilizer (see [Livestock](../../animals/livestock/)), and the Grain Machine makes it from Mud (see [Workshops](../../buildings/workshops/)). Each one spread from Storage fertilizes one tile and costs no money.
+- Fertilizer can't be bought. Donkeys give it (see [Livestock](../../animals/livestock/)), and the Grain Machine makes it from Mud (see [Workshops](../../buildings/workshops/)).
+- To spread it, pick Fertilizer in Storage, then tap or drag over farmland. Each one fertilizes one tile.
 
 ## Sprinklers
 
 A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow <Fact path="terrain.waterSpeedUpPercent" />% faster.
+
+- Build lists one sprinkler, the Small Sprinkler, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage.
+- Medium and Large Sprinklers come from [upgrading](#upgrading) a placed one. Costs below are each size's total.
 
 | | Small Sprinkler | Medium Sprinkler | Large Sprinkler |
 | --- | --- | --- | --- |
@@ -35,7 +39,7 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 | Reach | 1 tile (3×3) | 2 tiles (5×5) | 3 tiles (7×7) |
 | Does | <Fact path="decorations.smallSprinkler.effect" /> | <Fact path="decorations.sprinkler.effect" /> | <Fact path="decorations.bigSprinkler.effect" /> |
 
-- No level is needed, only money and materials from Storage.
+- Medium and Large Sprinklers already on a farm or in Storage keep working, and stored ones can still be placed.
 - Reach is a square around the sprinkler, diagonals included.
 - A sprinkler stands on one tile of any terrain.
 - The boost lasts as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can gets the boost once.
@@ -47,7 +51,8 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Upgrade and Sell. The Axe never takes a sprinkler down.
 
 - Upgrade turns a Small Sprinkler into a Medium one, or a Medium into a Large one, on the same tile.
-- It costs the bigger sprinkler's money and materials minus the smaller one's. A Small Sprinkler upgraded to Medium costs the same in total as buying a Medium one.
+- It costs the bigger sprinkler's money and materials minus the smaller one's, so each size's total matches the table.
+- Upgrading needs no level.
 - The Large Sprinkler has no Upgrade.
 - The upgraded sprinkler sprays at once. Its new land soaks up the water during that spray, and the land it already watered stays watered.
 - Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of the bigger sprinkler's money and materials.

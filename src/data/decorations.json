@@ -93,7 +93,7 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 1,
+    "availableFromLevel" : 4,
     "cost" : 100,
     "height" : 1,
     "icon" : {
@@ -491,7 +491,7 @@
     "width" : 2
   },
   {
-    "availableFromLevel" : 1,
+    "availableFromLevel" : 3,
     "cost" : 100,
     "effect" : "Waters farmland within 1 tile",
     "height" : 1,

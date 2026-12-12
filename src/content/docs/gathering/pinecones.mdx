@@ -1,6 +1,6 @@
 ---
 title: Pinecones
-description: How every felled tree drops one seed, how seeds on the farm plant themselves at midnight, picking them up with the Bucket and the quests that ask for Pinecones.
+description: How every felled tree sends one seed to Storage, picking up seeds left lying from before with the Bucket, and the quests that ask for Pinecones.
 sidebar:
   order: 6
 ---
@@ -9,7 +9,7 @@ import Sprite from '../../../components/Sprite.astro';
 
 <Sprite path="world.pinecones.icon" alt="A pinecone" />
 
-Every tree you chop down on the farm or in the [Forest](../../world/forest/) drops one seed: a pine drops a Pinecone, an oak an Acorn and a maple a Maple Seed. Pick seeds up with the Bucket to plant them from Storage as saplings, sell them, or hand Pinecones in for [Environment quests](../../quests/#environment-quests).
+Every tree you chop down on the farm or in the [Forest](../../world/forest/) drops one seed: a pine drops a Pinecone, an oak an Acorn and a maple a Maple Seed. It goes to Storage on its own, like the logs. Plant seeds from Storage as saplings, sell them, or hand Pinecones in for [Environment quests](../../quests/#environment-quests).
 
 ## Dropping
 
@@ -17,33 +17,27 @@ Every tree you chop down on the farm or in the [Forest](../../world/forest/) dro
 | --- | --- |
 | Which trees | Every grown tree felled on the farm (wild or planted) or in the [Forest](../../world/forest/), of any size |
 | How many | Exactly 1 per tree |
-| Where | On the tile where the trunk stood |
-| Most on the farm | <Fact path="world.pinecones.mostOnFarm" /> lying at once |
+| Where | Flies straight to Storage from where the trunk stood |
 | Sells for | <Fact path="world.pinecones.sellValue" as="money" /> each, any kind |
 
-- The seed falls from near the top of the tree's crown as the logs pop out, from higher up for a bigger tree, and lands on the trunk's tile.
-- A Pinecone or an Acorn drops straight down and hops once as it lands.
-- A Maple Seed spins down like a helicopter, drifting a little from side to side, and takes 1.5 to 2.5 seconds to land. The same tree always sends it down the same way.
-- With Reduce Motion on, every seed just drops a short way straight down.
-- On the farm, it goes straight into Storage instead (or is sold, if the Axe is set to Sell) when that tile is not bare grass, already holds a seed or an egg, or the farm already has <Fact path="world.pinecones.mostOnFarm" /> lying. The tree then falls only if Storage can hold its logs and the seed.
-- In the [Forest](../../world/forest/), each felled tree leaves its seed lying where it stood for the Bucket, and any seeds left lying are cleared when the Forest refills at midnight.
-- A Pinecone lies tipped 60 to 90 degrees to one side, at its own angle, and has two looks. An Acorn and a Maple Seed are both drawn at 85% of a Pinecone's size. The Acorn lies on its side and the Maple Seed at its own angle.
-- Trees drop nothing on their own. In the Forest, seeds stay until picked up or cleared at the refill.
-- Dragging a tool over a seed passes it by, and anything that covers its grass, such as a building, a path or a decoration, clears it away.
+- The seed flies straight to Storage from where the trunk stood as the tree falls, with the logs, without landing on the ground first.
+- Its coin still plays a moment later, when the seed used to finish falling.
+- It goes to [Storage](../../storage-and-selling/), or is sold if the Axe is set to Sell. A tree falls only if Storage can hold its logs and its seed.
+- Seeds never plant themselves. Plant them from Storage (see [Planted Trees](../../decorations/planted-trees/)).
 
-## Planting themselves
+## Seeds left lying
 
-- On the farm, every seed still lying at midnight turns into a sapling of its kind as the midnight sweep passes over its tile.
-- It is the same sapling as one you plant yourself: free, grown after 1 real hour and counted in Progress only once it has grown (see [Planted Trees](../../decorations/planted-trees/)).
-- A seed stays lying where you could not plant a sapling yourself, for example while an animal stands on its tile, in front of an animal home or where the grown tree would hide the cave entrance. It tries again the next midnight.
-- The farm clock stops while the game is closed, so seeds plant only once however long you were away.
-- Seeds in the [Forest](../../world/forest/) never plant themselves.
+A game saved before seeds went straight to Storage may still have some lying on the ground.
+
+- They stay where they are and never turn into saplings.
+- Anything that covers their grass, such as a building, a path or a decoration, clears them away.
+- Seeds left in the [Forest](../../world/forest/) are cleared when it refills at midnight.
 
 ## Picking up
 
-- Only the Bucket picks them up, the same as eggs: tap one or drag across it. Tapping one with anything else says to use the Bucket.
+- Only the Bucket picks up a seed left lying, the same as an egg: tap one or drag across it. Tapping one with anything else says to use the Bucket.
 - Each goes into [Storage](../../storage-and-selling/) as its own item (Pinecone, Acorn or Maple Seed), or is sold if the Bucket is set to Sell. Storage must have room.
-- Picking one up earns no XP. A better Bucket can give a second seed, as it does for eggs (see [Tools](../../tools/)).
+- Picking one up earns no XP. A better Bucket can give a second seed, as it does for eggs (see [Tools](../../tools/)). A felled tree's seed earns no XP either.
 
 ## Uses
 

@@ -16,7 +16,7 @@ Decorations are objects that stand on the farm. Most are for show, and a few hav
 <DataTable name="decorations" />
 
 - No level unlocks a decoration. Each costs money plus materials from Storage, such as Logs, Stones, Wheat, Planks, Raw Copper, Coal or a fish. Every decoration that uses metal takes Raw Copper (Lanterns also take Coal).
-- Sprinklers are placed with the Fertilize tool (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
+- The Small Sprinkler is bought from the Build list and upgraded in place to Medium and Large (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - Looks change only the picture.
 
 ## Effects
@@ -35,7 +35,7 @@ Every other decoration, the Lantern, the Campfire and the Christmas Tree include
 - Most decorations stand on bare grass. They cannot go on water, farmland, a crop, a fence, a building, a tree, an egg or an animal, or in front of an animal home.
 - Sprinklers stand on any free terrain tile (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - A decoration's tiles block animals.
-- The Trunk is built from the Build list, listed after the Pet House. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
+- The Trunk is built from the Build list and unlocks at level <Fact path="decorations.trunk.availableFromLevel" />. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
 - A Rock is set down as a real rock. The Pickaxe breaks it for no stones, and it never grows (see [Mining](../gathering/mining/)).
 - The Christmas Tree stands on one tile at every size.
 - Any decoration but the Weathercock, which always turns into the wind, can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).

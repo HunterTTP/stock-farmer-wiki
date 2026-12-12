@@ -165,7 +165,7 @@
     "pondEdgeGap" : 3,
     "pondSpacing" : 5,
     "startTime" : "8 AM",
-    "trees" : 190
+    "trees" : 380
   },
   "nightEndsHour" : 5,
   "nightStartsHour" : 21,
@@ -176,7 +176,6 @@
       "src" : "sprites/goods/pinecone.png",
       "width" : 20
     },
-    "mostOnFarm" : 60,
     "questTurnIn" : 4,
     "seedPrice" : 10,
     "seedsPerTree" : 1,

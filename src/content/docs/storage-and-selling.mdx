@@ -17,7 +17,7 @@ Storage holds what you gather: crops, fruit, eggs, logs, stones, ore, fish and m
 | Silo | <Fact path="buildings.silo.storageAdded" /> slots each | <Fact path="buildings.silo.unlockLevel" /> | <Fact path="buildings.silo.cost" as="money" /> | <Fact path="buildings.silo.logs" /> Logs, <Fact path="buildings.silo.stones" /> Stones |
 
 - Up to <Fact path="world.storageBuildingLimit" /> Sheds and <Fact path="world.storageBuildingLimit" /> Silos can stand on a farm.
-- A Trunk adds <Fact path="world.trunkStorageSlots" /> slots each, for <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs. At most <Fact path="decorations.trunk.limit" /> can stand on a farm.
+- A Trunk unlocks at level <Fact path="decorations.trunk.availableFromLevel" /> and adds <Fact path="world.trunkStorageSlots" /> slots each, for <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs. At most <Fact path="decorations.trunk.limit" /> can stand on a farm.
 - Barns and the Stable add no room.
 - A Shed or Silo can only be destroyed while the rest of Storage still holds everything stored.
 
@@ -33,6 +33,8 @@ Money is in dollars and cents, shown in green.
 
 The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starting on Store: switching it on any of them sets it for all five. The Fishing Rod asks on each catch, the Net always stores, and the Watering Can gathers nothing, so both squares appear greyed out while holding them without changing your chosen mode.
 
+On Store, the Store square and the selected item's frame in the bar glow purple. On Sell they stay green.
+
 | Choice | What happens |
 | --- | --- |
 | Store | The harvest goes into Storage, one slot per item. If Storage is full, the harvest is refused with "Storage is full" and the crop stays where it is. |
@@ -43,7 +45,7 @@ The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starti
 - A Scythe on Sell sells the Tractor's whole load. On Store, the Tractor stores as many as fit and keeps the rest aboard (see [Tractor](../buildings/tractor/#unloading)).
 - Things sold on the spot still show in the next day's harvest summary.
 - Each catch with the Fishing Rod can be sold or kept: the catch card's Sell and Store buttons decide for that fish.
-- While a tool stores things, each stored item's count flies up to top centre. The backpack card appears when the first count arrives: the backpack with how full Storage is (such as 42/120) and a fill bar on top, and the items gathered stacked below it. Each later count lands in the card and hops it gently. Once you pause, the card flies into the tool button with its counts. It shakes when Storage is full, and with Reduce Motion on it fades in place.
+- While a tool stores things, each stored item's count flies up to top centre. The backpack card appears when the first count arrives: the backpack with how full Storage is (such as 42/120) and a fill bar on top, and the items gathered stacked below it. Each line shows the amount just collected and the total now in Storage, such as "+3 (x15)", and that total rises as each count lands. Each later count lands in the card and hops it gently. Once you pause, the card flies into the tool button with its counts. It shakes when Storage is full, and with Reduce Motion on it fades in place.
 - In Sell mode, each dropped piece flies to the harvest pop-up and adds its price to the pop-up's money as it lands. The pop-up's money shows only once pieces arrive, then moves to your balance once you pause. The [Cave](../world/cave/#drops) and the [Forest](../world/forest/#chopping) follow Store or Sell too.
 
 ## Selling
@@ -85,7 +87,7 @@ Fish are kept one by one, each with its own stars, number and name (see [Fishing
 
 ## Using stored items
 
-Some stored items can be used on the farm. Each use takes one from Storage and costs no money.
+Some stored items can be used on the farm. Each use takes one from Storage and costs no money. Coal fills a whole Coal slot at once.
 
 | Item | Use |
 | --- | --- |
@@ -95,6 +97,7 @@ Some stored items can be used on the farm. Each use takes one from Storage and c
 | Food | Feed an animal (see [Feeding](../animals/feeding/)) |
 | Fish | Let go in free water |
 | Butterflies and fireflies | Set free on the farm. Fireflies only at night. |
+| Coal | Drag or tap onto workshops and the Tractor to fill their Coal slots (see [Workshops](../buildings/workshops/#coal-fuel)) |
 
 ## Taking decorations down
 

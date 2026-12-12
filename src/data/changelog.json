@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-11",
+    "lines": [
+      "Tall Spring flowers are shorter: their stems come in four heights, each 2 to 5 pixels lower than before, so the tallest ones no longer tower over the meadow.",
+      "Spring flowers now gather where meadows meet trees, ponds, paths and buildings, and thin out in open grass, about one for every three tiles. Tall flowers are rare and grow only out toward the edges of the farm, never in the middle.",
+      "Spring flowers are tidier: every little flower is now a neat cross or x (the odd blobs are gone), every tall stem stands on the same even V of leaves and comes in four heights, and each flower sits towards the middle of its tile instead of on a tile edge. They also grow on the grass at the edge of the woods, darkening with it, and come and go with the season sweep instead of popping in.",
+      "Spring trees are back to their fresh lime-green leaves with no flowers on them, and the pines are plain again. Instead, Spring meadows fill with little pastel flowers on the open grass, about one a tile, with a few taller wildflowers and golden zucchini blossoms standing among them. Flowers never grow on fields, paths, water or under anything you place, and they come back when it is moved."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "lines": [
+      "Coal can now be selected from Storage like food or fertilizer. Drag it across workshops and the Tractor to fill each one's Coal slot to the max, until your Coal runs out; full ones and other buildings are skipped. Tapping one with Coal held fills it too.",
+      "The storage card that appears when you collect now shows the total of each item in Storage beside the amount just collected, like \"+3 (x15)\", and the total goes up as each one arrives.",
+      "In Store mode the Store button's rim, the selected item's rim and the little chevron tab above it turn purple; Sell mode keeps the green ones.",
+      "Sprinklers moved to Build: there is one Sprinkler from level 3, placed small for its usual price and upgraded to Medium and Large from its menu. The Fertilize button is gone; fertilizer from your animals is spread by picking it in Storage. Sprinklers already on your farm or in Storage keep working.",
+      "The Trunk now unlocks at level 4, and the level-up card shows it when you get there. Trunks already on your farm or in Storage keep working.",
+      "The Quest Board no longer shows in Build while it stands on your farm. If it is ever missing, it shows up in Build again so you can put it back.",
+      "Crops, fruit and animal produce no longer drop to the ground: you hear a coin and they fly straight to your tally. Logs, stone and ore from a felled tree or a broken rock or vein now fly straight to your tally too, without landing first, with all the same sounds at the same moments.",
+      "A felled tree's Pinecone, Acorn or Maple Seed now goes to Storage on its own, flying straight there with its logs. Seeds no longer plant themselves at midnight, and any seed still lying from before stays for the Bucket.",
+      "The time of day stays exactly where you left it while the game is closed or in the background, even if the game is shut down while away, and comes back at that same time; crops, animals, workshops and everything else still carry on while you are away. Sleeping past midnight now starts the new day as you wake, once, and the next day comes at the following midnight as usual.",
+      "New farms grow their wild woods the way they used to: thick along the edge, thinning toward your fields, with natural clumps and clearings, about 380 trees in all, now with maples among the oaks and pines. Rocks and ore veins are scattered as before. Farms you already have keep their trees, rocks and veins where they are."
+    ]
+  },
+  {
     "date": "2026-12-09",
     "lines": [
       "Maple leaves are softer: in summer their Green and Blue Green are calmer and more olive, closer to the oaks beside them, and in fall their gold and orange are a little less bright and their red is a softer, flatter red that sits better with the oranges. Maple saplings match.",
