@@ -23,12 +23,12 @@
       "name" : "Buildings"
     },
     {
-      "entries" : 54,
+      "entries" : 89,
       "id" : "decorations",
       "name" : "Decorations"
     },
     {
-      "entries" : 21,
+      "entries" : 29,
       "id" : "terrain",
       "name" : "Terrain"
     },
@@ -49,5 +49,5 @@
     }
   ],
   "farmFish" : 42,
-  "perfectionTotal" : 360
+  "perfectionTotal" : 403
 }

@@ -14,7 +14,7 @@ export const RULES = [
   ['a code identifier in backticks', /`[^`\s]*(?:[a-z][A-Z]|_[a-z])[^`\s]*`/],
   ['an unfinished-work marker', /\b(TODO|FIXME|XXX|TBD)\b/],
   ['a page marked as a draft', /^draft:\s*true\b/m],
-  ['an em dash (use a comma, full stop or parentheses)', /—/],
+  ['an em dash (use a comma, full stop or parentheses)', /\u2014/],
   ['a debug or admin feature', /\bAdmin( mode)?\b|\bdebug (menu|mode|screen)s?\b|\bcheat codes?\b/i],
   ['internal tooling', /\b(xtool|Xcode Cloud|worktree|PARITY\.md|AGENTS\.md|Codex|Claude)\b/i],
 ];

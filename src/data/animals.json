@@ -267,7 +267,7 @@
         "src" : "sprites/goods/fertilizer.png",
         "width" : 11
       },
-      "givesValue" : 5,
+      "givesValue" : 15,
       "givesXP" : 0,
       "growSeconds" : 1500,
       "home" : "Stable",
@@ -646,5 +646,12 @@
       "tool" : "Bucket",
       "xp" : 0
     }
-  ]
+  ],
+  "troughs" : {
+    "fullSeconds" : 86400,
+    "reachTiles" : 6,
+    "stepSeconds" : 43200,
+    "waterPerStep" : 1,
+    "wheatPerStep" : 5
+  }
 }

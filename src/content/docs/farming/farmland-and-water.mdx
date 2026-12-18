@@ -1,6 +1,6 @@
 ---
 title: Farmland and Water
-description: What farmland, water and grass cost, how many farmland tiles each level allows, and how watering crops speeds them up.
+description: What farmland, water and grass cost, how many farmland tiles each level allows, and why crops grow only on watered farmland.
 sidebar:
   order: 3
 ---
@@ -40,17 +40,22 @@ The total for every level is in the [level table](../../levels/#level-table). At
 
 ## Watering and growth
 
-Watered soil grows crops <Fact path="terrain.waterSpeedUpPercent" />% faster (<Fact path="terrain.waterMultiplier" />× speed), while dry crops keep growing at normal speed.
+Crops grow only while their farmland is watered. On dry farmland a crop waits without growing, and carries on from where it stopped once its tile is watered again.
 
-- Hand-watered farmland stays watered for 1 farm day (until the next farm midnight).
+- A crop on watered farmland grows at <Fact path="terrain.waterMultiplier" />× its base speed, so it ripens in its base grow time ÷ <Fact path="terrain.waterMultiplier" />.
+- Planting on dry farmland is allowed. The crop waits there until the tile is watered.
+- A crop waiting for water says "Needs water to grow" when tapped, and in the Tractor menu.
+- Hand-watered farmland stays watered until its crop is harvested. After the harvest the tile is dry again.
 - Rain and snow never water farmland.
 - A [Sprinkler](../fertilizer-and-sprinklers/) keeps the farmland in its reach watered every day, whether or not it is spraying.
-- Farmland watered by several sources gets the boost once. The boost does not add up.
-- The boost multiplies with fertilizer, a Scarecrow and a Greenhouse (see [Growth](../growth/)).
+- Farmland watered by several sources grows at the same watered speed.
+- Fertilizer, a Scarecrow and a Greenhouse multiply the watered speed (see [Growth](../growth/)). On dry farmland they do nothing until the tile is watered.
+- Time away counts the same: watered crops keep growing, and dry ones keep waiting.
+- [Fruit trees](../fruit-trees/) stand on grass and need no water.
 
 ## Watering Can
 
-The Watering Can is one of the Harvest implements (see [Tools and Tool Levels](../../tools/)). Tap or drag it over empty farmland or growing crops to water them, and tap or drag over any pond to refill it when it is below full.
+The Watering Can is found under Tools (see [Tools and Tool Levels](../../tools/)). Tap or drag it over empty farmland or growing crops to water them, and tap or drag over any pond to refill it when it is below full.
 
 The can starts at Level 1, holding 12 tiles of water and watering one tile per tap. It levels up as it waters dry tiles, and fills up on reaching a level.
 
@@ -58,10 +63,12 @@ The can starts at Level 1, holding 12 tiles of water and watering one tile per t
 
 - Watering an already-watered tile uses no water from the can.
 - Tapping or dragging the Watering Can on a pond refills it only when it is below full.
-- In the farm tutorial, watering the field is the step right after planting the Wheat.
+- A new farm's Watering Can starts empty. In the farm tutorial, filling it at the nearest pond is the step right after planting the Wheat, then watering the field.
+- The tutorial plants and waters three times: Wheat to sell, Wheat for the first quest, then 4 Carrots left growing. It covers any money you are short for the Carrot seeds.
+- If the tutorial's Wheat is all dry, it shows you where to water instead of waiting. With an empty can and no pond on the farm, it fills the can for you.
 
 ### Sprinkler soaking
 
 - Farmland around a newly placed or moved Sprinkler soaks up water one tile at a time, in a random order, about <Fact path="terrain.soakingPaceSeconds" /> s apart.
 - A large area soaks a little faster, so it finishes within <Fact path="terrain.longestSoakingSeconds" as="duration" />.
-- Farmland that loses its last Sprinkler dries out the same way, tile by tile, and keeps the boost until its tile dries.
+- Farmland that loses its last Sprinkler dries out the same way, tile by tile. Its crop keeps growing until its own tile dries, then waits.

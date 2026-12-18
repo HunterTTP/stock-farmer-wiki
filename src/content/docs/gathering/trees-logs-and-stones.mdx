@@ -7,46 +7,46 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Wild trees are felled with the Axe for logs, and rocks are broken with the Pickaxe for stones (see [Mining](../mining/)). Logs and stones sell for $0.10 each. Buildings and many decorations need them from [Storage](../../storage-and-selling/) as well as money.
+Wild trees are felled with the Axe for logs, and rocks are broken with the Pickaxe for stones (see [Mining](../mining/)). Logs and stones sell for $0.10 each. Buildings need them from [Storage](../../storage-and-selling/) as well as money.
 
 ## Wild trees
 
 Wild trees are Pines, Oaks and Maples in four sizes: Small, Medium, Big and Huge. New farms grow about 57% Oaks, 33% Maples and 10% Pines, and the [Forest](../../world/forest/) 72 Oaks, 14 Maples and 10 Pines. Each stands on the one tile under its trunk, and its picture rises above it.
 
-- A new farm starts with about <Fact path="world.newFarm.trees" /> wild trees, with smaller yields: <Fact path="terrain.trees.pine-small.quotaLogsWhenWild" /> logs for Small, <Fact path="terrain.trees.pine-medium.quotaLogsWhenWild" /> for Medium, <Fact path="terrain.trees.pine-big.quotaLogsWhenWild" /> for Big and <Fact path="terrain.trees.pine-huge.quotaLogsWhenWild" /> for Huge.
+- A new farm starts with about <Fact path="world.newFarm.trees" /> wild trees.
 - They stand thickest along the edge of the map and thin out toward your fields, in natural clumps with clearings between.
-- Together they hold enough logs to put up every building once. The [Forest](../../world/forest/) and trees you plant from seeds give more.
+- Together they hold about enough logs to put up every building once. The [Forest](../../world/forest/) and trees you plant from seeds give more.
 - Farms started on the 2026-12-09 update keep the fewer, more evenly spread trees they began with.
-- Existing farms and the [Forest](../../world/forest/) give the standard wild yields below.
+- Every tree gives a random number of logs by size, the same on every farm and in the [Forest](../../world/forest/). The number is fixed by the farm and the trunk's tile, so saving and reloading doesn't change it.
 
 <DataTable name="trees" where="wild" is="true" columns="Tree,Logs from a wild one" />
 
-Every tree has full health by size: <Fact path="terrain.trees.pine-small.swings" /> Small, <Fact path="terrain.trees.pine-medium.swings" /> Medium, <Fact path="terrain.trees.pine-big.swings" /> Big and <Fact path="terrain.trees.pine-huge.swings" /> Huge, shown in full on its counter (such as 4/10). A Level 1 Axe deals 1 damage per swing, so a Huge tree takes <Fact path="terrain.trees.pine-huge.swings" /> swings.
+Every grown tree has fixed health by size: <Fact path="terrain.trees.pine-small.swings" /> Small, <Fact path="terrain.trees.pine-medium.swings" /> Medium, <Fact path="terrain.trees.pine-big.swings" /> Big and <Fact path="terrain.trees.pine-huge.swings" /> Huge, shown in full on its counter (such as 4/10). Each swing deals damage equal to the Axe's level (1 to 4), so swings to fell equal health divided by damage, rounded up. No grown tree falls in one swing from full health.
 
-| Axe level | Damage per swing | Extra logs |
-| --- | --- | --- |
-| 1 | 1 | None |
-| 2 | 2 (half the swings, rounded up) | 1 more from each tree |
-| 3 | Full health (one swing) | 1 more from each tree |
-| 4 | Full health (one swing) | 2 more from each tree |
+| Axe level | Damage per swing | Small (<Fact path="terrain.trees.pine-small.swings" /> health) | Medium (<Fact path="terrain.trees.pine-medium.swings" /> health) | Big (<Fact path="terrain.trees.pine-big.swings" /> health) | Huge (<Fact path="terrain.trees.pine-huge.swings" /> health) | Extra logs |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 5 swings | 10 swings | 15 swings | 20 swings | None |
+| 2 | 2 | 3 swings | 5 swings | 8 swings | 10 swings | 1 more from each tree |
+| 3 | 3 | 2 swings | 4 swings | 5 swings | 7 swings | 1 more from each tree |
+| 4 | 4 | 2 swings | 3 swings | 4 swings | 5 swings | 2 more from each tree |
 
 - One swing is one tap or one stroke across any part of the tree's picture, leaves included. Lift your finger or leave the tree and come back for the next swing.
 - A tree falls only if Storage can hold all its logs and its seed. Otherwise it stays.
 - Any Axe fells any tree. The Axe levels up as it fells trees (see [Tools](../../tools/#tool-levels)).
-- The Axe also takes a fence or a decoration down into Storage in one pass. It passes sprinklers by.
+- The Axe also takes a fence, decoration or sapling down into Storage in one swing. It passes sprinklers by.
 
 The Forest is a room of wild trees that fills again every midnight (see [Forest](../../world/forest/)).
 
 ## Planted trees
 
-Tree seeds planted from the Decorate tool (or from Storage) start as saplings and grow into a full Pine, Oak or Maple after 1 real hour, then keep that size. Once grown, they give the same logs as a wild tree of their size when felled, and every felled tree sends one seed to Storage (see [Pinecones](../pinecones/)). Chopping a sapling returns its seed to Storage with no logs. See [Planted Trees](../../decorations/planted-trees/).
+Tree seeds planted from Storage start as saplings and grow into a full Pine, Oak or Maple after 1 real hour, then keep that size. Once grown, they give the same logs as a wild tree of their size when felled, and every felled tree sends one seed to Storage (see [Pinecones](../pinecones/)). Chopping a sapling returns its seed to Storage with no logs. See [Planted Trees](../../decorations/planted-trees/).
 
 ## Logs and stones
 
 - When a tree falls or a rock or vein breaks, on the farm, in the Forest or in the Cave, its logs, stones or ore fly straight to Storage (or to the harvest pop-up on Sell) from where they appear, one after another, without landing on the ground first.
-- The sounds stay as they were: the chop and fall, or the break, as you swing, then a coin for each piece a moment later, when it used to lift off the ground.
+- The sounds stay as they were: the chop and fall, or the hit and break, on the last swing, then a coin for each piece a moment later, when it used to lift off the ground.
 - Logs and stones sell for $0.10 each from Storage. They cannot be trashed, since anything that can be sold is sold instead.
-- Buildings and decorations take them when placed, and destroying one returns <Fact path="terrain.refundPercent" />% of them (see [Buildings](../../buildings/#destroying)).
+- Buildings, fences, Lanterns, the Trunk and sprinklers take them when placed, and destroying one returns <Fact path="terrain.refundPercent" />% of them (see [Buildings](../../buildings/#destroying)).
 - The tutorial's Pet House step adds small pines, small rocks or a Copper Vein near you if the farm has none of the first-level kind to gather.
 
 ## Overnight

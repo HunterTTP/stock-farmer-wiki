@@ -1,6 +1,6 @@
 ---
 title: Feeding
-description: Hunger, feeding by hand and from the menu, what counts as food, favorite foods, and ripe crops hungry animals eat on their own.
+description: Hunger, feeding by hand and from the menu, what counts as food, favorite foods, ripe crops hungry animals eat on their own, and Water Troughs and Hay Mangers.
 sidebar:
   order: 2
 ---
@@ -31,6 +31,7 @@ Each meal uses one food and keeps the animal fed for the full time. An animal th
 - **Drop food on it:** drag any food from the toolbar or Storage onto a hungry animal.
 - **Feed button:** in a hungry animal's menu, Feed gives one crop: <Fact path="animals.hunger.farmFavorite" /> if there is any, otherwise the crop you have most of. Long press Feed to choose any food. The button is greyed out while the animal is fed, and reads "No Crops" with none in Storage.
 - **Ripe crops:** a hungry animal eats a ripe crop nearby on its own (see below).
+- **Hay Manger:** a filled Hay Manger near its home feeds a hungry farm animal on its own (see [Troughs](#troughs)).
 
 A fish fed to an animal is the one you hold, or else the one of its kind with the fewest stars.
 
@@ -63,6 +64,26 @@ A hungry chicken or farm animal out in the open walks to a ripe crop within <Fac
 - The animal is then fed for <Fact path="animals.hunger.fedSeconds" as="duration" />.
 - A fed animal leaves crops alone.
 - The crop earns no money or XP and counts toward no quest.
+
+## Troughs
+
+A Water Trough or Hay Manger placed on the farm fills and empties. One within <Fact path="animals.troughs.reachTiles" /> tiles of an animal home serves every farm animal of that home. Chickens, ducks and pets do not use them, and the ones that come with a room inside a building are only decoration.
+
+| Look | Means |
+| --- | --- |
+| Full | More than <Fact path="animals.troughs.stepSeconds" as="duration" /> left |
+| Half | Running low |
+| Empty | Used up |
+
+- A Full trough lasts <Fact path="animals.troughs.fullSeconds" as="duration" /> of real time, game open or closed: Full for the first half, Half for the rest.
+- **Filling:** tap a Water Trough with the Watering Can (<Fact path="animals.troughs.waterPerStep" /> water a tap), or hold Wheat from Storage and tap a Hay Manger (<Fact path="animals.troughs.wheatPerStep" /> Wheat a tap). Each tap adds one step: Empty to Half, Half to Full.
+- **Hay Manger:** a hungry farm animal eats from it as soon as it gets hungry, wherever it stands, the same as a meal by hand. Feeding by hand and grazing still work.
+- **Water Trough:** while every Water Trough serving its home is Empty, the animal is thirsty: it grows up and makes its items at <Fact path="animals.hunger.hungrySpeedPercent" />% speed until one is filled. Its menu says "Thirsty" and its timer bar turns amber; while a filled one serves it, a fed animal's menu says "Fed · Watered".
+- Hungry and thirsty at once is still <Fact path="animals.hunger.hungrySpeedPercent" />% speed.
+- A home with no Water Trough in reach never gets thirsty.
+- Only the wide Water Trough and Hay Manger have a Half picture; the other shapes show Full until Empty.
+- Troughs from a save made before they filled start Full, as does a newly placed one or one taken back out of Storage. A moved trough keeps its fill.
+- In winter the Half look shows as Full.
 
 ## Related pages
 

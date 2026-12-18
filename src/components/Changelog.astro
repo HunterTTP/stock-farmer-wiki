@@ -1,20 +1,26 @@
 ---
-// The game's own changelog, newest day first, as it was in the beta this site was published from. The publish step writes
-// changelog.json (the days and their lines) and changelog-betas.json (the first beta each day's changes reached).
+// The game's own changelog, one section per beta (and later each release), newest first, as it was in the beta this
+// site was published from. The publish step writes changelog.json (each release's tag, date, optional title and its
+// New, Changes, Balance and Fixes lines); changes not yet in a beta are never published.
 import { data } from '../lib/tables.js';
 
-const days: { date: string; lines: string[] }[] = data.changelog ?? [];
-const betas: Record<string, string> = data['changelog-betas'] ?? {};
+type Release = { tag: string; date: string; title: string | null; sections: { name: string; lines: string[] }[] };
+const releases: Release[] = data.changelog ?? [];
 const nice = (date: string) =>
   new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-const betaName = (tag: string) => tag.replace(/^beta-/, 'Beta ');
+const releaseName = (tag: string) => tag.replace(/^beta-/, 'Beta ').replace(/^prod-/, 'Release ');
 ---
 
-{days.length === 0 && <p>The changelog appears here once the wiki is published with a beta.</p>}
-{days.map((day) => (
+{releases.length === 0 && <p>The changelog appears here once the wiki is published with a beta.</p>}
+{releases.map((release) => (
   <section class="changelog-day">
-    <h2 id={day.date}>{nice(day.date)}</h2>
-    {betas[day.date] && <p class="changelog-beta">First in {betaName(betas[day.date])}</p>}
-    <ul>{day.lines.map((line) => <li>{line}</li>)}</ul>
+    <h2 id={release.tag}>{releaseName(release.tag)}</h2>
+    <p class="changelog-beta">{nice(release.date)}{release.title && `: ${release.title}`}</p>
+    {release.sections.map((section) => (
+      <>
+        <h3>{section.name}</h3>
+        <ul>{section.lines.map((line) => <li>{line}</li>)}</ul>
+      </>
+    ))}
   </section>
 ))}

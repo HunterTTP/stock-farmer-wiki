@@ -20,7 +20,7 @@ test('each unsafe pattern is caught', () => {
     ['The `lastStockPullAt` field', 'a code identifier in backticks'],
     ['TODO: write this', 'an unfinished-work marker'],
     ['---\ntitle: X\ndraft: true\n---', 'a page marked as a draft'],
-    ['Crops grow — fast', 'an em dash (use a comma, full stop or parentheses)'],
+    ['Crops grow \u2014 fast', 'an em dash (use a comma, full stop or parentheses)'],
     ['Open Admin mode to cheat', 'a debug or admin feature'],
     ['Built with xtool', 'internal tooling'],
   ];

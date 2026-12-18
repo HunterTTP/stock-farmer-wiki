@@ -2,8 +2,6 @@
   "allSkinsOwnedGold" : 5000,
   "biomes" : 10,
   "chests" : 10,
-  "coalDropMax" : 10,
-  "coalDropMin" : 6,
   "cooldownHours" : 2,
   "cooldownSeconds" : 7200,
   "damage" : [
@@ -28,6 +26,7 @@
       "tier" : "Eridium"
     }
   ],
+  "healthStepPercent" : 25,
   "levels" : 50,
   "levelsEach" : 5,
   "lostAnimalLevelMax" : 4,
@@ -154,44 +153,33 @@
       "id" : "space"
     }
   ],
-  "oreDropMax" : 4,
-  "oreDropMin" : 2,
+  "oreDropMax" : 5,
+  "oreDropMin" : 3,
   "rocks" : [
     {
-      "drop" : "3 to 6 Stone",
-      "healthInSmallRocks" : 1,
+      "drop" : "1 to 3 Stone",
       "id" : "small",
       "name" : "Small rock"
     },
     {
-      "drop" : "3 to 6 Stone",
-      "healthInSmallRocks" : 2,
+      "drop" : "3 to 5 Stone",
       "id" : "medium",
       "name" : "Medium rock"
     },
     {
-      "drop" : "3 to 6 Stone",
-      "healthInSmallRocks" : 3,
+      "drop" : "5 to 10 Stone",
       "id" : "big",
       "name" : "Big rock"
     },
     {
-      "drop" : "2 to 4 of its ore (Coal included)",
-      "healthInSmallRocks" : 1,
+      "drop" : "1 to 3 of its ore (Coal included)",
       "id" : "smallVein",
       "name" : "Small vein (Earth)"
     },
     {
-      "drop" : "2 to 4 of its ore",
-      "healthInSmallRocks" : 5,
+      "drop" : "3 to 5 of its ore (Coal included)",
       "id" : "vein",
       "name" : "Big vein"
-    },
-    {
-      "drop" : "6 to 10 Coal",
-      "healthInSmallRocks" : 5,
-      "id" : "coalVein",
-      "name" : "Big coal vein"
     }
   ],
   "rooms" : [
@@ -243,8 +231,8 @@
     }
   ],
   "skinBoardSize" : 8,
-  "smallVeinDropMax" : 4,
-  "smallVeinDropMin" : 2,
+  "smallVeinDropMax" : 3,
+  "smallVeinDropMin" : 1,
   "smallVeins" : [
     {
       "biome" : "Earth",
@@ -261,8 +249,6 @@
       "levels" : "4 to 5"
     }
   ],
-  "stoneDropMax" : 6,
-  "stoneDropMin" : 3,
   "veinOres" : [
     {
       "biome" : "Earth",
@@ -305,38 +291,36 @@
   "veinsMin" : 1,
   "zones" : [
     {
-      "bigHealth" : 48,
-      "expectedPickaxe" : 2,
+      "bigHealth" : 15,
       "first" : 1,
+      "healthPercent" : 100,
       "id" : "earth",
       "last" : 5,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Mud",
-      "mediumHealth" : 32,
+      "mediumHealth" : 10,
       "name" : "Earth",
       "roomSize" : 11,
-      "smallHealth" : 16,
-      "smallTaps" : 8,
-      "veinHealth" : 80,
+      "smallHealth" : 5,
+      "veinHealth" : 10,
       "veinOres" : [
         "Coal",
         "Raw Copper"
       ]
     },
     {
-      "bigHealth" : 63,
-      "expectedPickaxe" : 3,
+      "bigHealth" : 19,
       "first" : 6,
+      "healthPercent" : 125,
       "id" : "water",
       "last" : 10,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Water",
-      "mediumHealth" : 42,
+      "mediumHealth" : 13,
       "name" : "Water",
       "roomSize" : 13,
-      "smallHealth" : 21,
-      "smallTaps" : 7,
-      "veinHealth" : 105,
+      "smallHealth" : 6,
+      "veinHealth" : 13,
       "veinOres" : [
         "Coal",
         "Raw Copper",
@@ -344,149 +328,141 @@
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 23,
       "first" : 11,
+      "healthPercent" : 150,
       "id" : "slime",
       "last" : 15,
       "layout" : "A fall, then a river down the room",
       "liquid" : "Slime",
-      "mediumHealth" : 48,
+      "mediumHealth" : 15,
       "name" : "Slime",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 8,
+      "veinHealth" : 15,
       "veinOres" : [
         "Coal",
         "Raw Iron"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 26,
       "first" : 16,
+      "healthPercent" : 175,
       "id" : "ice",
       "last" : 20,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Ice",
-      "mediumHealth" : 48,
+      "mediumHealth" : 18,
       "name" : "Ice",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 9,
+      "veinHealth" : 18,
       "veinOres" : [
         "Raw Iron",
         "Raw Gold"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 30,
       "first" : 21,
+      "healthPercent" : 200,
       "id" : "eridium",
       "last" : 25,
       "layout" : "A fall, then a river down the room",
       "liquid" : "Glowing water",
-      "mediumHealth" : 48,
+      "mediumHealth" : 20,
       "name" : "Eridium",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 10,
+      "veinHealth" : 20,
       "veinOres" : [
         "Raw Gold"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 34,
       "first" : 26,
+      "healthPercent" : 225,
       "id" : "radioactive",
       "last" : 30,
       "layout" : "A fall, then a river that splits round the middle of the room",
       "liquid" : "Sludge",
-      "mediumHealth" : 48,
+      "mediumHealth" : 23,
       "name" : "Radioactive",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 11,
+      "veinHealth" : 23,
       "veinOres" : [
         "Raw Gold",
         "Diamond"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 38,
       "first" : 31,
+      "healthPercent" : 250,
       "id" : "lava",
       "last" : 35,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Lava",
-      "mediumHealth" : 48,
+      "mediumHealth" : 25,
       "name" : "Lava",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 13,
+      "veinHealth" : 25,
       "veinOres" : [
         "Diamond"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 41,
       "first" : 36,
+      "healthPercent" : 275,
       "id" : "prism",
       "last" : 40,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Rainbow water",
-      "mediumHealth" : 48,
+      "mediumHealth" : 28,
       "name" : "Prism",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 14,
+      "veinHealth" : 28,
       "veinOres" : [
         "Diamond",
         "Eridium"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 45,
       "first" : 41,
+      "healthPercent" : 300,
       "id" : "circuit",
       "last" : 45,
       "layout" : "A fall, then a river across the room",
       "liquid" : "Data stream",
-      "mediumHealth" : 48,
+      "mediumHealth" : 30,
       "name" : "Circuit",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 15,
+      "veinHealth" : 30,
       "veinOres" : [
         "Eridium"
       ]
     },
     {
-      "bigHealth" : 72,
-      "expectedPickaxe" : 4,
+      "bigHealth" : 49,
       "first" : 46,
+      "healthPercent" : 325,
       "id" : "space",
       "last" : 50,
       "layout" : "A fall and big pools",
       "liquid" : "Void",
-      "mediumHealth" : 48,
+      "mediumHealth" : 33,
       "name" : "Space",
       "roomSize" : 15,
-      "smallHealth" : 24,
-      "smallTaps" : 6,
-      "veinHealth" : 120,
+      "smallHealth" : 16,
+      "veinHealth" : 33,
       "veinOres" : [
         "Eridium"
       ]

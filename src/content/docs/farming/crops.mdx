@@ -18,7 +18,7 @@ Crops grow on [farmland](../farmland-and-water/) from seeds and are cut once wit
 - Seed cost is paid for each tile planted. Wheat seeds are free.
 - "Sells for" is paid per tile harvested, when it is sold.
 - XP is earned for each tile harvested (see [Levels](../../levels/)).
-- Grow time is the base time. [Water, fertilizer and a Scarecrow](../growth/) shorten it.
+- Crops grow only on watered farmland; on dry farmland they wait. Grow time is the base time, which [water, fertilizer and a Scarecrow](../growth/) speed up.
 
 ## How prices and times are set
 
@@ -74,3 +74,49 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 
 - Grown chickens and farm animals out in the open sometimes eat the crop they stand on (see [Growth](../growth/#animals-eating-crops)).
 - A pet standing on a growing crop can make it ripen at once (see [Growth](../growth/#pets-ripening-crops)).
+
+## Nighttime UFO visits
+
+On some dry nights a UFO takes ripe crops from your field and leaves a space chest in their place.
+
+| Rule | Value |
+| --- | --- |
+| When | Dry nights (no rain), 9 PM to 3 AM on the farm's clock |
+| Chance | 15% a night, rolled at most once a night, with at least 20 minutes of play between rolls |
+| How often | At most once a season |
+| Needs | Level 5, the core tutorial finished, and at least 3 ripe crops on the farm |
+| Takes | Up to 6 ripe crops from the patch with the most ripe crops |
+| Leaves | A space chest on the middle tile of that patch |
+
+- Only ripe crops are taken. Seedlings, growing crops and fruit trees are never taken.
+- Taken crops give no money, XP or Storage, and count for no quest or Progress.
+- It only comes while you are on the farm with nothing going on: no menu or card open, no sleep, Cave, Forest, fishing, placing, dragging or finger on the screen. A night it can't come is not used up, so it can still come later that night.
+
+### The visit
+
+- The camera snaps to the saucer and follows it to the patch. The controls fade away until it is done, and the farm takes no taps or drags.
+- The beam lifts the crops one by one into the saucer, and the chest drops onto the tile.
+- The saucer flies off, the camera stays on the chest, and the controls fade back in.
+- With Reduce Motion on, the saucer, crops and chest fade in and out instead of flying.
+- Sleeping from before 9 PM to past it gives that night's visit one chance. If it comes, you wake to the chest and the gap in your field, with no saucer.
+
+### The space chest
+
+- The chest is a Trunk in the Little Green Visitors skin, the size of a Trunk on the farm. Its lid lifts with a soft mint glow.
+- Tap the chest to open it.
+- It gives an Epic or Legendary alien skin you don't own yet, for a building on your farm first.
+- Alien skins come only from this chest. They are not sold, don't come from Cave chests or quests, and only show in a building's Skins tab once won.
+- Once you own every Epic and Legendary alien skin, the chest gives $5,000.00 instead.
+
+| Alien skin | Tier | Look |
+| --- | --- | --- |
+| Little Green Visitors | Epic | Mint, two little aliens peek over the roof and blink |
+| Tractor Beam | Epic | Teal, a soft green beam sweeps the roof |
+| Saucer Lights | Epic | Night navy, green and lilac lights chase along the eaves |
+| Mothership | Legendary | Pearl silver, a tiny saucer circles above the roof |
+| Cosmic Shimmer | Legendary | A slow lilac and teal shimmer |
+
+- Every alien skin is animated and glows at night.
+- Crop Circle and Martian Moss are Rare alien skins the chest does not give. Farms that have them keep them.
+- Each one is won for one kind of building: every building that takes skins except the Beehive, and the Trunk. See [Skins](../../buildings/skins/#alien-skins).
+- While the chest waits, nothing can be planted, built or placed on its tile, and no new UFO comes.

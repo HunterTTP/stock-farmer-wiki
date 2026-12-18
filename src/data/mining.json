@@ -15,8 +15,10 @@
     "smallRocks" : 8,
     "totalCoalMax" : 50,
     "totalCoalMin" : 30,
-    "totalCopper" : 100,
-    "totalStones" : 164,
+    "totalCopperMax" : 50,
+    "totalCopperMin" : 30,
+    "totalStonesMax" : 124,
+    "totalStonesMin" : 62,
     "totalVeins" : 20
   },
   "ores" : [
@@ -50,12 +52,12 @@
       },
       "id" : "copper",
       "madeAt" : "Stone Oven",
-      "maxBatchSize" : 10,
+      "maxBatchSize" : 1,
       "minutes" : 0,
       "name" : "Raw Copper",
       "piecesPerProduct" : 1,
-      "piecesPerVein" : 10,
-      "piecesPerVeinMax" : 10,
+      "piecesPerVein" : 3,
+      "piecesPerVeinMax" : 5,
       "product" : "Copper Bar",
       "productIcon" : {
         "height" : 15,
@@ -76,12 +78,12 @@
       },
       "id" : "iron",
       "madeAt" : "Stone Oven",
-      "maxBatchSize" : 10,
+      "maxBatchSize" : 1,
       "minutes" : 0,
       "name" : "Raw Iron",
       "piecesPerProduct" : 1,
-      "piecesPerVein" : 10,
-      "piecesPerVeinMax" : 10,
+      "piecesPerVein" : 3,
+      "piecesPerVeinMax" : 5,
       "product" : "Iron Bar",
       "productIcon" : {
         "height" : 15,
@@ -102,12 +104,12 @@
       },
       "id" : "gold",
       "madeAt" : "Stone Oven",
-      "maxBatchSize" : 10,
+      "maxBatchSize" : 1,
       "minutes" : 0,
       "name" : "Raw Gold",
       "piecesPerProduct" : 1,
-      "piecesPerVein" : 8,
-      "piecesPerVeinMax" : 8,
+      "piecesPerVein" : 3,
+      "piecesPerVeinMax" : 5,
       "product" : "Gold Bar",
       "productIcon" : {
         "height" : 15,
@@ -132,8 +134,8 @@
       "minutes" : 0,
       "name" : "Diamond",
       "piecesPerProduct" : 0,
-      "piecesPerVein" : 6,
-      "piecesPerVeinMax" : 6,
+      "piecesPerVein" : 3,
+      "piecesPerVeinMax" : 5,
       "product" : "",
       "productValue" : 0,
       "seconds" : 0,
@@ -153,8 +155,8 @@
       "minutes" : 0,
       "name" : "Eridium",
       "piecesPerProduct" : 0,
-      "piecesPerVein" : 6,
-      "piecesPerVeinMax" : 6,
+      "piecesPerVein" : 3,
+      "piecesPerVeinMax" : 5,
       "product" : "",
       "productValue" : 0,
       "seconds" : 0,
@@ -165,8 +167,8 @@
   "processingLevel" : 9,
   "rocks" : [
     {
-      "gives" : 5,
-      "givesMax" : 5,
+      "gives" : 1,
+      "givesMax" : 3,
       "hits" : 5,
       "icon" : {
         "height" : 22,
@@ -175,12 +177,11 @@
       },
       "id" : "small",
       "name" : "Small",
-      "oldFarmGives" : 5,
       "what" : "Stone"
     },
     {
-      "gives" : 8,
-      "givesMax" : 8,
+      "gives" : 3,
+      "givesMax" : 5,
       "hits" : 10,
       "icon" : {
         "height" : 25,
@@ -189,11 +190,10 @@
       },
       "id" : "medium",
       "name" : "Medium",
-      "oldFarmGives" : 10,
       "what" : "Stone"
     },
     {
-      "gives" : 10,
+      "gives" : 5,
       "givesMax" : 10,
       "hits" : 15,
       "icon" : {
@@ -203,13 +203,12 @@
       },
       "id" : "big",
       "name" : "Big",
-      "oldFarmGives" : 10,
       "what" : "Stone"
     },
     {
-      "gives" : 10,
-      "givesMax" : 10,
-      "hits" : 12,
+      "gives" : 3,
+      "givesMax" : 5,
+      "hits" : 10,
       "icon" : {
         "height" : 22,
         "src" : "sprites/rocks/copper.png",
@@ -217,12 +216,11 @@
       },
       "id" : "copper",
       "name" : "Copper Vein",
-      "oldFarmGives" : 10,
       "what" : "Raw Copper"
     },
     {
-      "gives" : 5,
-      "givesMax" : 5,
+      "gives" : 1,
+      "givesMax" : 3,
       "hits" : 5,
       "icon" : {
         "height" : 22,
@@ -231,12 +229,11 @@
       },
       "id" : "smallIron",
       "name" : "Small Iron Vein",
-      "oldFarmGives" : 5,
       "what" : "Raw Iron"
     },
     {
-      "gives" : 10,
-      "givesMax" : 10,
+      "gives" : 3,
+      "givesMax" : 5,
       "hits" : 10,
       "icon" : {
         "height" : 25,
@@ -245,13 +242,12 @@
       },
       "id" : "iron",
       "name" : "Iron Vein",
-      "oldFarmGives" : 10,
       "what" : "Raw Iron"
     },
     {
-      "gives" : 8,
-      "givesMax" : 8,
-      "hits" : 8,
+      "gives" : 3,
+      "givesMax" : 5,
+      "hits" : 10,
       "icon" : {
         "height" : 25,
         "src" : "sprites/rocks/gold.png",
@@ -259,13 +255,12 @@
       },
       "id" : "gold",
       "name" : "Gold Vein",
-      "oldFarmGives" : 8,
       "what" : "Raw Gold"
     },
     {
-      "gives" : 6,
-      "givesMax" : 6,
-      "hits" : 6,
+      "gives" : 3,
+      "givesMax" : 5,
+      "hits" : 10,
       "icon" : {
         "height" : 29,
         "src" : "sprites/rocks/diamond.png",
@@ -273,13 +268,12 @@
       },
       "id" : "diamond",
       "name" : "Diamond Vein",
-      "oldFarmGives" : 6,
       "what" : "Diamond"
     },
     {
-      "gives" : 6,
-      "givesMax" : 6,
-      "hits" : 6,
+      "gives" : 3,
+      "givesMax" : 5,
+      "hits" : 10,
       "icon" : {
         "height" : 29,
         "src" : "sprites/rocks/eridium.png",
@@ -287,13 +281,12 @@
       },
       "id" : "eridium",
       "name" : "Eridium Vein",
-      "oldFarmGives" : 6,
       "what" : "Eridium"
     },
     {
       "gives" : 3,
       "givesMax" : 5,
-      "hits" : 12,
+      "hits" : 10,
       "icon" : {
         "height" : 22,
         "src" : "sprites/rocks/coal.png",
@@ -301,11 +294,10 @@
       },
       "id" : "coal",
       "name" : "Coal Vein",
-      "oldFarmGives" : 3,
       "what" : "Coal"
     }
   ],
-  "smeltMaxBatch" : 10,
+  "smeltMaxBatch" : 1,
   "smeltSeconds" : 12,
   "stoneOvenFoodLevel" : 17
 }

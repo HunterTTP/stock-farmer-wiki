@@ -57,6 +57,65 @@
     ]
   },
   {
+    "gathers" : "Waters farmland so crops grow until harvest; refills at any pond",
+    "icon" : {
+      "height" : 26,
+      "src" : "sprites/tools/wateringBucket-1.png",
+      "width" : 29
+    },
+    "id" : "wateringBucket",
+    "name" : "Watering Can",
+    "upgrades" : [
+      {
+        "effects" : [
+          "Holds 24 tiles of water"
+        ],
+        "icon" : {
+          "height" : 26,
+          "src" : "sprites/tools/wateringBucket-2.png",
+          "width" : 29
+        },
+        "level" : 2,
+        "summary" : "Holds water for 24 tiles",
+        "tier" : "Iron",
+        "uses" : 100,
+        "usesName" : "dry tiles watered"
+      },
+      {
+        "effects" : [
+          "Holds 48 tiles of water",
+          "Waters a 3×3 area per tap"
+        ],
+        "icon" : {
+          "height" : 26,
+          "src" : "sprites/tools/wateringBucket-3.png",
+          "width" : 29
+        },
+        "level" : 3,
+        "summary" : "Holds water for 48 tiles and waters a 3×3 patch",
+        "tier" : "Gold",
+        "uses" : 275,
+        "usesName" : "dry tiles watered"
+      },
+      {
+        "effects" : [
+          "Holds 72 tiles of water",
+          "Waters a 3×3 area per tap"
+        ],
+        "icon" : {
+          "height" : 26,
+          "src" : "sprites/tools/wateringBucket-4.png",
+          "width" : 29
+        },
+        "level" : 4,
+        "summary" : "Holds water for 72 tiles, 3×3 patch",
+        "tier" : "Eridium",
+        "uses" : 425,
+        "usesName" : "dry tiles watered"
+      }
+    ]
+  },
+  {
     "gathers" : "Trees (for logs), and decorations back into storage",
     "icon" : {
       "height" : 31,
@@ -84,7 +143,7 @@
       },
       {
         "effects" : [
-          "Fells any tree in one swing",
+          "Deals 3 damage per swing",
           "1 more log from each wild tree"
         ],
         "icon" : {
@@ -93,14 +152,14 @@
           "width" : 23
         },
         "level" : 3,
-        "summary" : "Fells any tree in one swing, and 1 extra log from each wild tree",
+        "summary" : "Deals 3 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Gold",
         "uses" : 65,
         "usesName" : "wild trees felled"
       },
       {
         "effects" : [
-          "Fells any tree in one swing",
+          "Deals 4 damage per swing",
           "2 more logs from each wild tree"
         ],
         "icon" : {
@@ -109,7 +168,7 @@
           "width" : 23
         },
         "level" : 4,
-        "summary" : "Fells any tree in one swing, and 2 extra logs from each wild tree",
+        "summary" : "Deals 4 damage per swing, and 2 extra logs from each wild tree",
         "tier" : "Eridium",
         "uses" : 90,
         "usesName" : "wild trees felled"
@@ -144,7 +203,7 @@
       },
       {
         "effects" : [
-          "Breaks any farm rock in one swing",
+          "Deals 3 damage per swing",
           "2 more stones from each wild rock"
         ],
         "icon" : {
@@ -153,14 +212,14 @@
           "width" : 28
         },
         "level" : 3,
-        "summary" : "Breaks any farm rock in one swing, and 2 extra stones from each wild rock",
+        "summary" : "Deals 3 damage per swing, and 2 extra stones from each wild rock",
         "tier" : "Gold",
         "uses" : 120,
         "usesName" : "wild and Cave rocks broken"
       },
       {
         "effects" : [
-          "Breaks any farm rock in one swing",
+          "Deals 4 damage per swing",
           "3 more stones from each wild rock"
         ],
         "icon" : {
@@ -169,7 +228,7 @@
           "width" : 28
         },
         "level" : 4,
-        "summary" : "Breaks any farm rock in one swing, and 3 extra stones from each wild rock",
+        "summary" : "Deals 4 damage per swing, and 3 extra stones from each wild rock",
         "tier" : "Eridium",
         "uses" : 160,
         "usesName" : "wild and Cave rocks broken"
@@ -287,65 +346,6 @@
         "tier" : "Eridium",
         "uses" : 150,
         "usesName" : "things collected"
-      }
-    ]
-  },
-  {
-    "gathers" : "Waters farmland and crops for a day (50% faster growth); refills at any pond",
-    "icon" : {
-      "height" : 26,
-      "src" : "sprites/tools/wateringBucket-1.png",
-      "width" : 29
-    },
-    "id" : "wateringBucket",
-    "name" : "Watering Can",
-    "upgrades" : [
-      {
-        "effects" : [
-          "Holds 24 tiles of water"
-        ],
-        "icon" : {
-          "height" : 26,
-          "src" : "sprites/tools/wateringBucket-2.png",
-          "width" : 29
-        },
-        "level" : 2,
-        "summary" : "Holds water for 24 tiles",
-        "tier" : "Iron",
-        "uses" : 100,
-        "usesName" : "dry tiles watered"
-      },
-      {
-        "effects" : [
-          "Holds 48 tiles of water",
-          "Waters a 3×3 area per tap"
-        ],
-        "icon" : {
-          "height" : 26,
-          "src" : "sprites/tools/wateringBucket-3.png",
-          "width" : 29
-        },
-        "level" : 3,
-        "summary" : "Holds water for 48 tiles and waters a 3×3 patch",
-        "tier" : "Gold",
-        "uses" : 275,
-        "usesName" : "dry tiles watered"
-      },
-      {
-        "effects" : [
-          "Holds 72 tiles of water",
-          "Waters a 3×3 area per tap"
-        ],
-        "icon" : {
-          "height" : 26,
-          "src" : "sprites/tools/wateringBucket-4.png",
-          "width" : 29
-        },
-        "level" : 4,
-        "summary" : "Holds water for 72 tiles, 3×3 patch",
-        "tier" : "Eridium",
-        "uses" : 425,
-        "usesName" : "dry tiles watered"
       }
     ]
   },

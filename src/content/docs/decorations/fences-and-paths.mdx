@@ -11,20 +11,20 @@ Fences are set down with the Decorate tool. Paths and grass are laid with the Te
 
 ## Fences
 
-A Wood Fence costs <Fact path="terrain.fenceCost" as="money" /> per tile and needs no materials. Fence pieces join to the fences next to them.
+A Wood Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it is set down. Fences in Storage are used first, for no money; once none are stored, each piece is paid for. Fence pieces join to the fences next to them.
 
 - A fence stands on bare grass only: not on water, farmland, a crop, a building, a rock, a tree or an animal, and not in front of an animal home.
 - No animal can pass a fence. As animals eat only the crop they stand on, a fenced field is safe from them.
 - Farmland and water cannot be laid on a fence's tile. Paths and grass can.
 - A building more than one tile tall can stand over fences with its upper rows.
 - Each fence post can hold one Lantern on top. Tap the post with a Lantern in hand, or drag across posts to set several. Its light works as on the ground.
-- Selling or taking down a fence leaves its Lantern standing on the grass of that tile. The Axe takes the Lantern down first, then the fence.
+- Destroying or taking down a fence leaves its Lantern standing on the grass of that tile. The Axe takes the Lantern down first, then the fence.
 
 | To do this | What happens |
 | --- | --- |
-| Sell a placed fence with the Decorate tool | It returns its full price |
+| Destroy a placed fence with the Decorate tool | It gives back 80% of its price |
 | Take it down with the Axe | One pass puts it in Storage as a Wood Fence. Storage needs a free slot. |
-| Set a stored fence | Uses one from Storage and costs no money |
+| Set a fence | Uses one from Storage while any are stored, for no money, then pays its price |
 
 ## Paths
 
@@ -32,8 +32,9 @@ Every path is available from the start.
 
 <DataTable name="paths" />
 
-- Dirt Path and Brick Path each come in several looks. Pick the path in the Terrain tool on the tool bar, then tap the i button to open its Properties card and choose its look there. It remembers the last look you picked.
+- Dirt Path, Wood Floor, Herringbone Floor and Brick Path each come in several looks. Tap the arrow over the Terrain items bar to open the Terrain list, open the path's Details and choose its look there; this also picks the path up. It remembers the last look you picked.
 - Each tile keeps the look it was laid in.
+- Every path and floor tile can also be painted on building interior floors (except the entrance tile); Grass indoors restores the room's starting floor.
 
 - Paths are looks only: they change no speeds and animals walk on them like grass.
 - A path replaces farmland or water on its tile, and removes the farmland's fertilizer.

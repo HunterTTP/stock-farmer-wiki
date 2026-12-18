@@ -1,42 +1,74 @@
 ---
 title: House
-description: The House lets you sleep to set the farm clock forward, and its Luxury House upgrade cuts the sleep cooldown from 8 hours to 2 hours, adds a whole-hour sleep slider and doubles your Stock Market slots.
+description: The House is your home on the farm, with a room to decorate and a bed to sleep in, and it upgrades in place to the Luxury House.
 sidebar:
   order: 3
 ---
 import Fact from '../../../components/Fact.astro';
 import Infobox from '../../../components/Infobox.astro';
 
-The House lets you sleep until 6 AM, 5 PM or 9 PM, with an 8-hour cooldown between sleeps. Its Luxury House upgrade cuts the sleep cooldown to 2 hours, replaces the presets with a whole-hour slider, and doubles how many different stocks you can own in the [Stock Market](../../stock-market/).
+The House is your home on the farm. Go inside and tap its bed to sleep until tomorrow (see [Sleep](#sleep)).
 
 <Infobox kind="building" id="house1" />
 
-- Its menu has two tabs: Sleep and Skins (see [Skins](../skins/)).
+- Its menu has two tabs: Info and Skins (see [Skins](../skins/)). Info has Upgrade and Move.
 - Only one House can be built, in either form.
-- A rebuilt House is the plain House again, with the 8-hour sleep cooldown, the three preset wake times and <Fact path="home-upgrades.house.stockSlotsBefore" /> stock slots.
+- A rebuilt House is the plain House again.
 
 ## Luxury House
 
-The Luxury House is an upgrade of the House in place, bought from the House menu. It cuts the sleep cooldown to 2 real hours, lets you pick any exact whole hour to sleep until, and raises your Stock Market limit from <Fact path="home-upgrades.house.stockSlotsBefore" /> to <Fact path="home-upgrades.house.stockSlotsAfter" /> different stocks.
+The Luxury House is an upgrade of the House in place, bought from the House menu. It is bigger and has a larger room. Sleep works the same in both.
 
 | | House | Luxury House |
 | --- | --- | --- |
-| Sleep cooldown | 8 real hours | 2 real hours |
-| Wake times | 6 AM, 5 PM or 9 PM | Any whole hour (slider) |
-| Different stocks you can own | <Fact path="home-upgrades.house.stockSlotsBefore" /> | <Fact path="home-upgrades.house.stockSlotsAfter" /> |
 | Size (tiles) | <Fact path="buildings.house1.width" />×<Fact path="buildings.house1.height" /> | <Fact path="home-upgrades.house.width" />×<Fact path="home-upgrades.house.height" /> |
 | Unlocks at level | <Fact path="buildings.house1.unlockLevel" /> | <Fact path="home-upgrades.house.unlockLevel" /> |
 | Cost | <Fact path="buildings.house1.cost" as="money" /> | <Fact path="home-upgrades.house.cost" as="money" /> more |
 | Materials | <Fact path="buildings.house1.materials" as="materials" /> | <Fact path="home-upgrades.house.materials" as="materials" /> more |
 
+- Its room is much bigger, with more space to decorate (see [Inside](#inside) for sizes).
+- It has a second floor, reached by a small door inside (see [Upstairs](#upstairs)).
 - The Luxury House is taller, so it needs free ground for its larger size.
 
 ## Sleep
 
-Sleep sets the farm's clock forward without changing real-time timers.
+Tap a bed (Single Bed or Double Bed, in any room) to open its menu, with one button: **Sleep until Tomorrow**. The House menu has no Sleep.
 
-- On the base House, pick one of the presets: 6 AM, 5 PM or 9 PM, the same in every season.
-- On the Luxury House, use the slider to pick any whole hour from 1 to 23 hours ahead. It starts on next morning's 6 AM (or 7 AM during the 6 AM hour).
+- Sleep until Tomorrow sets the farm's clock forward to 6 AM on the next day.
 - Only the clock moves. Crops, animals, workshops and ponds keep their own real-time pace.
-- After a sleep, the House shows Rested and a countdown: 8 real hours on the base House, or 2 real hours on the Luxury House.
+- After a sleep, every bed waits 8 real hours. The button is greyed out and shows the time left, such as "Ready in 5h 12m".
 - The wake rules, and what a sleep past midnight does, are on [Day and Night](../../world/day-and-night/#sleep).
+
+## Inside
+
+Tap the House or Luxury House to go inside.
+
+| | House | Luxury House |
+| --- | --- | --- |
+| Room size (tiles) | 6×5 | 10×8, plus an 8×6 upstairs |
+| Starting items | Fireplace, Single Bed (turned sideways), 2 Small Windows | Fireplace, Double Bed, Large Rug, Wooden Table, 2 Wooden Stools, Park Bench, Potted Fruit Tree, Lantern, 2 Wide Windows |
+
+- **Menu and leaving:** tap the Options button under your money to open the House menu (Info and Skins). Tap the bed to sleep (see [Sleep](#sleep)). Tap the door sill or choose **Exit House** (or **Exit Luxury House**) under Close in that menu to leave.
+- **Decorating:** starting items and the pieces you place move, sell and remove like decorations on the farm, starting items return no money when removed, and selling the House sells every piece inside with it (see [Decorating rooms](../#decorating-rooms)). The [Indoor decorations](../../decorations/#indoor-decorations) go only inside buildings. Signs and sprinklers cannot be placed inside.
+- **Fireplaces:** every Fireplace inside, a starting one or one you place, burns day and night. Tap it to put the fire out, and tap again to light it. It keeps its setting when moved or flipped. The chimney outside smokes while any Fireplace in the House burns; with every Fireplace out the smoke fades away, and it comes back when one is lit. A House with no Fireplace keeps smoking.
+- **Upgrading to the Luxury House:** the room takes the Luxury House's starting items, and the House's starting items are gone, wherever they stood. Pieces you bought stay where they still fit; any that no longer fit are refunded at <Fact path="terrain.refundPercent" />% of their price and of each material.
+
+## Upstairs
+
+The Luxury House has a small door on its back wall, between the two windows. Tap it to go up to the second floor.
+
+| | Upstairs |
+| --- | --- |
+| Room size (tiles) | 8×6 |
+| Starting items | None |
+| Way back down | The small door on its back wall |
+
+- **Decorating:** it decorates like any room: place and move pieces, paint the floor, and add windows and lights.
+- **Lights and night:** windows, lanterns and lights inside work as they do downstairs.
+- **Saved per House:** the upstairs keeps its own pieces and floor, and moving the House takes them along.
+- **Leaving:** choose **Exit Luxury House** under Close in the House menu to go straight outside.
+- **Doors stay clear:** nothing can stand on the floor in front of either small door or hang on the wall over it.
+
+:::note[Android]
+House interiors are on iPhone and iPad only for now.
+:::

@@ -133,11 +133,10 @@
       }
     ],
     "name" : "Market Stand",
-    "purpose" : "Trade pretend shares at real prices",
+    "purpose" : "Sells skins on sale each day",
     "recipes" : [
 
     ],
-    "stockSlots" : 5,
     "stones" : 4,
     "styles" : [
 
@@ -173,13 +172,13 @@
     ],
     "name" : "Stone Oven",
     "purpose" : "Smelts ore, bakes bread and cooks preserves",
-    "queueMaxSlots" : 6,
+    "queueMaxSlots" : 13,
     "queueSlotCosts" : [
       375,
       900,
       1800
     ],
-    "queueStartingSlots" : 3,
+    "queueStartingSlots" : 10,
     "recipes" : [
       "Copper Bar",
       "Iron Bar",
@@ -275,13 +274,13 @@
     ],
     "name" : "Grain Machine",
     "purpose" : "Mills flour, presses juice, makes compost",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       625,
       1500,
       3000
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Flour",
       "Fertilizer",
@@ -363,7 +362,7 @@
       }
     ],
     "name" : "House",
-    "purpose" : "Sleep to set the farm clock forward",
+    "purpose" : "Tap a bed inside to sleep until tomorrow",
     "recipes" : [
 
     ],
@@ -626,13 +625,13 @@
     ],
     "name" : "Woodwork Bench",
     "purpose" : "Saws logs into planks and furniture",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       1875,
       4500,
       9000
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Planks",
       "Furniture"
@@ -676,13 +675,13 @@
     ],
     "name" : "Tailor Table",
     "purpose" : "Spins wool, rabbit fur and cotton into cloth",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       2000,
       4800,
       9600
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Wool Cloth",
       "Fur Cloth",
@@ -728,13 +727,13 @@
     ],
     "name" : "DIY Crafting Table",
     "purpose" : "Makes bricks, pots and pickles",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       2125,
       5100,
       10200
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Bricks",
       "Bricks",
@@ -825,13 +824,13 @@
     ],
     "name" : "Dairy",
     "purpose" : "Turns milk and goat milk into cheese",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       2375,
       5700,
       11400
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Cheese",
       "Goat Cheese"
@@ -875,13 +874,13 @@
     ],
     "name" : "Cheese Cellar",
     "purpose" : "Ages cheese into pricier aged cheese",
-    "queueMaxSlots" : 5,
+    "queueMaxSlots" : 7,
     "queueSlotCosts" : [
       2500,
       6000,
       12000
     ],
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 4,
     "recipes" : [
       "Aged Cheese"
     ],
@@ -950,7 +949,7 @@
 
     ],
     "name" : "Quest Board",
-    "purpose" : "Posts delivery orders and farm quests for XP",
+    "purpose" : "Opens your quests right from the farm",
     "recipes" : [
 
     ],

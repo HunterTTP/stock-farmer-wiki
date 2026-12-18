@@ -7,17 +7,17 @@ sidebar:
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 
-[Workshops](../buildings/workshops/) turn goods from storage into goods worth more. A recipe takes a number of one ingredient, or of two for the few made with Honey, and gives one or more of its product after a set time.
+[Workshops](../buildings/workshops/) turn goods from storage into goods worth more. Every recipe takes its ingredients, time and Coal (no money) and makes one item.
 
 ## All recipes
 
 <DataTable name="recipes" />
 
-- **From** is taken from Storage when the batch starts.
-- **Coal** fuels every run: <Fact path="mining.coalPerRun" /> Coal from the workshop's Coal slot per recipe run (for smelting, 1 Coal per bar).
+- **From** is taken from Storage when the run starts.
+- **Coal** fuels every run: <Fact path="mining.coalPerRun" /> Coal from the workshop's Coal slot per item crafted.
 - **Each sells for** is the sale price of one item made.
 - **Unlock level** is the level of the workshop or of the crop that goes in, whichever is higher. Bars open with the Stone Oven at level <Fact path="mining.processingLevel" />, and Stone Oven food recipes open from level <Fact path="mining.stoneOvenFoodLevel" />.
-- Collect finished goods with the Bucket. Batch and Coal slot rules are on [Workshops](../buildings/workshops/).
+- Collect finished goods with the Bucket. Queue and Coal slot rules are on [Workshops](../buildings/workshops/).
 
 ## How artisan goods are priced
 
@@ -26,7 +26,7 @@ Flour, Bread, Planks, Cloth, Bricks and Cheese have set prices. Every other good
 > Artisan good price = sale price of one ingredient × number that go in × <Fact path="mining.artisanStandardMultiplier" />, rounded to whole cents
 
 - A bar uses <Fact path="mining.artisanOreMultiplier" /> in place of <Fact path="mining.artisanStandardMultiplier" />.
-- Recipes that make two items (Bread, Bricks, Cloth from Cotton) have set prices. Fertilizer made by Compost and an Empty Pot made from Mud sell for what they always do.
+- Fertilizer (from Compost) and an Empty Pot (from Mud) also have set prices.
 - A workshop recipe earns no XP. Its profit is the gap between the good's price and its ingredients'.
 
 Worked examples:
@@ -44,7 +44,7 @@ Mills wheat into flour, presses fruit into juice and turns Mud into Fertilizer (
 
 ## Stone Oven
 
-Smelts raw copper, iron and gold into bars (from level <Fact path="mining.processingLevel" />, up to <Fact path="mining.smeltMaxBatch" /> bars per queue slot, <Fact path="mining.smeltSeconds" as="duration" /> per bar), and bakes bread, cooks fruit and vegetables and roasts coffee (from level <Fact path="mining.stoneOvenFoodLevel" />).
+Smelts raw copper, iron and gold into bars (from level <Fact path="mining.processingLevel" />, 1 bar per queue slot, <Fact path="mining.smeltSeconds" as="duration" /> per bar), and bakes bread, cooks fruit and vegetables and roasts coffee (from level <Fact path="mining.stoneOvenFoodLevel" />).
 
 <DataTable name="recipes" where="building" is="Stone Oven" />
 

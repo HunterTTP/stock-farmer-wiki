@@ -1,19 +1,19 @@
 ---
 title: Planted Trees
-description: Pine, Oak and Maple trees planted from their seeds with the Decorate tool, their sizes and colors, and how they differ from wild trees.
+description: Pine, Oak and Maple trees planted from their seeds in Storage, their sizes and colors, and how they differ from wild trees.
 sidebar:
   order: 2
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Trees are planted from their seeds with the Decorate tool as saplings. Wild trees on the farm and in the [Forest](../../world/forest/) are on [Trees, Logs and Stones](../../gathering/trees-logs-and-stones/).
+Trees are planted from their seeds in Storage as saplings. Wild trees on the farm and in the [Forest](../../world/forest/) are on [Trees, Logs and Stones](../../gathering/trees-logs-and-stones/).
 
 <DataTable name="trees" />
 
-- The Decorate list has one row per seed: Pinecone for a Pine, Acorn for an Oak and Maple Seed for a Maple. Each costs <Fact path="world.pinecones.seedPrice" as="money" />, with no size or color to pick. Each row shows the seed's picture and how many of that seed are in Storage. Every seed is available from the start and needs no materials.
-- A seed always costs more than its tree can ever pay back in logs and its own seed.
-- A Pinecone, Acorn or Maple Seed selected from the Storage bar or the Storage list plants a sapling for free and uses one from Storage.
+- Tree seeds are not in the Decorate list. Every felled tree, on the farm or in the [Forest](../../world/forest/), sends one seed of its kind to Storage: a Pinecone from a Pine, an Acorn from an Oak and a Maple Seed from a Maple.
+- To plant one, pick the seed in Storage (its bar or list) and tap bare grass. Each sapling uses up one seed and costs no money.
+- A seed sells from Storage for <Fact path="world.pinecones.sellValue" as="money" />.
 - Maple replaced the Birch. A Birch already on a farm became the Maple of the same size on the same spot: Green stays Green, Brown became Red and Yellow became Orange.
 - In Spring Oaks and Maples have fresh lime-green leaves, and Pines are plain.
 - A Brown Oak looks green or blue-green in Spring and Summer and shows its own color in Fall and Winter. A Maple of any color looks green or blue-green in Spring and Summer and shows its own color in Fall and Winter.

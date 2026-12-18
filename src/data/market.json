@@ -1,6 +1,8 @@
 {
   "animatedSkins" : 19,
   "basicColours" : 16,
+  "dailyDeals" : 3,
+  "dealDiscountPercent" : 70,
   "goldLeafPrice" : 500000,
   "skinPrices" : [
     {

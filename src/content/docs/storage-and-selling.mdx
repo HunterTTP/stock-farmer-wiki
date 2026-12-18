@@ -27,20 +27,20 @@ Money is in dollars and cents, shown in green.
 
 - Prices and money always show the cents, such as $48,143.00 or $0.40: a cheap crop such as Wheat sells for $0.10. Where room is short, such as the items bar, big amounts drop the cents ($1,234) or shorten ($100K), but anything under $1.00 always shows its cents.
 - What you hold always matches what you can buy: if it shows as enough, it is enough. A price you cannot afford shows in red.
-- The Stock Market shows its prices in dollars and cents (see [Stock Market](../stock-market/)).
 
 ## Store or Sell
 
-The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starting on Store: switching it on any of them sets it for all five. The Fishing Rod asks on each catch, the Net always stores, and the Watering Can gathers nothing, so both squares appear greyed out while holding them without changing your chosen mode.
+The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starting on Sell on a new farm: switching it on any of them sets it for all five. The Fishing Rod asks on each catch, the Net always stores, and the Watering Can gathers nothing, so both squares appear greyed out while holding them without changing your chosen mode.
 
 On Store, the Store square and the selected item's frame in the bar glow purple. On Sell they stay green.
 
 | Choice | What happens |
 | --- | --- |
 | Store | The harvest goes into Storage, one slot per item. If Storage is full, the harvest is refused with "Storage is full" and the crop stays where it is. |
-| Sell | Each thing sells the moment it is gathered, at the price Storage pays for it (logs and stones from the Axe and Pickaxe, a fence or decoration taken down by the Axe at its refund price). It needs no room in Storage. |
+| Sell | Each thing sells the moment it is gathered, at the price Storage pays for it (logs and stones from the Axe and Pickaxe, a fence or decoration taken down by the Axe at its Storage price). It needs no room in Storage. |
 
-- During the tutorial, Sell opens once the Wheat lessons are done.
+- The tutorial's first Wheat is sold as it is cut. The tutorial then asks you to switch to Store for the quest's Wheat, and asks again on a gathering step if Sell is picked.
+- Switching the tutorial off before that Store step puts the mode back on Store.
 - Quests only count what you store or deliver, so use Store for what a quest needs.
 - A Scythe on Sell sells the Tractor's whole load. On Store, the Tractor stores as many as fit and keeps the rest aboard (see [Tractor](../buildings/tractor/#unloading)).
 - Things sold on the spot still show in the next day's harvest summary.
@@ -50,25 +50,24 @@ On Store, the Store square and the selected item's frame in the bar glow purple.
 
 ## Selling
 
-Things are sold from Storage, with Sell 1, Sell 10 (shown when you have more than 10) or Sell All on the item's card.
+Things are sold from Storage, with Sell 1, Sell 10 or Sell All under the item's row.
 
-Tapping Storage on the tool ring opens the full Storage list by default. Using Select on an item closes the list and opens the Storage bar holding it; closing the list any other way returns to what was showing before. The backpack tile over the Storage bar also opens the list.
+Tapping Storage on the tool ring opens the full Storage list by default. Using Select on an item closes the list and opens the Storage bar holding it; closing the list any other way returns to what was showing before. The arrow over the Storage bar and the backpack tile above it also open the list.
 
-- The room bar shows how full Storage is, with the Trunk, Shed and Silo under it. Each shows how many stand on the farm and opens its page; a locked one is greyed.
-- Items are grouped under folding bars: Crops, Animals, Fishing, Crafting, Materials, Environment and Decorations. Each bar shows how many items it holds. Materials holds Logs, Stone and ore. Live chickens sit under Animals.
-- Each item has its own buttons:
+- Under the Storage title, the list shows how full Storage is, with the Trunk, Shed and Silo beside it. Each shows how many stand on the farm and opens its page; a locked one is greyed.
+- Items appear in one flat list. A row of category pills under the top filters it, each with its count: All, Crops, Animals, Fishing, Crafting, Materials, Environment and Decorations (Materials holds Logs, Stone and ore; live chickens sit under Animals).
+- The Sort button at the end of the pills orders rows by Catalog, Count, Value or Name, Ascending or Descending. Lists open sorted by Count, highest first, until you pick another sort.
+- Rows keep their places while the list is open, so selling some of an item leaves its row where it is. The list sorts again when you reopen it or change the sort or category.
+- Each item row shows its picture with a count badge, name, price each (or "Can't be sold") and its buttons:
 
 | Button | Shown for | What it does |
 | --- | --- | --- |
-| Select | Items with a use on the farm (see [Using stored items](#using-stored-items)) | Holds it on the Storage bar straight away |
-| Sell | Everything that can be sold | Swaps the buttons for Sell 1, Sell 10 and Sell All, each selling at once, and an X to go back |
+| Sell | Everything that can be sold | Opens Sell 1, Sell 10 and Sell All below the row, each selling at once, and an X to close |
 | Release | Butterflies and fireflies | Opens a panel for how many; released items pay nothing. Tap outside it or Cancel to close it |
+| Details | Every item | Expands its summary (what it is for) and stats (stored count, sale price, total value, quest need, and rarity/rating for fish) |
+| Select | Every item, fish too | Holds it on the Storage bar straight away. On a fish row it holds that fish (the newest of a row of several). Tapping the farm with an item that has no use yet (see [Using stored items](#using-stored-items)) says so and changes nothing |
 
-- For an item with a use on the farm, tapping its picture or name shows what it is for, such as "Feed it to an animal", under its name. Tap it again to hide it.
-
-- A kind of fish also opens its fish one by one, each with Sell and Rename.
-
-- A stored item's card shows how many of it your Quests need.
+- Details for a stored item also shows how many of it your Quests need.
 - Prices never change with time, season or how much you sell.
 - Logs and stones sell for $0.10 each, so Storage offers Sell and not Trash for them.
 - Butterflies and fireflies cannot be sold. They can be set free or released (see [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/)).
@@ -80,9 +79,9 @@ Fish are kept one by one, each with its own stars, number and name (see [Fishing
 
 - Unnamed fish of a kind share one row per star count, from 5 stars down to 1, with a badge such as ×3 on the picture. A named fish has its own row, listed first.
 - Each fish sells for the price its stars set. A row's Sell offers Sell 1, Sell 10 and Sell All for that row only.
-- Selling several of a kind from the Storage bar sells the fewest stars first, and the earliest caught first among the same stars.
-- Fish can be renamed in Storage. Rename on a row of several names its newest fish, which then gets its own row.
-- A fish's rarity tag (Common, Uncommon, Rare and so on) sits right after its name on its Storage card and on each fish in Each Fish. Quest Board rows show no rarity tag.
+- Selling several of a kind sells the fewest stars first, and the earliest caught first among the same stars.
+- Fish can be renamed from Details inside Storage. Naming a row of several names its newest fish, which then gets its own row.
+- A fish's rarity shows in its name's colour and inside Details in Storage. Quest rows show no rarity tag.
 - Picking a kind of fish to let go or to feed takes its fish with the most stars to let go, and the one with the fewest stars to feed, unless you pick one fish.
 
 ## Using stored items
@@ -91,17 +90,17 @@ Some stored items can be used on the farm. Each use takes one from Storage and c
 
 | Item | Use |
 | --- | --- |
-| Decorations and fences | Set down on the farm |
+| Decorations and fences | Set down on the farm. Picking one from the Decorate or Build list also uses stored ones first (see [Decorations](../decorations/#all-decorations)) |
 | Tree seeds (Pinecone, Acorn, Maple Seed) | Plant a sapling on the farm for free (see [Planted Trees](../decorations/planted-trees/)) |
 | Fertilizer | Fertilize one farmland tile each |
 | Food | Feed an animal (see [Feeding](../animals/feeding/)) |
 | Fish | Let go in free water |
-| Butterflies and fireflies | Set free on the farm. Fireflies only at night. |
+| Butterflies and fireflies | Set free in the Greenhouse. Fireflies only at night. |
 | Coal | Drag or tap onto workshops and the Tractor to fill their Coal slots (see [Workshops](../buildings/workshops/#coal-fuel)) |
 
 ## Taking decorations down
 
-The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. It passes sprinklers by. A stored decoration sells for what destroying it would refund: <Fact path="terrain.refundPercent" />% of its price. A rock is broken with the Pickaxe instead.
+The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. It passes sprinklers by. Tapping a placed decoration and choosing Store also puts it into Storage, for no money. A room's starting item stays free there: it sells for nothing, and the next one of it set down is that free copy. A stored decoration sells for its Sells for price on [Decorations](../decorations/): at least $1.00. A rock is broken with the Pickaxe instead.
 
 ## When Storage is full
 

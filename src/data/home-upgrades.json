@@ -318,9 +318,7 @@
         "name" : "Iron Bar"
       }
     ],
-    "stockSlotsAfter" : 10,
-    "stockSlotsBefore" : 5,
-    "unlockLevel" : 39,
+    "unlockLevel" : 20,
     "width" : 4
   },
   "marketStand" : {

@@ -20,6 +20,7 @@ Pets are cats and dogs. Each lives in its own Pet House. They give nothing to co
 - Every cat and dog is available from the start.
 - The pet appears on the tile in front of its house, which must stay plain ground (grass, farmland or a crop).
 - A pet follows its house when the house is moved. Destroying the house removes the pet.
+- Tap a Pet House to go inside. The pet sleeps on its Pet Bed, which moves and stores like other room pieces (see [Animal homes](../../buildings/animal-homes/#inside)).
 
 <DataTable name="pets" />
 
@@ -32,7 +33,8 @@ Dog breeds are <Fact path="animals.pets.dogBreeds" />, each in <Fact path="anima
 - Pets never get hungry. Their favorite food is <Fact path="animals.hunger.petFavorite" />. See [Feeding](../feeding/).
 - Pets never ripen fruit trees and never eat crops.
 - Pets go inside at night and in heavy rain like other animals, and ripen nothing while inside.
-- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../../quests/#environment-quests) can ask you to pet your cat or dog, such as "Pet a cat" or "Pet 2 dogs", never more than you have. Petting the same pet twice counts once.
+- When a Pet House stands within 10 tiles of a House or Luxury House, its pet uses the House instead of its Pet House for everything: it wanders inside for regular daytime naps on the bed (or a rug or Pet Bed if there is no bed) and near the fireplace, and sleeps inside the House at night and in heavy rain or snow. Removing every bed, rug and fireplace falls back to the Pet House until one is placed back.
+- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../../quests/#environment-quests) can ask you to pet your cat or dog, such as "Pet a cat" or "Pet 2 dogs", never more than you have. Petting the same pet twice counts once.
 
 ## Releasing a pet
 

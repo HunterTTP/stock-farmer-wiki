@@ -31,7 +31,7 @@ Homes, their size and their upgrades are on [Animal Homes](../buildings/animal-h
 
 ## Time
 
-- Chickens and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat, then grow and give their items at half speed until fed (see [Feeding](feeding/)).
+- Chickens and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat, then grow and give their items at half speed until fed (see [Feeding](feeding/)). Farm animals near an empty Water Trough are thirsty, at the same half speed, and a filled Hay Manger feeds them (see [Troughs](feeding/#troughs)).
 - Babies grow up, homes have babies, grown animals make their items and get hungry while the game is closed too, for the whole time away (see [Time away](../world/day-and-night/#time-away)).
 - Hens lay eggs, pets ripen crops and animals eat crops only while the game is open.
 
@@ -46,13 +46,13 @@ Tapping an animal opens its menu. A baby or grown animal that makes something ha
 | Hen | Next egg in about a time, with no bar (laying is random, and the time is longer while hungry) |
 | Pet, rooster, grown duck | None |
 
-From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../quests/#environment-quests) can ask you to pet one kind of animal you have, such as "Pet a cat", "Pet 2 chickens" or "Pet 2 sheep", never more than you have. Use Pet in the animal's menu. Each animal counts once, however often you pet it. A fish in a pond counts too ("Pet a fish"), petted from the fish menu.
+From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../quests/#environment-quests) can ask you to pet one kind of animal you have, such as "Pet a cat", "Pet 2 chickens" or "Pet 2 sheep", never more than you have. Use Pet in the animal's menu. Each animal counts once, however often you pet it. A fish in a pond counts too ("Pet a fish"), petted from the fish menu.
 
 ## Moving around
 
 - Animals wander on grass and farmland. They never walk onto water, buildings, decorations, rocks, trees or fences.
 - There is no limit on how far from its home an animal walks. Fences, water and buildings are what hold animals in.
-- Animals can share a tile. Chickens prefer tiles with no other chicken on them.
+- Animals can share a tile, but they prefer tiles with no other animal on them, and a long wander stops short of one. Heading for food or shelter, they take a free way if there is one, and walk through when there is not.
 - Farm animals and chickens keep away from a driving Tractor. Pets do not.
 - Ducks stay on water and swim anywhere the water joins up.
 - Reopening the game puts every animal back on the tile it was last on.
@@ -60,7 +60,9 @@ From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environmen
 ## Night and rain
 
 - Animals with a home go in once it is <Fact path="world.dayNight.shelterDarknessPercent" />% dark (from <Fact path="world.dayNight.eveningHalfDark" />) or once the rain is half built up (<Fact path="world.weather.shelterDelayFarmMinutes" /> farm minutes after it starts at <Fact path="world.weather.rainStart" />). They come out when the night or the rain is over.
-- They walk back to the tile in front of their home, then disappear inside.
+- They walk back to the tile below their home's door, then fade in through the door, and come back out of the same door.
+- Zoomed in close, each one plays the building door sound as it goes in or out.
+- If an old farm left something on that tile, they use the nearest free tile along the front of the home instead.
 - An animal indoors cannot be tapped and does nothing for the farm: hens lay no eggs, nothing can be milked or shorn, pets ripen nothing and nothing eats crops.
 - Eggs already on the ground can still be collected with the Bucket while the hens are inside.
 - Ducks have no home and stay out.

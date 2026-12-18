@@ -178,6 +178,7 @@ export const tables = {
       ['Decoration', (r) => r.name],
       ['Cost', (r) => money(r.cost)],
       ['Materials', (r) => materials(r.materials)],
+      ['Sells for', (r) => money(r.sellValue)],
       ['Size (tiles)', (r) => size(r.width, r.height)],
       ['Looks', (r) => count(r.looks)],
       ['Does', (r) => r.effect ?? ''],
@@ -209,7 +210,7 @@ export const tables = {
       ['Tree', (r) => r.name],
       ['Colors', (r) => list(r.colors)],
       ['Grows wild', (r) => yes(r.wild)],
-      ['Logs from a wild one', (r) => (r.wild ? count(r.logsWhenWild) : '')],
+      ['Logs from a wild one', (r) => (r.wild ? `${r.logsMin} to ${r.logsMax}` : '')],
     ],
   },
   'tool-upgrades': {
@@ -244,11 +245,11 @@ export const tables = {
     rows: () => data.cave.zones,
     columns: [
       ['Biome', (r) => r.name],
-      ['Sized for', (r) => `Pickaxe Level ${r.expectedPickaxe}`],
+      ['Health vs farm', (r) => `${r.healthPercent}%`],
       ['Small rock', (r) => count(r.smallHealth)],
       ['Medium rock', (r) => count(r.mediumHealth)],
       ['Big rock', (r) => count(r.bigHealth)],
-      ['Big vein', (r) => count(r.veinHealth)],
+      ['Big veins', (r) => count(r.veinHealth)],
     ],
   },
   caveRooms: {
@@ -268,7 +269,6 @@ export const tables = {
     columns: [
       ['Rock', (r) => r.name],
       ['Gives', (r) => r.drop],
-      ['Health', (r) => (r.healthInSmallRocks === 1 ? 'A small rock' : `${r.healthInSmallRocks} times a small rock`)],
     ],
   },
   caveDamage: {

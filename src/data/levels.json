@@ -522,7 +522,8 @@
 
     ],
     "homeUpgrades" : [
-      "Sheep Barn level 3"
+      "Sheep Barn level 3",
+      "Luxury House"
     ],
     "level" : 20,
     "rarerFish" : false,
@@ -1020,7 +1021,7 @@
 
     ],
     "homeUpgrades" : [
-      "Luxury House"
+
     ],
     "level" : 39,
     "rarerFish" : false,

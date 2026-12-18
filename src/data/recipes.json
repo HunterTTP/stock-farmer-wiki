@@ -16,7 +16,7 @@
       "src" : "sprites/ores/copper.png",
       "width" : 24
     },
-    "maxBatchSize" : 10,
+    "maxBatchSize" : 1,
     "output" : "Copper Bar",
     "outputCount" : 1,
     "outputValue" : 7.2,
@@ -41,7 +41,7 @@
       "src" : "sprites/ores/iron.png",
       "width" : 24
     },
-    "maxBatchSize" : 10,
+    "maxBatchSize" : 1,
     "output" : "Iron Bar",
     "outputCount" : 1,
     "outputValue" : 12,
@@ -66,7 +66,7 @@
       "src" : "sprites/ores/gold.png",
       "width" : 24
     },
-    "maxBatchSize" : 10,
+    "maxBatchSize" : 1,
     "output" : "Gold Bar",
     "outputCount" : 1,
     "outputValue" : 21.6,
@@ -110,7 +110,7 @@
     },
     "id" : "stoneOven",
     "input" : "Flour",
-    "inputCount" : 3,
+    "inputCount" : 2,
     "inputIcon" : {
       "height" : 27,
       "src" : "sprites/goods/flour.png",
@@ -118,9 +118,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Bread",
-    "outputCount" : 2,
+    "outputCount" : 1,
     "outputValue" : 20,
-    "seconds" : 300,
+    "seconds" : 150,
     "unlockLevel" : 17,
     "xp" : 0
   },
@@ -135,7 +135,7 @@
     },
     "id" : "compost",
     "input" : "Mud",
-    "inputCount" : 2,
+    "inputCount" : 1,
     "inputIcon" : {
       "height" : 23,
       "src" : "sprites/goods/mud.png",
@@ -143,9 +143,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Fertilizer",
-    "outputCount" : 6,
-    "outputValue" : 5,
-    "seconds" : 180,
+    "outputCount" : 1,
+    "outputValue" : 15,
+    "seconds" : 30,
     "unlockLevel" : 17,
     "xp" : 0
   },
@@ -260,7 +260,7 @@
     },
     "id" : "honeyFromComb",
     "input" : "Honeycomb",
-    "inputCount" : 2,
+    "inputCount" : 1,
     "inputIcon" : {
       "height" : 36,
       "src" : "sprites/goods/honeycomb.png",
@@ -268,9 +268,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Honey",
-    "outputCount" : 3,
+    "outputCount" : 1,
     "outputValue" : 40,
-    "seconds" : 300,
+    "seconds" : 100,
     "unlockLevel" : 17,
     "xp" : 0
   },
@@ -360,7 +360,7 @@
     },
     "id" : "diyTable",
     "input" : "Stone",
-    "inputCount" : 6,
+    "inputCount" : 3,
     "inputIcon" : {
       "height" : 24,
       "src" : "sprites/goods/stone.png",
@@ -368,9 +368,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Bricks",
-    "outputCount" : 2,
+    "outputCount" : 1,
     "outputValue" : 25,
-    "seconds" : 360,
+    "seconds" : 180,
     "unlockLevel" : 19,
     "xp" : 0
   },
@@ -385,7 +385,7 @@
     },
     "id" : "mudBricks",
     "input" : "Mud",
-    "inputCount" : 3,
+    "inputCount" : 2,
     "inputIcon" : {
       "height" : 23,
       "src" : "sprites/goods/mud.png",
@@ -393,9 +393,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Bricks",
-    "outputCount" : 2,
+    "outputCount" : 1,
     "outputValue" : 25,
-    "seconds" : 360,
+    "seconds" : 180,
     "unlockLevel" : 19,
     "xp" : 0
   },
@@ -419,7 +419,7 @@
     "maxBatchSize" : 1,
     "output" : "Empty Pot",
     "outputCount" : 1,
-    "outputValue" : 64,
+    "outputValue" : 120,
     "seconds" : 300,
     "unlockLevel" : 19,
     "xp" : 0
@@ -739,7 +739,7 @@
     },
     "id" : "cottonCloth",
     "input" : "Cotton",
-    "inputCount" : 3,
+    "inputCount" : 2,
     "inputIcon" : {
       "height" : 58,
       "src" : "sprites/crops/cotton.png",
@@ -747,9 +747,9 @@
     },
     "maxBatchSize" : 1,
     "output" : "Cloth",
-    "outputCount" : 2,
+    "outputCount" : 1,
     "outputValue" : 392,
-    "seconds" : 720,
+    "seconds" : 360,
     "unlockLevel" : 36,
     "xp" : 0
   },

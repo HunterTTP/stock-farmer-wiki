@@ -8,11 +8,11 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Cave is a mine under the farm, reached through the cave entrance in the map's top-right corner. It has <Fact path="cave.levels" /> levels in <Fact path="cave.biomes" /> biomes of <Fact path="cave.levelsEach" /> levels each. Every level is a room of rocks and ore veins to break with the Pickaxe. One of them is the secret rock: breaking it opens the way to the next level, and on a biome's last level it unlocks and opens the biome's chest with a Random Skin. The next biome opens <Fact path="cave.cooldownHours" /> real hours after its chest is opened, and every reached level refills its rocks and veins at midnight. Each biome has a Cave fish of its own in its streams and a lost animal to send to the farm.
+The Cave is a mine under the farm, reached through the cave entrance in the map's top-right corner. It has <Fact path="cave.levels" /> levels in <Fact path="cave.biomes" /> biomes of <Fact path="cave.levelsEach" /> levels each. Every level is a room of rocks and ore veins to break with the Pickaxe. One of them is the secret rock: breaking it opens the way to the next level, and on a biome's last level it unlocks and opens the biome's chest with a Random Skin. The next biome opens <Fact path="cave.cooldownHours" /> real hours after its chest is opened. Mined rocks and veins stay gone until every biome is cleared; after that, every reached level refills at midnight. Each biome has a Cave fish of its own in its streams and a lost animal to send to the farm.
 
 ## Biomes
 
-Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, with its own look, liquid and big vein ore.
+Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, with its own look, liquid and big vein ore. Levels are numbered straight through the biomes: Earth is levels 1 to 5, Water 6 to 10, and so on up to <Fact path="cave.levels" />.
 
 <DataTable name="caveZones" />
 
@@ -24,11 +24,12 @@ Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, wi
 
 ## Levels
 
-- Each level has its own room, the same in every game. Its rocks and veins are set for each farm and return full at each midnight (see [Midnight refill](#midnight-refill)).
+- Each level has its own room, the same in every game. Its rocks and veins are set for each farm and stay mined until the Cave is complete, then return full at each midnight (see [Midnight refill](#midnight-refill)).
 - A level shows one door at first: the way back, in the middle of the bottom wall. The rest of the walls are solid rock.
 - The way on is in the middle of the top wall, hidden in the rock until the level's secret rock is broken. Then stone steps going down fade in there, with a warm glow. Tap the steps to go to the next level, which counts as reached from then on. The steps stay.
-- The way back is the dark mouth in the bottom wall. Tapping it goes back to the level before (from a biome's first level, the fifth level of the biome before). On Earth's first level there is no level before, so the way back leads out to the farm.
-- Every level reached stays open for good, so you can go back and mine what is left. Levels shows each biome's levels: a level reached shows how many rocks are left, or Cleared once none are, and tapping it goes there.
+- The way back is the dark mouth in the bottom wall. Tapping it asks where to go: Previous Level goes back to the level before (from a biome's first level, the last level of the biome before, such as Water's level 6 to Earth's level 5), and Exit Cave leads out to the farm. On Earth's first level there is no level before, so the way back leads straight out to the farm.
+- Every level reached stays open for good, so you can go back and mine what is left. Options, under your money in the Cave, opens Cave Biomes, showing each biome's levels: a level reached can be tapped to go there, a level beaten (its steps found, or its chest opened) has a green tick, and one with no rocks left says Cleared.
+- Cave Biomes' top line names the biome and level you are on. Exit Cave at its bottom leads back out to the farm.
 - Going through any door, in from the farm, or out to it, a black circle closes to the middle of the screen and opens on where you are going, with soft footsteps. With Reduce Motion on, the two just cross-fade.
 - Coming in from the farm takes you to the furthest level reached, or to the next biome's first level once its wait has ended (see [Waiting for the next biome](#waiting-for-the-next-biome)).
 - The first time you come in, a tip says to tap a rock to mine it, and that one of them hides the door.
@@ -47,8 +48,8 @@ Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, wi
 
 With the Pickaxe in hand, a tap on a rock or vein is one swing, and there is no limit on how fast you tap. With another tool in hand, a tap on a rock says to use the Pickaxe.
 
-- Every rock and vein has health, and its counter shows the health mined out of its full health, such as 24/60.
-- A swing takes off health equal to your Pickaxe's level. On the farm a Level 2 Pickaxe deals 2 damage per swing and Levels 3 and 4 break any farm rock or vein in one swing (see [Mining](../../gathering/mining/#breaking-a-rock)).
+- Every rock and vein has health, and its counter shows the health mined out of its full health, such as 10/33.
+- A swing takes off health equal to your Pickaxe's level (1 to 4), the same as on the farm (see [Mining](../../gathering/mining/#breaking-a-rock)).
 - Health is kept for every rock. A rock you leave half mined is still half mined when you come back.
 - Each broken rock or vein counts as one use of the Pickaxe toward its next level (see [Tools](../../tools/#tool-levels)). Plain Cave rocks don't count in Progress's Terrain collection, while breaking a Cave ore vein (big or small) counts for its ore's vein entry.
 
@@ -56,11 +57,13 @@ With the Pickaxe in hand, a tap on a rock or vein is one swing, and there is no 
 
 ### Health
 
-Each biome is sized for the Pickaxe level you are likely to have by then. A deeper biome's rocks have more health, so a level takes about as long at the expected level.
+Earth's rocks and veins have the same health as the same rock or vein on the farm. Each biome after Earth adds another <Fact path="cave.healthStepPercent" />% of that farm health, rounded to the nearest whole number.
 
 <DataTable name="caveHealth" />
 
-For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /> health: <Fact path="cave.zones.earth.smallTaps" /> swings with a Level <Fact path="cave.zones.earth.expectedPickaxe" /> Pickaxe, twice as many at Level 1 and half as many at Level 4.
+- Every big vein in a biome has the same health as a medium rock, whatever its ore (in Earth, <Fact path="cave.zones.earth.veinHealth" />, the same as a full ore vein on the farm).
+- A small vein has the health of the small rock it replaces.
+- The swings a rock takes are its health divided by the Pickaxe's level, rounded up (at least 2 swings from full health). For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /> health and a Space small rock has <Fact path="cave.zones.space.smallHealth" />.
 
 ### Drops
 
@@ -68,14 +71,16 @@ For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /
 
 - Nothing drops until a rock breaks.
 - What a rock gives follows the Pickaxe's [Store or Sell](../../storage-and-selling/#store-or-sell) setting, as on the farm: on Store it goes into Storage, and on Sell each piece sells at its Storage price, with no room needed. The extra stones a Pickaxe level gives on the farm don't apply in the Cave.
-- A plain rock gives <Fact path="cave.stoneDropMin" /> to <Fact path="cave.stoneDropMax" /> Stone, with equal chances, whatever its size.
-- A big vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, with equal chances, and a big Coal vein gives <Fact path="cave.coalDropMin" /> to <Fact path="cave.coalDropMax" /> Coal. A small vein in Earth gives <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> of its ore (Copper or Coal), with equal chances.
+- A plain rock gives Stone by its size, as on the farm: <Fact path="cave.rocks.small.drop" /> from a Small rock, <Fact path="cave.rocks.medium.drop" /> from a Medium rock and <Fact path="cave.rocks.big.drop" /> from a Big rock, with equal chances.
+- A big vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, Coal included, and a small vein in Earth gives <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> (Copper or Coal), with equal chances.
 - On Store, if what a rock gives doesn't fit in Storage, the rock stays at 1 health and "Storage is full" shows with Make room, which opens the farm's usual Storage list, where you can sell or trash items. Close it to go back to the Cave. The rock breaks on the next swing once there is room.
 
 ## Midnight refill
 
-Every reached level refills its plain rocks and ore veins at each farm midnight.
+Rocks and veins grow back only once the Cave is complete (every biome's chest opened).
 
+- Before that, a mined rock or vein stays gone for good, across every midnight, and a half mined one stays half mined.
+- Once the Cave is complete, every reached level refills its plain rocks and ore veins at each farm midnight, starting with the first midnight after the last chest opens.
 - Both a played midnight and a midnight slept through refill every reached level.
 - Closing the game passes no midnight, so time away leaves Cave rocks as they were.
 - Steps to levels already reached stay open, and opened chests stay open. Only the furthest reached level keeps a found secret rock revealed across a refill.
@@ -87,7 +92,7 @@ Every reached level holds one fish a day, its biome's own Cave fish, found nowhe
 
 ## Lost animals
 
-Each biome has one lost animal, appearing in the Cave once its rescue quest posts on the [Quest Board](../../quests/#cave-quests). Its color is set for each farm and never changes. The animal is the same in every game:
+Each biome has one lost animal, appearing in the Cave once its rescue quest posts in [Quests](../../quests/#cave-quests). Its color is set for each farm and never changes. The animal is the same in every game:
 
 <DataTable name="caveLostAnimals" />
 
@@ -123,9 +128,10 @@ Each biome has one chest, <Fact path="cave.chests" /> in all, standing closed in
 - Opening a biome's chest starts a wait of <Fact path="cave.cooldownHours" /> real hours before the next biome opens.
 - The wait runs on real time, also while the game is closed. Time away from the farm doesn't change it, and setting the device clock back never makes it longer than <Fact path="cave.cooldownHours" /> hours.
 - The wait can't be skipped.
-- While you wait, every level reached stays open for mining what is left. The time left shows at the top of the Cave and in Levels.
+- While you wait, every level reached stays open for mining what is left. The time left shows in Cave Biomes.
 - When the wait ends, stone steps to the next biome's first level fade into the middle of the fifth level's top wall. Coming in from the farm after it has ended takes you straight there.
-- The <Fact path="cave.zones.space.name" /> biome's chest starts no wait. Once it is open the Cave is complete: there are no more levels or chests, and every level stays open for what is left.
+- The <Fact path="cave.zones.space.name" /> biome's chest starts no wait. Once it is open the Cave is complete: there are no more levels or chests, every level stays open, and rocks and veins start growing back at midnight (see [Midnight refill](#midnight-refill)).
+- After its prize, a one-time card with a gold crown says every Cave is conquered and that rocks and ores now grow back. If the game closes first, it shows the next time you come into the Cave. Farms already past the last biome before this card existed don't see it.
 
 ## Older farms
 

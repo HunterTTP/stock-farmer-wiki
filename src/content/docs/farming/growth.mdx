@@ -1,17 +1,17 @@
 ---
 title: Growth
-description: How crops grow in real time, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and hungry animals eating ripe ones.
+description: How crops grow in real time on watered farmland, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and hungry animals eating ripe ones.
 sidebar:
   order: 5
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A crop starts growing when it is planted and takes its grow time from the [crops table](../crops/#all-crops), divided by the boosts on its tile.
+A crop grows only while its farmland is watered (see [Farmland and Water](../farmland-and-water/#watering-and-growth)). It takes its grow time from the [crops table](../crops/#all-crops), divided by the watered speed and the boosts on its tile. On dry farmland it waits without growing.
 
 ## Real time
 
-- Crops grow while the game is closed too, for the whole time away (see [Time away](../../world/day-and-night/#time-away)).
+- Watered crops grow while the game is closed too, for the whole time away, and dry ones keep waiting (see [Time away](../../world/day-and-night/#time-away)).
 - Seasons and the time of day never change grow time.
 - [Fruit trees](../fruit-trees/) grow the same way. They start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
 - Planted [tree saplings](../../decorations/planted-trees/#saplings) also grow in real time, open or closed, taking 1 real hour to become a full Pine, Oak or Maple. Sleeping, watering, fertilizer, Scarecrows and the Greenhouse do not speed them up.
@@ -20,16 +20,17 @@ A crop starts growing when it is planted and takes its grow time from the [crops
 
 | Boost | Effect | Where |
 | --- | --- | --- |
-| Watered soil | <Fact path="terrain.waterSpeedUpPercent" />% faster | Watered by the Watering Can or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
+| Watered soil | Needed to grow, at <Fact path="terrain.waterMultiplier" />× speed | Watered by the Watering Can or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
 | Fertilizer | <Fact path="terrain.fertilizerSpeedUpPercent" />% faster | On the tile, until its crop is harvested (see [Fertilizer and Sprinklers](../fertilizer-and-sprinklers/)) |
 | Scarecrow | <Fact path="terrain.scarecrowSpeedUpPercent" />% faster | Within <Fact path="terrain.scarecrowReach" /> tiles of a Scarecrow |
 | Greenhouse | 15% faster | Across the whole farm (crops and fruit trees) while placed (see [Buildings](../../buildings/#greenhouse)) |
 
-> Grow time on a tile = base grow time ÷ (<Fact path="terrain.waterMultiplier" /> if watered) ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
+> Grow time on a watered tile = base grow time ÷ <Fact path="terrain.waterMultiplier" /> ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
 
 - Watered soil, fertilizer and a Scarecrow together make a crop grow about <Fact path="terrain.allBoostsMultiplier" /> times as fast, so it takes about <Fact path="terrain.allBoostsTimeSavedPercent" />% less time. Adding a Greenhouse stacks on top for about 2.72× speed (about 63.2% less time).
 - Each boost counts once per tile, however many sources reach it.
-- Boosts apply continuously while active. Watering a tile, placing a Sprinkler, adding a Scarecrow or building a Greenhouse speeds up crops already growing, and removing a boost returns them to normal speed without losing progress.
+- Boosts apply continuously while active. Placing a Scarecrow or building a Greenhouse speeds up crops already growing, and removing one slows them again without losing progress.
+- Watering a tile starts its crop growing again from where it stopped. When the tile dries, the crop stops until it is watered again.
 
 ### Example
 
@@ -37,9 +38,8 @@ Leek has a base grow time of <Fact path="crops.leek.growSeconds" as="duration" /
 
 | Boosts on the tile | Ripe after |
 | --- | --- |
-| None | 22 min 9 s |
+| Dry farmland | Never, it waits for water |
 | Watered soil | 14 min 46 s |
-| Fertilizer | 14 min 46 s |
 | Watered soil and fertilizer | 9 min 51 s |
 | Watered soil, fertilizer and Scarecrow | 9 min 23 s |
 | Watered soil, fertilizer, Scarecrow and Greenhouse | 8 min 9 s |

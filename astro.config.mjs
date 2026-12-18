@@ -30,7 +30,6 @@ export default defineConfig({
         group('Buildings', 'buildings'),
         { label: 'Crafting', link: '/crafting/' },
         { label: 'Storage and selling', link: '/storage-and-selling/' },
-        { label: 'Stock Market', link: '/stock-market/' },
         { label: 'Quests and the Market Stand', link: '/quests/' },
         { label: 'Levels and unlocks', link: '/levels/' },
         group('World', 'world'),

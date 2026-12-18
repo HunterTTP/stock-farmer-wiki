@@ -1,13 +1,13 @@
 ---
 title: Decorations
-description: Every decoration with its cost, materials and size, the few with an effect, and the rules for setting, storing and destroying them.
+description: Every decoration with its price and size, the few with an effect, and the rules for setting, storing and destroying them.
 sidebar:
   order: 0
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Decorations are objects that stand on the farm. Most are for show, and a few have an effect on crops. They are set down with the Decorate tool, which also places [fences](fences-and-paths/) and plants [tree seeds](planted-trees/).
+Decorations are objects that stand on the farm or inside buildings. Most are for show, and a few have an effect on crops. They are set down with the Decorate tool, which also places [fences](fences-and-paths/). Tree seeds are planted from Storage (see [Planted Trees](planted-trees/)).
 
 ![The House with a wooden table, a well, lanterns, a pumpkin and a dirt path in front of it](../../../assets/decorations/house-and-decorations.webp)
 
@@ -15,7 +15,23 @@ Decorations are objects that stand on the farm. Most are for show, and a few hav
 
 <DataTable name="decorations" />
 
-- No level unlocks a decoration. Each costs money plus materials from Storage, such as Logs, Stones, Wheat, Planks, Raw Copper, Coal or a fish. Every decoration that uses metal takes Raw Copper (Lanterns also take Coal).
+- No level unlocks a decoration. Each costs money only, paid when it is set down, from $100.00 for small props to $2,000.00 for the largest Aquarium. The Lantern is one of them. Bigger and grander pieces cost more, and Aquariums cost more the more fish they hold.
+- Fences cost money too, a little per piece (see [Fences and Paths](fences-and-paths/)).
+- The Trunk and the sprinklers come from the Build list and cost money as well as materials when set down.
+- **Storage first:** a piece picked from the Decorate or Build list is taken from Storage while Storage holds one, on the farm and in rooms, for no money or materials. The chosen size is used first, then any other stored size of that piece. Once none are left, each one is paid for. Its row and bar card show Free while one is stored.
+
+## Buying
+
+The Decorate list works like the Build list. Each row shows the price (red if you can't afford it) and has two buttons, Details and Select.
+
+| Button | What it does |
+| --- | --- |
+| Details | Opens the piece's summary, stats and look picker |
+| Select | Picks the piece to set down. Each one set down comes from Storage while one is stored, and is paid for after that |
+
+- With too little money, setting one down is refused and nothing is taken.
+- A piece taken down into Storage with Store is set down again for free, with Select in Storage.
+- Every decoration sells from Storage for <Fact path="terrain.refundPercent" />% of its price (at least $1.00, its Sells for price).
 - The Small Sprinkler is bought from the Build list and upgraded in place to Medium and Large (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - Looks change only the picture.
 
@@ -28,21 +44,22 @@ Decorations are objects that stand on the farm. Most are for show, and a few hav
 | Medium Sprinkler | <Fact path="decorations.sprinkler.effect" /> |
 | Large Sprinkler | <Fact path="decorations.bigSprinkler.effect" /> |
 
-Every other decoration, the Lantern, the Campfire and the Christmas Tree included, changes only how the farm looks. See [Growth](../farming/growth/) for how the boosts combine.
+Every other decoration, the Lantern, the Campfire, the Christmas Tree, the [Christmas decor](#christmas-decor) and the [Halloween decor](#halloween-decor) included, changes only how the farm looks. See [Growth](../farming/growth/) for how the boosts combine.
 
 ## Rules
 
-- Most decorations stand on bare grass. They cannot go on water, farmland, a crop, a fence, a building, a tree, an egg or an animal, or in front of an animal home.
+- Inside buildings, decorations follow the room rules on [Buildings](../buildings/#decorating-rooms), and every room's starting items are decorations too.
+- On the farm, most decorations stand on bare grass. They cannot go on water, farmland, a crop, a fence, a building, a tree, an egg or an animal, or in front of an animal home.
 - Sprinklers stand on any free terrain tile (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - A decoration's tiles block animals.
 - The Trunk is built from the Build list and unlocks at level <Fact path="decorations.trunk.availableFromLevel" />. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
-- A Rock is set down as a real rock. The Pickaxe breaks it for no stones, and it never grows (see [Mining](../gathering/mining/)).
 - The Christmas Tree stands on one tile at every size.
-- Any decoration but the Weathercock, which always turns into the wind, can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
+- Any decoration but the Weathercock, which always turns into the wind, the Festive Fence Lights, the Christmas light strings and the Aquariums can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
 - A Lantern keeps its light settings when it is taken down into Storage and set out again.
 - A Lantern can also sit on top of a fence post, one per post (see [Fences](fences-and-paths/#fences)). It keeps its own skin, brightness and range there, sits at the same spot on every post and has no nudge. Moving it onto a post sets it on the post, and moving it off stands it on the grass.
+- Inside a building, a Lantern can sit on a Wooden Table, one per table, the House's own table included. Pick the Lantern and tap the table top. It sits in the middle of the top, has no nudge, keeps its own menu and settings, and its night glow reaches half again as far as on the floor. Moving the table carries the Lantern with it. Selling, storing or removing the table puts the Lantern in Storage with its settings.
 - A Lantern can be placed on water too: tap a pond or any water tile with nothing on it, or move one there, and it stands still on a small dark brown raft. It keeps its own skin, brightness, range, nudge and Flip there and glows at night like any other. No other decoration goes on water. Moving it off the water, or painting grass or a path over its tile, stands it on the ground.
-- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest on the [Quest Board](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose price is within $20 per level. It never asks for a sprinkler or the Trunk.
+- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose materials sell for at most $20 per level. It never asks for a sprinkler or the Trunk.
 
 ## Lantern settings
 
@@ -78,7 +95,7 @@ A Lantern's colour is its skin: it tints the glass and lights the farm round it 
 
 ## Campfire
 
-The Campfire is a 2×2 stone fire pit for <Fact path="decorations.campfire.cost" as="money" />, <Fact path="decorations.campfire.materials.Logs.count" /> Logs and <Fact path="decorations.campfire.materials.Stones.count" /> Stones. Its fire burns with smoke rising from it and a warm glow round it, and rain never puts it out.
+The Campfire is a 2×2 stone fire pit for <Fact path="decorations.campfire.cost" as="money" />. Its fire burns with smoke rising from it and a warm glow round it, and rain never puts it out.
 
 Tap a Campfire with any tool to open a menu like a Lantern's Info tab. It has no tabs, skins or Nudge, and its Effect is Flicker or Steady.
 
@@ -91,14 +108,95 @@ Tap a Campfire with any tool to open a menu like a Lantern's Info tab. It has no
 
 - A Campfire keeps its settings when it is moved or flipped, and when it is taken down into Storage and set out again.
 
-## Storing and destroying
+## Glowing decorations
+
+Tap a glowing decoration with any tool to open a light menu like the Campfire's: the Halloween decor, the Christmas Tree and Festive Fence Lights on the farm, and the Halloween decor and Christmas wall light strings in rooms. Each piece has its own settings.
+
+| Setting | Choices |
+| --- | --- |
+| Brightness | Low, Medium, High (default) |
+| Power | Auto (glows at night and in rain), Always on (also glows softly by day), Always off |
+
+- The Christmas Tree and Festive Fence Lights start on Always on and never glow brighter than the Christmas lights setting allows; the others start on Auto.
+- Glowing decorations have no colour, range, glow or nudge choices.
+- A piece keeps its settings when moved or flipped, but starts again from the defaults when taken down into Storage.
+- Pumpkins sitting on a Hay Bale keep the default glow.
+
+## Christmas decor
+
+The Decorate list's Christmas category holds the Christmas Tree, five outdoor Christmas decorations (Snowman, Gingerbread House, Wreath Post, Holiday Sleigh and Festive Fence Lights) and four indoor Christmas wall light strings (Colourful Lights, Pine Garland, Bow Garland and Fairy Lights). Their prices are in the [table above](#all-decorations), and every piece can be bought in any season.
+
+| Decoration | Size |
+| --- | --- |
+| Snowman | 1×1 |
+| Gingerbread House | 2×2 |
+| Wreath Post | 1×1 |
+| Holiday Sleigh | 2×1 |
+| Festive Fence Lights | 1×1 |
+
+- Flip turns the Holiday Sleigh to face left or right.
+- Festive Fence Lights set down side by side in the same row join into one fence, with end posts only at the ends of the run. Taking one down or moving it reshapes the fence around it.
+- The Festive Fence Lights' bulbs twinkle like the Christmas Tree's, following the Christmas lights setting.
+- Colourful Lights, Pine Garland, Bow Garland and Fairy Lights go only on room back walls (see [Indoor decorations](#indoor-decorations)).
+
+## Halloween decor
+
+Six Halloween decorations sit in the Decorate list's Halloween category: Large Jack-o'-Lantern, Small Jack-o'-Lantern, Stacked Jack-o'-Lanterns, Carved Faces Trio, Jack-o'-Lantern Post and Ghost on a Post. Their prices are in the [table above](#all-decorations), and they can be bought in any season.
+
+- All five jack-o'-lanterns glow warmly at night and in rain, and Ghost on a Post glows softly at night.
+- Each glows only on its own picture and casts no light on the ground or nearby things, on the farm and in rooms.
+- Carved pumpkins (Large Jack-o'-Lantern, Small Jack-o'-Lantern, Stacked Jack-o'-Lanterns and Carved Faces Trio) and plain Pumpkins can be set down or moved right onto existing Small and Big Hay Bales.
+- A Small Hay Bale holds one pumpkin centered on top. A Big Hay Bale holds up to two single pumpkins side by side, or one Carved Faces Trio centered on top.
+- Chopping a Hay Bale with a pumpkin on top puts the pumpkin into Storage first while leaving the Hay Bale standing. Moving or flipping the Hay Bale carries its pumpkins with it, and storing the Hay Bale from its Move menu puts both the bale and its pumpkins into Storage.
+- Halloween decorations never come from Forest chests.
+
+## Indoor decorations
+
+The Indoor category holds indoor pieces: Fireplace, Single Bed, Double Bed, Woven Rug, Large Rug, Window (in Small, Wide and Barn looks), eight Aquariums (four Wide sizes and four Square sizes), a Bookshelf, a Side Table, a Pet Bed and three PCs (Retro PC, Upgraded PC and Modern PC). Four indoor Christmas light strings (Colourful Lights, Pine Garland, Bow Garland and Fairy Lights) sit in the Christmas category and follow the same indoor rules. Their prices are in the [table above](#all-decorations).
+
+- They go only inside buildings. On the farm they show on the Decorate list marked Indoors only and stay off the items bar.
+- The Woven Rug and Large Rug lie flat on the floor, under furniture and animals (see [Buildings](../buildings/#decorating-rooms)).
+- A Pet Bed lies flat like a rug. In a Pet House or animal home it is a bed an animal sleeps on (see [Animal homes](../buildings/animal-homes/#inside)); in a House a visiting pet naps on it.
+- A Fireplace burns day and night. Tap it to put the fire out, and tap again to light it. It keeps its setting when moved or flipped.
+- A Window goes only on a room's back wall (the Greenhouse's glass wall stays fixed) and shows the farm's weather and time outside: grey glass with rain falling past it, snow drifts on the panes with snow falling in winter, and a night sky with a moon that rises at 9 PM, is highest at 1 AM and sets at 5 AM. On fine days a butterfly sometimes flies past.
+- A light string hangs across a room's whole back wall, in front of the windows and behind every other piece. Tap anywhere on the back wall to hang it. Each room takes one string, and the Greenhouse takes none. It glows at night and in heavy rain or snow, and has no Flip.
+- Tap a Bookshelf for its menu with Info and Skins tabs: three Common skins (Potted Fern, Candle and Ivy, Globe and Clock) change what sits on its shelves and top (see [Skins](../buildings/skins/#the-bookshelf)).
+- Tap a Side Table for the same kind of menu: three Common skins (Row of Books, Three Drawers, Grained Drawers) change its look (see [Skins](../buildings/skins/#the-side-table)).
+- Indoor decorations never come from Forest chests, and quests never ask for them.
+
+### Aquariums
+
+Aquariums display fish you caught inside your buildings.
+
+- Wide tanks come in Small, Medium, Large and Grand sizes and hold 2, 4, 6 and 8 fish; Rotate flips them between Front and Back.
+- Square tanks come in Small Square, Medium Square, Large Square and Grand Square sizes and hold 1, 3, 5 and 7 fish; Rotate turns them all four ways.
+- Small fish fit in any tank. Medium fish need a Medium tank or bigger. Very Large fish (Marlins, Sailfish, Sandbar Shark, Tuna and Sturgeon) fit only in Large and Grand tanks.
+- Hold a fish from Storage and drag or tap it onto a tank to drop that exact fish inside. Equip the Net and tap or drag over a tank to scoop a fish back into Storage with its stars and name kept.
+- Tap a tank to open its menu: feed your fish up to twice per farm day, pick Background (Transparent by default, Frosted or Black), Substrate (Aqua Soil or Sand), Plants (Sparse, Medium or Lush), Brightness, Power (Auto 6:00 AM to 6:00 PM, Always on or Always off), or switch between five free skins (Warm Oak, Dark Floor Wood, Stone Hearth, Dark Walnut and Modern).
+- Storing or removing a tank returns every fish inside it to Storage.
+
+## PCs and the Stock Market
+
+A PC opens the Stock Market, where you buy and sell pretend shares at real prices with farm money.
+
+- Place a PC inside any building, on the floor or on top of a table, then tap it to open the Stock Market. Its menu also moves or sells the PC.
+- The best PC you have placed sets how many different stocks you can own: <Fact path="world.stockSlotsByPC.retroPC" /> for the Retro PC, <Fact path="world.stockSlotsByPC.upgradedPC" /> for the Upgraded PC and <Fact path="world.stockSlotsByPC.modernPC" /> for the Modern PC. More shares of a stock you own need no new slot.
+- Without a PC you can't trade, but you keep the stocks you own. Over the limit, you can still sell.
+- Prices refresh every <Fact path="world.stockRefreshMinutes" /> minutes while the Stock Market is open, and only with an internet connection.
+
+## Storing and selling
 
 | To do this | What happens |
 | --- | --- |
+| Long press it and tap Store | Puts it (and any pumpkins on a Hay Bale) in Storage with its look, for no money. A Lantern or Campfire keeps its settings for the next one set. Storage needs a free slot per piece, and a Trunk needs its own slots free too. The Lantern and Trunk menus also have a Store button. |
 | Take it down with the Axe | One pass puts it in Storage with its look. Storage needs a free slot. The Axe passes sprinklers by. |
 | Set a stored one | Uses one from Storage and costs no money. |
-| Sell a stored one | Pays <Fact path="terrain.refundPercent" />% of its price. |
-| Destroy it | Returns <Fact path="terrain.refundPercent" />% of its price and of each material. |
+| Sell a stored one | Pays its Sells for price. |
+| Destroy a sprinkler from its Move menu, or a Trunk from its menu | Gives back <Fact path="terrain.refundPercent" />% of each material and of its price. |
+
+- Moving and storing work the same inside buildings, on wall pieces and in the Greenhouse. A room's starting item you store stays free: in Storage it sells for nothing, and set down again (on the farm too) it still returns nothing.
+- Tapping a decoration opens its own menu when it has one (Lantern, Campfire, Sprinkler, Trunk, Aquarium, a [glowing decoration](#glowing-decorations), or Sleep until Tomorrow on a bed) toggles a Fireplace's fire, and lifts or lowers a Well's bucket, which stays as you left it, also when moved; tapping other decorations does nothing.
+- Sprinklers keep their own menu and Move menu sell option with no Store.
 
 ## Related pages
 

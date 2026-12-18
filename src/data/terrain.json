@@ -5,8 +5,8 @@
   "farmlandDoubleToLevel" : 19,
   "farmlandFirstUnlockLevel" : 2,
   "farmlandSingleFromLevel" : 20,
-  "fenceCost" : 2,
-  "fertilizerCost" : 10,
+  "fenceCost" : 5,
+  "fertilizerCost" : 30,
   "fertilizerMultiplier" : 1.5,
   "fertilizerSpeedUpPercent" : 50,
   "longestSoakingSeconds" : 12,
@@ -16,7 +16,8 @@
       "looks" : [
         "Dark",
         "Medium",
-        "Light"
+        "Light",
+        "Sand"
       ],
       "name" : "Dirt Path"
     },
@@ -30,9 +31,28 @@
     {
       "cost" : 2,
       "looks" : [
+        "Dark Wood",
+        "Honey Oak",
+        "Rich Cherry",
+        "Weathered Ash",
+        "Whitewashed Birch"
+      ],
+      "name" : "Wood Floor"
+    },
+    {
+      "cost" : 2,
+      "looks" : [
+        "Warm Oak",
+        "Dark Walnut"
+      ],
+      "name" : "Herringbone Floor"
+    },
+    {
+      "cost" : 2,
+      "looks" : [
 
       ],
-      "name" : "Wood Plank Path"
+      "name" : "Courtyard Tile"
     },
     {
       "cost" : 2,
@@ -62,12 +82,12 @@
         "width" : 43
       },
       "id" : "pine-small",
-      "logsWhenWild" : 3,
+      "logsMax" : 3,
+      "logsMin" : 1,
       "name" : "Small Pine",
-      "quotaLogsWhenWild" : 2,
       "size" : "Small",
       "species" : "Pine",
-      "swings" : 2,
+      "swings" : 5,
       "wild" : true
     },
     {
@@ -83,12 +103,12 @@
         "width" : 50
       },
       "id" : "pine-medium",
-      "logsWhenWild" : 6,
+      "logsMax" : 5,
+      "logsMin" : 3,
       "name" : "Medium Pine",
-      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
       "species" : "Pine",
-      "swings" : 5,
+      "swings" : 10,
       "wild" : true
     },
     {
@@ -103,12 +123,12 @@
         "width" : 54
       },
       "id" : "oak-small",
-      "logsWhenWild" : 3,
+      "logsMax" : 3,
+      "logsMin" : 1,
       "name" : "Small Oak",
-      "quotaLogsWhenWild" : 2,
       "size" : "Small",
       "species" : "Oak",
-      "swings" : 2,
+      "swings" : 5,
       "wild" : true
     },
     {
@@ -124,12 +144,12 @@
         "width" : 57
       },
       "id" : "pine-big",
-      "logsWhenWild" : 10,
+      "logsMax" : 10,
+      "logsMin" : 5,
       "name" : "Big Pine",
-      "quotaLogsWhenWild" : 7,
       "size" : "Big",
       "species" : "Pine",
-      "swings" : 10,
+      "swings" : 15,
       "wild" : true
     },
     {
@@ -144,12 +164,12 @@
         "width" : 61
       },
       "id" : "oak-medium",
-      "logsWhenWild" : 6,
+      "logsMax" : 5,
+      "logsMin" : 3,
       "name" : "Medium Oak",
-      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
       "species" : "Oak",
-      "swings" : 5,
+      "swings" : 10,
       "wild" : true
     },
     {
@@ -165,9 +185,9 @@
         "width" : 64
       },
       "id" : "pine-huge",
-      "logsWhenWild" : 18,
+      "logsMax" : 15,
+      "logsMin" : 10,
       "name" : "Huge Pine",
-      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
       "species" : "Pine",
       "swings" : 20,
@@ -185,12 +205,12 @@
         "width" : 79
       },
       "id" : "oak-big",
-      "logsWhenWild" : 10,
+      "logsMax" : 10,
+      "logsMin" : 5,
       "name" : "Big Oak",
-      "quotaLogsWhenWild" : 7,
       "size" : "Big",
       "species" : "Oak",
-      "swings" : 10,
+      "swings" : 15,
       "wild" : true
     },
     {
@@ -205,9 +225,9 @@
         "width" : 103
       },
       "id" : "oak-huge",
-      "logsWhenWild" : 18,
+      "logsMax" : 15,
+      "logsMin" : 10,
       "name" : "Huge Oak",
-      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
       "species" : "Oak",
       "swings" : 20,
@@ -225,12 +245,12 @@
         "width" : 45
       },
       "id" : "maple-small",
-      "logsWhenWild" : 3,
+      "logsMax" : 3,
+      "logsMin" : 1,
       "name" : "Small Maple",
-      "quotaLogsWhenWild" : 2,
       "size" : "Small",
       "species" : "Maple",
-      "swings" : 2,
+      "swings" : 5,
       "wild" : true
     },
     {
@@ -245,12 +265,12 @@
         "width" : 56
       },
       "id" : "maple-medium",
-      "logsWhenWild" : 6,
+      "logsMax" : 5,
+      "logsMin" : 3,
       "name" : "Medium Maple",
-      "quotaLogsWhenWild" : 4,
       "size" : "Medium",
       "species" : "Maple",
-      "swings" : 5,
+      "swings" : 10,
       "wild" : true
     },
     {
@@ -265,12 +285,12 @@
         "width" : 70
       },
       "id" : "maple-big",
-      "logsWhenWild" : 10,
+      "logsMax" : 10,
+      "logsMin" : 5,
       "name" : "Big Maple",
-      "quotaLogsWhenWild" : 7,
       "size" : "Big",
       "species" : "Maple",
-      "swings" : 10,
+      "swings" : 15,
       "wild" : true
     },
     {
@@ -285,9 +305,9 @@
         "width" : 89
       },
       "id" : "maple-huge",
-      "logsWhenWild" : 18,
+      "logsMax" : 15,
+      "logsMin" : 10,
       "name" : "Huge Maple",
-      "quotaLogsWhenWild" : 14,
       "size" : "Huge",
       "species" : "Maple",
       "swings" : 20,

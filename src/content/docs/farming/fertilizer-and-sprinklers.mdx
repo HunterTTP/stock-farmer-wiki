@@ -6,11 +6,11 @@ sidebar:
 ---
 import Fact from '../../../components/Fact.astro';
 
-Three tile boosts speed up crops: fertilizer, water from a sprinkler and a Scarecrow. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
+A sprinkler keeps farmland watered so its crops can grow, and fertilizer and a Scarecrow speed up crops on watered farmland. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
 
 ## Fertilizer
 
-Fertilizer makes the crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster, matching watered soil. Combining both gives 2.25× growth speed (roughly half the grow time).
+Fertilizer makes a watered crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster. With the watered speed that is 2.25× the base speed (roughly half the grow time). On dry farmland it does nothing until the tile is watered.
 
 | | Fertilizer |
 | --- | --- |
@@ -27,9 +27,9 @@ Fertilizer makes the crop on its tile grow <Fact path="terrain.fertilizerSpeedUp
 
 ## Sprinklers
 
-A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow <Fact path="terrain.waterSpeedUpPercent" />% faster.
+A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there can grow.
 
-- Build lists one sprinkler, the Small Sprinkler, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage.
+- Build lists one sprinkler, the Small Sprinkler, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage, unless a Small Sprinkler is stored: that one is set down first, for free.
 - Medium and Large Sprinklers come from [upgrading](#upgrading) a placed one. Costs below are each size's total.
 
 | | Small Sprinkler | Medium Sprinkler | Large Sprinkler |
@@ -42,7 +42,7 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 - Medium and Large Sprinklers already on a farm or in Storage keep working, and stored ones can still be placed.
 - Reach is a square around the sprinkler, diagonals included.
 - A sprinkler stands on one tile of any terrain.
-- The boost lasts as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can gets the boost once.
+- The land stays watered as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can grows at the same watered speed.
 - A moved sprinkler waters its new land, and its old land dries out tile by tile.
 - Destroying a sprinkler returns <Fact path="terrain.refundPercent" />% of its money and materials.
 
@@ -109,7 +109,6 @@ A Scarecrow is a decoration that makes crops near it grow <Fact path="terrain.sc
 | | Scarecrow |
 | --- | --- |
 | Cost | <Fact path="decorations.scarecrow.cost" as="money" /> |
-| Materials | <Fact path="decorations.scarecrow.materials.Wheat.count" /> Wheat, <Fact path="decorations.scarecrow.materials.Logs.count" /> Logs |
 | Does | <Fact path="decorations.scarecrow.effect" /> |
 
 - Reach is a square around it, diagonals included.

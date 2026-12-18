@@ -28,30 +28,28 @@ Costs and sizes are in the [Buildings](../) table.
 
 Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fact path="mining.coalSlotMax" /> Coal, one per tick on its gauge.
 
-- **+** adds one Coal and **Add max** fills the slot from Storage, or adds all the Coal in Storage if that is less.
+- **+** adds one Coal from Storage and **-** takes one out. When **+** is greyed, tapping it says why: the slot is full or there is no Coal in Storage.
 - Or select Coal in Storage and drag it across workshops and the Tractor. Each one it touches fills to the max, until the Coal in Storage runs out. Full ones and buildings without a Coal slot are passed over. Tapping one with Coal held fills it too, unless it is full or you are out of Coal; then the tap opens its menu.
 - A slot that already holds more than <Fact path="mining.coalSlotMax" /> Coal from an older save keeps it; adding is blocked until it burns below the limit.
-- Each recipe run burns <Fact path="mining.coalPerRun" /> Coal as it begins, whatever it outputs.
-- Smelting at the Stone Oven burns <Fact path="mining.coalPerRun" /> Coal per bar as each bar begins.
-- A workshop finishes the item or bar already in hand if its Coal slot empties, then stops until Coal is added.
+- Each recipe run makes one item and burns <Fact path="mining.coalPerRun" /> Coal as it begins.
+- A workshop finishes the item already in hand if its Coal slot empties, then stops until Coal is added.
 - While the game is closed, offline progress stops once the Coal in the slot is spent.
 - Moving a workshop keeps its Coal slot. Destroying it drops any Coal held in the slot.
 
-## Batches
+## Queues
 
-- A workshop makes one batch at a time, of one chosen recipe.
-- One Stone Oven smelting queue slot holds up to <Fact path="mining.smeltMaxBatch" /> bars of one metal together (fewer if less ore is held), smelting one bar every <Fact path="mining.smeltSeconds" as="duration" />.
-- Starting a batch takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). It cannot start without enough.
-- Work carries on while the game is closed, for the whole time away, until the tray is full or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
-- A finished batch waits in the workshop until it is collected. No new batch starts until then.
-- The recipe cannot be changed while a batch is working or waiting.
+- Every recipe makes one item per queue slot and costs only its ingredients, time and Coal (no money).
+- The Stone Oven starts with <Fact path="buildings.stoneOven.queueStartingSlots" /> queue slots (up to <Fact path="buildings.stoneOven.queueMaxSlots" />); other workshops start with <Fact path="buildings.grainMachine.queueStartingSlots" /> slots (up to <Fact path="buildings.grainMachine.queueMaxSlots" />).
+- Queuing a recipe takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). Canceling a queued run refunds all of its ingredients.
+- Work carries on while the game is closed, for the whole time away, until the output tray is full or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
+- Finished goods wait in the output tray until collected.
 - A workshop's first recipe is open as soon as the workshop is. Each other recipe opens at its own level.
 
 ## Collecting
 
 - Only the Bucket collects a finished batch.
 - The goods go to Storage. With no room in Storage they stay in the workshop.
-- Collecting earns no XP. Crafting quests on the Quest Board ask for the goods from Storage (see [Quests](../../quests/)).
+- Collecting earns no XP. Crafting quests ask for the goods from Storage (see [Quests](../../quests/)).
 
 ## Moving and destroying
 
