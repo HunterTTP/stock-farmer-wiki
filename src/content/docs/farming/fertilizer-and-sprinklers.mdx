@@ -6,11 +6,11 @@ sidebar:
 ---
 import Fact from '../../../components/Fact.astro';
 
-A sprinkler keeps farmland watered so its crops can grow, and fertilizer and a Scarecrow speed up crops on watered farmland. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
+A sprinkler keeps farmland watered so its crops grow at full watered speed, and fertilizer and a Scarecrow speed up crops on both watered and dry farmland. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
 
 ## Fertilizer
 
-Fertilizer makes a watered crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster. With the watered speed that is 2.25× the base speed (roughly half the grow time). On dry farmland it does nothing until the tile is watered.
+Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster on both watered and dry farmland. With watered soil that is 2.25× the base speed (roughly half the grow time).
 
 | | Fertilizer |
 | --- | --- |
@@ -20,14 +20,14 @@ Fertilizer makes a watered crop on its tile grow <Fact path="terrain.fertilizerS
 
 - Fertilize a tile before planting it. A planted tile cannot be fertilized.
 - Destroying a crop leaves the fertilizer on the tile for the next one.
-- Fertilizer is lost when water, a path or grass is laid over the tile, or when an animal eats the crop (see [Growth](../growth/#animals-eating-crops)).
+- Fertilizer is lost when water, a path or grass is laid over the tile, or when a crow or raccoon eats the crop (see [Critters](../../animals/critters/)).
 - Fertilizer on a tile with no crop can be thrown away for no money back.
 - Fertilizer can't be bought. Donkeys give it (see [Livestock](../../animals/livestock/)), and the Grain Machine makes it from Mud (see [Workshops](../../buildings/workshops/)).
 - To spread it, pick Fertilizer in Storage, then tap or drag over farmland. Each one fertilizes one tile.
 
 ## Sprinklers
 
-A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there can grow.
+A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow at watered speed.
 
 - Build lists one sprinkler, the Small Sprinkler, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage, unless a Small Sprinkler is stored: that one is set down first, for free.
 - Medium and Large Sprinklers come from [upgrading](#upgrading) a placed one. Costs below are each size's total.

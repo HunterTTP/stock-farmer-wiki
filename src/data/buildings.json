@@ -154,7 +154,6 @@
       "width" : 80
     },
     "id" : "stoneOven",
-    "limit" : 1,
     "logs" : 63,
     "materials" : [
       {
@@ -256,7 +255,6 @@
       "width" : 54
     },
     "id" : "grainMachine",
-    "limit" : 1,
     "logs" : 47,
     "materials" : [
       {
@@ -603,7 +601,6 @@
       "width" : 69
     },
     "id" : "woodworkBench",
-    "limit" : 1,
     "logs" : 68,
     "materials" : [
       {
@@ -653,7 +650,6 @@
       "width" : 48
     },
     "id" : "tailorTable",
-    "limit" : 1,
     "logs" : 74,
     "materials" : [
       {
@@ -705,7 +701,6 @@
       "width" : 48
     },
     "id" : "diyTable",
-    "limit" : 1,
     "logs" : 76,
     "materials" : [
       {
@@ -802,7 +797,6 @@
       "width" : 86
     },
     "id" : "dairy",
-    "limit" : 1,
     "logs" : 80,
     "materials" : [
       {
@@ -852,7 +846,6 @@
       "width" : 32
     },
     "id" : "cheeseCellar",
-    "limit" : 1,
     "logs" : 82,
     "materials" : [
       {

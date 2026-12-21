@@ -1,41 +1,52 @@
 ---
 title: Feeding
-description: Hunger, feeding by hand and from the menu, what counts as food, favorite foods, ripe crops hungry animals eat on their own, and Water Troughs and Hay Mangers.
+description: Hunger and Thirst, feeding and watering by hand and from the menu, what counts as food, favorite foods, and the Feed Troughs, Water Troughs and pet bowls animals eat and drink from at home.
 sidebar:
   order: 2
 ---
 import Fact from '../../../components/Fact.astro';
 
-Chickens and every farm animal except ducks get hungry. A hungry animal is never harmed, but it grows up and makes its items at half speed until it eats. Pets and ducks never get hungry.
+Chickens, cats, dogs and every farm animal except ducks get hungry and thirsty. A hungry or thirsty animal is never harmed, but a chicken or farm animal grows up and makes its items at half speed until it eats or drinks. Ducks never get hungry or thirsty.
 
-## Hunger
+## Hunger and thirst
 
 | Rule | Value |
 | --- | --- |
 | Fed for | <Fact path="animals.hunger.fedSeconds" as="duration" /> of real time after each meal, game open or closed |
-| While hungry | Grows up and makes eggs, milk, goat milk, wool or fertilizer at <Fact path="animals.hunger.hungrySpeedPercent" />% speed |
-| Who gets hungry | Hens, roosters, chicks and every farm animal and baby except ducks |
-| Who never does | Cats, dogs, ducks and ducklings |
+| Watered for | <Fact path="animals.troughs.wateredSeconds" as="duration" /> of real time after each drink, game open or closed |
+| While hungry or thirsty | Grows up and makes eggs, milk, goat milk, wool or fertilizer at <Fact path="animals.hunger.hungrySpeedPercent" />% speed |
+| Hungry and thirsty at once | Still <Fact path="animals.hunger.hungrySpeedPercent" />% speed |
+| Who gets hungry and thirsty | Hens, roosters, chicks, cats, dogs and every farm animal and baby except ducks |
+| Who never does | Ducks and ducklings |
 
 - Each wait counts its hungry part at half speed, so one spent wholly hungry takes <Fact path="animals.hunger.hungryTimeFactor" /> times as long.
 - A meal ends hunger from then on. Time already spent hungry is not given back.
 - An item already waiting to be collected stays ready.
 - A rooster gets hungry too, but it changes nothing for him.
-- Animals from a save made before hunger start fed, with the full time left.
-- A hungry animal shows a plate with a fork and knife over its head now and then. Its menu says "Hungry" and its timer bar turns amber.
+- Hunger and thirst run separately: a meal does nothing for thirst, and a drink nothing for hunger.
+- Babies and chicks are born fed and watered. Animals from a save made before hunger or thirst start fed and watered, with the full time left.
+- A Hungry animal shows a big Wheat with a question mark over its head for a few seconds now and then, and a Thirsty one a blue water drop with a question mark. One that is both shows the two in turn, without a break.
+- An animal's menu shows a Hunger card and a Thirst card with the time left. A card is green with more than 2 hours left, yellow in the last 2 hours and red in the last hour, and at zero it reads "Hungry" or "Thirsty".
 
 ## Feeding
 
-Each meal uses one food and keeps the animal fed for the full time. An animal that is fed will not eat: nothing happens and nothing is used.
+Each meal uses one food and keeps the animal fed for the full time from then. You can feed a chicken, farm animal, cat or dog by hand at any time, Hungry or not, and its full time starts again.
 
-- **Drop food on it:** drag any food from the toolbar or Storage onto a hungry animal.
-- **Feed button:** in a hungry animal's menu, Feed gives one crop: <Fact path="animals.hunger.farmFavorite" /> if there is any, otherwise the crop you have most of. Long press Feed to choose any food. The button is greyed out while the animal is fed, and reads "No Crops" with none in Storage.
-- **Ripe crops:** a hungry animal eats a ripe crop nearby on its own (see below).
-- **Hay Manger:** a filled Hay Manger near its home feeds a hungry farm animal on its own (see [Troughs](#troughs)).
+- **Drop food on it:** drag any food from the toolbar or Storage onto an animal on the farm, or a crop onto one in its home. One drag feeds each animal it crosses once.
+- **Feed button:** in an animal's menu, Feed gives one crop at any time: <Fact path="animals.hunger.farmFavorite" /> if there is any, otherwise the crop you have most of. A cat or dog gets its favorite food if there is any, otherwise the food you have most of. Long press Feed to choose any food. The button lights up once the Hunger card turns yellow, and reads "No Crops" (or "No Food" for a pet) with none in Storage.
+- **Troughs and bowls:** farm animals and chickens eat and drink on their own from the closest stocked trough, either inside their own home or outdoors on the farm. Pets use the bowls in their Pet House (see [Troughs and bowls](#troughs-and-bowls)).
+- Animals never eat crops in the field.
 
 A fish fed to an animal is the one you hold, or else the one of its kind with the fewest stars.
 
-Pets and ducks can still be fed by dropping food on them, which changes nothing about them. Each can eat once every <Fact path="animals.hunger.justAteSeconds" as="duration" />.
+## Watering by hand
+
+- Tap a Thirsty animal with the Watering Can, or brush or drag the can over it, on the farm or in its home, to water it. It uses <Fact path="animals.troughs.waterPerRefill" /> water from the can and keeps the animal watered for the full time from then.
+- An animal that is not Thirsty is passed over, and the farmland under it is watered as usual.
+- **Hydrate button:** in an animal's menu, Hydrate waters it at any time for the same water. It lights up once the Thirst card turns yellow, and reads "Can Empty" when the Watering Can has no water.
+- Ducks never get Thirsty and cannot be watered.
+
+Ducks can still be fed by dropping food on them, which changes nothing about them. Each can eat once every <Fact path="animals.hunger.justAteSeconds" as="duration" />.
 
 ## What counts as food
 
@@ -57,33 +68,45 @@ Wool, fertilizer, logs, stones, ore and what is made from them (cloth, planks, f
 
 - A favorite feeds the same as any other food.
 
-## Eating crops in the field
+## Troughs and bowls
 
-A hungry chicken or farm animal out in the open walks to a ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles and eats it. More on [Growth](../../farming/growth/#animals-eating-crops).
+Feed Troughs and Water Troughs work both inside animal homes and outdoors on the farm, feeding and watering chickens and farm animals (never ducks or pets). Pet Food Bowls and Pet Water Bowls work only inside a Pet House for the pet that lives there. Each holds <Fact path="animals.troughs.servingsPerRefill" /> feeds when full, and each meal or drink uses one.
 
-- The animal is then fed for <Fact path="animals.hunger.fedSeconds" as="duration" />.
-- A fed animal leaves crops alone.
-- The crop earns no money or XP and counts toward no quest.
+| Piece | Serves | Need | Works outdoors |
+| --- | --- | --- | --- |
+| Feed Trough | Chickens and farm animals | Hunger | Yes |
+| Water Trough | Chickens and farm animals | Thirst | Yes |
+| Pet Food Bowl | The pet of that Pet House | Hunger | No |
+| Pet Water Bowl | The pet of that Pet House | Thirst | No |
 
-## Troughs
+- An animal eats or drinks <Fact path="animals.troughs.mealDelaySeconds" as="duration" /> after its meal or drink has <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> left, so with a stocked trough it never gets Hungry or Thirsty. It is then fed or watered for the full time from that moment.
+- When several troughs are stocked, each animal picks the closest one (an outdoor farm trough or one inside its own home) and never enters a building it does not live in. On an exact tie, its own home's trough wins.
+- When several animals share troughs, they are served in the order their meal or drink came due. Once no eligible trough has feeds left, the rest stay hungry or thirsty until one is filled or they are fed by hand.
+- In rain or at night, animals never go outside to an outdoor trough, even if they are hungry or thirsty and only an outdoor trough is filled. During daytime rain, only troughs inside their own home serve them.
+- Animals asleep at night do not eat or drink. They are served at first light, from the time their meal or drink came due.
+- Feeding goes by the clock, not by where the animal stands, game open or closed (respecting rain and night for outdoor troughs).
+- **Filling:** tap the trough or bowl with what fills it. A Feed Trough takes only Wheat, <Fact path="animals.troughs.wheatPerServing" /> per missing feed, and with less Wheat it fills as far as it goes. A Pet Food Bowl takes only fish: one fish fills it, the one you hold or else the lowest-starred of its kind. A Water Trough or Pet Water Bowl is filled by <Fact path="animals.troughs.waterPerRefill" /> water from the Watering Can.
+- A full trough or bowl takes nothing. A trough inside a room whose animals it cannot serve (such as a pet bowl in a barn or a livestock trough in a House) cannot be filled.
+- A trough or bowl that comes with a room starts full. One you buy or take out of Storage starts empty, and a moved or rotated one keeps what is in it.
+- A trough shows its fill level both indoors and outdoors (Full while it has feeds left, Half for horizontal Feed Troughs at half or fewer, and Empty when it has none).
+- Tap a working trough or bowl, without holding what fills it, to open its menu: a bar shows how many feeds it holds and how many it needs, and Fill fills it as tapping it would. Move, Store and Sell are there too, and Rotate for a Long trough that turns.
+- Pet bowls placed out on the farm and Hay Mangers, wherever they stand, are decoration, feed nobody and cannot be filled.
 
-A Water Trough or Hay Manger placed on the farm fills and empties. One within <Fact path="animals.troughs.reachTiles" /> tiles of an animal home serves every farm animal of that home. Chickens, ducks and pets do not use them, and the ones that come with a room inside a building are only decoration.
+## Trips to the trough
 
-| Look | Means |
+With <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> of a meal or drink left, an animal or pet walks to the closest stocked trough or bowl, lingers for 2.5 seconds eating or drinking, then moves on.
+
+| Situation | What it does |
 | --- | --- |
-| Full | More than <Fact path="animals.troughs.stepSeconds" as="duration" /> left |
-| Half | Running low |
-| Empty | Used up |
+| Day, dry | Walks to the closest stocked trough (an outdoor farm trough or one inside its own home), eats or drinks for 2.5 seconds, then returns outside |
+| Raining | Stays inside its home, walks from its stall to a stocked trough or bowl inside, eats or drinks for 2.5 seconds, and goes back to the same stall. It never steps out to an outdoor trough |
+| Hungry and thirsty soon | Visits the closest stocked trough for each need |
+| Several at one trough | Each takes a free spot around it, and a Long trough has more spots. The rest wait in a short line |
+| Pet napping in the House | Goes to its own Pet House to eat or drink, then back to the House if the nap is still on |
 
-- A Full trough lasts <Fact path="animals.troughs.fullSeconds" as="duration" /> of real time, game open or closed: Full for the first half, Half for the rest.
-- **Filling:** tap a Water Trough with the Watering Can (<Fact path="animals.troughs.waterPerStep" /> water a tap), or hold Wheat from Storage and tap a Hay Manger (<Fact path="animals.troughs.wheatPerStep" /> Wheat a tap). Each tap adds one step: Empty to Half, Half to Full.
-- **Hay Manger:** a hungry farm animal eats from it as soon as it gets hungry, wherever it stands, the same as a meal by hand. Feeding by hand and grazing still work.
-- **Water Trough:** while every Water Trough serving its home is Empty, the animal is thirsty: it grows up and makes its items at <Fact path="animals.hunger.hungrySpeedPercent" />% speed until one is filled. Its menu says "Thirsty" and its timer bar turns amber; while a filled one serves it, a fed animal's menu says "Fed · Watered".
-- Hungry and thirsty at once is still <Fact path="animals.hunger.hungrySpeedPercent" />% speed.
-- A home with no Water Trough in reach never gets thirsty.
-- Only the wide Water Trough and Hay Manger have a Half picture; the other shapes show Full until Empty.
-- Troughs from a save made before they filled start Full, as does a newly placed one or one taken back out of Storage. A moved trough keeps its fill.
-- In winter the Half look shows as Full.
+- No trip at night, while the animal is away with the aliens, or when no eligible trough or bowl has feeds left for that need. It then shows its Hungry or Thirsty icon once the time runs out.
+- If rain or night begins while an animal is walking to or lingering at an outdoor trough, it heads straight indoors.
+- An animal that cannot reach its trough is still fed on time when a stocked trough is eligible; you just do not see it walk there.
 
 ## Related pages
 

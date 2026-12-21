@@ -11,7 +11,17 @@ Fences are set down with the Decorate tool. Paths and grass are laid with the Te
 
 ## Fences
 
-A Wood Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it is set down. Fences in Storage are used first, for no money; once none are stored, each piece is paid for. Fence pieces join to the fences next to them.
+A Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it is set down. Fences in Storage are used first, for no money, in the chosen color; once none are stored, each piece is paid for. Fence pieces join to the fences next to them, whatever their color.
+
+| Color | Looks |
+| --- | --- | --- |
+| Wood | The fence as it always was |
+| Light Wood | Paler, lighter wood |
+| Dark Wood | Darker brown wood |
+
+- Pick the color on the Fence's Color row, in the items bar or in the Decorate list's Fence details. It is remembered, and the Fence's picture shows it.
+- Each fence keeps the color it was set down in.
+- All colors are one Fence in Storage.
 
 - A fence stands on bare grass only: not on water, farmland, a crop, a building, a rock, a tree or an animal, and not in front of an animal home.
 - No animal can pass a fence. As animals eat only the crop they stand on, a fenced field is safe from them.
@@ -19,11 +29,12 @@ A Wood Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid wh
 - A building more than one tile tall can stand over fences with its upper rows.
 - Each fence post can hold one Lantern on top. Tap the post with a Lantern in hand, or drag across posts to set several. Its light works as on the ground.
 - Destroying or taking down a fence leaves its Lantern standing on the grass of that tile. The Axe takes the Lantern down first, then the fence.
+- Inside an animal home the Fence sets down posts in the chosen color (see [Animal homes](../../buildings/animal-homes/)). Fences cannot go in the House or the Greenhouse.
 
 | To do this | What happens |
 | --- | --- |
-| Destroy a placed fence with the Decorate tool | It gives back 80% of its price |
-| Take it down with the Axe | One pass puts it in Storage as a Wood Fence. Storage needs a free slot. |
+| Sell a placed fence with the Decorate tool | It gives back its full price, or nothing for a free Fence from an animal home |
+| Take it down with the Axe | One pass puts it in Storage as a Fence. Storage needs a free slot. |
 | Set a fence | Uses one from Storage while any are stored, for no money, then pays its price |
 
 ## Paths

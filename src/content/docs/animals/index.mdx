@@ -1,6 +1,6 @@
 ---
 title: Animals
-description: Every animal on the farm, where it lives, what it gives, and the rules for moving, sheltering, releasing, selling and eating crops.
+description: Every animal on the farm, where it lives, what it gives, and the rules for moving, sheltering, releasing, selling and feeding.
 sidebar:
   order: 0
 ---
@@ -31,9 +31,9 @@ Homes, their size and their upgrades are on [Animal Homes](../buildings/animal-h
 
 ## Time
 
-- Chickens and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat, then grow and give their items at half speed until fed (see [Feeding](feeding/)). Farm animals near an empty Water Trough are thirsty, at the same half speed, and a filled Hay Manger feeds them (see [Troughs](feeding/#troughs)).
+- Chickens, pets and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat and thirsty <Fact path="animals.troughs.wateredSeconds" as="duration" /> after they drink, then grow and give their items at half speed until they eat or drink (see [Feeding](feeding/)). They eat and drink from the troughs and bowls in their home (see [Troughs and bowls](feeding/#troughs-and-bowls)).
 - Babies grow up, homes have babies, grown animals make their items and get hungry while the game is closed too, for the whole time away (see [Time away](../world/day-and-night/#time-away)).
-- Hens lay eggs, pets ripen crops and animals eat crops only while the game is open.
+- Hens lay eggs and pets ripen crops only while the game is open.
 
 ## Animal menu
 
@@ -63,14 +63,14 @@ From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environmen
 - They walk back to the tile below their home's door, then fade in through the door, and come back out of the same door.
 - Zoomed in close, each one plays the building door sound as it goes in or out.
 - If an old farm left something on that tile, they use the nearest free tile along the front of the home instead.
-- An animal indoors cannot be tapped and does nothing for the farm: hens lay no eggs, nothing can be milked or shorn, pets ripen nothing and nothing eats crops.
+- An animal indoors cannot be tapped and does nothing for the farm: hens lay no eggs, nothing can be milked or shorn, and pets ripen nothing.
 - Eggs already on the ground can still be collected with the Bucket while the hens are inside.
 - Ducks have no home and stay out.
 - In Winter, snow falls all day, but animals only shelter for the night and the rain hours. See [Weather](../world/weather/).
 
 ## Pests
 
-Hungry chickens and farm animals out on the land walk to a ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles and eat it. More on [Growth](../farming/growth/#animals-eating-crops).
+Animals never eat crops: they eat and drink from the troughs in their home. More on [Feeding](./feeding/#troughs-and-bowls).
 
 ## Names
 

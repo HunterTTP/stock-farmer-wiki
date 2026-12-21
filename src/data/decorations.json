@@ -202,11 +202,29 @@
       "width" : 10
     },
     "id" : "dogBowl",
-    "looks" : 8,
+    "looks" : 4,
     "materials" : [
 
     ],
-    "name" : "Pet Bowl",
+    "name" : "Pet Food Bowl",
+    "sellValue" : 80,
+    "width" : 1
+  },
+  {
+    "availableFromLevel" : 1,
+    "cost" : 100,
+    "height" : 1,
+    "icon" : {
+      "height" : 10,
+      "src" : "sprites/decorations/petWaterBowl.png",
+      "width" : 10
+    },
+    "id" : "petWaterBowl",
+    "looks" : 4,
+    "materials" : [
+
+    ],
+    "name" : "Pet Water Bowl",
     "sellValue" : 80,
     "width" : 1
   },
@@ -642,24 +660,6 @@
   },
   {
     "availableFromLevel" : 1,
-    "cost" : 250,
-    "height" : 1,
-    "icon" : {
-      "height" : 30,
-      "src" : "sprites/decorations/carvedFacesTrio.png",
-      "width" : 47
-    },
-    "id" : "carvedFacesTrio",
-    "looks" : 1,
-    "materials" : [
-
-    ],
-    "name" : "Carved Faces Trio",
-    "sellValue" : 200,
-    "width" : 1
-  },
-  {
-    "availableFromLevel" : 1,
     "cost" : 200,
     "height" : 1,
     "icon" : {
@@ -1001,24 +1001,6 @@
     "width" : 1
   },
   {
-    "availableFromLevel" : 1,
-    "cost" : 5,
-    "height" : 1,
-    "icon" : {
-      "height" : 14,
-      "src" : "sprites/decorations/stallFence.png",
-      "width" : 8
-    },
-    "id" : "stallFence",
-    "looks" : 3,
-    "materials" : [
-
-    ],
-    "name" : "Stall Fence",
-    "sellValue" : 4,
-    "width" : 1
-  },
-  {
     "availableFromLevel" : 4,
     "cost" : 100,
     "height" : 1,
@@ -1221,12 +1203,12 @@
     "cost" : 400,
     "height" : 2,
     "icon" : {
-      "height" : 32,
+      "height" : 16,
       "src" : "sprites/decorations/feedTrough.png",
-      "width" : 16
+      "width" : 30
     },
     "id" : "feedTrough",
-    "looks" : 5,
+    "looks" : 2,
     "materials" : [
 
     ],
@@ -1244,7 +1226,7 @@
       "width" : 16
     },
     "id" : "hayManger",
-    "looks" : 8,
+    "looks" : 6,
     "materials" : [
 
     ],
@@ -1275,12 +1257,12 @@
     "cost" : 450,
     "height" : 2,
     "icon" : {
-      "height" : 32,
+      "height" : 16,
       "src" : "sprites/decorations/waterTrough.png",
-      "width" : 16
+      "width" : 32
     },
     "id" : "waterTrough",
-    "looks" : 12,
+    "looks" : 2,
     "materials" : [
 
     ],
@@ -1545,7 +1527,7 @@
     "cost" : 100,
     "height" : 1,
     "icon" : {
-      "height" : 18,
+      "height" : 19,
       "src" : "sprites/decorations/pumpkin.png",
       "width" : 16
     },

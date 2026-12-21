@@ -55,14 +55,15 @@ On a farm that has turned in at most its first quest, quests stay out of the way
 
 | Signal | During the tutorial |
 | --- | --- |
-| ! or ? over the Quest Board | Only on "Tap the Quest Board to see your quest", "Turn in 4 Wheat" and the last step |
+| ! or ? over the Quest Board | Only on "Tap the Quest Board to see your quest", "Turn in 4 Wheat", "Turn in 1 Bluegill" and the last step |
 | Quest tracker | Hidden |
 | ! on items, "Quests need" in Storage | Hidden |
 
 - The first quest asks for 4 Wheat and pays 12 XP. The tutorial has you store 4 Wheat, tap the Quest Board and turn it in for real, which takes the farm to level 2.
 - If that step is passed with no turn-in, such as an older save, the farm is topped up to level 2 and the first quest closes. With the tutorial off or exited first, the first quest stays in the list and pays level 2 when turned in.
+- On the fishing step the tutorial has you store the fish you catch (selling it asks for another) and turn it in for the first Fishing quest, 1 Bluegill. That is the farm's second quest, so turning it in ends the tutorial. On a new farm its XP brings level 3, and Tutorial Complete shows once the Level Up closes. A Bluegill already in Storage goes straight to the turn-in, and a board with no such quest skips it.
 - Quests still post and count as usual while hidden.
-- The last step is "Tap the Quest Board for new quests". The board gets its mark then: ? if a quest is ready to turn in, or ! otherwise. If the Fishing Rod is still out, it first says "Tap Exit to put the rod away". Opening Quests at this step ends the tutorial; opening it earlier just shows the list and changes nothing in the tutorial.
+- When the fish turn-in is skipped, the last step is "Tap the Quest Board for new quests". The board gets its mark then: ? if a quest is ready to turn in, or ! otherwise. If the Fishing Rod is still out, it first says "Tap Exit to put the rod away". Opening Quests at this step ends the tutorial; opening it earlier just shows the list and changes nothing in the tutorial.
 - Closing Quests shows Tutorial Complete: "Quests give XP. Tap the Quest Board anytime for more." The tracker appears then.
 - Exit Tutorial, switching the tutorial off in Settings, or turning in a second quest brings the mark, tracker and ! back at once. A farm that has turned in a second quest skips the last step.
 
@@ -123,6 +124,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - An item you have turned in drops off the tracker, and a quest with nothing left to turn in leaves it.
 - The Cave quest is one tracker entry: its Stone and ore rows, then its Clear, Fish and Rescue rows (the biome chest, the Cave fish or the lost animal, with 0/1 until done).
 - A long list scrolls inside the card. On a farm that has turned in more than its first quest, the tracker sits under the tutorial's steps while they show.
+- Hold the tracker and choose Collapse to shrink it to a small pill with the number of quests on it. Tap the pill, or hold it and choose Expand, to open the tracker again. It stays collapsed until you expand it.
 - Tap a quest on the tracker to open Quests on it. In the list, its pin button shows a gold pin while it is tracked; tap the pin to stop tracking it. It stays untracked, and the next quest in its slot is tracked. Tap the pin again to track it once more.
 
 ### Quest sizes
@@ -140,7 +142,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk (6 to 8 Eggs in the first season), sized to what your own animals give. It never asks for an animal itself. Once a [Beehive](../buildings/beehive/) stands on the farm, it can also ask for 1 or 2 Honey or Honeycomb.
 - An older quest that asked for a Rabbit, Pig or Donkey now asks for 3 of its Rabbit Fur, Mud or Fertilizer, keeping its XP.
 - A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity and never asks for more than 3. Fishing quests never ask for or take a Cave fish: Cave fish are asked for only in the [Cave](#cave-quests) section. A Fishing quest for a Cave fish saved by an older version asks for a pond fish instead, of the same rarity or the highest open at your level, with the same XP.
-- A Cave ore quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Coal, Raw Copper and Raw Iron ask for up to 3, and the rare ores just 1. An ore row only asks for an ore once you have reached its Cave biome (otherwise it asks for Raw Copper or Stone):
+- A Cave ore quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Coal, Raw Copper and Raw Iron ask for up to 3, and the rare ores just 1. An ore row only asks for an ore once you have reached its Cave level (otherwise it asks for Raw Copper or Stone):
 
 | Ore | Asked for from | How many |
 | --- | --- | --- |
@@ -246,7 +248,7 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 
 - While an open quest needs a fish species, butterfly colour or firefly that is not around, 80% of the new ones that appear are the one it needs.
 - A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, and a butterfly flies in at the next dry daylight moment.
-- Cave fish appear only in their own Cave biome, and Cave ore quests only ask for ores from Cave biomes you have reached (whose rocks and veins refill every midnight).
+- Cave fish appear only in their own Cave biome, and Cave ore quests only ask for ores from Cave levels you have reached (whose rocks and veins refill every midnight).
 - Appearing is guaranteed, catching is not. If a fish gets away or a butterfly leaves, the next one is boosted and guaranteed the same way.
 - Sleeping skips the clock forward, so it can bring the guarantee sooner.
 - A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment. Only dry daylight counts toward its 2 days.

@@ -56,9 +56,6 @@
     "firstDucklingSeconds" : 600,
     "nextDucklingSeconds" : 1800
   },
-  "grazing" : {
-    "reachTiles" : 3
-  },
   "herdCatchUpDays" : 3,
   "herdCatchUpSeconds" : 259200,
   "hunger" : {
@@ -648,10 +645,11 @@
     }
   ],
   "troughs" : {
-    "fullSeconds" : 86400,
-    "reachTiles" : 6,
-    "stepSeconds" : 43200,
-    "waterPerStep" : 1,
-    "wheatPerStep" : 5
+    "mealDelaySeconds" : 60,
+    "mealLeadSeconds" : 7200,
+    "servingsPerRefill" : 10,
+    "waterPerRefill" : 1,
+    "wateredSeconds" : 28800,
+    "wheatPerServing" : 1
   }
 }

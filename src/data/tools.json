@@ -68,7 +68,7 @@
     "upgrades" : [
       {
         "effects" : [
-          "Holds 24 tiles of water"
+          "Holds 40 tiles of water"
         ],
         "icon" : {
           "height" : 26,
@@ -76,14 +76,14 @@
           "width" : 29
         },
         "level" : 2,
-        "summary" : "Holds water for 24 tiles",
+        "summary" : "Holds water for 40 tiles",
         "tier" : "Iron",
         "uses" : 100,
         "usesName" : "dry tiles watered"
       },
       {
         "effects" : [
-          "Holds 48 tiles of water",
+          "Holds 80 tiles of water",
           "Waters a 3×3 area per tap"
         ],
         "icon" : {
@@ -92,14 +92,14 @@
           "width" : 29
         },
         "level" : 3,
-        "summary" : "Holds water for 48 tiles and waters a 3×3 patch",
+        "summary" : "Holds water for 80 tiles and waters a 3×3 patch",
         "tier" : "Gold",
         "uses" : 275,
         "usesName" : "dry tiles watered"
       },
       {
         "effects" : [
-          "Holds 72 tiles of water",
+          "Holds 120 tiles of water",
           "Waters a 3×3 area per tap"
         ],
         "icon" : {
@@ -108,7 +108,7 @@
           "width" : 29
         },
         "level" : 4,
-        "summary" : "Holds water for 72 tiles, 3×3 patch",
+        "summary" : "Holds water for 120 tiles, 3×3 patch",
         "tier" : "Eridium",
         "uses" : 425,
         "usesName" : "dry tiles watered"

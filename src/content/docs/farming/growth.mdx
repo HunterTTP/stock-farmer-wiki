@@ -1,17 +1,17 @@
 ---
 title: Growth
-description: How crops grow in real time on watered farmland, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and hungry animals eating ripe ones.
+description: How crops grow in real time on watered and dry farmland, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and why animals leave crops alone.
 sidebar:
   order: 5
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A crop grows only while its farmland is watered (see [Farmland and Water](../farmland-and-water/#watering-and-growth)). It takes its grow time from the [crops table](../crops/#all-crops), divided by the watered speed and the boosts on its tile. On dry farmland it waits without growing.
+Crops grow in real time on farmland (see [Farmland and Water](../farmland-and-water/#watering-and-growth)). Watered farmland grows crops at <Fact path="terrain.waterMultiplier" />× their base speed, and dry farmland grows them to ripe at <Fact path="terrain.drySpeedPercentOfWatered" />% of the watered speed (<Fact path="terrain.dryMultiplier" />× base speed, <Fact path="terrain.dryTimesSlower" /> times as long).
 
 ## Real time
 
-- Watered crops grow while the game is closed too, for the whole time away, and dry ones keep waiting (see [Time away](../../world/day-and-night/#time-away)).
+- Both watered and dry crops grow while the game is closed too, for the whole time away (see [Time away](../../world/day-and-night/#time-away)).
 - Seasons and the time of day never change grow time.
 - [Fruit trees](../fruit-trees/) grow the same way. They start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
 - Planted [tree saplings](../../decorations/planted-trees/#saplings) also grow in real time, open or closed, taking 1 real hour to become a full Pine, Oak or Maple. Sleeping, watering, fertilizer, Scarecrows and the Greenhouse do not speed them up.
@@ -20,17 +20,18 @@ A crop grows only while its farmland is watered (see [Farmland and Water](../far
 
 | Boost | Effect | Where |
 | --- | --- | --- |
-| Watered soil | Needed to grow, at <Fact path="terrain.waterMultiplier" />× speed | Watered by the Watering Can or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
+| Dry soil | <Fact path="terrain.dryMultiplier" />× base speed (<Fact path="terrain.drySpeedPercentOfWatered" />% of watered speed) | Unwatered farmland |
+| Watered soil | <Fact path="terrain.waterMultiplier" />× base speed (<Fact path="terrain.dryTimesSlower" />× faster than dry) | Watered by the Watering Can or a Sprinkler (see [Farmland and Water](../farmland-and-water/)) |
 | Fertilizer | <Fact path="terrain.fertilizerSpeedUpPercent" />% faster | On the tile, until its crop is harvested (see [Fertilizer and Sprinklers](../fertilizer-and-sprinklers/)) |
 | Scarecrow | <Fact path="terrain.scarecrowSpeedUpPercent" />% faster | Within <Fact path="terrain.scarecrowReach" /> tiles of a Scarecrow |
 | Greenhouse | 15% faster | Across the whole farm (crops and fruit trees) while placed (see [Buildings](../../buildings/#greenhouse)) |
 
-> Grow time on a watered tile = base grow time ÷ <Fact path="terrain.waterMultiplier" /> ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
+> Grow time = base grow time ÷ (<Fact path="terrain.waterMultiplier" /> if watered, <Fact path="terrain.dryMultiplier" /> if dry) ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
 
 - Watered soil, fertilizer and a Scarecrow together make a crop grow about <Fact path="terrain.allBoostsMultiplier" /> times as fast, so it takes about <Fact path="terrain.allBoostsTimeSavedPercent" />% less time. Adding a Greenhouse stacks on top for about 2.72× speed (about 63.2% less time).
 - Each boost counts once per tile, however many sources reach it.
 - Boosts apply continuously while active. Placing a Scarecrow or building a Greenhouse speeds up crops already growing, and removing one slows them again without losing progress.
-- Watering a tile starts its crop growing again from where it stopped. When the tile dries, the crop stops until it is watered again.
+- Watering a dry tile speeds its crop up from its current progress. When a tile dries, its crop keeps growing at the dry speed without losing progress.
 
 ### Example
 
@@ -38,7 +39,7 @@ Leek has a base grow time of <Fact path="crops.leek.growSeconds" as="duration" /
 
 | Boosts on the tile | Ripe after |
 | --- | --- |
-| Dry farmland | Never, it waits for water |
+| Dry farmland | 59 min 4 s |
 | Watered soil | 14 min 46 s |
 | Watered soil and fertilizer | 9 min 51 s |
 | Watered soil, fertilizer and Scarecrow | 9 min 23 s |
@@ -53,21 +54,9 @@ A cat or dog standing on a growing crop may make it ripen at once. The longer it
 - The time counts up while the pet walks from one crop tile to the next, and starts again from zero once it steps off farmland with a crop.
 - About 1 in 5 pets ripen a crop within their first <Fact path="animals.pets.cropRushCapSeconds" as="duration" /> on crops, and about half within 30 s.
 - It works only on a growing crop, never on a fruit tree or a ripe crop, and never while the pet is inside its house at night or in heavy rain.
+- A Hungry or Thirsty pet is half as likely to ripen a crop, every second it stands there, until it eats or drinks.
 - It happens only while the game is open.
 
-## Animals eating crops
+## Animals and crops
 
-Hungry chickens and farm animals out in the open eat ripe crops (see [Feeding](../../animals/feeding/#hunger)).
-
-| Rule | Value |
-| --- | --- |
-| Who eats | Hungry hens, roosters, chicks, babies and farm animals that are outside |
-| Who never eats | Pets, ducks, fed animals, animals inside their home |
-| What | One whole ripe crop. Never a growing crop or a fruit tree. |
-| Reach | The nearest ripe crop within <Fact path="animals.grazing.reachTiles" /> tiles, counting diagonals, that it can walk to |
-
-- The animal walks to the crop and eats it as soon as it stands on it.
-- The eaten crop gives no money or XP and counts toward no quest. The farmland stays and its fertilizer is gone.
-- The crop feeds the animal for <Fact path="animals.hunger.fedSeconds" as="duration" />, so it leaves crops alone for that time.
-- Animals never cross a fence to reach a crop, so a fenced field is safe (see [Fences and Paths](../../decorations/fences-and-paths/)). Harvest ripe crops near hungry animals to keep them.
-- It happens only while the game is open.
+Animals never eat crops. Hungry chickens and farm animals eat from the Feed Trough in their home (see [Feeding](../../animals/feeding/#troughs-and-bowls)).

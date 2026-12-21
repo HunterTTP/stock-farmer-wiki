@@ -18,7 +18,7 @@ Decorations are objects that stand on the farm or inside buildings. Most are for
 - No level unlocks a decoration. Each costs money only, paid when it is set down, from $100.00 for small props to $2,000.00 for the largest Aquarium. The Lantern is one of them. Bigger and grander pieces cost more, and Aquariums cost more the more fish they hold.
 - Fences cost money too, a little per piece (see [Fences and Paths](fences-and-paths/)).
 - The Trunk and the sprinklers come from the Build list and cost money as well as materials when set down.
-- **Storage first:** a piece picked from the Decorate or Build list is taken from Storage while Storage holds one, on the farm and in rooms, for no money or materials. The chosen size is used first, then any other stored size of that piece. Once none are left, each one is paid for. Its row and bar card show Free while one is stored.
+- **Storage first:** a piece picked from the Decorate or Build list is taken from Storage while Storage holds one, on the farm and in rooms, for no money or materials. The chosen size is used first, then any other stored size of that piece. Once none are left, each one is paid for. Its row and bar card still show its price, with how many are stored on its picture.
 
 ## Buying
 
@@ -54,10 +54,13 @@ Every other decoration, the Lantern, the Campfire, the Christmas Tree, the [Chri
 - A decoration's tiles block animals.
 - The Trunk is built from the Build list and unlocks at level <Fact path="decorations.trunk.availableFromLevel" />. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
 - The Christmas Tree stands on one tile at every size.
-- Any decoration but the Weathercock, which always turns into the wind, the Festive Fence Lights, the Christmas light strings and the Aquariums can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
+- Feed Troughs and Water Troughs come Square or Long, with Water Troughs in metal. A Long trough turns 90 degrees between horizontal and vertical with Rotate (see [Turning](../buildings/#decorating-rooms)).
+- The Pet Food Bowl and Pet Water Bowl each come in Blue, Grey, Pink and Red. The Food Bowl starts on Red and the Water Bowl on Blue.
+- Any decoration but the Weathercock, which always turns into the wind, the Festive Fence Lights, and the pieces that turn with Rotate instead can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
 - A Lantern keeps its light settings when it is taken down into Storage and set out again.
 - A Lantern can also sit on top of a fence post, one per post (see [Fences](fences-and-paths/#fences)). It keeps its own skin, brightness and range there, sits at the same spot on every post and has no nudge. Moving it onto a post sets it on the post, and moving it off stands it on the grass.
 - Inside a building, a Lantern can sit on a Wooden Table, one per table, the House's own table included. Pick the Lantern and tap the table top. It sits in the middle of the top, has no nudge, keeps its own menu and settings, and its night glow reaches half again as far as on the floor. Moving the table carries the Lantern with it. Selling, storing or removing the table puts the Lantern in Storage with its settings.
+- Inside an animal home, a Lantern can sit on top of a stall fence post, one per post. Tap the post or move a Lantern onto it. It has no nudge, keeps its own menu and settings, and takes no floor space, so animals walk past it to their stalls. Moving the post carries the Lantern with it. Storing or removing the post puts the Lantern in Storage with its settings.
 - A Lantern can be placed on water too: tap a pond or any water tile with nothing on it, or move one there, and it stands still on a small dark brown raft. It keeps its own skin, brightness, range, nudge and Flip there and glows at night like any other. No other decoration goes on water. Moving it off the water, or painting grass or a path over its tile, stands it on the ground.
 - From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose materials sell for at most $20 per level. It never asks for a sprinkler or the Trunk.
 
@@ -74,6 +77,7 @@ Tap a Lantern with any tool to open its menu. It opens at half height with the f
 | Nudge | Moves it within its tile. Not on a fence post. |
 
 - Each Brightness step makes the glow stronger, and each Range step makes it reach further.
+- Lanterns a room comes with start at Medium Brightness and Medium Range.
 - Glow is free and works with every skin. Deep Pulse slowly swells and fades, Warm Candle wavers like a flame, and Sparkles adds small motes of the light's colour drifting round the glass. With Reduce Motion on, every Glow burns steadily.
 
 ### Lantern skins
@@ -141,12 +145,12 @@ The Decorate list's Christmas category holds the Christmas Tree, five outdoor Ch
 
 ## Halloween decor
 
-Six Halloween decorations sit in the Decorate list's Halloween category: Large Jack-o'-Lantern, Small Jack-o'-Lantern, Stacked Jack-o'-Lanterns, Carved Faces Trio, Jack-o'-Lantern Post and Ghost on a Post. Their prices are in the [table above](#all-decorations), and they can be bought in any season.
+Five Halloween decorations sit in the Decorate list's Halloween category: Large Jack-o'-Lantern, Small Jack-o'-Lantern, Stacked Jack-o'-Lanterns, Jack-o'-Lantern Post and Ghost on a Post. Their prices are in the [table above](#all-decorations), and they can be bought in any season.
 
-- All five jack-o'-lanterns glow warmly at night and in rain, and Ghost on a Post glows softly at night.
+- All four jack-o'-lanterns glow warmly at night and in rain, and Ghost on a Post glows softly at night.
 - Each glows only on its own picture and casts no light on the ground or nearby things, on the farm and in rooms.
-- Carved pumpkins (Large Jack-o'-Lantern, Small Jack-o'-Lantern, Stacked Jack-o'-Lanterns and Carved Faces Trio) and plain Pumpkins can be set down or moved right onto existing Small and Big Hay Bales.
-- A Small Hay Bale holds one pumpkin centered on top. A Big Hay Bale holds up to two single pumpkins side by side, or one Carved Faces Trio centered on top.
+- Carved pumpkins (Large Jack-o'-Lantern, Small Jack-o'-Lantern and Stacked Jack-o'-Lanterns) and plain Pumpkins can be set down or moved right onto existing Small and Big Hay Bales.
+- A Small Hay Bale holds one pumpkin centered on top. A Big Hay Bale holds up to two pumpkins side by side.
 - Chopping a Hay Bale with a pumpkin on top puts the pumpkin into Storage first while leaving the Hay Bale standing. Moving or flipping the Hay Bale carries its pumpkins with it, and storing the Hay Bale from its Move menu puts both the bale and its pumpkins into Storage.
 - Halloween decorations never come from Forest chests.
 
@@ -159,7 +163,7 @@ The Indoor category holds indoor pieces: Fireplace, Single Bed, Double Bed, Wove
 - A Pet Bed lies flat like a rug. In a Pet House or animal home it is a bed an animal sleeps on (see [Animal homes](../buildings/animal-homes/#inside)); in a House a visiting pet naps on it.
 - A Fireplace burns day and night. Tap it to put the fire out, and tap again to light it. It keeps its setting when moved or flipped.
 - A Window goes only on a room's back wall (the Greenhouse's glass wall stays fixed) and shows the farm's weather and time outside: grey glass with rain falling past it, snow drifts on the panes with snow falling in winter, and a night sky with a moon that rises at 9 PM, is highest at 1 AM and sets at 5 AM. On fine days a butterfly sometimes flies past.
-- A light string hangs across a room's whole back wall, in front of the windows and behind every other piece. Tap anywhere on the back wall to hang it. Each room takes one string, and the Greenhouse takes none. It glows at night and in heavy rain or snow, and has no Flip.
+- A light string hangs across a room's whole back wall, in front of the windows and behind every other piece. Tap anywhere on the back wall to hang it. Each room takes one string, and the Greenhouse takes none. It glows at night and in heavy rain or snow, casting a soft warm light down the back wall and onto the floor in front of it, stronger at higher Brightness. It has no Flip.
 - Tap a Bookshelf for its menu with Info and Skins tabs: three Common skins (Potted Fern, Candle and Ivy, Globe and Clock) change what sits on its shelves and top (see [Skins](../buildings/skins/#the-bookshelf)).
 - Tap a Side Table for the same kind of menu: three Common skins (Row of Books, Three Drawers, Grained Drawers) change its look (see [Skins](../buildings/skins/#the-side-table)).
 - Indoor decorations never come from Forest chests, and quests never ask for them.

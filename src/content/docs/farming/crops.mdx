@@ -18,7 +18,7 @@ Crops grow on [farmland](../farmland-and-water/) from seeds and are cut once wit
 - Seed cost is paid for each tile planted. Wheat seeds are free.
 - "Sells for" is paid per tile harvested, when it is sold.
 - XP is earned for each tile harvested (see [Levels](../../levels/)).
-- Crops grow only on watered farmland; on dry farmland they wait. Grow time is the base time, which [water, fertilizer and a Scarecrow](../growth/) speed up.
+- Crops grow at full watered speed on watered farmland and at <Fact path="terrain.drySpeedPercentOfWatered" />% of watered speed on dry farmland. Grow time is the base time, which [water, fertilizer, Scarecrows and the Greenhouse](../growth/) speed up.
 
 ## How prices and times are set
 
@@ -72,7 +72,7 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 
 ## Animals and pets
 
-- Grown chickens and farm animals out in the open sometimes eat the crop they stand on (see [Growth](../growth/#animals-eating-crops)).
+- Animals never eat crops (see [Growth](../growth/#animals-and-crops)).
 - A pet standing on a growing crop can make it ripen at once (see [Growth](../growth/#pets-ripening-crops)).
 
 ## Nighttime UFO visits
@@ -83,7 +83,7 @@ On some dry nights a UFO takes ripe crops from your field and leaves a space che
 | --- | --- |
 | When | Dry nights (no rain), 9 PM to 3 AM on the farm's clock |
 | Chance | 15% a night, rolled at most once a night, with at least 20 minutes of play between rolls |
-| How often | At most once a season |
+| How often | At least 2 seasons between visits (the game has no months; a season is its calendar step) |
 | Needs | Level 5, the core tutorial finished, and at least 3 ripe crops on the farm |
 | Takes | Up to 6 ripe crops from the patch with the most ripe crops |
 | Leaves | A space chest on the middle tile of that patch |

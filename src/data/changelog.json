@@ -1,5 +1,101 @@
 [
   {
+    "tag": "beta-2026.12.21-1",
+    "date": "2026-12-21",
+    "title": null,
+    "sections": [
+      {
+        "name": "New",
+        "lines": [
+          "Feed Troughs and Water Troughs now work outdoors on the farm as well as inside animal homes, showing their fill level and filling with Wheat or the Watering Can.",
+          "You can now tap and pet the Cave's bats, inchworms, snails, spiders and moths to pop a heart above them.",
+          "Animals and pets now have Thirst as well as Hunger. One drink, like one meal, lasts 8 hours, and a Thirsty farm animal grows and works at half speed until it drinks. Water one by hand for one charge: brush it or drag the Watering Can onto it, or tap Hydrate in its menu.",
+          "Cats and dogs now get Hungry and Thirsty 8 hours after their last meal or drink, and eat and drink from the bowls in their Pet House. A Hungry or Thirsty pet is half as likely to make a crop grow.",
+          "The Pet Bowl is now the Pet Food Bowl, and a new Pet Water Bowl joins it in the Decorate list's Stone group. Both come in Blue, Grey, Pink and Red; the Food Bowl starts on Red and the Water Bowl on Blue. One fish fills the Food Bowl and one Watering Can charge the Water Bowl, and a Food Bowl with food in it now shows kibble. Pet Bowls you own are now Pet Food Bowls of the same colour, and every Pet House now comes with a Blue Pet Water Bowl beside its Red Pet Food Bowl.",
+          "A wild fish's menu has a Cast button beside Pet and Nudge: it closes the menu, puts the Fishing Rod in your hand and starts catching that fish.",
+          "A zoom level chip, like x0.58, now appears at the top while you pinch to zoom, in the farm and inside rooms, and fades a moment after you stop.",
+          "Item lists have a Filter button in place of Sort: its sheet adds a search box that narrows the list by name as you type, with the sort options below it. A pill under the categories shows your search and clears it with one tap.",
+          "The Fence comes in three colors: Wood, the fence as it always was, Light Wood and Dark Wood. Pick one on the Fence's Color row, in the items bar or the Decorate list, and its picture changes to match; each fence keeps the color it was set down in, and fences of any color join.",
+          "Light strings on a room's back wall now cast a soft warm glow at night on the wall and the floor in front of it, brighter at higher Brightness settings; the Colourful Lights cast a slightly pinker one."
+        ]
+      },
+      {
+        "name": "Changes",
+        "lines": [
+          "Animals now pick the closest stocked trough (indoor in their own home or outdoor on the farm) without entering another home, never go outside in rain or at night even if hungry or thirsty, and linger for 2.5 seconds at a trough while eating or drinking.",
+          "Owls and crows now perch slightly lower on roofs and tree tops.",
+          "Cave critters (bats, inchworms, snails, spiders and moths) now take a subtle tint to match the biome, while Earth stays untinted.",
+          "At midnight the chime now rings and the \"Day N has begun!\" card now shows wherever you are, in the Cave, the Forest or inside a building, just as on the farm, and neither plays again when you go back out to the farm.",
+          "Hold the quest tracker to collapse it into a compact pill showing your active quest count; tap or hold the pill to expand it.",
+          "Removed the build limit on all 7 recipe machines (Stone Oven, Grain Machine, Woodwork Bench, Tailor Table, DIY Crafting Table, Dairy and Cheese Cellar); Beehives stay at 4.",
+          "The quest tracker now stays on screen inside buildings, under your Level, and tapping a quest opens it.",
+          "Finding the switch on the last level of a Cave biome now opens both the biome chest and the door forward (except on the final level); claiming the chest leaves you in the room, and tapping the open door shows the next-biome countdown timer while it unlocks.",
+          "Zoom and pan limits in the Cave and the Forest now match the farm: zoom in just as close, zoom out until the room is about an inch wide on every device, and drag past the edges the same way.",
+          "First visits to the Forest, the Cave and each Cave biome now show clean intro banners (\"The Forest\", \"The Caves\" and the biome's name) with their top icons and no subtitle pill, replacing the Cave's first-visit rock tip.",
+          "Tapping a dry growing crop, the Destroy prompt and the Tractor's crop list now show its real time left at the dry speed, with \"Needs water\" beneath it, in place of \"Needs water to grow\".",
+          "The Crops planting list is now titled Seeds, harvested crops in Storage no longer show counts on Seeds list rows or toolbar buttons (and Count sorting is removed from Seeds), and all list menus sit further down from the top drag bar.",
+          "A new farm's Watering Can now starts with enough water for the 4 starting farmland tiles, so the tutorial waters the first Wheat right away and sends you to a pond to refill during the second planting.",
+          "The tutorial's completion message now reads \"Tutorial complete!\" with \"Keep turning in quests to level up\" beneath it.",
+          "During the tutorial, the Level Up screen's Continue button now glows and shows the pointing finger, including the Level Up that ends the tutorial.",
+          "The tutorial's fishing step now has you store your catch and turn it in at the Quest Board for your first Fishing quest, 1 Bluegill, just as you did with the Wheat. Turning it in ends the tutorial.",
+          "Placing all your new farmland in the tutorial no longer shows the \"Plant any crop on your new farmland.\" banner.",
+          "The raccoon now has a matching grey bandit look across walking in all four directions and standing up while eating a ripe crop (resting and fleeing stay on all fours), and climbs up and down tree trunks into the leaves.",
+          "The animal menu now shows Hunger and Thirst as cards with the time left, yellow under 2 hours and red in the last hour, above a gold produce bar, and the icon over a Hungry animal is now a Wheat or a water drop with a question mark, taking turns when it needs both.",
+          "Animals and pets now walk to eat and drink: with 2 hours of a meal or drink left, an animal walks to the closest stocked Feed Trough, Water Trough or bowl (its own home's indoor trough or an outdoor farm trough) and lingers while eating or drinking before leaving. Animals never enter a building they do not live in, and in rain or at night they stay inside and never head out to an outdoor trough. Several at once spread around the trough and the rest wait in line; a pet napping in the House eats at its own Pet House. With no eligible feed left there is no trip.",
+          "Every animal home now comes with a Feed Trough and a Water Trough: long ones across the back of the Sheep, Goat and Pig Barns, tall ones at the far left and far right of the Stable and Luxury Barn, and square ones in the Chicken Coop and Rabbit Hutch. The Coop's front-left nest makes way for its Feed Trough, and the Stable's front-left stall is half a tile wider, its neighbour half a tile narrower. A home you already have gets any new trough at its spot, or in Storage for free if something of yours stands there.",
+          "You can now feed an animal or pet by hand at any time, Hungry or not, with Feed in its menu or by dragging food onto it, and each meal or drink by hand starts its 8 hours again.",
+          "Hungry animals no longer walk to ripe crops and eat them; they eat from a Feed Trough instead, and an animal home's info now says its animals eat and drink from troughs.",
+          "Feed Troughs and Water Troughs hold 10 feeds each, both inside animal homes and outdoors on the farm. Fill a Feed Trough by tapping it or dragging Wheat over it, 1 Wheat per missing feed (it takes nothing else), and a Water Trough by tapping or dragging the Watering Can over it for one charge, or tap one to see how full it is and Fill it. An animal eats or drinks from one when its meal or drink has 2 hours left, and a sleeping one waits for the morning. Outdoor pet bowls and Hay Mangers remain decoration and cannot be filled, and a trough or bowl you set down starts empty.",
+          "Feed Troughs and Water Troughs now come as Square or Long, with the Water Trough in metal only (any wood Water Troughs you own are now metal). A Long trough turns 90 degrees between horizontal and vertical with Rotate, on the farm and in rooms, in place of the separate tall and full looks; tall troughs you own are now turned Long ones. The Feed Trough now has the Hay Manger's golden hay look, so the Hay Manger drops its empty Small 1 and Horizontal looks, and those you own now hold hay.",
+          "A wild fish's menu only has a Name button once you have caught and released it; fish that swim up on their own keep any name but can't be named.",
+          "The Carved Faces Trio is gone; any you had are refunded.",
+          "At night the moon now shows in only one window of a room, the leftmost, and the other windows show just stars.",
+          "The fireplace, lit or unlit, has richer colors and deeper shadows.",
+          "Every animal home now has one hay bed for each animal it has room for, and the Pet House one Pet Bed: each animal appears, rests and sleeps on its own bed. You can still move a bed anywhere with a clear way to the door, but it can no longer be stored or sold, and Small Hay Piles and Pet Beds can no longer be added to animal homes; any you added are sold back for their usual refund. A bed you stored before comes back to its stall and leaves Storage.",
+          "Every barn, coop and hutch bed now uses the Chicken Coop's straw bed, sized to the animal on it: as it was for chickens and rabbits, half as big again for sheep, goats and pigs, and twice as big for donkeys and cows.",
+          "The Fence is now called Fence everywhere, where it read Fences in the items bar and Wood Fence in Storage, and its picture is a single fence post.",
+          "The Cave's \"Next biome unlocks in\" card now has a green Stay Here button beside the red one, which now says Exit Cave instead of Exit to Farm.",
+          "Pumpkin decorations are smaller, each size scaled on its own, and sit a little lower on their tile; the Big Pumpkin has a new picture that matches the Small and Medium. Jack-o'-lanterns are larger and stand nearer the middle of their tile.",
+          "The Forest now always opens at the same zoom and spot: the whole clearing with the path out at the bottom, whatever you did last time.",
+          "Cave rocks and ore veins now grow back every midnight on every level you have reached, with a fresh mix of ores each day, and the midnight wave sweeps through the Cave room you are in as they come back, glowing in the biome's colours, followed by the \"Day N has begun!\" card as on the farm. You no longer need to finish the last biome first.",
+          "Decorate and Build cards, list rows and toolbar buttons now always show an item's price, even while you have one in Storage; the count on its picture shows how many are stored, and setting a stored one down is still free.",
+          "Sort lists now mark each list's default sort with \"(Default)\" while its default direction is selected.",
+          "The Crops list now opens sorted by Level, lowest first, instead of by how many you have in storage. A sort you picked yourself is kept.",
+          "Swimming ducks' soft swish now carries much further: it stays at full volume until you zoom out a fair way, then fades to silence.",
+          "The fences inside animal homes keep their look and are now ordinary Fences: you can move, store, sell or add to them for $2.00 a post in any of the Fence's colors, and a post you add joins its neighbours half a tile away on its own. The Stall Fence is gone from the Decorate list, each barn, coop and hutch starts with its own fences again, and any Stall Fence you bought is now a Fence in Storage.",
+          "Lanterns that come with a building now start at Medium brightness and Medium range. A lantern whose light you already set keeps your choice.",
+          "Beds, rugs and the Tractor no longer have a Flip button when you move them: Rotate now steps them through every way they can face, the mirrored looks of a bed included.",
+          "The Main Menu's \"Open my last farm automatically\" checkbox is now \"Always open last farm\", so it fits on one line.",
+          "Clouds float higher, 2.5 tiles over their shadows, and each cloud now sorts as one piece with its shadow, rain, snow and mist: trees, buildings and animals standing in front of its shadow draw over the whole cloud, and those standing on or behind its shadow are covered by it."
+        ]
+      },
+      {
+        "name": "Balance",
+        "lines": [
+          "Fish put up a slightly tougher fight across every rarity and Fishing Rod level: they swim and turn a little quicker and take about a fifth longer on the line to land.",
+          "Crops on dry farmland now keep growing all the way to ripe at a quarter of the watered speed, so a dry crop takes 4 times as long as a watered one, also while you are away. Fertilizer, Scarecrows and the Greenhouse speed them up as usual.",
+          "The Watering Can holds more water: 20 tiles at Level 1 (up from 12), then 40, 80 and 120 at Levels 2, 3 and 4. A full can waters 20 dry tiles at once, and cans already in use top up to the new size.",
+          "Ambience is slightly quieter at 100%: 100% is now what 95% used to be.",
+          "The UFO now waits at least 2 seasons between visits, where it used to wait one.",
+          "Every Cave level can now hold any ore: Coal and Copper are most common near the top, and Iron, Gold, Diamond and Eridium veins get more likely the deeper you go.",
+          "Plain Cave rocks now give 1 to 3 Stone whatever their size, and Diamond and Eridium veins give 1 to 3.",
+          "Fences cost $2.00 each again, down from $5.00, and selling a standing fence gives back the full $2.00."
+        ]
+      },
+      {
+        "name": "Fixes",
+        "lines": [
+          "Moving or demolishing a Market Stand or other building that isn't an animal home next to a pond no longer jumps its ducks to the building or removes them.",
+          "The tutorial's edge arrow toward a water source now always shows when the pond is off screen.",
+          "Tapping a Hay Bale in Decorate while holding a Pumpkin or Jack-o'-Lantern now seats it on top, matching moving one onto it.",
+          "A fish menu's \"Wild\" tag and price no longer get squeezed or cut off: when they don't fit beside the rarity tag and stars they move to a line of their own.",
+          "Inside animal homes a Lantern now sits snugly on top of a fence post, matching the farm, where it used to be refused for blocking the stalls, and the move arrows now centre on the piece you are moving.",
+          "Lights inside buildings, like a Lantern's glow at night, no longer spill past the room's walls onto the dark area around it."
+        ]
+      }
+    ]
+  },
+  {
     "tag": "beta-2026.12.17-3",
     "date": "2026-12-17",
     "title": null,

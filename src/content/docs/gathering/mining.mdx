@@ -66,16 +66,16 @@ The six ores, from common to rare, are Coal, Copper, Iron, Gold, Diamond and Eri
 
 | Ore | On a new farm | In the Cave |
 | --- | --- | --- |
-| Coal | <Fact path="mining.newMap.coalVeins" /> Coal Veins (<Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" /> each, <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> total) | <Fact path="cave.veinOres.coal.biome" /> to Slime (levels 1 to 15): <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 3 |
-| Raw Copper | <Fact path="mining.newMap.copperVeins" /> Copper Veins (<Fact path="mining.ores.copper.piecesPerVein" /> to <Fact path="mining.ores.copper.piecesPerVeinMax" /> each, <Fact path="mining.newMap.totalCopperMin" /> to <Fact path="mining.newMap.totalCopperMax" /> total) | <Fact path="cave.veinOres.copper.biome" /> and Water (levels 1 to 10): <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 5 |
-| Raw Iron | None | <Fact path="cave.veinOres.iron.biome" /> to Ice (levels <Fact path="cave.veinOres.iron.firstLevel" /> to 20), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
-| Raw Gold | None | <Fact path="cave.veinOres.gold.biome" /> to Radioactive (levels <Fact path="cave.veinOres.gold.firstLevel" /> to 30), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
-| Diamond | None | <Fact path="cave.veinOres.diamond.biome" /> to Prism (levels <Fact path="cave.veinOres.diamond.firstLevel" /> to 40), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
-| Eridium | None | <Fact path="cave.veinOres.eridium.biome" /> to Space (levels <Fact path="cave.veinOres.eridium.firstLevel" /> to 50), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Coal | <Fact path="mining.newMap.coalVeins" /> Coal Veins (<Fact path="mining.ores.coal.piecesPerVein" /> to <Fact path="mining.ores.coal.piecesPerVeinMax" /> each, <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> total) | Any level, most often near the top: <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 3 |
+| Raw Copper | <Fact path="mining.newMap.copperVeins" /> Copper Veins (<Fact path="mining.ores.copper.piecesPerVein" /> to <Fact path="mining.ores.copper.piecesPerVeinMax" /> each, <Fact path="mining.newMap.totalCopperMin" /> to <Fact path="mining.newMap.totalCopperMax" /> total) | Any level, most often near the top: <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per big vein, <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> per small vein on Earth levels 1 to 5 |
+| Raw Iron | None | From level <Fact path="cave.veinOres.iron.firstLevel" /> (<Fact path="cave.veinOres.iron.biome" />), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Raw Gold | None | From level <Fact path="cave.veinOres.gold.firstLevel" /> (<Fact path="cave.veinOres.gold.biome" />), <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> per vein |
+| Diamond | None | From level <Fact path="cave.veinOres.diamond.firstLevel" /> (<Fact path="cave.veinOres.diamond.biome" />), <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" /> per vein |
+| Eridium | None | From level <Fact path="cave.veinOres.eridium.firstLevel" /> (<Fact path="cave.veinOres.eridium.biome" />), <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" /> per vein |
 
-- Cave rocks and veins stay mined until every biome is cleared; after that, every reached level refills at each midnight (see [Cave](../../world/cave/#midnight-refill)).
+- Cave rocks and veins refill every midnight on every reached level, with a fresh ore mix each day (see [Cave](../../world/cave/#midnight-refill)).
 - After a farm's first <Fact path="mining.newMap.totalCopperMin" /> to <Fact path="mining.newMap.totalCopperMax" /> Raw Copper and <Fact path="mining.newMap.totalCoalMin" /> to <Fact path="mining.newMap.totalCoalMax" /> Coal, further Copper and Coal come from the Cave.
-- Iron, Gold, Diamond and Eridium come only from the Cave.
+- Iron, Gold, Diamond and Eridium come only from the Cave. Every Cave level can hold any ore, and the rarer ores get more likely the deeper you go (see [Ore in big veins](../../world/cave/#ore-in-big-veins)). Plain Cave rocks give 1 to 3 Stone, and Diamond and Eridium veins give 1 to 3.
 
 ### Smelting bars
 

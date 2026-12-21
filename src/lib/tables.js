@@ -264,6 +264,19 @@ export const tables = {
       ['Big', (r) => r.big],
     ],
   },
+  caveOreChances: {
+    rows: () => data.cave.oreChances,
+    columns: [
+      ['Level', (r) => count(r.level)],
+      ['Biome', (r) => r.biome],
+      ['Coal', (r) => r.coal],
+      ['Raw Copper', (r) => r.copper],
+      ['Raw Iron', (r) => r.iron],
+      ['Raw Gold', (r) => r.gold],
+      ['Diamond', (r) => r.diamond],
+      ['Eridium', (r) => r.eridium],
+    ],
+  },
   caveRocks: {
     rows: () => data.cave.rocks,
     columns: [
