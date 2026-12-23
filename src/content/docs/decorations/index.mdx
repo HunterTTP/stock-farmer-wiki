@@ -17,7 +17,7 @@ Decorations are objects that stand on the farm or inside buildings. Most are for
 
 - No level unlocks a decoration. Each costs money only, paid when it is set down, from $100.00 for small props to $2,000.00 for the largest Aquarium. The Lantern is one of them. Bigger and grander pieces cost more, and Aquariums cost more the more fish they hold.
 - Fences cost money too, a little per piece (see [Fences and Paths](fences-and-paths/)).
-- The Trunk and the sprinklers come from the Build list and cost money as well as materials when set down.
+- The Trunk, the Sprinkler, the Feed Trough and the Water Trough come from the Build list (under Storage or Farm & Home). The Trunk and Sprinkler cost money and materials; Feed and Water Troughs cost materials only.
 - **Storage first:** a piece picked from the Decorate or Build list is taken from Storage while Storage holds one, on the farm and in rooms, for no money or materials. The chosen size is used first, then any other stored size of that piece. Once none are left, each one is paid for. Its row and bar card still show its price, with how many are stored on its picture.
 
 ## Buying
@@ -32,7 +32,7 @@ The Decorate list works like the Build list. Each row shows the price (red if yo
 - With too little money, setting one down is refused and nothing is taken.
 - A piece taken down into Storage with Store is set down again for free, with Select in Storage.
 - Every decoration sells from Storage for <Fact path="terrain.refundPercent" />% of its price (at least $1.00, its Sells for price).
-- The Small Sprinkler is bought from the Build list and upgraded in place to Medium and Large (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
+- The Sprinkler is bought from the Build list and upgraded in place to Level 2 and Level 3 (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - Looks change only the picture.
 
 ## Effects
@@ -40,9 +40,9 @@ The Decorate list works like the Build list. Each row shows the price (red if yo
 | Decoration | Effect |
 | --- | --- |
 | Scarecrow | <Fact path="decorations.scarecrow.effect" /> |
-| Small Sprinkler | <Fact path="decorations.smallSprinkler.effect" /> |
-| Medium Sprinkler | <Fact path="decorations.sprinkler.effect" /> |
-| Large Sprinkler | <Fact path="decorations.bigSprinkler.effect" /> |
+| Sprinkler (Level 1) | <Fact path="decorations.smallSprinkler.effect" /> |
+| Sprinkler (Level 2) | <Fact path="decorations.sprinkler.effect" /> |
+| Sprinkler (Level 3) | <Fact path="decorations.bigSprinkler.effect" /> |
 
 Every other decoration, the Lantern, the Campfire, the Christmas Tree, the [Christmas decor](#christmas-decor) and the [Halloween decor](#halloween-decor) included, changes only how the farm looks. See [Growth](../farming/growth/) for how the boosts combine.
 
@@ -54,7 +54,7 @@ Every other decoration, the Lantern, the Campfire, the Christmas Tree, the [Chri
 - A decoration's tiles block animals.
 - The Trunk is built from the Build list and unlocks at level <Fact path="decorations.trunk.availableFromLevel" />. It costs <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs, and at most <Fact path="decorations.trunk.limit" /> can stand on a farm. Each adds <Fact path="world.trunkStorageSlots" /> slots of Storage and has 35 skins (see [Skins](../buildings/skins/)).
 - The Christmas Tree stands on one tile at every size.
-- Feed Troughs and Water Troughs come Square or Long, with Water Troughs in metal. A Long trough turns 90 degrees between horizontal and vertical with Rotate (see [Turning](../buildings/#decorating-rooms)).
+- Feed Troughs and Water Troughs are in Build under Farm & Home. Both default to Long, with Square selectable under Style, and Water Troughs are metal. On the farm a Long trough takes up 2 tiles by 1 and turns 90 degrees to 1 by 2 with Rotate, keeping its bottom-left tile (see [Turning](../buildings/#decorating-rooms)), while a Square trough takes up 2 by 2, and both troughs upgrade up to Level 3 (see [Feeding](../animals/feeding/#upgrading-troughs)).
 - The Pet Food Bowl and Pet Water Bowl each come in Blue, Grey, Pink and Red. The Food Bowl starts on Red and the Water Bowl on Blue.
 - Any decoration but the Weathercock, which always turns into the wind, the Festive Fence Lights, and the pieces that turn with Rotate instead can be mirrored left to right with Flip in its Move menu, and stays flipped (see [Flip](../buildings/#flip)).
 - A Lantern keeps its light settings when it is taken down into Storage and set out again.
@@ -62,7 +62,7 @@ Every other decoration, the Lantern, the Campfire, the Christmas Tree, the [Chri
 - Inside a building, a Lantern can sit on a Wooden Table, one per table, the House's own table included. Pick the Lantern and tap the table top. It sits in the middle of the top, has no nudge, keeps its own menu and settings, and its night glow reaches half again as far as on the floor. Moving the table carries the Lantern with it. Selling, storing or removing the table puts the Lantern in Storage with its settings.
 - Inside an animal home, a Lantern can sit on top of a stall fence post, one per post. Tap the post or move a Lantern onto it. It has no nudge, keeps its own menu and settings, and takes no floor space, so animals walk past it to their stalls. Moving the post carries the Lantern with it. Storing or removing the post puts the Lantern in Storage with its settings.
 - A Lantern can be placed on water too: tap a pond or any water tile with nothing on it, or move one there, and it stands still on a small dark brown raft. It keeps its own skin, brightness, range, nudge and Flip there and glows at night like any other. No other decoration goes on water. Moving it off the water, or painting grass or a path over its tile, stands it on the ground.
-- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose materials sell for at most $20 per level. It never asks for a sprinkler or the Trunk.
+- From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environment quest in [Quests](../quests/#environment-quests) can ask you to set down a named decoration, such as "Place a Scarecrow", and always asks for 1. It only names one you have in Storage, or one whose materials you can get at your level and whose materials sell for at most $20 per level. It never asks for a Build piece (Sprinkler, Trunk, Feed Trough or Water Trough).
 
 ## Lantern settings
 
@@ -92,9 +92,9 @@ A Lantern's colour is its skin: it tints the glass and lights the farm round it 
 | Epic | Soft mint, Ice blue, Magenta |
 | Legendary | Bright gold |
 
-- Each skin costs its tier's lowest building skin price (see [Skins](../buildings/skins/#tiers)). No level is needed.
+- Each skin costs its tier's small decoration price in [Gems](../buildings/skins/#prices). No level is needed.
 - A skin is bought once for every Lantern. Tapping an owned skin puts it on that Lantern; tapping one for sale asks to buy it and puts it on.
-- Lantern skins are not won from chests or Bonus Rewards.
+- Lantern skins are bought with Gems only.
 - The colours Lanterns could once pick for free are yours for free on any farm where a Lantern wore them.
 
 ## Campfire
@@ -156,7 +156,7 @@ Five Halloween decorations sit in the Decorate list's Halloween category: Large 
 
 ## Indoor decorations
 
-The Indoor category holds indoor pieces: Fireplace, Single Bed, Double Bed, Woven Rug, Large Rug, Window (in Small, Wide and Barn looks), eight Aquariums (four Wide sizes and four Square sizes), a Bookshelf, a Side Table, a Pet Bed and three PCs (Retro PC, Upgraded PC and Modern PC). Four indoor Christmas light strings (Colourful Lights, Pine Garland, Bow Garland and Fairy Lights) sit in the Christmas category and follow the same indoor rules. Their prices are in the [table above](#all-decorations).
+The Indoor category holds indoor pieces: Fireplace, Single Bed, Double Bed, Woven Rug, Large Rug, Window (in Small, Wide and Barn looks), eight Aquariums (four Wide sizes and four Square sizes), a Bookshelf, a Side Table, a Pet Bed and the Stock Trading PC. Four indoor Christmas light strings (Colourful Lights, Pine Garland, Bow Garland and Fairy Lights) sit in the Christmas category and follow the same indoor rules. Their prices are in the [table above](#all-decorations).
 
 - They go only inside buildings. On the farm they show on the Decorate list marked Indoors only and stay off the items bar.
 - The Woven Rug and Large Rug lie flat on the floor, under furniture and animals (see [Buildings](../buildings/#decorating-rooms)).
@@ -181,10 +181,11 @@ Aquariums display fish you caught inside your buildings.
 
 ## PCs and the Stock Market
 
-A PC opens the Stock Market, where you buy and sell pretend shares at real prices with farm money.
+A Stock Trading PC opens the Stock Market, where you buy and sell pretend shares at real prices with farm money.
 
-- Place a PC inside any building, on the floor or on top of a table, then tap it to open the Stock Market. Its menu also moves or sells the PC.
-- The best PC you have placed sets how many different stocks you can own: <Fact path="world.stockSlotsByPC.retroPC" /> for the Retro PC, <Fact path="world.stockSlotsByPC.upgradedPC" /> for the Upgraded PC and <Fact path="world.stockSlotsByPC.modernPC" /> for the Modern PC. More shares of a stock you own need no new slot.
+- Place a Stock Trading PC inside any building, on the floor or on top of a table, then tap it to open the Stock Market. Its menu also moves, upgrades or sells the PC.
+- Upgrade a placed Stock Trading PC in place from Level 1 to Level 2 or Level 3, keeping its spot on the floor or table, nudge and flip. Each upgrade changes its look and charges the money and materials for that step.
+- The best Stock Trading PC you have placed sets how many different stocks you can own: <Fact path="world.stockSlotsByPC.retroPC" /> at Level 1, <Fact path="world.stockSlotsByPC.upgradedPC" /> at Level 2 and <Fact path="world.stockSlotsByPC.modernPC" /> at Level 3. More shares of a stock you own need no new slot.
 - Without a PC you can't trade, but you keep the stocks you own. Over the limit, you can still sell.
 - Prices refresh every <Fact path="world.stockRefreshMinutes" /> minutes while the Stock Market is open, and only with an internet connection.
 

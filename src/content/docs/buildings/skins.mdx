@@ -1,32 +1,48 @@
 ---
 title: Skins
-description: The skins you can buy for every building and the Trunk, their prices by tier, which are animated, the alien skins from the UFO's chest, and how buying and equipping work.
+description: The skins you can buy for every building and the Trunk, Gems and how to earn them, prices by tier, which are animated, the alien skins, and how buying and equipping work.
 sidebar:
   order: 2
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A skin changes how a building looks and nothing else. Skins are bought with money and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Deals and Skins tabs, and the House's has Info and Skins. The Deals tab sells a few Epic and Legendary skins for any building each day at a discount (see [Skin deals](../../quests/#skin-deals)). Every other building's menu has Info and Skins tabs.
+A skin changes how a building looks and nothing else. Skins are bought with [Gems](#gems) and put on in the building's own menu, on its Skins tab. The Market Stand's menu has Deals and Skins tabs, and the House's has Info and Skins. The Deals tab sells a few Epic and Legendary skins for any building each day at a discount (see [Skin deals](../../quests/#skin-deals)). Every other building's menu has Info and Skins tabs.
 
 Every Skins tab has an All | Owned | Not owned switch under its tabs. All lists every skin, Owned only the ones you have bought or wear (a building's original look always counts), and Not owned only the ones still for sale. A menu says so in one line when nothing matches. The choice is remembered on your device and shared by every Skins tab.
 
+## Gems
+
+Gems are the currency for skins. Money never buys a skin directly (it can buy Gems), and Gems never buy anything else.
+
+| Source | Gems |
+| --- | --- |
+| [Cave](../../world/cave/#biome-chests) biome chest | 40 to 200 by biome, <Fact path="cave.chestGemsTotal" /> for all <Fact path="cave.chests" /> |
+| Quest [Bonus Reward](../../quests/#bonus-reward) | <Fact path="market.gems.questBonus" /> for every <Fact path="market.gems.questBonusStamps" /> quest stamps, with no end |
+| UFO [space chest](../../farming/crops/#the-space-chest) | <Fact path="market.gems.alienChest" /> per chest |
+| Forest [chest](../../world/forest/#chest) | <Fact path="market.gems.forestChest" /> per chest, with its other finds |
+
+- You can also buy Gems with money at the top of the Market Stand's Deals tab, at $1,000 per Gem, using a stepper with +1, +10 and Max buttons and a Purchase button that asks you to confirm.
+- Gems are whole numbers and have no use other than buying skins.
+- The balance belongs to the farm.
+
 ## Tiers
 
-| Tier | Price | Animated |
-| --- | --- | --- |
-| Common | 5 times the building's cost, at least $1,250 | No |
-| Rare | 12.5 times the cost, at least $2,500 | Paw Prints |
-| Epic | 25 times the cost, at least $5,000 | Always |
-| Legendary | 50 times the cost, at least $7,500 | Always |
+| Tier | Animated |
+| --- | --- |
+| Common | No |
+| Rare | Paw Prints |
+| Epic | Always |
+| Legendary | Always |
 
-- Prices are rounded to the nearest $500 below $10,000, to $1,000 below $100,000 and to $5,000 above that.
-- The Luxury House is priced from its upgraded cost.
-- Gold Leaf is a flat <Fact path="market.goldLeafPrice" as="money" />.
-
-## Prices by building
+## Prices
 
 <DataTable name="skin-prices" />
+
+- Every skin of a tier costs the same, whatever the building.
+- Gold Leaf costs the Legendary price.
+- Original looks are free.
+- Market Stand [daily deals](../../quests/#skin-deals) sell Epic and Legendary skins at <Fact path="market.dealDiscountPercent" />% off.
 
 ## Common skins
 
@@ -44,7 +60,7 @@ Every building except the Greenhouse and the Beehive comes in <Fact path="market
 
 ## Alien skins
 
-Five alien skins, all Epic or Legendary, come only from the UFO's [space chest](../../farming/crops/#the-space-chest), never from the Market Stand, Cave chests or quests.
+Five alien skins, all Epic or Legendary, are bought with Gems from the start, like any other skin, and no UFO visit is needed (see [Nighttime UFO visits](../../farming/crops/#nighttime-ufo-visits) for the UFO).
 
 | Tier | Skins |
 | --- | --- |
@@ -53,14 +69,13 @@ Five alien skins, all Epic or Legendary, come only from the UFO's [space chest](
 
 - Every building that takes skins has them, except the Beehive, and so does the Trunk.
 - All five are animated and glow at night.
-- Crop Circle and Martian Moss are Rare alien skins the chest does not give. Farms that have them keep them.
-- A building's Skins tab shows an alien skin only once you own it.
+- Crop Circle and Martian Moss are Rare alien skins that are not for sale. Farms that have them keep them.
+- Alien skins use the Alien skins prices above and are never part of the Market Stand's daily deals.
 
 ## Buying and equipping
 
 - A skin can be bought only while a building of that kind stands on the farm.
-- Skins can also be won: each [Cave](../../world/cave/#biome-chests) biome's chest and each quest [Bonus Reward](../../quests/#bonus-reward) gives a Random Skin.
-- Alien skins are never sold. They come only from the UFO's [space chest](#alien-skins).
+- A skin costs Gems, and the price comes out of your balance when you buy it. With too few Gems the skin stays unbought.
 - A skin is bought once for each kind of building. Every building of that kind can then wear it, one skin at a time.
 - Tapping a skin opens a preview with the four seasons, Day and Night, and a swipe to the next skin. After buying, a skin can be equipped at once or later. Equipping puts it on that one building.
 - A building keeps its skin when it is moved or upgraded.
@@ -70,29 +85,29 @@ Five alien skins, all Epic or Legendary, come only from the UFO's [space chest](
 
 ## The Trunk
 
-The Trunk (see [Decorations](../../decorations/)) has its own menu with Info and Skins tabs, and 35 skins for sale: the <Fact path="market.basicColours" /> colours, Paw Prints, ten Epic and eight Legendary skins, priced like the Pet House's. It also has the [alien skins](#alien-skins). Its lid opens in the skin's colours and stays open while its menu is up.
+The Trunk (see [Decorations](../../decorations/)) has its own menu with Info and Skins tabs, and 35 skins for sale: the <Fact path="market.basicColours" /> colours, Paw Prints, ten Epic and eight Legendary skins, priced like a building's. It also has the [alien skins](#alien-skins). Its lid opens in the skin's colours and stays open while its menu is up.
 
 
 ## The Bookshelf
 
-The Bookshelf (an [indoor decoration](../../decorations/#indoor-decorations)) has its own menu with Info and Skins tabs, like the Trunk, and three Common skins at the Common price: Potted Fern, Candle and Ivy, and Globe and Clock. Its default look has a lamp and a framed picture on top.
+The Bookshelf (an [indoor decoration](../../decorations/#indoor-decorations)) has its own menu with Info and Skins tabs, like the Trunk, and three Common skins at the small decoration Common price: Potted Fern, Candle and Ivy, and Globe and Clock. Its default look has a lamp and a framed picture on top.
 
 ## The Side Table
 
-The Side Table (an [indoor decoration](../../decorations/#indoor-decorations)) has the same kind of menu, and three Common skins at the Common price: Row of Books, Three Drawers, and Grained Drawers. Its default look has one drawer, a cubby and two books.
+The Side Table (an [indoor decoration](../../decorations/#indoor-decorations)) has the same kind of menu, and three Common skins at the small decoration Common price: Row of Books, Three Drawers, and Grained Drawers. Its default look has one drawer, a cubby and two books.
 
 ## The Beehive
 
-The [Beehive](../beehive/) has its own six skins instead of the shared set, each at its tier's lowest price.
+The [Beehive](../beehive/) has its own six skins instead of the shared set, priced as small decorations.
 
-| Skin | Tier | Price | Look |
-| --- | --- | --- | --- |
-| Painted White | Common | $1,250.00 | White box, sage-green roof |
-| Verdigris Copper | Rare | $2,500.00 | Copper box, verdigris roof |
-| Cherry Blossom | Epic | $5,000.00 | Pink roof, rosewood box, drifting petals |
-| Ember Glow | Legendary | $7,500.00 | Charred wood, orange seams, orange bees |
-| Frost Crystal | Legendary | $7,500.00 | Ice roof, slate wood, cyan seams, cyan bees |
-| Eridium Glow | Legendary | $7,500.00 | Violet wood, pink seams, pink bees |
+| Skin | Tier | Look |
+| --- | --- | --- |
+| Painted White | Common | White box, sage-green roof |
+| Verdigris Copper | Rare | Copper box, verdigris roof |
+| Cherry Blossom | Epic | Pink roof, rosewood box, drifting petals |
+| Ember Glow | Legendary | Charred wood, orange seams, orange bees |
+| Frost Crystal | Legendary | Ice roof, slate wood, cyan seams, cyan bees |
+| Eridium Glow | Legendary | Violet wood, pink seams, pink bees |
 
 - Each skin's entrance glows at night in the skin's own colour.
 - Legendary skins glow at night: their seams light up and a halo shines around the hive.
@@ -100,11 +115,11 @@ The [Beehive](../beehive/) has its own six skins instead of the shared set, each
 
 ## The Lantern
 
-The Lantern's colours are its skins: Candle yellow free, then Common, Rare, Epic and Legendary colours. See [Lantern skins](../../decorations/#lantern-skins).
+The Lantern's colours are its skins: Candle yellow free, then Common, Rare, Epic and Legendary colours, priced as small decorations. See [Lantern skins](../../decorations/#lantern-skins).
 
 ## Sprinklers
 
-Sprinklers have their own skins, bought once for every sprinkler of every size: Original free, then Common, Rare, Epic and Legendary skins. See [Sprinkler skins](../../farming/fertilizer-and-sprinklers/#sprinkler-skins).
+Sprinklers have their own skins, bought once for every sprinkler of every size: Original free, then Common, Rare, Epic and Legendary skins, priced as small decorations. See [Sprinkler skins](../../farming/fertilizer-and-sprinklers/#sprinkler-skins).
 
 ## Related pages
 

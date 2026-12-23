@@ -33,8 +33,9 @@ The number of farmland tiles you can have at once rises with your level. You sta
 
 | Level reached | Tiles added |
 | --- | --- |
-| <Fact path="terrain.farmlandFirstUnlockLevel" /> to <Fact path="terrain.farmlandDoubleToLevel" /> | Twice the level (level 8 adds 16) |
-| <Fact path="terrain.farmlandSingleFromLevel" /> to <Fact path="world.maxLevel" /> | The level (level 25 adds 25) |
+| <Fact path="terrain.farmlandFirstUnlockLevel" /> to <Fact path="terrain.farmlandFlatThroughLevel" /> | 4 |
+| <Fact path="terrain.farmlandPlusTwoFromLevel" /> to <Fact path="terrain.farmlandPlusTwoToLevel" /> | The level plus 2 (level 8 adds 10) |
+| <Fact path="terrain.farmlandHalvedFromLevel" /> to <Fact path="world.maxLevel" /> | Half the level less 5, rounded down (level 25 adds 10) |
 
 The total for every level is in the [level table](../../levels/#level-table). At the limit, more farmland is refused. Erasing farmland or covering it with water frees room.
 
@@ -47,7 +48,7 @@ Crops grow on both watered and dry farmland, all the way to ripe. Watering makes
 - Planting on dry farmland is allowed. Watering the tile later speeds the crop up from its current progress.
 - An unripe crop on dry farmland shows its time left at the dry speed plus "Needs water" when tapped, in the Destroy prompt, and in the Tractor menu.
 - Hand-watered farmland stays watered until its crop is harvested. After the harvest the tile is dry again.
-- Rain and snow never water farmland.
+- [Rain](../../world/weather/#rain) falling from drifting clouds waters the farmland tiles it lands on, the same as hand watering: dry soil and crops already planted on it stay watered until harvested. Winter snow never waters farmland.
 - A [Sprinkler](../fertilizer-and-sprinklers/) keeps the farmland in its reach watered every day, whether or not it is spraying.
 - Farmland watered by several sources grows at the same watered speed.
 - Fertilizer, a Scarecrow and a Greenhouse multiply both watered and dry growth speeds (see [Growth](../growth/)).

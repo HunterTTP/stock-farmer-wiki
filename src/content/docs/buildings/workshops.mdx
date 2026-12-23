@@ -38,11 +38,12 @@ Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fa
 
 ## Queues
 
-- Every recipe makes one item per queue slot and costs only its ingredients, time and Coal (no money).
-- The Stone Oven starts with <Fact path="buildings.stoneOven.queueStartingSlots" /> queue slots (up to <Fact path="buildings.stoneOven.queueMaxSlots" />); other workshops start with <Fact path="buildings.grainMachine.queueStartingSlots" /> slots (up to <Fact path="buildings.grainMachine.queueMaxSlots" />).
-- Queuing a recipe takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). Canceling a queued run refunds all of its ingredients.
-- Work carries on while the game is closed, for the whole time away, until the output tray is full or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
-- Finished goods wait in the output tray until collected.
+- Every recipe makes one item and costs only its ingredients, time and Coal (no money).
+- The Stone Oven starts with <Fact path="buildings.stoneOven.queueStartingSlots" /> queue slots and other workshops start with <Fact path="buildings.grainMachine.queueStartingSlots" />, up to <Fact path="buildings.stoneOven.queueMaxSlots" /> slots on every workshop.
+- Queuing the same recipe again stacks onto the last slot and finishes one item at a time; queuing a different recipe starts a new slot. A full queue still accepts more of its last item.
+- Queuing a recipe takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). Canceling a queued slot refunds all of its ingredients.
+- Work carries on while the game is closed, for the whole time away, until the queue empties or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
+- Finished goods wait in the output tray until collected and do not take up queue slots.
 - A workshop's first recipe is open as soon as the workshop is. Each other recipe opens at its own level.
 
 ## Collecting

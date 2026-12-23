@@ -98,7 +98,7 @@
         "name" : "Stones"
       }
     ],
-    "name" : "Medium Sprinkler",
+    "name" : "Sprinkler Lvl 2",
     "sellValue" : 200,
     "width" : 1
   },
@@ -448,7 +448,7 @@
         "name" : "Stones"
       }
     ],
-    "name" : "Small Sprinkler",
+    "name" : "Sprinkler",
     "sellValue" : 80,
     "width" : 1
   },
@@ -474,7 +474,7 @@
         "name" : "Stones"
       }
     ],
-    "name" : "Large Sprinkler",
+    "name" : "Sprinkler Lvl 3",
     "sellValue" : 400,
     "width" : 1
   },
@@ -942,44 +942,8 @@
     "materials" : [
 
     ],
-    "name" : "Retro PC",
+    "name" : "Stock Trading PC",
     "sellValue" : 400,
-    "width" : 1
-  },
-  {
-    "availableFromLevel" : 1,
-    "cost" : 1000,
-    "height" : 1,
-    "icon" : {
-      "height" : 35,
-      "src" : "sprites/decorations/upgradedPC.png",
-      "width" : 44
-    },
-    "id" : "upgradedPC",
-    "looks" : 1,
-    "materials" : [
-
-    ],
-    "name" : "Upgraded PC",
-    "sellValue" : 800,
-    "width" : 1
-  },
-  {
-    "availableFromLevel" : 1,
-    "cost" : 2000,
-    "height" : 1,
-    "icon" : {
-      "height" : 34,
-      "src" : "sprites/decorations/modernPC.png",
-      "width" : 40
-    },
-    "id" : "modernPC",
-    "looks" : 1,
-    "materials" : [
-
-    ],
-    "name" : "Modern PC",
-    "sellValue" : 1600,
     "width" : 1
   },
   {
@@ -1200,8 +1164,8 @@
   },
   {
     "availableFromLevel" : 18,
-    "cost" : 400,
-    "height" : 2,
+    "cost" : 0,
+    "height" : 1,
     "icon" : {
       "height" : 16,
       "src" : "sprites/decorations/feedTrough.png",
@@ -1210,10 +1174,17 @@
     "id" : "feedTrough",
     "looks" : 2,
     "materials" : [
-
+      {
+        "count" : 2,
+        "name" : "Planks"
+      },
+      {
+        "count" : 10,
+        "name" : "Carrot"
+      }
     ],
     "name" : "Feed Trough",
-    "sellValue" : 320,
+    "sellValue" : 1,
     "width" : 2
   },
   {
@@ -1254,8 +1225,8 @@
   },
   {
     "availableFromLevel" : 18,
-    "cost" : 450,
-    "height" : 2,
+    "cost" : 0,
+    "height" : 1,
     "icon" : {
       "height" : 16,
       "src" : "sprites/decorations/waterTrough.png",
@@ -1264,10 +1235,17 @@
     "id" : "waterTrough",
     "looks" : 2,
     "materials" : [
-
+      {
+        "count" : 2,
+        "name" : "Planks"
+      },
+      {
+        "count" : 1,
+        "name" : "Raw Copper"
+      }
     ],
     "name" : "Water Trough",
-    "sellValue" : 360,
+    "sellValue" : 1,
     "width" : 2
   },
   {

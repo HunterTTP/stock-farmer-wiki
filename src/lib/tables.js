@@ -186,13 +186,19 @@ export const tables = {
   },
   'skin-prices': {
     rows: () => data.market.skinPrices,
-    icon: (r) => r.icon,
     columns: [
-      ['Building', (r) => r.buildingName],
-      ['Common', (r) => money(r.basic)],
-      ['Rare', (r) => money(r.rare)],
-      ['Epic', (r) => money(r.epic)],
-      ['Legendary', (r) => money(r.legendary)],
+      ['Skins for', (r) => r.group],
+      ['Common (Gems)', (r) => count(r.common)],
+      ['Rare (Gems)', (r) => count(r.rare)],
+      ['Epic (Gems)', (r) => count(r.epic)],
+      ['Legendary (Gems)', (r) => count(r.legendary)],
+    ],
+  },
+  caveChestGems: {
+    rows: () => data.cave.zones,
+    columns: [
+      ['Biome', (r) => r.name],
+      ['Chest pays (Gems)', (r) => count(r.chestGems)],
     ],
   },
   paths: {
@@ -238,7 +244,7 @@ export const tables = {
       ['Biome', (r) => r.name],
       ['Room', (r) => `${r.roomSize}×${r.roomSize} tiles`],
       ['Liquid', (r) => (r.liquid ? `${r.liquid}: ${r.layout.charAt(0).toLowerCase()}${r.layout.slice(1)}` : 'None')],
-      ['Big veins', (r) => list(r.veinOres, ' or ')],
+      ['Ore veins', (r) => list(r.veinOres)],
     ],
   },
   caveHealth: {
@@ -249,7 +255,7 @@ export const tables = {
       ['Small rock', (r) => count(r.smallHealth)],
       ['Medium rock', (r) => count(r.mediumHealth)],
       ['Big rock', (r) => count(r.bigHealth)],
-      ['Big veins', (r) => count(r.veinHealth)],
+      ['Ore veins', (r) => count(r.veinHealth)],
     ],
   },
   caveRooms: {
@@ -264,17 +270,12 @@ export const tables = {
       ['Big', (r) => r.big],
     ],
   },
-  caveOreChances: {
-    rows: () => data.cave.oreChances,
+  cavePlannedVeins: {
+    rows: () => data.cave.plannedVeins,
     columns: [
       ['Level', (r) => count(r.level)],
       ['Biome', (r) => r.biome],
-      ['Coal', (r) => r.coal],
-      ['Raw Copper', (r) => r.copper],
-      ['Raw Iron', (r) => r.iron],
-      ['Raw Gold', (r) => r.gold],
-      ['Diamond', (r) => r.diamond],
-      ['Eridium', (r) => r.eridium],
+      ['Veins', (r) => r.veins.join(', ')],
     ],
   },
   caveRocks: {

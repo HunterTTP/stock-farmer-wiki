@@ -19,7 +19,7 @@ It unlocks at level <Fact path="quests.marketStandLevel" />.
 
 ## Skin deals
 
-- Each day the Deals tab offers <Fact path="market.dailyDeals" /> random Epic or Legendary [skins](../buildings/skins/) at <Fact path="market.dealDiscountPercent" />% off. Each row shows the full price struck through and the sale price.
+- Each day the Deals tab offers <Fact path="market.dailyDeals" /> random Epic or Legendary [skins](../buildings/skins/) at <Fact path="market.dealDiscountPercent" />% off, paid in [Gems](../buildings/skins/#gems). Each row shows the full price struck through and the sale price.
 - Deals are only skins you don't own yet, for buildings you have unlocked and have on the farm. With fewer left, fewer show, and with none the tab says to come back tomorrow.
 - The picks change with each new day on the farm and stay the same until then, even if you close the game.
 - Buying one asks first, then unlocks the skin for every building of its kind, with the usual celebration. A bought deal stays listed as owned until the next day.
@@ -104,7 +104,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - Each item it asks for has its own row: its picture, its name and a button with the count, such as 4/11.
 - Tap an item's picture or name to show, under its name, one short line on how to get it, in the words its [Progress](../progress/) entry uses. Tap it again to hide it.
 - A fish, butterfly or colored firefly adds your chance of one turning up, for your level and Fishing Rod now, such as "Each new fish has a 1 in 61 chance of being one." The chance counts the boost an open quest gives, so a fish the quest still needs often reads "a 4 in 5 chance". A Cave fish says it comes 1 a day on each level of its biome, and an ore names the Cave biome where it is mined.
-- Eggs, milk, wool, fur, mud, logs, stones, pet rows and the Cave chest row have no Progress entry, so tapping them does nothing. Honey and Honeycomb show the [Beehive](../buildings/beehive/)'s line.
+- Eggs, milk, wool, fur, mud, logs, stones and pet rows have no Progress entry, so tapping them does nothing. Cave Clear, Fish and Rescue rows show no second line of helper text; tapping any Cave row (including Clear) or the i button shows its how-to bullets (including which building a Rescue needs). Honey and Honeycomb show the [Beehive](../buildings/beehive/)'s line.
 - A fish row shows that species' own picture, with no ring. Its rarity shows in the color of its name, with no rarity tag after it, so a long name such as Longnose Gar shows in full.
 - The card's footer shows the XP it pays, a round i button that shows or hides the how-to line for every item on the card at once (it turns blue while any is shown), and a round pin button to track the quest.
 
@@ -119,7 +119,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 
 ### Quest tracker
 
-- Every quest is tracked as soon as it is posted, including each new quest posted in a slot. Tracked quests show under the Level display on one small card, always compact, with thin lines between quests.
+- Every quest is tracked as soon as it is posted, including each new quest posted in a slot. Tracked quests show under the Level display on one small card, always compact, laid out in a compact grid of up to 3 columns (1 column for one tracked item, 2 for two, 3 for three or more) in the top-right, on the same dark frosted glass as the Level display.
 - Each item a tracked quest needs has one row with just its sprite and a count such as 6/9. Once it is ready to turn in, a green ✓ replaces the count. There are no titles, names or progress bars. A fish shows its own species' picture, with no ring.
 - An item you have turned in drops off the tracker, and a quest with nothing left to turn in leaves it.
 - The Cave quest is one tracker entry: its Stone and ore rows, then its Clear, Fish and Rescue rows (the biome chest, the Cave fish or the lost animal, with 0/1 until done).
@@ -160,24 +160,22 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 
 ### Cave quests
 
-Once the Cave category opens in the first season (or right away from season 2 on), the **Cave** card lists the season's Stone and ore quests first, followed by Clear, Fish and Rescue rows for the [Cave](../world/cave/). Those Cave rows work through the <Fact path="quests.questBoard.caveBiomes" /> biomes in dig order, one biome per season, from Earth to Space.
+Once the Cave category opens in the first season (or right away from season 2 on), the **Cave** card lists the season's Stone and ore quests first, followed by Clear, Fish and Rescue rows for the [Cave](../world/cave/). Those Cave rows work through the <Fact path="quests.questBoard.caveBiomes" /> biomes in dig order, one biome per season, from Earth to Eridium.
 
 <DataTable name="caveQuests" />
 
 - **Clear**: open that biome's chest.
 - **Fish**: hand in 1 unnamed [Cave fish](../gathering/fish/#cave-fish) of that biome from Storage. Your lowest-rated unnamed fish of that species is taken first, and a named fish is never taken.
 - **Rescue**: send that biome's [lost animal](../world/cave/#lost-animals) to the farm. A rescue quest posts once the Clear and Fish rows have reached that biome and your level is high enough to buy the animal's building, at most one rescue per season. Each lost animal appears in the Cave once its rescue quest is on the board.
-- Rows name the biome and never a level number.
+- Rows use short titles naming the biome, fish or animal with no level number or second helper line; all helper details appear in the bullets when tapping a row or the i button.
 - Anything already done (the biome's chest opened, its lost animal sent, or its Cave fish in Storage) shows ready to turn in at once, one biome per season.
 - Clear and Fish move to the next biome at the start of a new season once both are turned in. An unfinished biome carries into the next season.
-- Clear, Fish and Rescue rows never block the season from turning.
-- The Cave card is one quest. Its Stone and ore rows and its Clear, Fish and Rescue rows share one count, one XP reward, one pin and one tracker entry.
-- Turning in a Clear, Fish or Rescue row ticks it. The card completes once its Stone and ore rows are all turned in, and pays in one go: the ore quest's XP plus a normal-size quest's XP for each Cave row ticked on it (no money), with 1 Bonus Reward stamp for each. Its +XP shows that total.
-- A Cave row not yet ticked moves to the next Cave card, so it never holds up the card.
-- Once the season's Stone and ore quests are all done, the Cave rows left are the card on their own. It completes once every row is ticked.
+- Clear, Fish and Rescue rows are required to finish the Cave card and to end the season, like every other seasonal card.
+- The Cave card is one unified quest. Its Stone and ore rows and its Clear, Fish and Rescue rows share one count, one XP reward, one pin and one tracker entry.
+- Turning in a row ticks it, and turning in all Stone and ore rows alone does not finish the card while a Cave row is still open. The card completes only once every row on it is turned in, paying one unified XP reward (no money) with 1 Bonus Reward stamp.
 - The count beside Cave is the season's Cave quests. Clear, Fish and Rescue rows never add to it.
-- A row ticked but not yet paid when the season turns is paid by the next Cave card.
-- Once Space's Clear and Fish and all <Fact path="quests.questBoard.caveBiomes" /> rescues are paid, those rows leave the Cave card and only the season's Stone and ore quests stay.
+- A rescue unlocked by a mid-season level-up waits until the next season if Cave's season count is already finished.
+- Once Eridium's Clear and Fish and all <Fact path="quests.questBoard.caveBiomes" /> rescues are paid, those rows leave the Cave card and Cave quests continue to level 40 asking for Stone/ore and Cave fish turn-ins (gated to Cave biomes you have reached).
 
 ### Environment quests
 
@@ -263,7 +261,8 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 ### Bonus Reward
 
 - Under the quests, a purple tracker counts completed quests toward the next Bonus Reward, such as 3/10 Quests Completed.
-- Each Bonus Reward is a Rare, Epic or Legendary skin you don't own yet for something already on your farm: a building you have placed or the Trunk. Once none of those are left, it can be any building or Trunk skin you don't own. The card board shows up to 8 different skin styles, picked evenly from all the styles you don't own, each on a random building or the Trunk that doesn't have it yet (Paw Prints on another building is the same style), so Paw Prints, the only Rare style, is one style among many. It avoids the building and the skin style of the last Bonus Reward you won; when too few cards are left to do that, it offers any of them. With fewer than 8 styles left it shows one card for each, and a single style left is offered on every building that can still get it. The tracker shows complete once you own every one of those.
+- Each Bonus Reward pays <Fact path="market.gems.questBonus" /> [Gems](../buildings/skins/#gems), once for every <Fact path="market.gems.questBonusStamps" /> quest stamps.
+- Bonus Rewards have no end: the tracker starts a new count after each one.
 - A Bonus Reward earned by a season's last quest can be claimed under the season's end, before you tap Start.
 
 ### Next quest

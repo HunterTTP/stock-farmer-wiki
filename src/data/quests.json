@@ -91,23 +91,23 @@
         "id" : "ice"
       },
       {
-        "animal" : "Pig",
+        "animal" : "Cow",
         "animalIcon" : {
-          "height" : 16,
-          "src" : "sprites/animals/pig.png",
-          "width" : 27
+          "height" : 27,
+          "src" : "sprites/animals/cow.png",
+          "width" : 45
         },
-        "biome" : "Eridium",
-        "building" : "Pig Barn",
-        "buildingUnlockLevel" : 17,
-        "fish" : "Violet Ray",
+        "biome" : "Space",
+        "building" : "Luxury Barn",
+        "buildingUnlockLevel" : 19,
+        "fish" : "Abyss Gulper",
         "fishIcon" : {
-          "height" : 25,
-          "src" : "sprites/fish/violetray.png",
-          "width" : 32
+          "height" : 18,
+          "src" : "sprites/fish/abyssgulper.png",
+          "width" : 29
         },
-        "fishRarity" : "Epic",
-        "id" : "eridium"
+        "fishRarity" : "Legendary",
+        "id" : "space"
       },
       {
         "animal" : "Donkey",
@@ -186,23 +186,23 @@
         "id" : "circuit"
       },
       {
-        "animal" : "Cow",
+        "animal" : "Pig",
         "animalIcon" : {
-          "height" : 27,
-          "src" : "sprites/animals/cow.png",
-          "width" : 45
+          "height" : 16,
+          "src" : "sprites/animals/pig.png",
+          "width" : 27
         },
-        "biome" : "Space",
-        "building" : "Luxury Barn",
-        "buildingUnlockLevel" : 19,
-        "fish" : "Abyss Gulper",
+        "biome" : "Eridium",
+        "building" : "Pig Barn",
+        "buildingUnlockLevel" : 17,
+        "fish" : "Violet Ray",
         "fishIcon" : {
-          "height" : 18,
-          "src" : "sprites/fish/abyssgulper.png",
-          "width" : 29
+          "height" : 25,
+          "src" : "sprites/fish/violetray.png",
+          "width" : 32
         },
-        "fishRarity" : "Legendary",
-        "id" : "space"
+        "fishRarity" : "Epic",
+        "id" : "eridium"
       }
     ],
     "caveSection" : "Cave",

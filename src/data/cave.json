@@ -1,8 +1,7 @@
 {
-  "allSkinsOwnedGold" : 5000,
   "biomes" : 10,
+  "chestGemsTotal" : 1040,
   "chests" : 10,
-  "commonChancePercent" : 10,
   "cooldownHours" : 2,
   "cooldownSeconds" : 7200,
   "damage" : [
@@ -84,16 +83,16 @@
       "id" : "ice"
     },
     {
-      "animal" : "Pig",
-      "biome" : "Eridium",
-      "home" : "Pig Barn",
-      "homeID" : "pigBarn",
+      "animal" : "Cow",
+      "biome" : "Space",
+      "home" : "Luxury Barn",
+      "homeID" : "barn2",
       "icon" : {
-        "height" : 16,
-        "src" : "sprites/animals/pig.png",
-        "width" : 27
+        "height" : 27,
+        "src" : "sprites/animals/cow.png",
+        "width" : 45
       },
-      "id" : "eridium"
+      "id" : "space"
     },
     {
       "animal" : "Donkey",
@@ -144,522 +143,437 @@
       "id" : "circuit"
     },
     {
-      "animal" : "Cow",
-      "biome" : "Space",
-      "home" : "Luxury Barn",
-      "homeID" : "barn2",
+      "animal" : "Pig",
+      "biome" : "Eridium",
+      "home" : "Pig Barn",
+      "homeID" : "pigBarn",
       "icon" : {
-        "height" : 27,
-        "src" : "sprites/animals/cow.png",
-        "width" : 45
+        "height" : 16,
+        "src" : "sprites/animals/pig.png",
+        "width" : 27
       },
-      "id" : "space"
-    }
-  ],
-  "oreChances" : [
-    {
-      "biome" : "Earth",
-      "coal" : "45%",
-      "copper" : "45%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "2%",
-      "iron" : "6%",
-      "level" : 1
-    },
-    {
-      "biome" : "Earth",
-      "coal" : "43.6%",
-      "copper" : "42%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "2.2%",
-      "iron" : "10.2%",
-      "level" : 2
-    },
-    {
-      "biome" : "Earth",
-      "coal" : "42.2%",
-      "copper" : "39%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "2.4%",
-      "iron" : "14.4%",
-      "level" : 3
-    },
-    {
-      "biome" : "Earth",
-      "coal" : "40.8%",
-      "copper" : "36%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "2.6%",
-      "iron" : "18.6%",
-      "level" : 4
-    },
-    {
-      "biome" : "Earth",
-      "coal" : "39.4%",
-      "copper" : "33%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "2.8%",
-      "iron" : "22.8%",
-      "level" : 5
-    },
-    {
-      "biome" : "Water",
-      "coal" : "38%",
-      "copper" : "30%",
-      "diamond" : "1%",
-      "eridium" : "1%",
-      "gold" : "3%",
-      "iron" : "27%",
-      "level" : 6
-    },
-    {
-      "biome" : "Water",
-      "coal" : "37.2%",
-      "copper" : "28.6%",
-      "diamond" : "1.2%",
-      "eridium" : "1%",
-      "gold" : "3.4%",
-      "iron" : "28.6%",
-      "level" : 7
-    },
-    {
-      "biome" : "Water",
-      "coal" : "36.4%",
-      "copper" : "27.2%",
-      "diamond" : "1.4%",
-      "eridium" : "1%",
-      "gold" : "3.8%",
-      "iron" : "30.2%",
-      "level" : 8
-    },
-    {
-      "biome" : "Water",
-      "coal" : "35.6%",
-      "copper" : "25.8%",
-      "diamond" : "1.6%",
-      "eridium" : "1%",
-      "gold" : "4.2%",
-      "iron" : "31.8%",
-      "level" : 9
-    },
-    {
-      "biome" : "Water",
-      "coal" : "34.8%",
-      "copper" : "24.4%",
-      "diamond" : "1.8%",
-      "eridium" : "1%",
-      "gold" : "4.6%",
-      "iron" : "33.4%",
-      "level" : 10
-    },
-    {
-      "biome" : "Slime",
-      "coal" : "34%",
-      "copper" : "23%",
-      "diamond" : "2%",
-      "eridium" : "1%",
-      "gold" : "5%",
-      "iron" : "35%",
-      "level" : 11
-    },
-    {
-      "biome" : "Slime",
-      "coal" : "33.6%",
-      "copper" : "22.4%",
-      "diamond" : "2.2%",
-      "eridium" : "1.2%",
-      "gold" : "6%",
-      "iron" : "34.6%",
-      "level" : 12
-    },
-    {
-      "biome" : "Slime",
-      "coal" : "33.2%",
-      "copper" : "21.8%",
-      "diamond" : "2.4%",
-      "eridium" : "1.4%",
-      "gold" : "7%",
-      "iron" : "34.2%",
-      "level" : 13
-    },
-    {
-      "biome" : "Slime",
-      "coal" : "32.8%",
-      "copper" : "21.2%",
-      "diamond" : "2.6%",
-      "eridium" : "1.6%",
-      "gold" : "8%",
-      "iron" : "33.8%",
-      "level" : 14
-    },
-    {
-      "biome" : "Slime",
-      "coal" : "32.4%",
-      "copper" : "20.6%",
-      "diamond" : "2.8%",
-      "eridium" : "1.8%",
-      "gold" : "9%",
-      "iron" : "33.4%",
-      "level" : 15
-    },
-    {
-      "biome" : "Ice",
-      "coal" : "32%",
-      "copper" : "20%",
-      "diamond" : "3%",
-      "eridium" : "2%",
-      "gold" : "10%",
-      "iron" : "33%",
-      "level" : 16
-    },
-    {
-      "biome" : "Ice",
-      "coal" : "31.6%",
-      "copper" : "19.6%",
-      "diamond" : "3.4%",
-      "eridium" : "2.2%",
-      "gold" : "10.8%",
-      "iron" : "32.4%",
-      "level" : 17
-    },
-    {
-      "biome" : "Ice",
-      "coal" : "31.2%",
-      "copper" : "19.2%",
-      "diamond" : "3.8%",
-      "eridium" : "2.4%",
-      "gold" : "11.6%",
-      "iron" : "31.8%",
-      "level" : 18
-    },
-    {
-      "biome" : "Ice",
-      "coal" : "30.8%",
-      "copper" : "18.8%",
-      "diamond" : "4.2%",
-      "eridium" : "2.6%",
-      "gold" : "12.4%",
-      "iron" : "31.2%",
-      "level" : 19
-    },
-    {
-      "biome" : "Ice",
-      "coal" : "30.4%",
-      "copper" : "18.4%",
-      "diamond" : "4.6%",
-      "eridium" : "2.8%",
-      "gold" : "13.2%",
-      "iron" : "30.6%",
-      "level" : 20
-    },
-    {
-      "biome" : "Eridium",
-      "coal" : "30%",
-      "copper" : "18%",
-      "diamond" : "5%",
-      "eridium" : "3%",
-      "gold" : "14%",
-      "iron" : "30%",
-      "level" : 21
-    },
-    {
-      "biome" : "Eridium",
-      "coal" : "29.8%",
-      "copper" : "17.6%",
-      "diamond" : "5.4%",
-      "eridium" : "3.2%",
-      "gold" : "14.6%",
-      "iron" : "29.4%",
-      "level" : 22
-    },
-    {
-      "biome" : "Eridium",
-      "coal" : "29.6%",
-      "copper" : "17.2%",
-      "diamond" : "5.8%",
-      "eridium" : "3.4%",
-      "gold" : "15.2%",
-      "iron" : "28.8%",
-      "level" : 23
-    },
-    {
-      "biome" : "Eridium",
-      "coal" : "29.4%",
-      "copper" : "16.8%",
-      "diamond" : "6.2%",
-      "eridium" : "3.6%",
-      "gold" : "15.8%",
-      "iron" : "28.2%",
-      "level" : 24
-    },
-    {
-      "biome" : "Eridium",
-      "coal" : "29.2%",
-      "copper" : "16.4%",
-      "diamond" : "6.6%",
-      "eridium" : "3.8%",
-      "gold" : "16.4%",
-      "iron" : "27.6%",
-      "level" : 25
-    },
-    {
-      "biome" : "Radioactive",
-      "coal" : "29%",
-      "copper" : "16%",
-      "diamond" : "7%",
-      "eridium" : "4%",
-      "gold" : "17%",
-      "iron" : "27%",
-      "level" : 26
-    },
-    {
-      "biome" : "Radioactive",
-      "coal" : "28.8%",
-      "copper" : "15.8%",
-      "diamond" : "7.4%",
-      "eridium" : "4.2%",
-      "gold" : "17.4%",
-      "iron" : "26.4%",
-      "level" : 27
-    },
-    {
-      "biome" : "Radioactive",
-      "coal" : "28.6%",
-      "copper" : "15.6%",
-      "diamond" : "7.8%",
-      "eridium" : "4.4%",
-      "gold" : "17.8%",
-      "iron" : "25.8%",
-      "level" : 28
-    },
-    {
-      "biome" : "Radioactive",
-      "coal" : "28.4%",
-      "copper" : "15.4%",
-      "diamond" : "8.2%",
-      "eridium" : "4.6%",
-      "gold" : "18.2%",
-      "iron" : "25.2%",
-      "level" : 29
-    },
-    {
-      "biome" : "Radioactive",
-      "coal" : "28.2%",
-      "copper" : "15.2%",
-      "diamond" : "8.6%",
-      "eridium" : "4.8%",
-      "gold" : "18.6%",
-      "iron" : "24.6%",
-      "level" : 30
-    },
-    {
-      "biome" : "Lava",
-      "coal" : "28%",
-      "copper" : "15%",
-      "diamond" : "9%",
-      "eridium" : "5%",
-      "gold" : "19%",
-      "iron" : "24%",
-      "level" : 31
-    },
-    {
-      "biome" : "Lava",
-      "coal" : "27.8%",
-      "copper" : "14.8%",
-      "diamond" : "9.2%",
-      "eridium" : "5.4%",
-      "gold" : "19.2%",
-      "iron" : "23.6%",
-      "level" : 32
-    },
-    {
-      "biome" : "Lava",
-      "coal" : "27.6%",
-      "copper" : "14.6%",
-      "diamond" : "9.4%",
-      "eridium" : "5.8%",
-      "gold" : "19.4%",
-      "iron" : "23.2%",
-      "level" : 33
-    },
-    {
-      "biome" : "Lava",
-      "coal" : "27.4%",
-      "copper" : "14.4%",
-      "diamond" : "9.6%",
-      "eridium" : "6.2%",
-      "gold" : "19.6%",
-      "iron" : "22.8%",
-      "level" : 34
-    },
-    {
-      "biome" : "Lava",
-      "coal" : "27.2%",
-      "copper" : "14.2%",
-      "diamond" : "9.8%",
-      "eridium" : "6.6%",
-      "gold" : "19.8%",
-      "iron" : "22.4%",
-      "level" : 35
-    },
-    {
-      "biome" : "Prism",
-      "coal" : "27%",
-      "copper" : "14%",
-      "diamond" : "10%",
-      "eridium" : "7%",
-      "gold" : "20%",
-      "iron" : "22%",
-      "level" : 36
-    },
-    {
-      "biome" : "Prism",
-      "coal" : "26.8%",
-      "copper" : "13.8%",
-      "diamond" : "10.4%",
-      "eridium" : "7.4%",
-      "gold" : "20%",
-      "iron" : "21.6%",
-      "level" : 37
-    },
-    {
-      "biome" : "Prism",
-      "coal" : "26.6%",
-      "copper" : "13.6%",
-      "diamond" : "10.8%",
-      "eridium" : "7.8%",
-      "gold" : "20%",
-      "iron" : "21.2%",
-      "level" : 38
-    },
-    {
-      "biome" : "Prism",
-      "coal" : "26.4%",
-      "copper" : "13.4%",
-      "diamond" : "11.2%",
-      "eridium" : "8.2%",
-      "gold" : "20%",
-      "iron" : "20.8%",
-      "level" : 39
-    },
-    {
-      "biome" : "Prism",
-      "coal" : "26.2%",
-      "copper" : "13.2%",
-      "diamond" : "11.6%",
-      "eridium" : "8.6%",
-      "gold" : "20%",
-      "iron" : "20.4%",
-      "level" : 40
-    },
-    {
-      "biome" : "Circuit",
-      "coal" : "26%",
-      "copper" : "13%",
-      "diamond" : "12%",
-      "eridium" : "9%",
-      "gold" : "20%",
-      "iron" : "20%",
-      "level" : 41
-    },
-    {
-      "biome" : "Circuit",
-      "coal" : "25.8%",
-      "copper" : "12.8%",
-      "diamond" : "12.4%",
-      "eridium" : "9.4%",
-      "gold" : "20%",
-      "iron" : "19.6%",
-      "level" : 42
-    },
-    {
-      "biome" : "Circuit",
-      "coal" : "25.6%",
-      "copper" : "12.6%",
-      "diamond" : "12.8%",
-      "eridium" : "9.8%",
-      "gold" : "20%",
-      "iron" : "19.2%",
-      "level" : 43
-    },
-    {
-      "biome" : "Circuit",
-      "coal" : "25.4%",
-      "copper" : "12.4%",
-      "diamond" : "13.2%",
-      "eridium" : "10.2%",
-      "gold" : "20%",
-      "iron" : "18.8%",
-      "level" : 44
-    },
-    {
-      "biome" : "Circuit",
-      "coal" : "25.2%",
-      "copper" : "12.2%",
-      "diamond" : "13.6%",
-      "eridium" : "10.6%",
-      "gold" : "20%",
-      "iron" : "18.4%",
-      "level" : 45
-    },
-    {
-      "biome" : "Space",
-      "coal" : "25%",
-      "copper" : "12%",
-      "diamond" : "14%",
-      "eridium" : "11%",
-      "gold" : "20%",
-      "iron" : "18%",
-      "level" : 46
-    },
-    {
-      "biome" : "Space",
-      "coal" : "24.8%",
-      "copper" : "11.8%",
-      "diamond" : "14.2%",
-      "eridium" : "11.5%",
-      "gold" : "20%",
-      "iron" : "17.8%",
-      "level" : 47
-    },
-    {
-      "biome" : "Space",
-      "coal" : "24.5%",
-      "copper" : "11.5%",
-      "diamond" : "14.5%",
-      "eridium" : "12%",
-      "gold" : "20%",
-      "iron" : "17.5%",
-      "level" : 48
-    },
-    {
-      "biome" : "Space",
-      "coal" : "24.3%",
-      "copper" : "11.3%",
-      "diamond" : "14.8%",
-      "eridium" : "12.5%",
-      "gold" : "20%",
-      "iron" : "17.3%",
-      "level" : 49
-    },
-    {
-      "biome" : "Space",
-      "coal" : "24%",
-      "copper" : "11%",
-      "diamond" : "15%",
-      "eridium" : "13%",
-      "gold" : "20%",
-      "iron" : "17%",
-      "level" : 50
+      "id" : "eridium"
     }
   ],
   "oreDropMax" : 5,
   "oreDropMin" : 3,
+  "plannedVeins" : [
+    {
+      "biome" : "Earth",
+      "level" : 1,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Earth",
+      "level" : 2,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Earth",
+      "level" : 3,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Earth",
+      "level" : 4,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Earth",
+      "level" : 5,
+      "veins" : [
+        "Coal",
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Water",
+      "level" : 6,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Water",
+      "level" : 7,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Water",
+      "level" : 8,
+      "veins" : [
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Water",
+      "level" : 9,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Water",
+      "level" : 10,
+      "veins" : [
+        "Coal",
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Slime",
+      "level" : 11,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Slime",
+      "level" : 12,
+      "veins" : [
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Slime",
+      "level" : 13,
+      "veins" : [
+        "Coal",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Slime",
+      "level" : 14,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Slime",
+      "level" : 15,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Ice",
+      "level" : 16,
+      "veins" : [
+        "Coal",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Ice",
+      "level" : 17,
+      "veins" : [
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Ice",
+      "level" : 18,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Ice",
+      "level" : 19,
+      "veins" : [
+        "Raw Iron",
+        "Raw Copper"
+      ]
+    },
+    {
+      "biome" : "Ice",
+      "level" : 20,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Space",
+      "level" : 21,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Space",
+      "level" : 22,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Space",
+      "level" : 23,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Space",
+      "level" : 24,
+      "veins" : [
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Space",
+      "level" : 25,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Radioactive",
+      "level" : 26,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Radioactive",
+      "level" : 27,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Radioactive",
+      "level" : 28,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Radioactive",
+      "level" : 29,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Radioactive",
+      "level" : 30,
+      "veins" : [
+        "Coal",
+        "Raw Copper",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Lava",
+      "level" : 31,
+      "veins" : [
+        "Coal",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Lava",
+      "level" : 32,
+      "veins" : [
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Lava",
+      "level" : 33,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Lava",
+      "level" : 34,
+      "veins" : [
+        "Coal",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Lava",
+      "level" : 35,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold",
+        "Coal"
+      ]
+    },
+    {
+      "biome" : "Prism",
+      "level" : 36,
+      "veins" : [
+        "Coal",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Prism",
+      "level" : 37,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Prism",
+      "level" : 38,
+      "veins" : [
+        "Coal",
+        "Raw Iron",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Prism",
+      "level" : 39,
+      "veins" : [
+        "Raw Iron",
+        "Coal"
+      ]
+    },
+    {
+      "biome" : "Prism",
+      "level" : 40,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Circuit",
+      "level" : 41,
+      "veins" : [
+        "Raw Iron",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Circuit",
+      "level" : 42,
+      "veins" : [
+        "Coal",
+        "Raw Gold"
+      ]
+    },
+    {
+      "biome" : "Circuit",
+      "level" : 43,
+      "veins" : [
+        "Coal",
+        "Raw Copper",
+        "Raw Iron"
+      ]
+    },
+    {
+      "biome" : "Circuit",
+      "level" : 44,
+      "veins" : [
+        "Raw Gold",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Circuit",
+      "level" : 45,
+      "veins" : [
+        "Raw Copper",
+        "Raw Gold",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Eridium",
+      "level" : 46,
+      "veins" : [
+        "Coal",
+        "Eridium"
+      ]
+    },
+    {
+      "biome" : "Eridium",
+      "level" : 47,
+      "veins" : [
+        "Raw Gold",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Eridium",
+      "level" : 48,
+      "veins" : [
+        "Raw Iron",
+        "Raw Copper",
+        "Eridium"
+      ]
+    },
+    {
+      "biome" : "Eridium",
+      "level" : 49,
+      "veins" : [
+        "Eridium",
+        "Diamond"
+      ]
+    },
+    {
+      "biome" : "Eridium",
+      "level" : 50,
+      "veins" : [
+        "Raw Gold",
+        "Diamond",
+        "Eridium"
+      ]
+    }
+  ],
   "rocks" : [
     {
       "drop" : "1 to 3 Stone",
@@ -677,19 +591,14 @@
       "name" : "Big rock"
     },
     {
-      "drop" : "1 to 3 of its ore (Coal included)",
-      "id" : "smallVein",
-      "name" : "Small vein (Earth)"
-    },
-    {
       "drop" : "3 to 5 of its ore (Coal included)",
       "id" : "vein",
-      "name" : "Big vein"
+      "name" : "Ore vein"
     },
     {
       "drop" : "1 to 3 of its gem",
       "id" : "gemVein",
-      "name" : "Big Diamond or Eridium vein"
+      "name" : "Diamond or Eridium vein"
     }
   ],
   "rooms" : [
@@ -700,7 +609,7 @@
       ],
       "id" : "11",
       "medium" : "8%",
-      "plainMax" : 35,
+      "plainMax" : 34,
       "plainMin" : 33,
       "roomSize" : 11,
       "small" : "90%",
@@ -713,7 +622,7 @@
       ],
       "id" : "13",
       "medium" : "19%",
-      "plainMax" : 39,
+      "plainMax" : 38,
       "plainMin" : 37,
       "roomSize" : 13,
       "small" : "75%",
@@ -724,39 +633,20 @@
       "biomes" : [
         "Slime",
         "Ice",
-        "Eridium",
+        "Space",
         "Radioactive",
         "Lava",
         "Prism",
         "Circuit",
-        "Space"
+        "Eridium"
       ],
       "id" : "15",
       "medium" : "28%",
-      "plainMax" : 43,
+      "plainMax" : 42,
       "plainMin" : 41,
       "roomSize" : 15,
       "small" : "62%",
       "things" : 44
-    }
-  ],
-  "skinBoardSize" : 8,
-  "smallVeinDropMax" : 3,
-  "smallVeinDropMin" : 1,
-  "smallVeins" : [
-    {
-      "biome" : "Earth",
-      "coal" : 1,
-      "copper" : 4,
-      "id" : "earth-1-3",
-      "levels" : "1 to 3"
-    },
-    {
-      "biome" : "Earth",
-      "coal" : 0,
-      "copper" : 4,
-      "id" : "earth-4-5",
-      "levels" : "4 to 5"
     }
   ],
   "veinOres" : [
@@ -791,17 +681,18 @@
       "name" : "Diamond"
     },
     {
-      "biome" : "Space",
+      "biome" : "Eridium",
       "firstLevel" : 46,
       "id" : "eridium",
       "name" : "Eridium"
     }
   ],
   "veinsMax" : 3,
-  "veinsMin" : 1,
+  "veinsMin" : 2,
   "zones" : [
     {
       "bigHealth" : 15,
+      "chestGems" : 40,
       "first" : 1,
       "healthPercent" : 100,
       "id" : "earth",
@@ -820,6 +711,7 @@
     },
     {
       "bigHealth" : 19,
+      "chestGems" : 50,
       "first" : 6,
       "healthPercent" : 125,
       "id" : "water",
@@ -839,6 +731,7 @@
     },
     {
       "bigHealth" : 23,
+      "chestGems" : 60,
       "first" : 11,
       "healthPercent" : 150,
       "id" : "slime",
@@ -858,6 +751,7 @@
     },
     {
       "bigHealth" : 26,
+      "chestGems" : 75,
       "first" : 16,
       "healthPercent" : 175,
       "id" : "ice",
@@ -878,14 +772,15 @@
     },
     {
       "bigHealth" : 30,
+      "chestGems" : 90,
       "first" : 21,
       "healthPercent" : 200,
-      "id" : "eridium",
+      "id" : "space",
       "last" : 25,
-      "layout" : "A fall, then a river down the room",
-      "liquid" : "Glowing water",
+      "layout" : "A fall and big pools",
+      "liquid" : "Void",
       "mediumHealth" : 20,
-      "name" : "Eridium",
+      "name" : "Space",
       "roomSize" : 15,
       "smallHealth" : 10,
       "veinHealth" : 20,
@@ -898,6 +793,7 @@
     },
     {
       "bigHealth" : 34,
+      "chestGems" : 105,
       "first" : 26,
       "healthPercent" : 225,
       "id" : "radioactive",
@@ -918,6 +814,7 @@
     },
     {
       "bigHealth" : 38,
+      "chestGems" : 120,
       "first" : 31,
       "healthPercent" : 250,
       "id" : "lava",
@@ -938,6 +835,7 @@
     },
     {
       "bigHealth" : 41,
+      "chestGems" : 140,
       "first" : 36,
       "healthPercent" : 275,
       "id" : "prism",
@@ -959,6 +857,7 @@
     },
     {
       "bigHealth" : 45,
+      "chestGems" : 160,
       "first" : 41,
       "healthPercent" : 300,
       "id" : "circuit",
@@ -980,14 +879,15 @@
     },
     {
       "bigHealth" : 49,
+      "chestGems" : 200,
       "first" : 46,
       "healthPercent" : 325,
-      "id" : "space",
+      "id" : "eridium",
       "last" : 50,
-      "layout" : "A fall and big pools",
-      "liquid" : "Void",
+      "layout" : "A fall, then a river down the room",
+      "liquid" : "Glowing water",
       "mediumHealth" : 33,
-      "name" : "Space",
+      "name" : "Eridium",
       "roomSize" : 15,
       "smallHealth" : 16,
       "veinHealth" : 33,

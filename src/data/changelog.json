@@ -1,5 +1,78 @@
 [
   {
+    "tag": "beta-2026.12.22-2",
+    "date": "2026-12-22",
+    "title": null,
+    "sections": [
+      {
+        "name": "New",
+        "lines": [
+          "The Retro, Upgraded and Modern PCs are now one Stock Trading PC. Place it once and upgrade it from its Stock Market menu: Level 2 holds 6 stocks and Level 3 holds 10, with the new look. PCs you already own keep their level.",
+          "Workshop queues now stack: queueing the same item again adds to one slot with a count (×N), and a different item in between starts a new slot. A stack finishes one item at a time, and a full queue still takes more of the last item. Every workshop now has 6 slots (the Stone Oven starts with 3, the others with 2) shown in one fixed row, with the slots line and the card icon removed.",
+          "You can now buy Gems with money at the top of the Market Stand's Deals tab: $1,000 per Gem, with a stepper and quick +1, +10 and Max buttons, and a green Purchase button that asks you to confirm.",
+          "On Fall nights, visiting critters (owls, raccoons, possums and crows) have a 20% chance to appear as glowing frosty-blue ghosts. Tap one to follow, pet or shoo it as usual.",
+          "Gems, a cyan crystal currency shown beside your money, now pay for skins. Each Cave biome chest pays 40 to 200 Gems (1,040 in all), every 10 quest stamps pay a 100 Gem Bonus Reward with no end, the UFO's space chest pays 200 and the Forest chest adds 5.",
+          "Feed Troughs and Water Troughs can now be upgraded individually from Level 1 to Level 3 (holding 10, 20 and 40 feeds) right from their menu, indoors or outdoors, with no player level gate. A single Watering Can charge always fills a Water Trough to its full capacity at every level, and a Feed Trough still takes 1 Wheat per missing feed."
+        ]
+      },
+      {
+        "name": "Changes",
+        "lines": [
+          "The animal menu's \"Next\" produce and growing bar and countdown timer are now blue instead of gold (ready items stay green).",
+          "The Quest Board no longer shows in the Build list or Build toolbar once it is on your farm, and returns there if you ever have none placed.",
+          "In Cave Biomes, a level you have cleared now shows small icons under its number for the ores that grow there.",
+          "Cave biome banners now show just the biome's name (\"Earth\", \"Water\" and so on) without \"Caves\".",
+          "Workshops that make more than one kind of item (Stone Oven, Grain Machine, DIY Table) now show category chips above the recipe list (All, Food, Ore, Materials, Decor) with counts, and tapping one filters the list. Workshops with a single kind show no chips.",
+          "The workshop Production Queue card is quieter: the top-right status pill now only appears when the workshop is out of Coal, and the \"Crafting now\" line under the active item name is gone.",
+          "The workshop Production Queue card is cleaner: the building icon and the \"Tap a queued batch to cancel\" caption are gone (tapping a queued batch still cancels it and refunds 100% of its inputs).",
+          "Cave biome banners now show every time you cross into a biome, not only on the first visit.",
+          "Item cards show the price at the bottom left and how many are placed out of the limit at the bottom right, even at the limit, instead of Limit Reached. Crops, Terrain, Build and Decorate list rows add the same count after the price, like Free · 244/244.",
+          "Cave biome title icons: Water, Slime, Space, Radioactive, Prism and Eridium now show new minimal icons (waves, slime drip, ringed planet, hazard trefoil, light prism, crystal cluster) on the welcome banner and album cover.",
+          "Removed the redundant top-right Gems pill from menu headers and skin previews, since Gems stay visible in the top-left HUD.",
+          "The top HUD now sits 5 points lower with 12 points above the Options chip. The top-left level, money and Gems panel matches the 2-row Quest Tracker's height, the dollar sign and Gem symbols share one centered column, and the Quest Tracker appears right away alongside it during season banners.",
+          "Rain from clouds now saturates the farmland tiles it falls on, exactly like hand watering: dry soil and crops already planted on it stay watered until harvested. Snow does not water.",
+          "Long Feed and Water Troughs on the farm now take up 2 tiles by 1 (1 by 2 when turned) instead of 2 by 2, so animals line up right beside them and the tiles around them stay free. Turning one keeps its bottom-left tile in place, and Square troughs stay 2 by 2.",
+          "The Build list now opens sorted by Level (low to high) by default instead of Count; the Sort button reads \"Sort\" on Level and highlights in green when switched to another sort.",
+          "Chest rewards that pay Gems are cleaner: the Cave and UFO chest cards say Chest Reward and show the Gems once, the UFO card reads UFO Chest in mint, and a grey ? beside Gems (also on the Quest Bonus card) tells you Gems buy skins. The Forest chest drops its extra banner and adds a Gems row to the Storage tally instead.",
+          "Skins now cost Gems instead of money, by tier: 25, 50, 100 and 200 for buildings and the Trunk, 15, 30, 60 and 120 for the Lantern, Sprinkler, Bookshelf, Side Table and Beehive, and 125 or 250 for alien skins, which are for sale from the start. Market Stand deals are 50% off in Gems. Cave chests and Bonus Rewards no longer give a random skin, and every skin you own stays yours.",
+          "The Space Caves and the Eridium Caves have traded places: Space is now Levels 21 to 25 and Eridium Levels 46 to 50, each bringing its look, songs, fish, chest and lost animal. Animals you already rescued stay rescued.",
+          "Feed Trough and Water Trough moved from Decorate to Build under Farm & Home (still placeable inside animal homes as well as outdoors) and now default to the Long wide style with Square selectable as a Style option, like the Silo. Pet Food Bowl and Pet Water Bowl stay in Decorate under Stone.",
+          "Small Sprinkler is now simply Sprinkler, with its upgrades shown as Levels 1 to 3 instead of Small, Medium and Large (same ranges, costs and Level 3 unlock).",
+          "List menus (Seeds, Tools, Terrain, Build, Decorate and Storage) now give category pills the full width on row 1, place a search bar and a Sort button side by side on row 2, and remove the search box from the sort sheet. The button reads \"Sort\" on the default sort and switches to the active sort's name in green when changed.",
+          "The Cave's biome chests are now the same size as the Forest chest, and an opened one fades away instead of staying in the room.",
+          "Animals now only eat or drink from Feed Troughs and Water Troughs within 10 tiles (outdoor or inside their own home) and only once standing right next to a side of the trough, lingering briefly before resuming their walk; rain and night still send them straight indoors.",
+          "Finished-item floating icons above all 7 recipe machines now sit just above each machine's visible top, matching the Beehive's snug gap instead of floating in empty space above the sprite.",
+          "Harvest and storage tally cards now clear the second-row Options button and Quest Tracker, match the top HUD's frosted glass, and always show item names in both Store and Sell modes.",
+          "Wild pond fish now run on staggered natural spawn and despawn cycles (8 to 20 minutes for newly dug water) with no empty-pond speed-up, so catching fish never forces an early respawn.",
+          "Animals now stand closer with their face over the trough rim when eating or drinking outdoors and indoors, and Square troughs hold up to 1 animal per side (4 total, centered on top/bottom and lifted slightly on the sides).",
+          "Cave quests now unify Mining and Cave rows into one completion and reward, shorten row titles with details on tap, gate season end, and continue to Level 40 with ore and rotating Cave fish turn-ins."
+        ]
+      },
+      {
+        "name": "Balance",
+        "lines": [
+          "Feed Trough and Water Trough now unlock at Level 5 alongside the Chicken Coop and appear right after it (before Beehive) in the Build list and Build toolbar.",
+          "Farmland now unlocks more slowly: Levels 2 and 3 add 4 tiles each, Levels 4 to 20 add the level plus 2 (250 tiles total at Level 20), and Levels 21 to 40 add half the level less 5, rounded down, reaching 500 tiles at Level 40. Farmland you have already placed stays, and you place more once your level's limit catches up. Level XP and quest sizes are unchanged.",
+          "Every Cave level now has 2 or 3 veins of set ores, the same ores every day, though they can trade spots at midnight. Eridium ore is now found only in the Eridium Caves.",
+          "The Earth Caves no longer have small Copper and Coal Veins, only full-size ones."
+        ]
+      },
+      {
+        "name": "Fixes",
+        "lines": [
+          "Fixed trees, crops and buildings switching to the new season's colors before the season-change sweep crossed over them.",
+          "Fixed vertical alignment in menu headers so the Storage title centers with the backpack, capacity bar, and building icons.",
+          "Fixed a graphics glitch that could turn clouds, pumpkins or other sprites into scrambled pixel noise until the app was restarted.",
+          "Fixed a cloud and water texture rendering glitch on ponds and skies.",
+          "Decorations with changeable orientation or arrangement variants (such as Hay Manger Horizontal and Vertical, Park Bench facing directions, Decorative Chest open and closed, Hanging Manger and Wood Pile) now combine into a single Storage stack instead of splitting apart, while fixed colors (like Pet Food Bowls and Crates) stay separate. Legacy saves merge split stacks automatically, and every stored item name now reads naturally with no colons or duplicated labels.",
+          "Building, moving or demolishing an animal home over a filled-in pond no longer adopts, carries off or removes the pond's ducks: they stay in the water.",
+          "Tapping a Cave critter (or Lost Animal) or a farm butterfly, firefly or bee now highlights it, opens its compact menu, and centers and tracks it with the camera like farm animals, while letting you pan away freely at any time without getting stuck (fixed across Farm, Forest, Cave and building rooms).",
+          "Fixed pinch zoom and pan in the Cave, Forest and building interiors so lifting one finger at the end of a pinch no longer snaps the camera toward the remaining finger."
+        ]
+      }
+    ]
+  },
+  {
     "tag": "beta-2026.12.21-1",
     "date": "2026-12-21",
     "title": null,

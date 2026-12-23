@@ -171,13 +171,13 @@
     ],
     "name" : "Stone Oven",
     "purpose" : "Smelts ore, bakes bread and cooks preserves",
-    "queueMaxSlots" : 13,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
       375,
       900,
       1800
     ],
-    "queueStartingSlots" : 10,
+    "queueStartingSlots" : 3,
     "recipes" : [
       "Copper Bar",
       "Iron Bar",
@@ -272,13 +272,14 @@
     ],
     "name" : "Grain Machine",
     "purpose" : "Mills flour, presses juice, makes compost",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      625,
-      1500,
-      3000
+      500,
+      1125,
+      2125,
+      3500
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Flour",
       "Fertilizer",
@@ -622,13 +623,14 @@
     ],
     "name" : "Woodwork Bench",
     "purpose" : "Saws logs into planks and furniture",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      1875,
-      4500,
-      9000
+      1500,
+      3375,
+      6375,
+      10500
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Planks",
       "Furniture"
@@ -671,13 +673,14 @@
     ],
     "name" : "Tailor Table",
     "purpose" : "Spins wool, rabbit fur and cotton into cloth",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      2000,
-      4800,
-      9600
+      1600,
+      3600,
+      6800,
+      11200
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Wool Cloth",
       "Fur Cloth",
@@ -722,13 +725,14 @@
     ],
     "name" : "DIY Crafting Table",
     "purpose" : "Makes bricks, pots and pickles",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      2125,
-      5100,
-      10200
+      1700,
+      3825,
+      7225,
+      11900
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Bricks",
       "Bricks",
@@ -818,13 +822,14 @@
     ],
     "name" : "Dairy",
     "purpose" : "Turns milk and goat milk into cheese",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      2375,
-      5700,
-      11400
+      1900,
+      4275,
+      8075,
+      13300
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Cheese",
       "Goat Cheese"
@@ -867,13 +872,14 @@
     ],
     "name" : "Cheese Cellar",
     "purpose" : "Ages cheese into pricier aged cheese",
-    "queueMaxSlots" : 7,
+    "queueMaxSlots" : 6,
     "queueSlotCosts" : [
-      2500,
-      6000,
-      12000
+      2000,
+      4500,
+      8500,
+      14000
     ],
-    "queueStartingSlots" : 4,
+    "queueStartingSlots" : 2,
     "recipes" : [
       "Aged Cheese"
     ],

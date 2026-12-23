@@ -1,6 +1,6 @@
 ---
 title: Cave
-description: The Cave's biomes and rooms, mining its rocks and big ore veins, the secret rock and the steps down, fishing its streams, its lost animals, the biome chests and their Random Skins, and the wait between biomes.
+description: The Cave's biomes and rooms, mining its rocks and ore veins, the secret rock and the steps down, fishing its streams, its lost animals, the biome chests and their Gems, and the wait between biomes.
 sidebar:
   order: 6
 ---
@@ -8,15 +8,15 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The Cave is a mine under the farm, reached through the cave entrance in the map's top-right corner. It has <Fact path="cave.levels" /> levels in <Fact path="cave.biomes" /> biomes of <Fact path="cave.levelsEach" /> levels each. Every level is a room of rocks and ore veins to break with the Pickaxe. One of them is the secret rock: breaking it opens the way to the next level, and on a biome's last level it unlocks and opens the biome's chest with a Random Skin. The next biome opens <Fact path="cave.cooldownHours" /> real hours after its chest is opened. Every reached level refills at each farm midnight, with a fresh mix of ores, and the midnight wave rolls through the room you stand in. Each biome has a Cave fish of its own in its streams and a lost animal to send to the farm.
+The Cave is a mine under the farm, reached through the cave entrance in the map's top-right corner. It has <Fact path="cave.levels" /> levels in <Fact path="cave.biomes" /> biomes of <Fact path="cave.levelsEach" /> levels each. Every level is a room of rocks and ore veins to break with the Pickaxe. One of them is the secret rock: breaking it opens the way to the next level, and on a biome's last level it unlocks and opens the biome's chest with a Random Skin. The next biome opens <Fact path="cave.cooldownHours" /> real hours after its chest is opened. Every reached level refills at each farm midnight, and the midnight wave rolls through the room you stand in. Each biome has a Cave fish of its own in its streams and a lost animal to send to the farm.
 
 ## Biomes
 
-Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, with its own look and liquid. Levels are numbered straight through the biomes: Earth is levels 1 to 5, Water 6 to 10, and so on up to <Fact path="cave.levels" />.
+Every <Fact path="cave.levelsEach" /> levels the Cave changes to a new biome, with its own look and liquid. Levels are numbered straight through the biomes: Earth is levels 1 to 5, Water 6 to 10, and so on to Eridium, levels <Fact path="cave.zones.eridium.first" /> to <Fact path="cave.zones.eridium.last" />.
 
 <DataTable name="caveZones" />
 
-The Big veins column lists the ores that make up at least <Fact path="cave.commonChancePercent" />% of a biome's big veins on its first level. Every level can hold every ore, with the odds shown under [Ore in big veins](#ore-in-big-veins).
+The Ore veins column lists every ore a biome holds. Which level has which is under [Ore veins by level](#ore-veins-by-level).
 
 - Earth's liquid is mud, in streams, pools and falls.
 - A biome's liquid pours from a fall in the back wall and runs as a river to another wall. Some rivers widen into one big pool, and a few rooms have big pools instead. Small bridges cross it.
@@ -40,20 +40,18 @@ The Big veins column lists the ores that make up at least <Fact path="cave.commo
 
 <DataTable name="caveRooms" />
 
-- Each level has <Fact path="cave.veinsMin" /> to <Fact path="cave.veinsMax" /> big veins, with equal chances, counted among its rocks and veins. The rest start as plain rocks, small, medium or big by the room's shares.
-- In Earth, some of each level's small plain rocks become small ore veins (keeping their place, size and small-rock health, and never replacing the secret rock): Earth levels 1 to 3 have <Fact path="cave.smallVeins.earth-1-3.copper" /> small Copper Veins and <Fact path="cave.smallVeins.earth-1-3.coal" /> small Coal Vein; Earth levels 4 and 5 have <Fact path="cave.smallVeins.earth-4-5.copper" /> small Copper Veins. Water and deeper biomes have no small veins.
+- Each level has <Fact path="cave.veinsMin" /> or <Fact path="cave.veinsMax" /> ore veins, the same number and the same ores in every game, counted among its rocks and veins. The rest are plain rocks, small, medium or big by the room's shares.
 - Rocks stand on open floor, never on liquid or a bridge, or right in front of the middle of a wall, where the doors are. On a biome's fifth level the middle of the room is kept clear for the chest.
-- A big vein is larger and darker than a farm vein. Which ore it holds is rolled from its level's odds (see [Ore in big veins](#ore-in-big-veins)), and rolls again at each midnight. Rocks and veins never move: only the ore inside a vein changes.
-- Iron, Gold, Diamond and Eridium come only from the Cave. A level's veins can hold any of them once it is deep enough for the ore to show up in a real share of its veins: Iron from <Fact path="cave.veinOres.iron.biome" /> (level <Fact path="cave.veinOres.iron.firstLevel" />), Gold from <Fact path="cave.veinOres.gold.biome" /> (level <Fact path="cave.veinOres.gold.firstLevel" />), Diamond from <Fact path="cave.veinOres.diamond.biome" /> (level <Fact path="cave.veinOres.diamond.firstLevel" />) and Eridium from <Fact path="cave.veinOres.eridium.biome" /> (level <Fact path="cave.veinOres.eridium.firstLevel" />), at <Fact path="cave.commonChancePercent" />% or more of a biome's first level. They can turn up in a few veins earlier.
+- A Cave vein is larger and darker than a farm vein. A level's veins can trade ores with each other at each midnight, but its set of ores never changes. Rocks and veins never move.
+- Iron, Gold, Diamond and Eridium come only from the Cave: Iron from <Fact path="cave.veinOres.iron.biome" /> (level <Fact path="cave.veinOres.iron.firstLevel" />), Gold from <Fact path="cave.veinOres.gold.biome" /> (level <Fact path="cave.veinOres.gold.firstLevel" />), Diamond from <Fact path="cave.veinOres.diamond.biome" /> (level <Fact path="cave.veinOres.diamond.firstLevel" />) and Eridium from <Fact path="cave.veinOres.eridium.biome" /> (level <Fact path="cave.veinOres.eridium.firstLevel" />). Eridium veins are found in no other biome.
 
-### Ore in big veins
+### Ore veins by level
 
-Every Cave level can roll every ore. Each big vein picks its ore from the level's odds below. Coal and Raw Copper are most common near the top, and Raw Iron, Raw Gold, Diamond and Eridium get more likely the deeper you go. Levels between rows blend smoothly from one row to the next, and each row adds up to 100%.
+Each level always has the ore veins listed here, in every game and on every day.
 
-<DataTable name="caveOreChances" />
+<DataTable name="cavePlannedVeins" />
 
-- The mix rolls again at each farm midnight, so a vein that held Coal today may hold Gold tomorrow. Small veins in Earth keep their ore.
-- A big vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, except a Diamond or Eridium vein, which gives <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" />. Plain rocks give 1 to 3 Stone whatever their size (see [Drops](#drops)).
+- A vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, except a Diamond or Eridium vein, which gives <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" />. Plain rocks give 1 to 3 Stone whatever their size (see [Drops](#drops)).
 
 ## Mining
 
@@ -62,7 +60,7 @@ With the Pickaxe in hand, a tap on a rock or vein is one swing, and there is no 
 - Every rock and vein has health, and its counter shows the health mined out of its full health, such as 10/33.
 - A swing takes off health equal to your Pickaxe's level (1 to 4), the same as on the farm (see [Mining](../../gathering/mining/#breaking-a-rock)).
 - Health is kept for every rock. A rock you leave half mined is still half mined when you come back.
-- Each broken rock or vein counts as one use of the Pickaxe toward its next level (see [Tools](../../tools/#tool-levels)). Plain Cave rocks don't count in Progress's Terrain collection, while breaking a Cave ore vein (big or small) counts for its ore's vein entry.
+- Each broken rock or vein counts as one use of the Pickaxe toward its next level (see [Tools](../../tools/#tool-levels)). Plain Cave rocks don't count in Progress's Terrain collection, while breaking a Cave ore vein counts for its ore's vein entry.
 
 <DataTable name="caveDamage" />
 
@@ -72,9 +70,8 @@ Earth's rocks and veins have the same health as the same rock or vein on the far
 
 <DataTable name="caveHealth" />
 
-- Every big vein in a biome has the same health as a medium rock, whatever its ore (in Earth, <Fact path="cave.zones.earth.veinHealth" />, the same as a full ore vein on the farm).
-- A small vein has the health of the small rock it replaces.
-- The swings a rock takes are its health divided by the Pickaxe's level, rounded up (at least 2 swings from full health). For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /> health and a Space small rock has <Fact path="cave.zones.space.smallHealth" />.
+- Every ore vein in a biome has the same health as a medium rock, whatever its ore (in Earth, <Fact path="cave.zones.earth.veinHealth" />, the same as a full ore vein on the farm).
+- The swings a rock takes are its health divided by the Pickaxe's level, rounded up (at least 2 swings from full health). For example, an Earth small rock has <Fact path="cave.zones.earth.smallHealth" /> health and an Eridium small rock has <Fact path="cave.zones.eridium.smallHealth" />.
 
 ### Drops
 
@@ -83,18 +80,18 @@ Earth's rocks and veins have the same health as the same rock or vein on the far
 - Nothing drops until a rock breaks.
 - What a rock gives follows the Pickaxe's [Store or Sell](../../storage-and-selling/#store-or-sell) setting, as on the farm: on Store it goes into Storage, and on Sell each piece sells at its Storage price, with no room needed. The extra stones a Pickaxe level gives on the farm don't apply in the Cave.
 - A plain rock gives <Fact path="cave.rocks.small.drop" /> whatever its size, with equal chances. Small, Medium and Big rocks differ only in health and look, unlike on the farm.
-- A big vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, Coal included, except a Diamond or Eridium vein, which gives <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" />. A small vein in Earth gives <Fact path="cave.smallVeinDropMin" /> to <Fact path="cave.smallVeinDropMax" /> (Copper or Coal), with equal chances.
+- An ore vein gives <Fact path="cave.oreDropMin" /> to <Fact path="cave.oreDropMax" /> of its ore, Coal included, except a Diamond or Eridium vein, which gives <Fact path="cave.gemVeinDropMin" /> to <Fact path="cave.gemVeinDropMax" />.
 - On Store, if what a rock gives doesn't fit in Storage, the rock stays at 1 health and "Storage is full" shows with Make room, which opens the farm's usual Storage list, where you can sell or trash items. Close it to go back to the Cave. The rock breaks on the next swing once there is room.
 
 ## Midnight refill
 
 Every reached level refills at each farm midnight, for every player. You no longer need to finish the last biome first.
 
-- At each midnight, every reached level gets its plain rocks and ore veins back and loses any half mined damage. Which ore each big vein holds, and what every rock gives, roll again for the new day. Rocks and veins keep their places, sizes and health, and the secret rock and the lost animal stay where they were.
+- At each midnight, every reached level gets its plain rocks and ore veins back and loses any half mined damage. What every rock and vein gives rolls again for the new day, and a level's veins can trade ores with each other. Rocks and veins keep their places, sizes and health, and the secret rock and the lost animal stay where they were.
 - If you are standing in a Cave room at midnight, the midnight wave rolls through the room as it does on the farm, and the rocks and veins come back as it passes them. A rock you hit before the wave reaches it pops back in at once. The wave glows in the biome's own lantern and wall colours, as a thinner ring than the farm's so all of it fits in the room, and once it has left the room the "Day N has begun!" card shows as it does on the farm.
 - Both a played midnight and a midnight slept through refill every reached level.
 - Closing the game passes no midnight, so time away leaves Cave rocks as they were.
-- Steps to levels already reached stay open, and opened chests stay open. Only the furthest reached level keeps a found secret rock revealed across a refill.
+- Steps to levels already reached stay open, and opened chests stay gone. Only the furthest reached level keeps a found secret rock revealed across a refill.
 - Lost animals and Cave fish follow their own rules, and the <Fact path="cave.cooldownHours" />-hour chest cooldown runs on real time.
 
 ## Fishing
@@ -119,20 +116,20 @@ Each biome has one lost animal, appearing in the Cave once its rescue quest post
 
 ## The secret rock
 
-- One rock or big vein on every level is the secret rock, picked at random for each level. Nothing marks it.
+- One rock or ore vein on every level is the secret rock, picked at random for each level. Nothing marks it.
 - On a biome's first four levels, breaking it opens the stone steps to the next level in the middle of the top wall.
-- On a biome's fifth level, the biome's chest stands closed in the middle of the room from the start (tapping it says to find the switch to unlock it). Breaking the secret rock unlocks and opens the chest straight away, and on every biome before <Fact path="cave.zones.space.name" /> it also opens the stone steps to the next biome in the middle of the top wall.
+- On a biome's fifth level, the biome's chest stands closed in the middle of the room from the start (tapping it says to find the switch to unlock it). Breaking the secret rock unlocks and opens the chest straight away, and on every biome before <Fact path="cave.zones.eridium.name" /> it also opens the stone steps to the next biome in the middle of the top wall.
 - On the first four levels, when it breaks, a "Switch found!" ribbon sweeps across the room with a short jingle. It shows only once, when the rock breaks. With Reduce Motion on, the ribbon just fades in and out.
 - You can keep mining a level after its secret rock is found.
 
 ## Biome chests
 
-Each biome has one chest, <Fact path="cave.chests" /> in all, standing closed in the middle of its fifth level until you break the secret rock to unlock and open it. It opens once. Each biome's chest is a Trunk in a look of its own with a glow to match (Earth's is the plain Trunk with an amber glow); it is only a look, and opens the same whether or not you own that Trunk skin.
+Each biome has one chest, <Fact path="cave.chests" /> in all, standing closed in the middle of its fifth level until you break the secret rock to unlock and open it. It opens once: after you take the prize, the open chest fades away, the way the Forest chest does, and does not come back. Each biome's chest is a Trunk in a look of its own with a glow to match (Earth's is the plain Trunk with an amber glow); it is only a look, and opens the same whether or not you own that Trunk skin.
 
-- The chest gives a Random Skin. Its board shows up to <Fact path="cave.skinBoardSize" /> skins you don't own, Rare, Epic or Legendary, only for things already on your farm (buildings you have placed and the Trunk). Each card is a different look, picked evenly from all the looks you don't own, on a random building or Trunk that doesn't have it yet. A look such as Paw Prints counts once however many buildings could wear it. With fewer looks left the board shows one card for each.
-- Once none of those are left, the board picks from every skin in the game you don't own, of any rarity, the same way.
-- The skin won is yours as soon as the chest opens, so leaving early never loses it (see [Skins](../../buildings/skins/)).
-- If you already own every skin in the game, the chest gives <Fact path="cave.allSkinsOwnedGold" as="money" /> instead.
+- The chest pays [Gems](../../buildings/skins/#gems), more in each biome: <Fact path="cave.chestGemsTotal" /> for all <Fact path="cave.chests" />.
+- The Gems are yours as soon as the chest opens, so leaving early never loses them.
+
+<DataTable name="caveChestGems" />
 
 ## Waiting for the next biome
 
@@ -141,7 +138,7 @@ Each biome has one chest, <Fact path="cave.chests" /> in all, standing closed in
 - The wait can't be skipped.
 - While you wait, every level reached stays open for mining what is left. The time left shows in Cave Biomes.
 - Tapping the open steps on the fifth level while the wait runs shows the countdown timer, with options to stay in the room or exit the Cave. Once the wait ends, tapping those steps goes straight to the next biome's first level, and coming in from the farm after it has ended takes you straight there.
-- The <Fact path="cave.zones.space.name" /> biome's chest starts no wait. Once it is open the Cave is complete: there are no more levels or chests, every level stays open (rocks and veins grow back at every midnight, finished or not: see [Midnight refill](#midnight-refill)).
+- The <Fact path="cave.zones.eridium.name" /> biome's chest starts no wait. Once it is open the Cave is complete: there are no more levels or chests, every level stays open (rocks and veins grow back at every midnight, finished or not: see [Midnight refill](#midnight-refill)).
 - After its prize, a one-time card with a gold crown says every Cave is conquered and that rocks and ores now grow back. If the game closes first, it shows the next time you come into the Cave. Farms already past the last biome before this card existed don't see it.
 
 ## Older farms

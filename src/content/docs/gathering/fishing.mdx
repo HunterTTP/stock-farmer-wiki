@@ -26,20 +26,20 @@ A body of water holds fish if it has interior tiles: water tiles with water on a
 
 ## When fish appear
 
-| Event | Next fish in that place after |
+| Event | Next fish in that place |
 | --- | --- |
-| A fish place is made (new water, or water joined) | <Fact path="fish.spawning.firstFishSeconds" as="duration" /> |
-| A fish is caught, given up, released or swims away | <Fact path="fish.spawning.respawnSeconds" as="duration" /> |
+| A fish place is made (new water, or water joined) | First place after <Fact path="fish.spawning.firstFishSeconds" as="duration" />, other places staggered up to 20 minutes |
+| A fish is caught, given up, released or swims away | On that place's natural cycle (<Fact path="fish.spawning.respawnSeconds" as="duration" /> per cycle: <Fact path="fish.spawning.lifetimeSeconds" as="duration" /> swimming plus 1 minute rest) |
 
 - The wait is the same by day and by night.
-- A body of water with no wild fish left refills its first fish in <Fact path="fish.spawning.emptyPondWaitPercent" />% of the usual wait.
-- Fish also arrive while the game is closed, for the whole time away, so ponds come back full (see [Time away](../../world/day-and-night/#time-away)).
+- Catching all the fish in a pond does not trigger an immediate or faster respawn; each fish place stays on its own staggered natural cycle whether or not you catch its fish.
+- Fish also arrive while the game is closed, for the whole time away, so ponds come back full with staggered remaining stays (see [Time away](../../world/day-and-night/#time-away)).
 - A new fish appears on a random interior tile of its body of water with no fish swimming there, no other fish within <Fact path="world.waterHabitat.sameKindSpacing" /> tiles, no duck on or next to the tile, and no <Fact path="world.waterHabitat.windowSide" />×<Fact path="world.waterHabitat.windowSide" /> square left holding more than <Fact path="world.waterHabitat.maxInWindow" /> fish.
 - The tutorial's fishing step points at a fish of the kind its Fishing quest asks for (a Bluegill on a new farm), and puts a 2-star one in the nearest empty fish place if none is swimming anywhere. You store the catch and turn it in at the Quest Board (see [Quests](../../quests/#during-the-tutorial)).
 
 ## Swimming away
 
-- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared. The farm's clock stands still while the game is closed ([Time away](../../world/day-and-night/#time-away)), and a [sleep](../../world/day-and-night/#sleep) moves a wild fish's day on with the clock, so neither makes it swim away sooner.
+- A wild fish that nobody catches swims away one farm day (<Fact path="fish.spawning.lifetimeSeconds" as="duration" /> of play) after it appeared, followed by a 1-minute rest before the next fish arrives. Wild fish across ponds are staggered so they arrive and leave steadily rather than all at once, and reopening an older save with clustered fish or timers spreads them out. The farm's clock stands still while the game is closed ([Time away](../../world/day-and-night/#time-away)), and a [sleep](../../world/day-and-night/#sleep) moves a wild fish's day on with the clock, so neither makes it swim away sooner.
 - A fish on your line never swims away during the fight.
 - A fish you named or let go never swims away.
 - A fish stays within <Fact path="fish.spawning.roamRadius" /> tiles of where it appeared. It swims left or right <Fact path="fish.spawning.sidewaysPreference" /> times as often as up or down.

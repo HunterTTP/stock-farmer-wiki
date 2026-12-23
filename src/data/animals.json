@@ -645,6 +645,37 @@
     }
   ],
   "troughs" : {
+    "level2" : {
+      "capacity" : 20,
+      "cost" : 200,
+      "level" : 2,
+      "materials" : [
+        {
+          "count" : 4,
+          "name" : "Planks"
+        },
+        {
+          "count" : 2,
+          "name" : "Raw Copper"
+        }
+      ]
+    },
+    "level3" : {
+      "capacity" : 40,
+      "cost" : 500,
+      "level" : 3,
+      "materials" : [
+        {
+          "count" : 6,
+          "name" : "Planks"
+        },
+        {
+          "count" : 2,
+          "name" : "Raw Gold"
+        }
+      ]
+    },
+    "maxLevel" : 3,
     "mealDelaySeconds" : 60,
     "mealLeadSeconds" : 7200,
     "servingsPerRefill" : 10,

@@ -11,7 +11,7 @@ Your level decides what you can plant, build and craft, and how much farmland yo
 - Selling crops, fish and goods earns money. Harvesting crops, collecting animal produce, collecting finished workshop batches, catching butterflies and fireflies, and finishing quests earn XP.
 - The top level is <Fact path="world.maxLevel" />, where Coffee unlocks. No more XP is earned there, and quests, workshops, animals, fish and butterflies pay none.
 - XP is never lost. Several levels can be gained at once.
-- Your level shows at the top right of the farm as "Lv" and a short XP bar, above the quest tracker. Tap it to open Progress, which shows your XP toward the next level. It hides in the Cave and the Forest.
+- Your level shows at the top left of the screen as "LVL" over its number, beside your money and Gems, with a thin XP bar along the bottom of that panel. Tap it to open Progress, which shows your XP toward the next level.
 
 ## What earns XP
 
@@ -68,8 +68,9 @@ These earn a share of the XP needed to leave your level.
 
 The XP needed to leave a level is <Fact path="world.harvestsPerLevel" /> harvests of a full field of the newest crop:
 
-> XP to leave a level = <Fact path="world.harvestsPerLevel" /> × farmland tiles at that level × XP of the crop that unlocks at that level
+> XP to leave a level = <Fact path="world.harvestsPerLevel" /> × pacing field at that level × XP of the crop that unlocks at that level
 
+- The pacing field is a fixed figure per level that sets how much XP a level takes. It starts at 4 and follows the farmland curve the game had before the farmland limit was lowered to 250 at level 20 and 500 at level 40, so level XP did not change. It is not the farmland limit.
 - Level 1: 4 tiles × 3 harvests × 1 XP (Wheat) = 12 XP.
 - Level 2: 8 tiles × 3 × 3 XP (Carrot) = 72 XP.
 - Level 3: 14 tiles × 3 × 4 XP (Potato) = 168 XP.
@@ -84,11 +85,12 @@ Total XP is what you need to be at that level. Farmland is the most tiles you ca
 ## Farmland per level
 
 - You start with <Fact path="world.startingFarmland" /> farmland tiles.
-- Levels <Fact path="terrain.farmlandFirstUnlockLevel" /> to <Fact path="terrain.farmlandDoubleToLevel" /> each add twice their number in tiles.
-- Level <Fact path="terrain.farmlandSingleFromLevel" /> and above each add as many tiles as their number.
+- Levels <Fact path="terrain.farmlandFirstUnlockLevel" /> to <Fact path="terrain.farmlandFlatThroughLevel" /> each add 4 tiles.
+- Levels <Fact path="terrain.farmlandPlusTwoFromLevel" /> to <Fact path="terrain.farmlandPlusTwoToLevel" /> each add their number plus 2 in tiles, reaching <Fact path="terrain.farmlandAtPlusTwoEnd" /> tiles at level <Fact path="terrain.farmlandPlusTwoToLevel" />.
+- Level <Fact path="terrain.farmlandHalvedFromLevel" /> and above each add half their number less 5, rounded down, reaching <Fact path="terrain.farmlandAtMaxLevel" /> tiles at level <Fact path="world.maxLevel" />.
 - See [Farmland and Water](../farming/farmland-and-water/).
 
 ## Leveling up
 
 - A level-up unlocks everything listed for the new level in the level table at once.
-- Farmland, crops, fruit trees, buildings, recipes, home upgrades and the levels where rarer fish bite more often all unlock by level. So do the Small Sprinkler, at level <Fact path="decorations.smallSprinkler.availableFromLevel" />, and the Trunk, at level <Fact path="decorations.trunk.availableFromLevel" />, both listed with the buildings. Other decorations and tree seeds never do: decorations need only money, and Pinecone, Acorn and Maple Seed are open from Level 1 (see [Planted Trees](../decorations/planted-trees/)).
+- Farmland, crops, fruit trees, buildings, recipes, home upgrades and the levels where rarer fish bite more often all unlock by level. So do the Sprinkler, at level <Fact path="decorations.smallSprinkler.availableFromLevel" />, and the Trunk, at level <Fact path="decorations.trunk.availableFromLevel" />, both listed with the buildings. Other decorations, troughs and tree seeds never do: decorations need only money, troughs need only materials, and Pinecone, Acorn and Maple Seed are open from Level 1 (see [Planted Trees](../decorations/planted-trees/)).

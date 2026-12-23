@@ -1,6 +1,6 @@
 ---
 title: Fertilizer and Sprinklers
-description: Fertilizer, Small, Medium and Large Sprinklers, and the Scarecrow, with their costs, reach, growth boosts and spray schedule.
+description: Fertilizer, Sprinklers (Levels 1 to 3), and the Scarecrow, with their costs, reach, growth boosts and spray schedule.
 sidebar:
   order: 4
 ---
@@ -29,17 +29,17 @@ Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPe
 
 A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow at watered speed.
 
-- Build lists one sprinkler, the Small Sprinkler, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage, unless a Small Sprinkler is stored: that one is set down first, for free.
-- Medium and Large Sprinklers come from [upgrading](#upgrading) a placed one. Costs below are each size's total.
+- Build lists the Sprinkler (Level 1) under Farm & Home from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage, unless one is stored: that one is set down first, for free.
+- Levels 2 and 3 come from [upgrading](#upgrading) a placed Sprinkler. Costs below are each level's total.
 
-| | Small Sprinkler | Medium Sprinkler | Large Sprinkler |
+| | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
 | Cost | <Fact path="decorations.smallSprinkler.cost" as="money" /> | <Fact path="decorations.sprinkler.cost" as="money" /> | <Fact path="decorations.bigSprinkler.cost" as="money" /> |
 | Materials | <Fact path="decorations.smallSprinkler.materials" as="materials" /> | <Fact path="decorations.sprinkler.materials" as="materials" /> | <Fact path="decorations.bigSprinkler.materials" as="materials" /> |
 | Reach | 1 tile (3×3) | 2 tiles (5×5) | 3 tiles (7×7) |
 | Does | <Fact path="decorations.smallSprinkler.effect" /> | <Fact path="decorations.sprinkler.effect" /> | <Fact path="decorations.bigSprinkler.effect" /> |
 
-- Medium and Large Sprinklers already on a farm or in Storage keep working, and stored ones can still be placed.
+- Level 2 and Level 3 Sprinklers already on a farm or in Storage keep working, and stored ones can still be placed.
 - Reach is a square around the sprinkler, diagonals included.
 - A sprinkler stands on one tile of any terrain.
 - The land stays watered as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can grows at the same watered speed.
@@ -50,12 +50,12 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 
 Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Upgrade and Sell. The Axe never takes a sprinkler down.
 
-- Upgrade turns a Small Sprinkler into a Medium one, or a Medium into a Large one, on the same tile.
-- It costs the bigger sprinkler's money and materials minus the smaller one's, so each size's total matches the table.
-- Upgrading needs no level.
-- The Large Sprinkler has no Upgrade.
+- Upgrade raises a Sprinkler from Level 1 to Level 2, or from Level 2 to Level 3, on the same tile.
+- It costs the next level's money and materials minus the current level's, so each level's total matches the table.
+- Upgrading needs no player level.
+- A Level 3 Sprinkler has no Upgrade.
 - The upgraded sprinkler sprays at once. Its new land soaks up the water during that spray, and the land it already watered stays watered.
-- Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of the bigger sprinkler's money and materials.
+- Destroying an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of its total money and materials.
 
 ### Spray schedule
 
@@ -95,12 +95,12 @@ A sprinkler's menu has Info and Skins tabs. The Skins tab lists its skins like a
 | Epic | Golden water, Eridium sparkle |
 | Legendary | Rainbow mist, Moonlit glow |
 
-- Each skin costs its tier's lowest building skin price (see [Skins](../../buildings/skins/#tiers)). No level is needed.
+- Each skin costs its tier's small decoration price in [Gems](../../buildings/skins/#prices). No level is needed.
 - A skin is bought once for every sprinkler of every size.
 - Tapping a skin opens a preview, like a building skin's: that sprinkler in the skin on a patch of grass, spraying all the time in its Fountain pattern, with the four seasons, Day and Night, and a swipe to the next skin. Its button buys the skin (asking first) and puts it on, or equips an owned skin on that one sprinkler.
 - A sprinkler keeps its skin when it is moved or upgraded.
 - The Common and Rare skins recolour the sprinkler. The Epic and Legendary skins also colour its water, with sparkles round it, in any pattern.
-- Skins only change the look. Sprinkler skins are not won from chests or Bonus Rewards.
+- Skins only change the look. Sprinkler skins are bought with Gems only.
 
 ## Scarecrow
 

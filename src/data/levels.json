@@ -53,13 +53,13 @@
   },
   {
     "buildings" : [
-      "Small Sprinkler"
+      "Sprinkler"
     ],
     "crops" : [
       "Potato"
     ],
-    "farmland" : 14,
-    "farmlandAdded" : 6,
+    "farmland" : 12,
+    "farmlandAdded" : 4,
     "fishRarities" : [
 
     ],
@@ -84,8 +84,8 @@
     "crops" : [
 
     ],
-    "farmland" : 22,
-    "farmlandAdded" : 8,
+    "farmland" : 18,
+    "farmlandAdded" : 6,
     "fishRarities" : [
 
     ],
@@ -106,13 +106,15 @@
   {
     "buildings" : [
       "Chicken Coop",
-      "Beehive"
+      "Beehive",
+      "Feed Trough",
+      "Water Trough"
     ],
     "crops" : [
       "Beetroot"
     ],
-    "farmland" : 32,
-    "farmlandAdded" : 10,
+    "farmland" : 25,
+    "farmlandAdded" : 7,
     "fishRarities" : [
 
     ],
@@ -137,8 +139,8 @@
     "crops" : [
       "Lettuce"
     ],
-    "farmland" : 44,
-    "farmlandAdded" : 12,
+    "farmland" : 33,
+    "farmlandAdded" : 8,
     "fishRarities" : [
 
     ],
@@ -163,8 +165,8 @@
     "crops" : [
       "Cabbage"
     ],
-    "farmland" : 58,
-    "farmlandAdded" : 14,
+    "farmland" : 42,
+    "farmlandAdded" : 9,
     "fishRarities" : [
 
     ],
@@ -189,8 +191,8 @@
     "crops" : [
 
     ],
-    "farmland" : 74,
-    "farmlandAdded" : 16,
+    "farmland" : 52,
+    "farmlandAdded" : 10,
     "fishRarities" : [
 
     ],
@@ -215,8 +217,8 @@
     "crops" : [
       "Broccoli"
     ],
-    "farmland" : 92,
-    "farmlandAdded" : 18,
+    "farmland" : 63,
+    "farmlandAdded" : 11,
     "fishRarities" : [
 
     ],
@@ -241,8 +243,8 @@
     "crops" : [
       "Cauliflower"
     ],
-    "farmland" : 112,
-    "farmlandAdded" : 20,
+    "farmland" : 75,
+    "farmlandAdded" : 12,
     "fishRarities" : [
 
     ],
@@ -267,8 +269,8 @@
     "crops" : [
       "Garlic"
     ],
-    "farmland" : 134,
-    "farmlandAdded" : 22,
+    "farmland" : 88,
+    "farmlandAdded" : 13,
     "fishRarities" : [
 
     ],
@@ -293,8 +295,8 @@
     "crops" : [
 
     ],
-    "farmland" : 158,
-    "farmlandAdded" : 24,
+    "farmland" : 102,
+    "farmlandAdded" : 14,
     "fishRarities" : [
 
     ],
@@ -320,8 +322,8 @@
     "crops" : [
       "Tomato"
     ],
-    "farmland" : 184,
-    "farmlandAdded" : 26,
+    "farmland" : 117,
+    "farmlandAdded" : 15,
     "fishRarities" : [
 
     ],
@@ -346,8 +348,8 @@
     "crops" : [
       "Raspberry"
     ],
-    "farmland" : 212,
-    "farmlandAdded" : 28,
+    "farmland" : 133,
+    "farmlandAdded" : 16,
     "fishRarities" : [
 
     ],
@@ -372,8 +374,8 @@
     "crops" : [
 
     ],
-    "farmland" : 242,
-    "farmlandAdded" : 30,
+    "farmland" : 150,
+    "farmlandAdded" : 17,
     "fishRarities" : [
 
     ],
@@ -398,8 +400,8 @@
     "crops" : [
       "Zucchini"
     ],
-    "farmland" : 274,
-    "farmlandAdded" : 32,
+    "farmland" : 168,
+    "farmlandAdded" : 18,
     "fishRarities" : [
 
     ],
@@ -424,8 +426,8 @@
     "crops" : [
 
     ],
-    "farmland" : 308,
-    "farmlandAdded" : 34,
+    "farmland" : 187,
+    "farmlandAdded" : 19,
     "fishRarities" : [
 
     ],
@@ -457,8 +459,8 @@
     "crops" : [
       "Leek"
     ],
-    "farmland" : 344,
-    "farmlandAdded" : 36,
+    "farmland" : 207,
+    "farmlandAdded" : 20,
     "fishRarities" : [
 
     ],
@@ -485,8 +487,8 @@
     "crops" : [
       "Pepper"
     ],
-    "farmland" : 382,
-    "farmlandAdded" : 38,
+    "farmland" : 228,
+    "farmlandAdded" : 21,
     "fishRarities" : [
 
     ],
@@ -513,8 +515,8 @@
     "crops" : [
 
     ],
-    "farmland" : 402,
-    "farmlandAdded" : 20,
+    "farmland" : 250,
+    "farmlandAdded" : 22,
     "fishRarities" : [
 
     ],
@@ -540,8 +542,8 @@
     "crops" : [
       "Eggplant"
     ],
-    "farmland" : 423,
-    "farmlandAdded" : 21,
+    "farmland" : 258,
+    "farmlandAdded" : 8,
     "fishRarities" : [
 
     ],
@@ -566,8 +568,8 @@
     "crops" : [
 
     ],
-    "farmland" : 445,
-    "farmlandAdded" : 22,
+    "farmland" : 266,
+    "farmlandAdded" : 8,
     "fishRarities" : [
 
     ],
@@ -593,8 +595,8 @@
     "crops" : [
       "Red Onion"
     ],
-    "farmland" : 468,
-    "farmlandAdded" : 23,
+    "farmland" : 275,
+    "farmlandAdded" : 9,
     "fishRarities" : [
 
     ],
@@ -619,8 +621,8 @@
     "crops" : [
       "Strawberry"
     ],
-    "farmland" : 492,
-    "farmlandAdded" : 24,
+    "farmland" : 284,
+    "farmlandAdded" : 9,
     "fishRarities" : [
 
     ],
@@ -645,8 +647,8 @@
     "crops" : [
 
     ],
-    "farmland" : 517,
-    "farmlandAdded" : 25,
+    "farmland" : 294,
+    "farmlandAdded" : 10,
     "fishRarities" : [
 
     ],
@@ -671,8 +673,8 @@
     "crops" : [
       "Asparagus"
     ],
-    "farmland" : 543,
-    "farmlandAdded" : 26,
+    "farmland" : 304,
+    "farmlandAdded" : 10,
     "fishRarities" : [
 
     ],
@@ -697,8 +699,8 @@
     "crops" : [
       "Blackberry"
     ],
-    "farmland" : 570,
-    "farmlandAdded" : 27,
+    "farmland" : 315,
+    "farmlandAdded" : 11,
     "fishRarities" : [
 
     ],
@@ -723,8 +725,8 @@
     "crops" : [
       "Radish"
     ],
-    "farmland" : 598,
-    "farmlandAdded" : 28,
+    "farmland" : 326,
+    "farmlandAdded" : 11,
     "fishRarities" : [
 
     ],
@@ -749,8 +751,8 @@
     "crops" : [
       "Turnip"
     ],
-    "farmland" : 627,
-    "farmlandAdded" : 29,
+    "farmland" : 338,
+    "farmlandAdded" : 12,
     "fishRarities" : [
 
     ],
@@ -775,8 +777,8 @@
     "crops" : [
 
     ],
-    "farmland" : 657,
-    "farmlandAdded" : 30,
+    "farmland" : 350,
+    "farmlandAdded" : 12,
     "fishRarities" : [
 
     ],
@@ -802,8 +804,8 @@
     "crops" : [
       "Corn"
     ],
-    "farmland" : 688,
-    "farmlandAdded" : 31,
+    "farmland" : 363,
+    "farmlandAdded" : 13,
     "fishRarities" : [
 
     ],
@@ -828,8 +830,8 @@
     "crops" : [
       "Pumpkin"
     ],
-    "farmland" : 720,
-    "farmlandAdded" : 32,
+    "farmland" : 376,
+    "farmlandAdded" : 13,
     "fishRarities" : [
 
     ],
@@ -855,8 +857,8 @@
     "crops" : [
       "Watermelon"
     ],
-    "farmland" : 753,
-    "farmlandAdded" : 33,
+    "farmland" : 390,
+    "farmlandAdded" : 14,
     "fishRarities" : [
 
     ],
@@ -881,8 +883,8 @@
     "crops" : [
       "Pineapple"
     ],
-    "farmland" : 787,
-    "farmlandAdded" : 34,
+    "farmland" : 404,
+    "farmlandAdded" : 14,
     "fishRarities" : [
 
     ],
@@ -907,8 +909,8 @@
     "crops" : [
 
     ],
-    "farmland" : 822,
-    "farmlandAdded" : 35,
+    "farmland" : 419,
+    "farmlandAdded" : 15,
     "fishRarities" : [
 
     ],
@@ -933,8 +935,8 @@
     "crops" : [
       "Cotton"
     ],
-    "farmland" : 858,
-    "farmlandAdded" : 36,
+    "farmland" : 434,
+    "farmlandAdded" : 15,
     "fishRarities" : [
 
     ],
@@ -960,8 +962,8 @@
     "crops" : [
       "Grapes"
     ],
-    "farmland" : 895,
-    "farmlandAdded" : 37,
+    "farmland" : 450,
+    "farmlandAdded" : 16,
     "fishRarities" : [
 
     ],
@@ -986,8 +988,8 @@
     "crops" : [
       "Prickly Pear"
     ],
-    "farmland" : 933,
-    "farmlandAdded" : 38,
+    "farmland" : 466,
+    "farmlandAdded" : 16,
     "fishRarities" : [
 
     ],
@@ -1012,8 +1014,8 @@
     "crops" : [
 
     ],
-    "farmland" : 972,
-    "farmlandAdded" : 39,
+    "farmland" : 483,
+    "farmlandAdded" : 17,
     "fishRarities" : [
 
     ],
@@ -1038,8 +1040,8 @@
     "crops" : [
       "Coffee"
     ],
-    "farmland" : 1012,
-    "farmlandAdded" : 40,
+    "farmland" : 500,
+    "farmlandAdded" : 17,
     "fishRarities" : [
 
     ],

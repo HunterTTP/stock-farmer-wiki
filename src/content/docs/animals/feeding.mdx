@@ -34,7 +34,7 @@ Each meal uses one food and keeps the animal fed for the full time from then. Yo
 
 - **Drop food on it:** drag any food from the toolbar or Storage onto an animal on the farm, or a crop onto one in its home. One drag feeds each animal it crosses once.
 - **Feed button:** in an animal's menu, Feed gives one crop at any time: <Fact path="animals.hunger.farmFavorite" /> if there is any, otherwise the crop you have most of. A cat or dog gets its favorite food if there is any, otherwise the food you have most of. Long press Feed to choose any food. The button lights up once the Hunger card turns yellow, and reads "No Crops" (or "No Food" for a pet) with none in Storage.
-- **Troughs and bowls:** farm animals and chickens eat and drink on their own from the closest stocked trough, either inside their own home or outdoors on the farm. Pets use the bowls in their Pet House (see [Troughs and bowls](#troughs-and-bowls)).
+- **Troughs and bowls:** farm animals and chickens eat and drink on their own from the closest stocked trough within 10 tiles, either inside their own home or outdoors on the farm. Pets use the bowls in their Pet House (see [Troughs and bowls](#troughs-and-bowls)).
 - Animals never eat crops in the field.
 
 A fish fed to an animal is the one you hold, or else the one of its kind with the fewest stars.
@@ -70,7 +70,7 @@ Wool, fertilizer, logs, stones, ore and what is made from them (cloth, planks, f
 
 ## Troughs and bowls
 
-Feed Troughs and Water Troughs work both inside animal homes and outdoors on the farm, feeding and watering chickens and farm animals (never ducks or pets). Pet Food Bowls and Pet Water Bowls work only inside a Pet House for the pet that lives there. Each holds <Fact path="animals.troughs.servingsPerRefill" /> feeds when full, and each meal or drink uses one.
+Feed Troughs and Water Troughs are built from the Build list under Farm & Home (unlocking at level 5, costing materials only) and work both inside animal homes and outdoors on the farm, feeding and watering chickens and farm animals (never ducks or pets). Both default to the Long wide style, with Square selectable under Style. Pet Food Bowls and Pet Water Bowls stay in Decorate under Stone and work only inside a Pet House for the pet that lives there. A Level 1 trough or pet bowl holds <Fact path="animals.troughs.servingsPerRefill" /> feeds when full, and each meal or drink uses one.
 
 | Piece | Serves | Need | Works outdoors |
 | --- | --- | --- | --- |
@@ -79,34 +79,47 @@ Feed Troughs and Water Troughs work both inside animal homes and outdoors on the
 | Pet Food Bowl | The pet of that Pet House | Hunger | No |
 | Pet Water Bowl | The pet of that Pet House | Thirst | No |
 
-- An animal eats or drinks <Fact path="animals.troughs.mealDelaySeconds" as="duration" /> after its meal or drink has <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> left, so with a stocked trough it never gets Hungry or Thirsty. It is then fed or watered for the full time from that moment.
-- When several troughs are stocked, each animal picks the closest one (an outdoor farm trough or one inside its own home) and never enters a building it does not live in. On an exact tie, its own home's trough wins.
+### Upgrading troughs
+
+Each Feed Trough and Water Trough can be upgraded individually from its menu across <Fact path="animals.troughs.maxLevel" /> levels, indoors or outdoors, with no player level gate. Pet bowls do not upgrade.
+
+| Level | Holds | Upgrade cost | Upgrade materials |
+| --- | --- | --- | --- |
+| Level 1 | <Fact path="animals.troughs.servingsPerRefill" /> feeds | Base build | Feed: <Fact path="decorations.feedTrough.materials" as="materials" />; Water: <Fact path="decorations.waterTrough.materials" as="materials" /> |
+| Level 2 | <Fact path="animals.troughs.level2.capacity" /> feeds | <Fact path="animals.troughs.level2.cost" as="money" /> | <Fact path="animals.troughs.level2.materials" as="materials" /> |
+| Level 3 | <Fact path="animals.troughs.level3.capacity" /> feeds | <Fact path="animals.troughs.level3.cost" as="money" /> | <Fact path="animals.troughs.level3.materials" as="materials" /> |
+
+- Moving, rotating or storing a trough keeps its level (moving and rotating keep its feeds too).
+- Selling or removing an upgraded trough refunds <Fact path="terrain.refundPercent" />% of its upgrade money and materials as well as any base materials.
+
+- An animal looks for a stocked trough within 10 tiles once its meal or drink has <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> left, walks right next to one of its sides, and eats or drinks there for 2.5 seconds. It is then fed or watered for the full time from that moment.
+- When several stocked troughs are within 10 tiles, each animal picks the closest one (an outdoor farm trough or one inside its own home) and never enters a building it does not live in. On an exact tie, its own home's trough wins.
 - When several animals share troughs, they are served in the order their meal or drink came due. Once no eligible trough has feeds left, the rest stay hungry or thirsty until one is filled or they are fed by hand.
 - In rain or at night, animals never go outside to an outdoor trough, even if they are hungry or thirsty and only an outdoor trough is filled. During daytime rain, only troughs inside their own home serve them.
 - Animals asleep at night do not eat or drink. They are served at first light, from the time their meal or drink came due.
-- Feeding goes by the clock, not by where the animal stands, game open or closed (respecting rain and night for outdoor troughs).
-- **Filling:** tap the trough or bowl with what fills it. A Feed Trough takes only Wheat, <Fact path="animals.troughs.wheatPerServing" /> per missing feed, and with less Wheat it fills as far as it goes. A Pet Food Bowl takes only fish: one fish fills it, the one you hold or else the lowest-starred of its kind. A Water Trough or Pet Water Bowl is filled by <Fact path="animals.troughs.waterPerRefill" /> water from the Watering Can.
+- An animal can only eat or drink from a trough when it can reach a spot right next to one of its sides within 10 tiles; troughs walled off or more than 10 tiles away do not feed it.
+- **Filling:** tap the trough or bowl with what fills it. A Feed Trough takes only Wheat, <Fact path="animals.troughs.wheatPerServing" /> per missing feed up to its full capacity, and with less Wheat it fills as far as it goes. A Pet Food Bowl takes only fish: one fish fills it, the one you hold or else the lowest-starred of its kind. A Water Trough or Pet Water Bowl is always filled to full capacity by <Fact path="animals.troughs.waterPerRefill" /> water from the Watering Can, at every trough level.
 - A full trough or bowl takes nothing. A trough inside a room whose animals it cannot serve (such as a pet bowl in a barn or a livestock trough in a House) cannot be filled.
-- A trough or bowl that comes with a room starts full. One you buy or take out of Storage starts empty, and a moved or rotated one keeps what is in it.
-- A trough shows its fill level both indoors and outdoors (Full while it has feeds left, Half for horizontal Feed Troughs at half or fewer, and Empty when it has none).
-- Tap a working trough or bowl, without holding what fills it, to open its menu: a bar shows how many feeds it holds and how many it needs, and Fill fills it as tapping it would. Move, Store and Sell are there too, and Rotate for a Long trough that turns.
+- A trough or bowl that comes with a room starts full at Level 1. One you buy or take out of Storage starts empty, and a moved or rotated one keeps what is in it.
+- A trough shows its fill level both indoors and outdoors (Full above half its capacity, Half for horizontal Feed Troughs at half capacity or fewer, and Empty when it has none).
+- Tap a working trough or bowl, without holding what fills it, to open its menu: a bar shows how many feeds it holds and how many it needs, and Fill fills it as tapping it would. Feed and Water Troughs also show their Level and an Upgrade button. Move, Store and Sell are there too, and Rotate for a Long trough that turns.
 - Pet bowls placed out on the farm and Hay Mangers, wherever they stand, are decoration, feed nobody and cannot be filled.
 
 ## Trips to the trough
 
-With <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> of a meal or drink left, an animal or pet walks to the closest stocked trough or bowl, lingers for 2.5 seconds eating or drinking, then moves on.
+With <Fact path="animals.troughs.mealLeadSeconds" as="duration" /> of a meal or drink left (or right away when Hungry or Thirsty), an animal walks to the closest stocked trough within 10 tiles, stands right next to one of its sides facing it, lingers for 2.5 seconds eating or drinking, then returns to walking around as usual. Pets use the bowls inside their Pet House.
 
 | Situation | What it does |
 | --- | --- |
-| Day, dry | Walks to the closest stocked trough (an outdoor farm trough or one inside its own home), eats or drinks for 2.5 seconds, then returns outside |
-| Raining | Stays inside its home, walks from its stall to a stocked trough or bowl inside, eats or drinks for 2.5 seconds, and goes back to the same stall. It never steps out to an outdoor trough |
-| Hungry and thirsty soon | Visits the closest stocked trough for each need |
-| Several at one trough | Each takes a free spot around it, and a Long trough has more spots. The rest wait in a short line |
+| Day, dry | Walks to the closest stocked trough within 10 tiles (an outdoor farm trough or one inside its own home), eats or drinks at a side for 2.5 seconds, then goes back to walking around |
+| Raining | Stays inside its home, walks from its stall to a stocked trough or bowl inside, eats or drinks at a side for 2.5 seconds, and goes back to the same stall. It never steps out to an outdoor trough |
+| Hungry and thirsty soon | Visits the closest stocked trough within 10 tiles for each need |
+| Several at one trough | Each takes a free side spot around it, and a Long trough has more spots. The rest wait in a short line |
 | Pet napping in the House | Goes to its own Pet House to eat or drink, then back to the House if the nap is still on |
 
-- No trip at night, while the animal is away with the aliens, or when no eligible trough or bowl has feeds left for that need. It then shows its Hungry or Thirsty icon once the time runs out.
-- If rain or night begins while an animal is walking to or lingering at an outdoor trough, it heads straight indoors.
-- An animal that cannot reach its trough is still fed on time when a stocked trough is eligible; you just do not see it walk there.
+- No trip at night, while the animal is away with the aliens, or when no reachable stocked trough is within 10 tiles for that need. It then shows its Hungry or Thirsty icon once the time runs out.
+- If rain or night begins while an animal is walking to or lingering at an outdoor trough, it immediately stops and heads straight indoors.
+- An animal cannot eat or drink from a trough unless it reaches a spot right next to one of its sides within 10 tiles.
 
 ## Related pages
 

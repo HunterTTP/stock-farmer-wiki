@@ -59,18 +59,18 @@
         "value" : 660
       },
       {
-        "biome" : "Eridium",
+        "biome" : "Space",
         "icon" : {
-          "height" : 25,
-          "src" : "sprites/fish/violetray.png",
-          "width" : 32
+          "height" : 18,
+          "src" : "sprites/fish/abyssgulper.png",
+          "width" : 29
         },
-        "id" : "violetray",
-        "maxPrice" : 1320,
-        "minPrice" : 528,
-        "name" : "Violet Ray",
-        "rarity" : "Epic",
-        "value" : 660
+        "id" : "abyssgulper",
+        "maxPrice" : 4000,
+        "minPrice" : 1600,
+        "name" : "Abyss Gulper",
+        "rarity" : "Legendary",
+        "value" : 2000
       },
       {
         "biome" : "Radioactive",
@@ -129,18 +129,18 @@
         "value" : 2000
       },
       {
-        "biome" : "Space",
+        "biome" : "Eridium",
         "icon" : {
-          "height" : 18,
-          "src" : "sprites/fish/abyssgulper.png",
-          "width" : 29
+          "height" : 25,
+          "src" : "sprites/fish/violetray.png",
+          "width" : 32
         },
-        "id" : "abyssgulper",
-        "maxPrice" : 4000,
-        "minPrice" : 1600,
-        "name" : "Abyss Gulper",
-        "rarity" : "Legendary",
-        "value" : 2000
+        "id" : "violetray",
+        "maxPrice" : 1320,
+        "minPrice" : 528,
+        "name" : "Violet Ray",
+        "rarity" : "Epic",
+        "value" : 660
       }
     ],
     "priceMultiple" : 2
@@ -836,7 +836,6 @@
   "spawnRateStep" : 6,
   "spawnRateTopLevel" : 36,
   "spawning" : {
-    "emptyPondWaitPercent" : 25,
     "firstFishSeconds" : 480,
     "lifetimeSeconds" : 1440,
     "respawnSeconds" : 1500,
