@@ -7,7 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The weather follows the farm's clock and is the same every day: there are no random rain days. It waters farmland under rain clouds, changes where animals stay, and changes whether butterflies fly, never what anything sells for.
+The weather follows the farm's clock and is the same every day: there are no random rain days. Rain waters all outdoor farmland while it falls, and the weather changes where animals stay and whether butterflies fly, never what anything sells for.
 
 ![Rain falling over the farm in the afternoon, with grey clouds](../../../assets/world/rain.webp)
 
@@ -19,7 +19,7 @@ It rains every day in Spring, Summer and Fall from <Fact path="world.weather.rai
 
 What rain changes:
 
-- Rain falling from drifting clouds waters the farmland tiles it lands on, the same as hand watering: dry soil and crops already planted on it stay watered until harvested (see [Farmland and Water](../../farming/farmland-and-water/#watering-and-growth)).
+- Rain waters all outdoor farmland, wherever the clouds are, for as long as it falls: the tiles soak a few at a time as it starts and dry the same way when it ends (see [Farmland and Water](../../farming/farmland-and-water/#watering-and-growth)).
 - Animals with a home shelter from <Fact path="world.weather.shelterStart" /> to <Fact path="world.weather.rainEnd" />. Inside, hens lay nothing, nothing can be milked or shorn, and pets ripen nothing.
 - No new butterflies come while it rains, and set-free butterflies rest.
 - Sprinklers stop spraying. Their growth boost stays.
@@ -60,7 +60,7 @@ Every rain spell in Spring, Summer and Fall rolls with thunder. A soft roll also
 - <Fact path="world.clouds.count" /> clouds drift over the map with the wind at all times. When one fades out over the far edge, a new one fades in at the edge the wind blows from.
 - In the rain they turn grey, drift faster, and drop straight-falling rain through a soft blue mist with small ground splash rings. In Winter they drop straight-falling snow and pixel snowflakes through a soft white mist that fade where they land.
 - Their shadows fade but stay: <Fact path="world.clouds.rainShadowPercent" />% as strong in rain, <Fact path="world.clouds.nightShadowPercent" />% at night and <Fact path="world.clouds.rainyNightShadowPercent" />% on a rainy night.
-- Clouds never take a tap, and their shadows are looks only. During rain, each cloud's falling rain waters the farmland tiles it lands on; Winter snow does not.
+- Clouds never take a tap, and they and their shadows are looks only: rain waters the farm whether or not a cloud is overhead.
 
 ## Related pages
 

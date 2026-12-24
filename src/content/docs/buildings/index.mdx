@@ -114,13 +114,15 @@ The Move menu's Flip button mirrors a building or decoration left to right. Tap 
 
 | Thing | Gives back |
 | --- | --- |
-| Building | <Fact path="terrain.refundPercent" />% of its price and of each material, rounded to whole items, plus every decoration inside it |
-| Decoration | <Fact path="terrain.refundPercent" />% of its price and of each material it took |
-| Tree you planted | <Fact path="terrain.refundPercent" />% of what it cost to plant |
+| Building | <Fact path="terrain.refundPercent" />% of its price, and of the money spent on upgrading an animal home, plus every decoration inside it |
+| Decoration, fence or sprinkler | <Fact path="terrain.refundPercent" />% of its price |
+| Anything that cost only materials | $1.00 |
+| Tree you planted | No money. A sapling puts its seed back in Storage |
 | Fruit tree | Nothing |
 
 - Selling a building with rooms (the House, Luxury House, Greenhouse, coops, Rabbit Hutch, barns and Stable) also sells every decoration inside at the same <Fact path="terrain.refundPercent" />%. Its menu and the question before selling show the total. A room's starting items give nothing, and fish in an Aquarium go to Storage.
-- A Shed or Silo can only be destroyed while the rest of Storage still holds everything stored.
+- Materials never come back.
+- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the rest of Storage still holds everything stored.
 - A destroyed workshop loses any batch in progress. A destroyed animal home loses its level and its animals.
 - A Tractor cannot be destroyed while it is driving or carrying a load.
 

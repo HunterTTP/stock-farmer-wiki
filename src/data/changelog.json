@@ -1,5 +1,80 @@
 [
   {
+    "tag": "beta-2026.12.24-1",
+    "date": "2026-12-24",
+    "title": null,
+    "sections": [
+      {
+        "name": "Changes",
+        "lines": [
+          "The clouds slider in Settings → Graphics is now \"Hide Clouds Within\" (starting at 2.0×): clouds hide at the chosen zoom and closer in, and show again as you zoom out. All the way left never hides them and all the way right always hides them.",
+          "Rain now waters all your outdoor farmland, not only the tiles a cloud passes over, even with clouds hidden or while you are in the Cave, the Forest or a building. The soil soaks a few tiles at a time as the rain starts and dries the same way when it ends, instead of staying watered until harvest. Tiles you watered by hand or with a Sprinkler stay watered.",
+          "Tool level-up cards now show how much each stat increased beside the new number, such as \"Holds water for 40 (+20) tiles\", matching building upgrades.",
+          "A Trunk can no longer be sold while its Storage slots are in use, and neither can a building with Trunks inside."
+        ]
+      },
+      {
+        "name": "Balance",
+        "lines": [
+          "Selling a coop, hutch, barn or stable now also gives back 80% of the money you spent on its upgrades.",
+          "Selling anything you bought now gives back 80% of the money you paid for it and none of the materials: $1.60 for a Fence, and $1.00 for something that cost only materials."
+        ]
+      },
+      {
+        "name": "Fixes",
+        "lines": [
+          "Progress charts end at now instead of leaving empty room on the right.",
+          "On an item's page, Select has its own place under the facts instead of covering them.",
+          "Buttons you cannot use right now are readable: No Crops, Create, Play Timelapse, gem purchases and upgrades you cannot afford.",
+          "An animal or fish you tap now stands in clear view between the top of the screen and its menu, on every iPhone and iPad size, instead of half behind it.",
+          "The bed's button is readable while you wait to sleep again, and a campfire's \"Always burning\" is no longer cut off.",
+          "On iPad, menus stand at their full height again instead of a much shorter one, and an animal, fish, lantern or campfire stays in view above its menu instead of behind it.",
+          "On iPad, the card for a fish you just caught is no longer stretched across the whole screen.",
+          "Fixed a crash when a farm picture was taken, by Timelapse or Screenshot Farm, while a butterfly you had set free was flying on the farm.",
+          "Opening a farm with a Hay Bale that no longer fits its room now also pays you back for the pumpkins on it.",
+          "Fixed small grammar mistakes in Progress and quest details, such as \"a Orange Cat\", \"a Egg Boxes\" and \"Calfs\", and the Quest Board's entry now says it is free to build.",
+          "Selling, moving or setting the light of a decoration from its menu now always acts on that decoration. When another stood partly in front of it, such as a Well before a long trough, the one in front was sold or moved instead.",
+          "A tap on a Cave rock, or anything else under the \"Day N has begun!\" card, no longer closes the card while it is still fading in, and the card's time no longer runs out behind a level-up or while you are out of the game.",
+          "When iCloud holds two versions of a farm and one needs a newer Stock Farmer, that version now stays in iCloud until you update the app, instead of being cleared. A damaged version is set aside on this device and no longer stops that slot's farm from syncing.",
+          "When this device's save of a farm can't be opened, a good copy of that farm in another iCloud slot is now kept, instead of being replaced there by one of this device's other farms.",
+          "When every slot on this device is taken, a farm from iCloud that can't come in now stays in iCloud until you free a slot, instead of being replaced there by one of this device's farms.",
+          "If the iCloud copy you choose for a farm can't be loaded, the game now says so and lets you choose again, instead of opening this device's copy and saying it kept the other one.",
+          "Picking something else from the bar while a sprinkler waits to be placed on the farm no longer makes the sprinkler free, or charges you for the other item.",
+          "When several hungry animals share a trough that is running out, the last servings now always go out in the same order, instead of to a random animal.",
+          "Loading a newer save from iCloud while you are in the Cave, in the Forest or fishing now closes them, instead of leaving them open over the farm it loads.",
+          "Replaying the perfection celebration before you have seen it once no longer plays it twice.",
+          "Your animals no longer walk home behind a perfection celebration you replay inside a building.",
+          "A tool level-up card no longer opens over the UFO chest's reward; it now comes after you accept it.",
+          "A new season, the year recap, the perfection celebration, the update prompt and tool level-up cards now wait until you accept a Bonus Reward that is still on screen when you reopen the farm.",
+          "The update prompt no longer opens over a tool level-up card, the UFO chest's reward or the new day's summary, and a perfection celebration or tool level-up card no longer starts under an open update prompt.",
+          "A new season, the year recap and the perfection celebration no longer start over a tool level-up card, the UFO chest's reward, a new skin's card or an open update prompt; the celebration also waits for the new day's summary.",
+          "Sleeping in a Bed no longer hides the start of a new season, the year recap, the perfection celebration, the update prompt or a tool level-up card behind the dark screen; each now waits until you wake.",
+          "Leaving for the Main Menu or another farm no longer chimes and flashes a waiting tool level-up card on the way out.",
+          "A tool level-up card no longer opens in the middle of the UFO visit, where its OK could not be tapped; it now comes after.",
+          "Replaying the perfection celebration from the Cave, the Forest or a building no longer runs the Tractor twice over the same time.",
+          "Opening a farm where a Lantern had come loose from its table or fence post inside a building now puts it back up there instead of selling it.",
+          "Floors and paths you laid in the House now stay when you upgrade it to the Luxury House.",
+          "Upgrading the House now pays you back for upgrades to a free Feed or Water Trough standing inside, the same as selling it.",
+          "Moving a Lantern onto a fence post you put up inside a building no longer shifts the post.",
+          "Moving a pumpkin onto a Hay Bale no longer shifts the bale back to the middle of its tiles.",
+          "A Lantern moved onto a table inside a building, or picked up and put back on its table or fence post, now stays up there and is still there when you open your farm again.",
+          "An Axe set to Sell no longer puts a free fence or a free pumpkin from a Hay Bale into Storage when it is full.",
+          "With Reduce Motion on, farm animals' produce badges and the Tractor's load badge stay still, and petting an animal, critter or fish shows one still heart.",
+          "The perfection celebration is no longer lost when it comes due just as you leave a menu for the Main Menu or another farm.",
+          "Pinching on one farm no longer finishes the zoom lesson on the next farm you open.",
+          "Turning Weather effects on or off now updates the rainy tint in the Forest at once.",
+          "Fish in an Aquarium that no longer fits its room when a farm opens now go to Storage instead of vanishing.",
+          "The Axe no longer takes down a Trunk when Storage would not fit without its slots.",
+          "Taking down an upgraded Feed or Water Trough with the Axe now keeps its level in Storage.",
+          "Park Benches, Hay Mangers and other pieces with several looks now show in Storage right after you take them down with the Axe.",
+          "The price shown for selling a Luxury House now counts the decorations upstairs, matching what you are paid.",
+          "Fixed iCloud sync sometimes asking which farm to keep for no reason after you bought extra workshop slots.",
+          "The update prompt now waits until you return to the farm from the Cave, Forest or a building, and no longer interrupts celebrations or naming a fish."
+        ]
+      }
+    ]
+  },
+  {
     "tag": "beta-2026.12.22-2",
     "date": "2026-12-22",
     "title": null,

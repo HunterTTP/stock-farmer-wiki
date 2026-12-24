@@ -31,7 +31,7 @@ The Decorate list works like the Build list. Each row shows the price (red if yo
 
 - With too little money, setting one down is refused and nothing is taken.
 - A piece taken down into Storage with Store is set down again for free, with Select in Storage.
-- Every decoration sells from Storage for <Fact path="terrain.refundPercent" />% of its price (at least $1.00, its Sells for price).
+- Every decoration sells from Storage for <Fact path="terrain.refundPercent" />% of its price, or $1.00 if it cost only materials (its Sells for price). Materials never come back.
 - The Sprinkler is bought from the Build list and upgraded in place to Level 2 and Level 3 (see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)).
 - Looks change only the picture.
 
@@ -193,11 +193,11 @@ A Stock Trading PC opens the Stock Market, where you buy and sell pretend shares
 
 | To do this | What happens |
 | --- | --- |
-| Long press it and tap Store | Puts it (and any pumpkins on a Hay Bale) in Storage with its look, for no money. A Lantern or Campfire keeps its settings for the next one set. Storage needs a free slot per piece, and a Trunk needs its own slots free too. The Lantern and Trunk menus also have a Store button. |
-| Take it down with the Axe | One pass puts it in Storage with its look. Storage needs a free slot. The Axe passes sprinklers by. |
+| Long press it and tap Store | Puts it (and any pumpkins on a Hay Bale) in Storage with its look (the [pieces that share one entry](../storage-and-selling/#taking-decorations-down) lose theirs), for no money. A Lantern or Campfire keeps its settings for the next one set. Storage needs a free slot per piece, and a Trunk needs its own slots free too, to store it or to sell it. The Lantern and Trunk menus also have a Store button. |
+| Take it down with the Axe | One pass puts it in Storage with its look (the [pieces that share one entry](../storage-and-selling/#taking-decorations-down) lose theirs). Storage needs a free slot, and a Trunk needs its own slots free too. The Axe passes sprinklers by. |
 | Set a stored one | Uses one from Storage and costs no money. |
 | Sell a stored one | Pays its Sells for price. |
-| Destroy a sprinkler from its Move menu, or a Trunk from its menu | Gives back <Fact path="terrain.refundPercent" />% of each material and of its price. |
+| Destroy a sprinkler from its Move menu, or a Trunk from its menu | Gives back <Fact path="terrain.refundPercent" />% of its price and none of its materials. |
 
 - Moving and storing work the same inside buildings, on wall pieces and in the Greenhouse. A room's starting item you store stays free: in Storage it sells for nothing, and set down again (on the farm too) it still returns nothing.
 - Tapping a decoration opens its own menu when it has one (Lantern, Campfire, Sprinkler, Trunk, Aquarium, a [glowing decoration](#glowing-decorations), or Sleep until Tomorrow on a bed) toggles a Fireplace's fire, and lifts or lowers a Well's bucket, which stays as you left it, also when moved; tapping other decorations does nothing.

@@ -19,7 +19,7 @@ Storage holds what you gather: crops, fruit, eggs, logs, stones, ore, fish and m
 - Up to <Fact path="world.storageBuildingLimit" /> Sheds and <Fact path="world.storageBuildingLimit" /> Silos can stand on a farm.
 - A Trunk unlocks at level <Fact path="decorations.trunk.availableFromLevel" /> and adds <Fact path="world.trunkStorageSlots" /> slots each, for <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs. At most <Fact path="decorations.trunk.limit" /> can stand on a farm.
 - Barns and the Stable add no room.
-- A Shed or Silo can only be destroyed while the rest of Storage still holds everything stored.
+- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the rest of Storage still holds everything stored.
 
 ## Money
 
@@ -101,7 +101,7 @@ Some stored items can be used on the farm. Each use takes one from Storage and c
 
 ## Taking decorations down
 
-The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. It passes sprinklers by. Tapping a placed decoration and choosing Store also puts it into Storage, for no money. A room's starting item stays free there: it sells for nothing, and the next one of it set down is that free copy. A starting fence post from an animal home is stored as a free Fence and stays free if set down on the farm. A stored decoration sells for its Sells for price on [Decorations](../decorations/): at least $1.00. A rock is broken with the Pickaxe instead.
+The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. The Buckets, Cheese Shelf, Decorative Chest, Hanging Manger, Hay Manger, Jute Sacks, Market Accessories, Milk Baskets, Milk Cans, Park Bench, Wood Pile, Wooden Boxes and Wooden Sign each have one entry for all their looks, so a stored one loses the look it had. The Axe passes sprinklers by. Tapping a placed decoration and choosing Store also puts it into Storage, for no money. A Trunk cannot be stored, either way, while Storage needs its slots; it can still be sold. A room's starting item stays free there: it sells for nothing, and the next one of it set down is that free copy. A starting fence post from an animal home is stored as a free Fence and stays free if set down on the farm. A free piece on the farm goes into Storage even with the Axe set to Sell, so it always needs a free slot. A stored decoration sells for its Sells for price on [Decorations](../decorations/): at least $1.00. A rock is broken with the Pickaxe instead.
 
 ## When Storage is full
 
