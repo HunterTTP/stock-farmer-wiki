@@ -710,7 +710,7 @@
       "fishValue" : 12,
       "name" : "Common",
       "species" : 6,
-      "speed" : 40,
+      "speed" : 44,
       "speedVsCommon" : 1,
       "xpMultiplier" : 1
     },
@@ -724,7 +724,7 @@
       "name" : "Uncommon",
       "species" : 7,
       "speed" : 60,
-      "speedVsCommon" : 1.5,
+      "speedVsCommon" : 1.4,
       "xpMultiplier" : 2
     },
     {
@@ -737,7 +737,7 @@
       "name" : "Rare",
       "species" : 15,
       "speed" : 92,
-      "speedVsCommon" : 2.3,
+      "speedVsCommon" : 2.1,
       "xpMultiplier" : 4
     },
     {
@@ -750,7 +750,7 @@
       "name" : "Epic",
       "species" : 8,
       "speed" : 114,
-      "speedVsCommon" : 2.9,
+      "speedVsCommon" : 2.6,
       "xpMultiplier" : 7
     },
     {
@@ -763,7 +763,7 @@
       "name" : "Legendary",
       "species" : 6,
       "speed" : 132,
-      "speedVsCommon" : 3.3,
+      "speedVsCommon" : 3,
       "xpMultiplier" : 10
     }
   ],

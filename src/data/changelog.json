@@ -1,5 +1,57 @@
 [
   {
+    "tag": "beta-2026.12.28-1",
+    "date": "2026-12-28",
+    "title": null,
+    "sections": [
+      {
+        "name": "New",
+        "lines": [
+          "A new Crops quest in the first Summer asks you to build a Sprinkler, in place of the one for 4 Apples and 30 Wheat. A Sprinkler already standing counts, and a quest you have open stays as it is.",
+          "Tapping Gems in Progress opens a page that says what Gems are for and how many you have. The ? beside Gems on a chest or Bonus Reward card opens the same page."
+        ]
+      },
+      {
+        "name": "Changes",
+        "lines": [
+          "The Gems icon is brighter, without the dark shading on its lower right side.",
+          "A hungry cat or dog now shows a Salmon, its favorite food, instead of Wheat, over its head and on the Hunger card in its menu.",
+          "In the Forest, the count and bar while you chop a tree now show just above your finger, following it as you drag the tool circle, as on the farm. They also stay bright at night, and the full count stays up for a moment when the tree falls.",
+          "Nights keep their cool, dark blue at every Night Brightness. The slider in Settings → Graphics now changes only how bright the night is, never its color: 0% is as dark as before and 100% as bright as before. It still starts at 50%, and a value you set yourself is kept.",
+          "A new Stock Trading PC can now be placed only in the House, upstairs too. A PC already in another building stays and keeps working, and you can still move it in its room, upgrade it, sell it or store it.",
+          "While you fish, the white circle that shows how far your Fishing Rod reaches now stays on the whole time you hold the rod, over the fish too, in ponds and in the Cave. A dark edge keeps it easy to see on any water, day or night.",
+          "An empty Storage now says only \"Nothing stored yet.\", centered at every text size.",
+          "On iPad, a menu with little in it, such as the Shed, the bed, the Time menu, an item's page, the Forest or a Trunk, is now only as tall as what it holds instead of standing mostly empty.",
+          "On the Cave's first level, the switch is now found by the third rock or ore you break at the latest, and your first visit says \"Break the rocks and ores to find the switch\".",
+          "Clouds now pass in front of everything on the farm, with their shadows, rain, snow and mist: animals, pets, critters, fish, butterflies, fireflies, trees and buildings. At night a firefly, lit window or lantern behind a cloud shows only faintly through it.",
+          "The Crops button in the tool circle is now called Seeds, like the list it opens.",
+          "The Options button under your money now says Forest in the Forest and Cave in the Cave. Buildings keep Options.",
+          "The Forest's welcome title is now green in every season.",
+          "Gaining several levels at once no longer shows a \"Levels 4-5 reached\" line under the level."
+        ]
+      },
+      {
+        "name": "Balance",
+        "lines": [
+          "Tools now level up at a steadier pace, with Level 2 likely in your first season, Level 3 in the second and Level 4 in the third (the Shears one season later). Most levels take more uses than before. Your tools keep their levels and how far along they are to the next one.",
+          "Common fish are a little harder to catch: they swim 10% faster and turn more often. Other fish swim as before.",
+          "A Fence or fence post you bought that no longer fits when a farm opens now pays back $1.60, the same as selling it, instead of $2.00.",
+          "The Watering Can now always waters one tile at a time. Its levels only change how much water it holds: 20, 40, 80 and 120 tiles, as before."
+        ]
+      },
+      {
+        "name": "Fixes",
+        "lines": [
+          "Quest names on the Quest Board are no longer cut off after one line: a long name wraps to a second line beside its count or Turn in button. At the largest text sizes the count or button sits under the name.",
+          "In Harvested Yesterday, the scroll bar no longer covers the counts of a long list.",
+          "On iPad, a lantern, campfire or Christmas tree, and a lantern, bed or aquarium inside a building, now stands whole between the top of the screen and its open menu; the view zooms out if it has to and back in when the menu closes.",
+          "The Load Game screen no longer repeats the same iCloud message after every sync, such as a farm that needs a newer Stock Farmer or has no free slot. It comes back after 6 hours if nothing has changed.",
+          "When a farm in iCloud is damaged, the game now says it could not be opened and is left as it is, instead of asking you to update Stock Farmer for it."
+        ]
+      }
+    ]
+  },
+  {
     "tag": "beta-2026.12.24-1",
     "date": "2026-12-24",
     "title": null,

@@ -21,7 +21,7 @@
         "level" : 2,
         "summary" : "Now and then you get a second crop (1 in 10)",
         "tier" : "Iron",
-        "uses" : 475,
+        "uses" : 800,
         "usesName" : "crops cut by hand"
       },
       {
@@ -36,7 +36,7 @@
         "level" : 3,
         "summary" : "You get a second crop more often (1 in 4)",
         "tier" : "Gold",
-        "uses" : 800,
+        "uses" : 1700,
         "usesName" : "crops cut by hand"
       },
       {
@@ -51,7 +51,7 @@
         "level" : 4,
         "summary" : "A second crop even more often (2 in 5)",
         "tier" : "Eridium",
-        "uses" : 1200,
+        "uses" : 2600,
         "usesName" : "crops cut by hand"
       }
     ]
@@ -78,13 +78,12 @@
         "level" : 2,
         "summary" : "Holds water for 40 tiles",
         "tier" : "Iron",
-        "uses" : 100,
+        "uses" : 300,
         "usesName" : "dry tiles watered"
       },
       {
         "effects" : [
-          "Holds 80 tiles of water",
-          "Waters a 3×3 area per tap"
+          "Holds 80 tiles of water"
         ],
         "icon" : {
           "height" : 26,
@@ -92,15 +91,14 @@
           "width" : 29
         },
         "level" : 3,
-        "summary" : "Holds water for 80 tiles and waters a 3×3 patch",
+        "summary" : "Holds water for 80 tiles",
         "tier" : "Gold",
-        "uses" : 275,
+        "uses" : 600,
         "usesName" : "dry tiles watered"
       },
       {
         "effects" : [
-          "Holds 120 tiles of water",
-          "Waters a 3×3 area per tap"
+          "Holds 120 tiles of water"
         ],
         "icon" : {
           "height" : 26,
@@ -108,9 +106,9 @@
           "width" : 29
         },
         "level" : 4,
-        "summary" : "Holds water for 120 tiles, 3×3 patch",
+        "summary" : "Holds water for 120 tiles",
         "tier" : "Eridium",
-        "uses" : 425,
+        "uses" : 750,
         "usesName" : "dry tiles watered"
       }
     ]
@@ -138,7 +136,7 @@
         "level" : 2,
         "summary" : "Deals 2 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Iron",
-        "uses" : 35,
+        "uses" : 40,
         "usesName" : "wild trees felled"
       },
       {
@@ -154,7 +152,7 @@
         "level" : 3,
         "summary" : "Deals 3 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Gold",
-        "uses" : 65,
+        "uses" : 80,
         "usesName" : "wild trees felled"
       },
       {
@@ -170,7 +168,7 @@
         "level" : 4,
         "summary" : "Deals 4 damage per swing, and 2 extra logs from each wild tree",
         "tier" : "Eridium",
-        "uses" : 90,
+        "uses" : 120,
         "usesName" : "wild trees felled"
       }
     ]
@@ -214,7 +212,7 @@
         "level" : 3,
         "summary" : "Deals 3 damage per swing, and 2 extra stones from each wild rock",
         "tier" : "Gold",
-        "uses" : 120,
+        "uses" : 200,
         "usesName" : "wild and Cave rocks broken"
       },
       {
@@ -230,7 +228,7 @@
         "level" : 4,
         "summary" : "Deals 4 damage per swing, and 3 extra stones from each wild rock",
         "tier" : "Eridium",
-        "uses" : 160,
+        "uses" : 350,
         "usesName" : "wild and Cave rocks broken"
       }
     ]
@@ -257,7 +255,7 @@
         "level" : 2,
         "summary" : "Now and then you get a second wool or rabbit fur (1 in 10)",
         "tier" : "Iron",
-        "uses" : 20,
+        "uses" : 35,
         "usesName" : "wool and fur cut"
       },
       {
@@ -272,7 +270,7 @@
         "level" : 3,
         "summary" : "You get a second wool or rabbit fur more often (1 in 4)",
         "tier" : "Gold",
-        "uses" : 50,
+        "uses" : 95,
         "usesName" : "wool and fur cut"
       },
       {
@@ -287,7 +285,7 @@
         "level" : 4,
         "summary" : "A second wool or rabbit fur even more often (2 in 5)",
         "tier" : "Eridium",
-        "uses" : 90,
+        "uses" : 165,
         "usesName" : "wool and fur cut"
       }
     ]
@@ -314,7 +312,7 @@
         "level" : 2,
         "summary" : "Now and then you get a second one (about 1 in 7)",
         "tier" : "Iron",
-        "uses" : 30,
+        "uses" : 45,
         "usesName" : "things collected"
       },
       {
@@ -329,7 +327,7 @@
         "level" : 3,
         "summary" : "You get a second one more often (about 1 in 3)",
         "tier" : "Gold",
-        "uses" : 85,
+        "uses" : 105,
         "usesName" : "things collected"
       },
       {
@@ -344,7 +342,7 @@
         "level" : 4,
         "summary" : "A second one about half the time",
         "tier" : "Eridium",
-        "uses" : 150,
+        "uses" : 170,
         "usesName" : "things collected"
       }
     ]
@@ -385,7 +383,7 @@
         "level" : 2,
         "summary" : "Catch circle half as wide again. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often. Better odds of more stars",
         "tier" : "Iron",
-        "uses" : 10,
+        "uses" : 12,
         "usesName" : "wild fish landed"
       },
       {
@@ -401,7 +399,7 @@
         "level" : 3,
         "summary" : "Catch circle more than twice as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often. Better odds of more stars",
         "tier" : "Gold",
-        "uses" : 20,
+        "uses" : 30,
         "usesName" : "wild fish landed"
       },
       {
@@ -417,7 +415,7 @@
         "level" : 4,
         "summary" : "Catch circle about 2.6× as wide. Fish luck ×1.75. Best odds of more stars",
         "tier" : "Eridium",
-        "uses" : 30,
+        "uses" : 50,
         "usesName" : "wild fish landed"
       }
     ]
