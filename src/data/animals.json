@@ -645,6 +645,50 @@
     }
   ],
   "troughs" : {
+    "feed" : {
+      "level2" : {
+        "capacity" : 20,
+        "cost" : 200,
+        "level" : 2,
+        "materials" : [
+          {
+            "count" : 6,
+            "name" : "Planks"
+          },
+          {
+            "count" : 10,
+            "name" : "Carrot"
+          },
+          {
+            "count" : 2,
+            "name" : "Raw Copper"
+          }
+        ]
+      },
+      "level3" : {
+        "capacity" : 40,
+        "cost" : 700,
+        "level" : 3,
+        "materials" : [
+          {
+            "count" : 12,
+            "name" : "Planks"
+          },
+          {
+            "count" : 10,
+            "name" : "Carrot"
+          },
+          {
+            "count" : 2,
+            "name" : "Raw Copper"
+          },
+          {
+            "count" : 2,
+            "name" : "Raw Gold"
+          }
+        ]
+      }
+    },
     "level2" : {
       "capacity" : 20,
       "cost" : 200,
@@ -679,6 +723,42 @@
     "mealDelaySeconds" : 60,
     "mealLeadSeconds" : 7200,
     "servingsPerRefill" : 10,
+    "water" : {
+      "level2" : {
+        "capacity" : 20,
+        "cost" : 200,
+        "level" : 2,
+        "materials" : [
+          {
+            "count" : 6,
+            "name" : "Planks"
+          },
+          {
+            "count" : 3,
+            "name" : "Raw Copper"
+          }
+        ]
+      },
+      "level3" : {
+        "capacity" : 40,
+        "cost" : 700,
+        "level" : 3,
+        "materials" : [
+          {
+            "count" : 12,
+            "name" : "Planks"
+          },
+          {
+            "count" : 3,
+            "name" : "Raw Copper"
+          },
+          {
+            "count" : 2,
+            "name" : "Raw Gold"
+          }
+        ]
+      }
+    },
     "waterPerRefill" : 1,
     "wateredSeconds" : 28800,
     "wheatPerServing" : 1

@@ -189,7 +189,7 @@
       "width" : 20
     },
     "questTurnIn" : 4,
-    "seedPrice" : 10,
+    "seedPrice" : 0.31,
     "seedsPerTree" : 1,
     "sellValue" : 0.25
   },

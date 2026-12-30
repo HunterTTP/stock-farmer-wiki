@@ -1,6 +1,6 @@
 ---
 title: Tools and Tool Levels
-description: The main tools, the seven implements under Tools, what each does, and the levels each implement reaches by use.
+description: The main tools, the seven implements under Tools, what each does, and the levels each implement gets ready for by use.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
@@ -15,8 +15,8 @@ You play by dragging a tool over the farm or tapping a tile with it.
 | Tools | Gather or water crops with one of seven implements | [Below](#implements) |
 | Fertilize | Spread fertilizer and place sprinklers | [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/) |
 | Terrain | Lay farmland, water and paths, or clear them back to grass | [Farmland and Water](../farming/farmland-and-water/) |
-| Build | Place buildings | [Buildings](../buildings/) |
-| Decorate | Buy decorations and fences as you set them down | [Decorations](../decorations/), [Fences and Paths](../decorations/fences-and-paths/) |
+| Build | Place free buildings and pieces, and ones waiting in the [crate](../town/#the-crate) | [Buildings](../buildings/) |
+| Decorate | Set down decorations and fences you own | [Decorations](../decorations/), [Fences and Paths](../decorations/fences-and-paths/) |
 
 ## Implements
 
@@ -41,7 +41,7 @@ Tools holds one implement at a time. Most gather their own kind of thing and pas
 
 ## Tool levels
 
-Each implement except the Net levels up by use, from Level 1 to Level 4. Levels are free. The Net stays at Level 1.
+Each implement except the Net goes from Level 1 to Level 4. Using it gets the next level ready, and paying that level's fee in [town](../town/) gives it. The Fishing Rod's fee is paid at the Fishing Shop, every other tool's at the Tinker. The Net stays at Level 1.
 
 | Level | Tier |
 | --- | --- |
@@ -65,8 +65,10 @@ What counts as a use:
 - Saplings, placed rocks, fences, refills, fish you let go, workshop batches, Beehive collections and the Tractor count no uses.
 - The counts below are uses in all, from the first.
 - Level 2 is likely in your first season, Level 3 in the second and Level 4 in the third. The Shears run one season later.
-- A tool never loses a level. A level bought with money in an older build stays.
-- On reaching a level, a card shows once your finger lifts and no menu, Level-up screen or other card is up. Several levels wait their turn.
+- A tool never loses a level.
+- When a level is ready, a message says so, such as "Axe ready to upgrade at the Tinker in town". Uses keep counting toward the level after it while the fee is unpaid.
+- The shop lists each tool with its fee, and with how many more uses it needs until it is ready.
+- Paying the fee shows a card.
 - The card pops in the new picture in a glowing ring of its tier's colour, with a chime, the level (such as Level 3), and what the level does with each increase shown beside the new number (such as 25% (+15%) chance of harvesting double crops; unchanged numbers stay without brackets). Level 4 adds Max level and purple Eridium rays. The card stays up until you tap OK (tapping the card or the farm does nothing); the next level's card then shows.
 - The tool's button shows its level and a line that fills in the tier's colour as it gets closer to the next level.
 - The arrow above the Tools bar opens the Tools list. Each tool's Details show:
@@ -76,9 +78,13 @@ What counts as a use:
 
 <DataTable name="tool-upgrades" />
 
+:::note[Android]
+Tool fees are on iPhone and iPad only for now. On Android a tool levels up for free by use (see [Platforms](../platforms/)).
+:::
+
 - The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, seed, wool, rabbit fur, milk, goat milk, mud or fertilizer gathered. The second item pays or stores like the first and earns no XP and is only taken if it fits in Storage.
 - Workshop batches, Beehive Honey and Honeycomb, butterflies and fireflies never give a second item, and neither does the Tractor.
 - Any Axe fells any tree and any Pickaxe breaks any rock or vein. Each swing deals damage equal to the tool's level (1 to 4) everywhere (farm, Forest and Cave), and nothing with health breaks in one swing from full health. Swings equal health divided by the tool's level, rounded up (see [Trees, Logs and Stones](../gathering/trees-logs-and-stones/#wild-trees), [Mining](../gathering/mining/#breaking-a-rock) and [Cave](../world/cave/#mining)).
 - Higher Axe and Pickaxe levels also give extra logs from grown trees and extra stones from plain wild rocks (added on top of what the tree or rock gives by size). Placed rocks give none.
-- Each Watering Can level holds more water (20, 40, 80 and 120 tiles). It always waters one tile at a time. It fills up on reaching a level.
+- Each Watering Can level holds more water (20, 40, 80 and 120 tiles). It always waters one tile at a time. It fills up when its level is paid for.
 - The Fishing Rod's wider catch circle is described on [Fishing](../gathering/fishing/#catching-a-fish). Its levels also bring fish luck (Rare, Epic and Legendary fish turn up more often) and better odds of more stars on new fish (see [Stars](../gathering/fishing/#stars)).

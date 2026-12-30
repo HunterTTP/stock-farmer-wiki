@@ -13,12 +13,14 @@
         "effects" : [
           "10% chance of a second item"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/scythe-2.png",
           "width" : 32
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Now and then you get a second crop (1 in 10)",
         "tier" : "Iron",
         "uses" : 800,
@@ -28,12 +30,14 @@
         "effects" : [
           "25% chance of a second item"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/scythe-3.png",
           "width" : 32
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "You get a second crop more often (1 in 4)",
         "tier" : "Gold",
         "uses" : 1700,
@@ -43,12 +47,14 @@
         "effects" : [
           "40% chance of a second item"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/scythe-4.png",
           "width" : 32
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "A second crop even more often (2 in 5)",
         "tier" : "Eridium",
         "uses" : 2600,
@@ -70,12 +76,14 @@
         "effects" : [
           "Holds 40 tiles of water"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 26,
           "src" : "sprites/tools/wateringBucket-2.png",
           "width" : 29
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Holds water for 40 tiles",
         "tier" : "Iron",
         "uses" : 300,
@@ -85,12 +93,14 @@
         "effects" : [
           "Holds 80 tiles of water"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 26,
           "src" : "sprites/tools/wateringBucket-3.png",
           "width" : 29
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "Holds water for 80 tiles",
         "tier" : "Gold",
         "uses" : 600,
@@ -100,12 +110,14 @@
         "effects" : [
           "Holds 120 tiles of water"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 26,
           "src" : "sprites/tools/wateringBucket-4.png",
           "width" : 29
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "Holds water for 120 tiles",
         "tier" : "Eridium",
         "uses" : 750,
@@ -128,12 +140,14 @@
           "Deals 2 damage per swing",
           "1 more log from each wild tree"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 31,
           "src" : "sprites/tools/axe-2.png",
           "width" : 23
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Deals 2 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Iron",
         "uses" : 40,
@@ -144,12 +158,14 @@
           "Deals 3 damage per swing",
           "1 more log from each wild tree"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 31,
           "src" : "sprites/tools/axe-3.png",
           "width" : 23
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "Deals 3 damage per swing, and 1 extra log from each wild tree",
         "tier" : "Gold",
         "uses" : 80,
@@ -160,12 +176,14 @@
           "Deals 4 damage per swing",
           "2 more logs from each wild tree"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 31,
           "src" : "sprites/tools/axe-4.png",
           "width" : 23
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "Deals 4 damage per swing, and 2 extra logs from each wild tree",
         "tier" : "Eridium",
         "uses" : 120,
@@ -188,12 +206,14 @@
           "Deals 2 damage per swing",
           "1 more stone from each wild rock"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/pickaxe-2.png",
           "width" : 28
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Deals 2 damage per swing, and 1 extra stone from each wild rock",
         "tier" : "Iron",
         "uses" : 80,
@@ -204,12 +224,14 @@
           "Deals 3 damage per swing",
           "2 more stones from each wild rock"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/pickaxe-3.png",
           "width" : 28
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "Deals 3 damage per swing, and 2 extra stones from each wild rock",
         "tier" : "Gold",
         "uses" : 200,
@@ -220,12 +242,14 @@
           "Deals 4 damage per swing",
           "3 more stones from each wild rock"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/pickaxe-4.png",
           "width" : 28
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "Deals 4 damage per swing, and 3 extra stones from each wild rock",
         "tier" : "Eridium",
         "uses" : 350,
@@ -247,12 +271,14 @@
         "effects" : [
           "10% chance of a second item"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 29,
           "src" : "sprites/tools/shears-2.png",
           "width" : 27
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Now and then you get a second wool or rabbit fur (1 in 10)",
         "tier" : "Iron",
         "uses" : 35,
@@ -262,12 +288,14 @@
         "effects" : [
           "25% chance of a second item"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 29,
           "src" : "sprites/tools/shears-3.png",
           "width" : 27
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "You get a second wool or rabbit fur more often (1 in 4)",
         "tier" : "Gold",
         "uses" : 95,
@@ -277,12 +305,14 @@
         "effects" : [
           "40% chance of a second item"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 29,
           "src" : "sprites/tools/shears-4.png",
           "width" : 27
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "A second wool or rabbit fur even more often (2 in 5)",
         "tier" : "Eridium",
         "uses" : 165,
@@ -304,12 +334,14 @@
         "effects" : [
           "15% chance of a second item"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 27,
           "src" : "sprites/tools/bucket-2.png",
           "width" : 22
         },
         "level" : 2,
+        "shop" : "Tinker",
         "summary" : "Now and then you get a second one (about 1 in 7)",
         "tier" : "Iron",
         "uses" : 45,
@@ -319,12 +351,14 @@
         "effects" : [
           "35% chance of a second item"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 27,
           "src" : "sprites/tools/bucket-3.png",
           "width" : 22
         },
         "level" : 3,
+        "shop" : "Tinker",
         "summary" : "You get a second one more often (about 1 in 3)",
         "tier" : "Gold",
         "uses" : 105,
@@ -334,12 +368,14 @@
         "effects" : [
           "50% chance of a second item"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 27,
           "src" : "sprites/tools/bucket-4.png",
           "width" : 22
         },
         "level" : 4,
+        "shop" : "Tinker",
         "summary" : "A second one about half the time",
         "tier" : "Eridium",
         "uses" : 170,
@@ -375,12 +411,14 @@
           "Catch circle 1.5× as wide",
           "Rare, Epic and Legendary fish 1.25× as often"
         ],
+        "fee" : 250,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/rod-2.png",
           "width" : 27
         },
         "level" : 2,
+        "shop" : "Fishing Shop",
         "summary" : "Catch circle half as wide again. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often. Better odds of more stars",
         "tier" : "Iron",
         "uses" : 12,
@@ -391,12 +429,14 @@
           "Catch circle 2.25× as wide",
           "Rare, Epic and Legendary fish 1.5× as often"
         ],
+        "fee" : 750,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/rod-3.png",
           "width" : 27
         },
         "level" : 3,
+        "shop" : "Fishing Shop",
         "summary" : "Catch circle more than twice as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often. Better odds of more stars",
         "tier" : "Gold",
         "uses" : 30,
@@ -407,12 +447,14 @@
           "Catch circle 2.6× as wide",
           "Rare, Epic and Legendary fish 1.75× as often"
         ],
+        "fee" : 1500,
         "icon" : {
           "height" : 28,
           "src" : "sprites/tools/rod-4.png",
           "width" : 27
         },
         "level" : 4,
+        "shop" : "Fishing Shop",
         "summary" : "Catch circle about 2.6× as wide. Fish luck ×1.75. Best odds of more stars",
         "tier" : "Eridium",
         "uses" : 50,

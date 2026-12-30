@@ -29,33 +29,32 @@ Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPe
 
 A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow at watered speed.
 
-- Build lists the Sprinkler (Level 1) under Farm & Home from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. It needs money and materials from Storage, unless one is stored: that one is set down first, for free.
-- Levels 2 and 3 come from [upgrading](#upgrading) a placed Sprinkler. Costs below are each level's total.
+- Each level of Sprinkler is its own item, sold by the Tinker in [town](../../town/) from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. Placing one takes its materials from Storage. A stored one is set down first, for free.
 
 | | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
-| Cost | <Fact path="decorations.smallSprinkler.cost" as="money" /> | <Fact path="decorations.sprinkler.cost" as="money" /> | <Fact path="decorations.bigSprinkler.cost" as="money" /> |
+| Price | <Fact path="decorations.smallSprinkler.cost" as="money" /> | <Fact path="decorations.sprinkler.cost" as="money" /> | <Fact path="decorations.bigSprinkler.cost" as="money" /> |
 | Materials | <Fact path="decorations.smallSprinkler.materials" as="materials" /> | <Fact path="decorations.sprinkler.materials" as="materials" /> | <Fact path="decorations.bigSprinkler.materials" as="materials" /> |
 | Reach | 1 tile (3×3) | 2 tiles (5×5) | 3 tiles (7×7) |
 | Does | <Fact path="decorations.smallSprinkler.effect" /> | <Fact path="decorations.sprinkler.effect" /> | <Fact path="decorations.bigSprinkler.effect" /> |
 
-- Level 2 and Level 3 Sprinklers already on a farm or in Storage keep working, and stored ones can still be placed.
 - Reach is a square around the sprinkler, diagonals included.
 - A sprinkler stands on one tile of any terrain.
 - The land stays watered as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can grows at the same watered speed.
 - A moved sprinkler waters its new land, and its old land dries out tile by tile.
-- Selling a sprinkler returns <Fact path="terrain.refundPercent" />% of its price and none of its materials.
+- Selling a placed sprinkler returns <Fact path="market.town.storagePaysPercent" />% of its price and none of its materials. The Tinker pays <Fact path="market.town.shopPaysPercent" />% for a stored one.
 
-### Upgrading
+### Changing levels
 
-Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Upgrade and Sell. The Axe never takes a sprinkler down.
+Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Store and Sell. The Axe never takes a sprinkler down.
 
-- Upgrade raises a Sprinkler from Level 1 to Level 2, or from Level 2 to Level 3, on the same tile.
-- It costs the next level's money and materials minus the current level's, so each level's total matches the table.
-- Upgrading needs no player level.
-- A Level 3 Sprinkler has no Upgrade.
-- The upgraded sprinkler sprays at once. Its new land soaks up the water during that spray, and the land it already watered stays watered.
-- Selling an upgraded sprinkler returns <Fact path="terrain.refundPercent" />% of its total money and none of its materials.
+- A placed sprinkler keeps its level. For a higher one, buy it at the Tinker and set it down, then store or sell the old one.
+- A stored sprinkler is set down again with Fountain mode off, the Classic pattern and the Original skin.
+- A new sprinkler sprays at once, and the land in reach soaks up the water during that spray.
+
+:::note[Android]
+On Android a placed Sprinkler is upgraded to the next level where it stands.
+:::
 
 ### Spray schedule
 
@@ -64,7 +63,7 @@ The spray is a picture: it never changes the boost.
 - A sprinkler sprays as soon as it is placed, and the land in reach soaks up the water during that first spray.
 - After that every sprinkler sprays together once every <Fact path="world.sprinklerSprayEverySeconds" as="duration" /> (an hour of the farm's clock), for <Fact path="world.sprinklerSprayDurationSeconds" as="duration" /> each time.
 - Sprinklers do not spray while it rains.
-- A sprinkler in Fountain mode sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved or upgraded, and a new sprinkler starts with it off.
+- A sprinkler in Fountain mode sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved, and a new sprinkler starts with it off.
 
 ### Fountain patterns
 
@@ -85,7 +84,7 @@ Patterns only change the look. Every pattern waters the same square.
 
 ### Sprinkler skins
 
-A sprinkler's menu has Info and Skins tabs. The Skins tab lists its skins like a building's, with the same All | Owned | Not owned switch.
+A sprinkler's menu has Info and Skins tabs. The Skins tab shows the skins you own. Tap one to put it on that sprinkler.
 
 | Tier | Skins |
 | --- | --- |
@@ -96,9 +95,9 @@ A sprinkler's menu has Info and Skins tabs. The Skins tab lists its skins like a
 | Legendary | Rainbow mist, Moonlit glow |
 
 - Each skin costs its tier's small decoration price in [Gems](../../buildings/skins/#prices). No level is needed.
-- A skin is bought once for every sprinkler of every size.
-- Tapping a skin opens a preview, like a building skin's: that sprinkler in the skin on a patch of grass, spraying all the time in its Fountain pattern, with the four seasons, Day and Night, and a swipe to the next skin. Its button buys the skin (asking first) and puts it on, or equips an owned skin on that one sprinkler.
-- A sprinkler keeps its skin when it is moved or upgraded.
+- A skin is bought once for every sprinkler of every size, at the Night Cart in [town](../../town/).
+- Tapping a skin at the Night Cart opens a preview: a sprinkler in the skin on a patch of grass, spraying all the time in its Fountain pattern, with the four seasons, Day and Night, and a swipe to the next skin.
+- A sprinkler keeps its skin when it is moved.
 - The Common and Rare skins recolour the sprinkler. The Epic and Legendary skins also colour its water, with sparkles round it, in any pattern.
 - Skins only change the look. Sprinkler skins are bought with Gems only.
 

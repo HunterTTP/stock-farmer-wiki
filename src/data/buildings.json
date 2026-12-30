@@ -68,6 +68,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 3,
     "styles" : [
 
@@ -102,6 +103,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 5,
     "storageAdded" : 50,
     "styles" : [
@@ -109,40 +111,6 @@
     ],
     "takesCoal" : false,
     "unlockLevel" : 6,
-    "width" : 2
-  },
-  {
-    "cost" : 1000,
-    "height" : 2,
-    "icon" : {
-      "height" : 64,
-      "src" : "sprites/buildings/marketStand.png",
-      "width" : 48
-    },
-    "id" : "marketStand",
-    "limit" : 1,
-    "logs" : 38,
-    "materials" : [
-      {
-        "count" : 38,
-        "name" : "Logs"
-      },
-      {
-        "count" : 4,
-        "name" : "Stones"
-      }
-    ],
-    "name" : "Market Stand",
-    "purpose" : "Sells skins on sale each day",
-    "recipes" : [
-
-    ],
-    "stones" : 4,
-    "styles" : [
-
-    ],
-    "takesCoal" : false,
-    "unlockLevel" : 7,
     "width" : 2
   },
   {
@@ -154,6 +122,15 @@
       "width" : 80
     },
     "id" : "stoneOven",
+    "levelCosts" : [
+      1275,
+      1800
+    ],
+    "levelHolds" : [
+      3,
+      5,
+      6
+    ],
     "logs" : 63,
     "materials" : [
       {
@@ -172,11 +149,6 @@
     "name" : "Stone Oven",
     "purpose" : "Smelts ore, bakes bread and cooks preserves",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      375,
-      900,
-      1800
-    ],
     "queueStartingSlots" : 3,
     "recipes" : [
       "Copper Bar",
@@ -197,6 +169,7 @@
       "Prickly Pear Preserves",
       "Roasted Coffee"
     ],
+    "soldAt" : "Bakery",
     "stones" : 9,
     "styles" : [
 
@@ -238,6 +211,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 6,
     "styles" : [
 
@@ -255,6 +229,15 @@
       "width" : 54
     },
     "id" : "grainMachine",
+    "levelCosts" : [
+      1625,
+      5625
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 47,
     "materials" : [
       {
@@ -273,12 +256,6 @@
     "name" : "Grain Machine",
     "purpose" : "Mills flour, presses juice, makes compost",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      500,
-      1125,
-      2125,
-      3500
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Flour",
@@ -286,6 +263,7 @@
       "Watermelon Juice",
       "Grape Juice"
     ],
+    "soldAt" : "Bakery",
     "stones" : 6,
     "styles" : [
 
@@ -327,6 +305,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 7,
     "styles" : [
 
@@ -365,6 +344,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 8,
     "styles" : [
 
@@ -403,6 +383,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 7,
     "storageAdded" : 150,
     "styles" : [
@@ -450,6 +431,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 8,
     "styles" : [
 
@@ -492,6 +474,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Tinker",
     "stones" : 8,
     "styles" : [
       "Right",
@@ -540,6 +523,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 9,
     "styles" : [
 
@@ -585,6 +569,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 9,
     "styles" : [
 
@@ -602,6 +587,15 @@
       "width" : 69
     },
     "id" : "woodworkBench",
+    "levelCosts" : [
+      4875,
+      16875
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 68,
     "materials" : [
       {
@@ -624,17 +618,12 @@
     "name" : "Woodwork Bench",
     "purpose" : "Saws logs into planks and furniture",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      1500,
-      3375,
-      6375,
-      10500
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Planks",
       "Furniture"
     ],
+    "soldAt" : "Builder",
     "stones" : 10,
     "styles" : [
 
@@ -652,6 +641,15 @@
       "width" : 48
     },
     "id" : "tailorTable",
+    "levelCosts" : [
+      5200,
+      18000
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 74,
     "materials" : [
       {
@@ -674,12 +672,6 @@
     "name" : "Tailor Table",
     "purpose" : "Spins wool, rabbit fur and cotton into cloth",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      1600,
-      3600,
-      6800,
-      11200
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Wool Cloth",
@@ -687,6 +679,7 @@
       "Cloth",
       "Fine Cloth"
     ],
+    "soldAt" : "Builder",
     "stones" : 11,
     "styles" : [
 
@@ -704,6 +697,15 @@
       "width" : 48
     },
     "id" : "diyTable",
+    "levelCosts" : [
+      5525,
+      19125
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 76,
     "materials" : [
       {
@@ -726,12 +728,6 @@
     "name" : "DIY Crafting Table",
     "purpose" : "Makes bricks, pots and pickles",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      1700,
-      3825,
-      7225,
-      11900
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Bricks",
@@ -739,6 +735,7 @@
       "Empty Pot",
       "Radish Pickles"
     ],
+    "soldAt" : "Builder",
     "stones" : 12,
     "styles" : [
 
@@ -784,6 +781,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 12,
     "styles" : [
 
@@ -801,6 +799,15 @@
       "width" : 86
     },
     "id" : "dairy",
+    "levelCosts" : [
+      6175,
+      21375
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 80,
     "materials" : [
       {
@@ -823,17 +830,12 @@
     "name" : "Dairy",
     "purpose" : "Turns milk and goat milk into cheese",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      1900,
-      4275,
-      8075,
-      13300
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Cheese",
       "Goat Cheese"
     ],
+    "soldAt" : "Bakery",
     "stones" : 13,
     "styles" : [
 
@@ -851,6 +853,15 @@
       "width" : 32
     },
     "id" : "cheeseCellar",
+    "levelCosts" : [
+      6500,
+      22500
+    ],
+    "levelHolds" : [
+      2,
+      4,
+      6
+    ],
     "logs" : 82,
     "materials" : [
       {
@@ -873,16 +884,11 @@
     "name" : "Cheese Cellar",
     "purpose" : "Ages cheese into pricier aged cheese",
     "queueMaxSlots" : 6,
-    "queueSlotCosts" : [
-      2000,
-      4500,
-      8500,
-      14000
-    ],
     "queueStartingSlots" : 2,
     "recipes" : [
       "Aged Cheese"
     ],
+    "soldAt" : "Bakery",
     "stones" : 14,
     "styles" : [
 
@@ -925,6 +931,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 4,
     "styles" : [
 
@@ -982,6 +989,7 @@
     "recipes" : [
 
     ],
+    "soldAt" : "Builder",
     "stones" : 0,
     "styles" : [
 

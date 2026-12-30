@@ -1,38 +1,10 @@
 ---
-title: Quests and the Market Stand
-description: The Market Stand (daily skin deals and skins) and Quests with its fixed quest list, the unlock chain, build quests and XP.
+title: Quests
+description: The fixed quest list, the unlock chain, build quests, bonus rewards and XP.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 import Infobox from '../../components/Infobox.astro';
-
-The Market Stand sells building skins on sale. It offers no quests: every quest is in [Quests](#quests). Its menu has two tabs:
-
-| Tab | What it holds |
-| --- | --- |
-| Deals | Today's skins on sale (see [Skin deals](#skin-deals)) |
-| Skins | The stand's own skins (see [Skins](../buildings/skins/)) |
-
-It unlocks at level <Fact path="quests.marketStandLevel" />.
-
-<Infobox kind="building" id="marketStand" />
-
-## Skin deals
-
-- Each day the Deals tab offers <Fact path="market.dailyDeals" /> random Epic or Legendary [skins](../buildings/skins/) at <Fact path="market.dealDiscountPercent" />% off, paid in [Gems](../buildings/skins/#gems). Each row shows the full price struck through and the sale price.
-- Deals are only skins you don't own yet, for buildings you have unlocked and have on the farm. With fewer left, fewer show, and with none the tab says to come back tomorrow.
-- The picks change with each new day on the farm and stay the same until then, even if you close the game.
-- Buying one asks first, then unlocks the skin for every building of its kind, with the usual celebration. A bought deal stays listed as owned until the next day.
-- Decorations are no longer sold here: they are bought in [Decorate](../decorations/#buying).
-
-### Older farms
-
-- Stocks are no longer traded here: they moved to a [PC](../decorations/#pcs-and-the-stock-market), and a farm keeps the stocks it holds.
-
-## Older farms
-
-- The Market Stand can no longer be upgraded. An upgraded stand from an older farm goes back to the plain stand, and its <Fact path="home-upgrades.marketStand.cost" as="money" /> and <Fact path="home-upgrades.marketStand.materials" as="materials" /> are paid back once.
-- The Market Stand's old quests are gone. Any that were at least half done paid part of their XP once, the first time the farm opened with the quest list.
 
 ## Quests
 
@@ -64,7 +36,7 @@ On a farm that has turned in at most its first quest, quests stay out of the way
 - On the fishing step the tutorial has you store the fish you catch (selling it asks for another) and turn it in for the first Fishing quest, 1 Bluegill. That is the farm's second quest, so turning it in ends the tutorial. On a new farm its XP brings level 3, and Tutorial Complete shows once the Level Up closes. A Bluegill already in Storage goes straight to the turn-in, and a board with no such quest skips it.
 - Quests still post and count as usual while hidden.
 - When the fish turn-in is skipped, the last step is "Tap the Quest Board for new quests". The board gets its mark then: ? if a quest is ready to turn in, or ! otherwise. If the Fishing Rod is still out, it first says "Tap Exit to put the rod away". Opening Quests at this step ends the tutorial; opening it earlier just shows the list and changes nothing in the tutorial.
-- Closing Quests shows Tutorial Complete: "Quests give XP. Tap the Quest Board anytime for more." The tracker appears then.
+- Closing Quests shows Tutorial Complete: "Buy seeds in town, down the brick road east. The Cave and Forest are open too." The tracker appears then.
 - Exit Tutorial, switching the tutorial off in Settings, or turning in a second quest brings the mark, tracker and ! back at once. A farm that has turned in a second quest skips the last step.
 
 ### Categories
@@ -221,7 +193,7 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 - Each sits in the building's category: animal homes in Animals, workshops and the Stone Oven in Crafting or Cave, the Tractor and Greenhouse in Crops and the House in Environment. In Crops and Animals it counts inside the season's 10 or 8 quests.
 - Its button shows 0/1, then turns to Turn in once the building stands on your farm. Nothing is taken from Storage. A farm that already has the building can turn it in at once.
 - Quests for what the building gives, such as an animal's Eggs or Wool or smelted Copper Bars, come after its build quest, so a baby animal has time to grow or ore can be smelted.
-- The Shed, Market Stand, Silo and Pet House have no build quest.
+- The Shed, Silo and Pet House have no build quest.
 - The first Summer's fourth Crops quest is 'Build a Sprinkler'. A Sprinkler of any level already standing can be turned in at once.
 
 | Season | Build quest |

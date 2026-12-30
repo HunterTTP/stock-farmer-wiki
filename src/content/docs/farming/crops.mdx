@@ -15,10 +15,14 @@ Crops grow on [farmland](../farmland-and-water/) from seeds and are cut once wit
 
 <DataTable name="crops" />
 
-- Seed cost is paid for each tile planted. Wheat seeds are free.
+- Seeds are bought at the Seed Shop in [town](../../town/), any number at a time. Each tile planted uses one seed. Wheat seeds are free and never run out.
 - "Sells for" is paid per tile harvested, when it is sold.
 - XP is earned for each tile harvested (see [Levels](../../levels/)).
 - Crops grow at full watered speed on watered farmland and at <Fact path="terrain.drySpeedPercentOfWatered" />% of watered speed on dry farmland. Grow time is the base time, which [water, fertilizer, Scarecrows and the Greenhouse](../growth/) speed up.
+
+:::note[Android]
+Buying in town is on iPhone and iPad only for now. On Android the seed cost is paid for each tile planted (see [Platforms](../../platforms/)).
+:::
 
 ## How prices and times are set
 
@@ -40,7 +44,7 @@ Prices are rounded to whole cents, so the earliest crops sit a little off the <F
 
 - A crop is planted on farmland with nothing on it: no crop, fertilizer is fine, no decoration or building.
 - An egg on the tile stops a tap. Dragging the seeds over it plants beneath the egg, which stays where it lies for the Bucket.
-- Only unlocked crops can be planted, and each tile costs the seed price.
+- Only unlocked crops can be planted, and each tile uses one seed. The Seeds bar shows Wheat and the seeds you own, with how many.
 - Every crop unlocks at its own level on every farm. Leek or Asparagus already planted or in Storage still grows, harvests and sells.
 - A banner at the top of the screen counts the seeds of one crop as they go in, that reads "Planted", the crop's icon, then the count, such as ×24. It keeps counting through one drag, stays a moment after you lift your finger, then fades; a new drag or a different crop starts the count again.
 - Each tile is one crop, harvested as a whole for one item and one set of XP.
@@ -72,7 +76,7 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 
 ## Animals and pets
 
-- Animals never eat crops (see [Growth](../growth/#animals-and-crops)).
+- Hungry chickens and farm animals may eat ripe Wheat near them, and no other crop (see [Growth](../growth/#animals-and-crops)).
 - A pet standing on a growing crop can make it ripen at once (see [Growth](../growth/#pets-ripening-crops)).
 
 ## Nighttime UFO visits

@@ -1,5 +1,90 @@
 [
   {
+    "tag": "beta-2026.12.30-1",
+    "date": "2026-12-30",
+    "title": null,
+    "sections": [
+      {
+        "name": "New",
+        "lines": [
+          "A pet lives in every shop in town: an Orange Basenji at the Builder and a different cat in each of the others. It walks about, naps in different spots, eats and drinks from its bowls and speaks up now and then. Tap it to pet it.",
+          "A town by the sea lies east of the farm. Follow the brick road, with a fence and a Lantern on each side, into the thick of the trees on the farm's right edge to get there. You arrive where that road comes into town; tap the road out of town to come home. It has seven shops and a night cart. Tap one, or pick it in the Town menu, to go inside its room, then tap the shopkeeper or the counter to see what is for sale. Tap the door to go back out. Shop rooms open whole across the screen, and the button names the shop.",
+          "Fish swim in the Fishing Shop's big window tank and in both tanks inside, as smoothly as in a fish tank on the farm. Each tank has different fish, and all three go dark at night.",
+          "Every item belongs to one shop. The Builder sells buildings, Beehives, workshops, Logs and Stone, the Seed Shop every seed, the Tinker lights, Sprinklers, the Tractor, PCs, ores and bars, the Bakery ovens, dairies, mills, crops, eggs, milk and food, the Fishing Shop fish and fish tanks, the Paint Studio signs, rugs, wool and cloth, and the Home Store furniture, fences, paths and Level 2 and 3 troughs.",
+          "The shops sell more as you level up, and new decorations arrive in your farm's second and third year. Fresh crops are sold in their own seasons, Halloween pieces in Fall and Christmas pieces in Winter.",
+          "Crops, ores, food and other things you grow, find or make can be bought too, up to 10 of each a day. The Fishing Shop has three kinds of fish a day, and different ones the next day.",
+          "The Night Cart, with its curtains tied back and steps up to the dark inside, is in town only from 5:00 PM to 5:00 AM. It sells every skin in the game, only for Gems, in one list of pictures with search, filters and sorting. Tap a skin to see it in every season, by day and at night, and to buy it.",
+          "Three Epic or Legendary skins are half price each night. The Deals change when the Night Cart arrives.",
+          "Tap your Gems at the Night Cart or in Progress to see every way to earn them.",
+          "The Seed Shop sells tree seeds too: Pinecones, Acorns and Maple Seeds cost $0.31 each.",
+          "The town has a wide beach. Slow waves roll up the sand on every shore, soft ripples spread from the docks and boats, and the water is light by the shore and darker farther out. At night the sea reflects a larger view of space than the water on the farm, with a bright star out in open water. Clouds drift over as on the farm. You hear the waves and seagulls there, and the rain and thunder with them when it rains.",
+          "Fires burn at the Tinker, the Bakery and the Home Store as in the House's fireplace, and shops with a chimney smoke. Tap the well to raise or lower its bucket, or the lighthouse on its island to send its light round once.",
+          "Zoom out in town, as far as on the farm, to see the mountains behind it, with ridge after ridge of snow, and the coast, open sea and islands around it. A waterfall springs from the mountain and runs down through the woods to a pool in town. The view fades out softly to dark blue on every side.",
+          "The town dresses up for each season, with Halloween decorations in Fall. In Winter it has a huge Christmas Tree, a snowman, Wreath Posts, Festive Fence Lights, a Gingerbread House that makes way for the Night Cart, and the farm's Christmas lights, inside the shops too, which follow your Christmas lights settings, and the waterfall freezes solid.",
+          "Each of the seven shops has a wooden trash can with a lid beside it, with snow on top in Winter.",
+          "When the shops close, the seven shopkeepers come out into town. They walk about, look at the sea, sit on the benches and the dock, chat in pairs or gather around a Lantern, and go home between 11:00 PM and 2:00 AM. Tap one for a wave.",
+          "A chest with 25 Gems stands somewhere along the town's beach. It comes back every day in another spot.",
+          "Midnight and season changes play in town as they do on the farm.",
+          "The Town button under your money lists the shops, says until when each is open or when it opens next, and takes you back to the farm.",
+          "At dusk fireflies come out from behind the trees and buildings around the town, drift about and gather at the well. They glow green in Spring, blue in Winter and deep orange in Fall.",
+          "By day seagulls land on the town's beach and dock, walk about, peck and fly off again. Tap one to meet it and pet it.",
+          "Crows, owls, raccoons and possums visit the town as they do the farm, with ghosts on Fall nights. Raccoons and possums drink at the pool under the waterfall and lift the lids of the shops' trash cans to look inside, and crows and owls land on roofs, trees and cliffs. They eat nothing there.",
+          "The town's sea has wild fish of its own, even if your farm has no pond. They work as on the farm: tap one for its menu, or use the Fishing Rod on it.",
+          "The tool button and bar stay on screen in town, so you can change tools and look through your lists and Storage. Only the Fishing Rod can be used there, on the fish in the sea.",
+          "The tutorial ends by saying that seeds are sold in town and that the Cave and Forest are open."
+        ]
+      },
+      {
+        "name": "Changes",
+        "lines": [
+          "Every building's menu now has the same three buttons at the bottom: Move, Upgrade and Sell. Upgrade stays there, faded, when your level is too low or nothing is left to upgrade, and its price is red when you can't afford it. Tap a faded button to see why.",
+          "The House can now be sold from its menu. Stocks you own stay yours, and fish from an aquarium inside go to Storage.",
+          "Each workshop now has 3 levels of its own, upgraded from its menu: it holds 2, then 4, then 6 batches (the Stone Oven 3, 5 and 6). Queue slots you bought before stay for every workshop of that kind, and count toward its level.",
+          "Sprinklers and Stock Trading PCs now say Level in their names where they said Lvl, such as Sprinkler Level 2.",
+          "Sprinklers can now be stored from their menu. A stored one is set down again with fountain mode off, the Classic pattern and the Original skin, which you still own.",
+          "Seeds now have a small seed sack on their picture so they are easy to tell from the crop.",
+          "The toolbars now show how many you have under each item's name instead of its price: the number in Storage, how many are placed out of the most you can have, or ∞ when there is no limit.",
+          "Hungry chickens and farm animals now eat ripe Wheat growing near them or their home when no stocked Feed Trough is in range, one Wheat a meal. They eat no other crop. A fence or a stocked Feed Trough keeps them off it.",
+          "Going into a building opens on the whole room, walls included, a little closer than before.",
+          "On the farm, a cloud's rain, snow, mist and shadow now stay behind a building, a tree or anything else that stands in front of where they land. The clouds themselves still pass in front of everything.",
+          "Everything you used to buy from a tool's list is now bought in town. Wheat, farmland, water, the Pet House, Level 1 troughs and other free things are still free on the farm.",
+          "Seeds, Build, Decorate and Terrain now show only what you own and what is free, with how many you have. When you have none, the bar says so, such as \"No decorations in Storage\".",
+          "A building you buy waits in a crate by the road on the farm. Tap the crate to place it, or to see which materials are missing or sell it. Its materials are taken when you place it. It starts on the nearest spot where it fits.",
+          "A shop's menu has a Buy tab and a Sell tab, with search, sorting and categories on both. It opens almost to the top of the screen. The shopkeeper stands in the top left, blinks, waves now and then, and shows a smile when you sell and a heart when you buy, at the Night Cart too. The Sell tab is your Storage list with only the things that shop takes, at the shop's price, so you pick the exact fish to sell.",
+          "Buying, selling, releasing and trashing now all ask how many in the same way: pick with - and +, or tap 10, 100 or Max, and see the total first. It works in shops, in Storage, at the crate and for a placed building, decoration or fence.",
+          "Details, Sell, Buy, Release, Trash and Select buttons in lists are now all the same size.",
+          "Storage lists what you buy with everything else, under Seeds, Buildings, Terrain and Decorations, one row per thing. What you buy takes no Storage room, and everything in Storage can be sold, released or trashed. A piece that came free with a building has its own row, and so does each level of a Sprinkler, Stock Trading PC and trough.",
+          "The town's shops close at 5:00 PM and open again at 5:00 AM. Lanterns, lamps and lit windows glow after dark and in heavy rain as on the farm.",
+          "Each level of a Sprinkler, Stock Trading PC and Feed or Water Trough is now its own thing to buy, in place of upgrading the one you placed. Sprinklers and PCs are at the Tinker, Level 2 and 3 troughs at the Home Store. A shop's Buy list keeps the levels together, low to high.",
+          "The Market Stand is gone. A farm that had one gets back its $1,000.00, 38 Logs and 4 Stones, and the Gems for any skins it owned.",
+          "Skins are now bought only at the Night Cart. A Skins tab on the farm shows the ones you own: tap one to wear it.",
+          "Gems can no longer be bought with money. You earn them from chests and quests.",
+          "A copy of a farm from before the town, called Before the town, stays in this device's backups. The town opens once that copy is saved.",
+          "The tutorial now gives you the Carrot Seeds you need instead of money for them.",
+          "Level-up cards and new dots now point to the shop that sells the new thing.",
+          "Details for a decoration or a fence in Storage no longer says to set it down on the farm."
+        ]
+      },
+      {
+        "name": "Balance",
+        "lines": [
+          "A shop pays 80% of the price for the things it takes. Selling anywhere else pays half: from Storage, on the spot with a tool set to Sell, from the Tractor, or a placed decoration or fence from its menu. A placed building still pays 80%.",
+          "Something that cost only materials, such as a Rock, never pays more than its materials would.",
+          "The total for selling or buying several is always the price shown for one, times the amount.",
+          "Tool and Fishing Rod upgrades now cost money: $250.00 for Level 2, $750.00 for Level 3 and $1,500.00 for Level 4. Use a tool as much as before to get it ready, then pay at the Tinker, or at the Fishing Shop for the Fishing Rod. Levels you already have stay."
+        ]
+      },
+      {
+        "name": "Fixes",
+        "lines": [
+          "The Gingerbread House has its gray roof outline on the left and right too.",
+          "The white glow around an animal you tap in the Cave or inside a building always stays behind it. It sometimes covered the animal.",
+          "Two names are now in American spelling: Colorful Lights and Gray Cat Sign."
+        ]
+      }
+    ]
+  },
+  {
     "tag": "beta-2026.12.28-1",
     "date": "2026-12-28",
     "title": null,

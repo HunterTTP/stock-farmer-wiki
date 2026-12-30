@@ -11,7 +11,7 @@ Fences are set down with the Decorate tool. Paths and grass are laid with the Te
 
 ## Fences
 
-A Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it is set down. Fences in Storage are used first, for no money, in the chosen color; once none are stored, each piece is paid for. Fence pieces join to the fences next to them, whatever their color.
+Fences are bought at the Home Store in [town](../../town/), <Fact path="terrain.fenceCost" as="money" /> a piece, any number at a time. Each piece set down uses one up, in the chosen color. Fence pieces join to the fences next to them, whatever their color.
 
 | Color | Looks |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ A Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it
 - All colors are one Fence in Storage.
 
 - A fence stands on bare grass only: not on water, farmland, a crop, a building, a rock, a tree or an animal, and not in front of an animal home.
-- No animal can pass a fence. As animals eat only the crop they stand on, a fenced field is safe from them.
+- No animal can pass a fence. Hungry chickens and farm animals eat ripe Wheat only from a tile right beside it, so a fenced field is safe from them.
 - Farmland and water cannot be laid on a fence's tile. Paths and grass can.
 - A building more than one tile tall can stand over fences with its upper rows.
 - Each fence post can hold one Lantern on top. Tap the post with a Lantern in hand, or drag across posts to set several. Its light works as on the ground.
@@ -33,13 +33,13 @@ A Fence costs <Fact path="terrain.fenceCost" as="money" /> a piece, paid when it
 
 | To do this | What happens |
 | --- | --- |
-| Sell a placed fence with the Decorate tool | It gives back <Fact path="terrain.refundPercent" />% of its price, or nothing for a free Fence from an animal home |
+| Sell a placed fence with the Decorate tool | It gives back <Fact path="market.town.storagePaysPercent" />% of its price, or nothing for a free Fence from an animal home |
 | Take it down with the Axe | One pass puts it in Storage as a Fence. Storage needs a free slot. |
-| Set a fence | Uses one from Storage while any are stored, for no money, then pays its price |
+| Set a fence | Uses one you own, a stored one first, for no money |
 
 ## Paths
 
-Every path is available from the start.
+Every path is available from the start. Paths that cost money are sold at the Home Store in [town](../../town/), any number at a time, and each tile laid uses one up. Free ones are always in Terrain.
 
 <DataTable name="paths" />
 

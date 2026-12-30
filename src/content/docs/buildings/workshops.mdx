@@ -1,14 +1,15 @@
 ---
 title: Workshops
-description: The buildings that turn goods from Storage into goods worth more, one batch at a time, and the rules for batches and collecting.
+description: The buildings that turn goods from Storage into goods worth more, one batch at a time, and the rules for levels, batches and collecting.
 sidebar:
   order: 2
 ---
+import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
 A workshop takes goods from Storage, works for a set time and gives back something worth more. Every recipe is listed on [Crafting](../../crafting/).
 
-![The Stone Oven and Grain Machine on the farm near the Market Stand and Silo](../../../assets/buildings/workshops.webp)
+![The Stone Oven and Grain Machine on the farm near a Silo](../../../assets/buildings/workshops.webp)
 
 ## Workshops
 
@@ -36,10 +37,24 @@ Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fa
 - While the game is closed, offline progress stops once the Coal in the slot is spent.
 - Moving a workshop keeps its Coal slot. Destroying it drops any Coal held in the slot.
 
+## Levels
+
+A workshop is built at Level 1 and can be upgraded to Level 2 and then Level 3. Its level sets how many batches its queue holds.
+
+<DataTable name="workshop-levels" />
+
+- Each workshop has its own level. It is upgraded from its own menu on the farm, at any hour.
+- An upgrade takes money only, with no player level beyond the workshop's own.
+- Queue slots bought for a kind of workshop stay on every workshop of that kind, including ones built later. They count toward its level, so the next level costs less and buys only the slots above them.
+- Moving a workshop keeps its level.
+
+:::note[Android]
+Workshops have no levels on Android. Queue slots are bought one at a time, for every workshop of a kind.
+:::
+
 ## Queues
 
 - Every recipe makes one item and costs only its ingredients, time and Coal (no money).
-- The Stone Oven starts with <Fact path="buildings.stoneOven.queueStartingSlots" /> queue slots and other workshops start with <Fact path="buildings.grainMachine.queueStartingSlots" />, up to <Fact path="buildings.stoneOven.queueMaxSlots" /> slots on every workshop.
 - Queuing the same recipe again stacks onto the last slot and finishes one item at a time; queuing a different recipe starts a new slot. A full queue still accepts more of its last item.
 - Queuing a recipe takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). Canceling a queued slot refunds all of its ingredients.
 - Work carries on while the game is closed, for the whole time away, until the queue empties or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
@@ -54,4 +69,4 @@ Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fa
 
 ## Moving and destroying
 
-Moving a workshop keeps its work and its chosen recipe. Destroying it ends any batch in progress, and the ingredients are lost.
+Moving a workshop keeps its level, work and chosen recipe. Destroying it loses its level and ends any batch in progress, and the ingredients are lost.

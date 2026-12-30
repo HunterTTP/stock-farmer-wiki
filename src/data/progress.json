@@ -18,7 +18,7 @@
       "name" : "Animals"
     },
     {
-      "entries" : 37,
+      "entries" : 36,
       "id" : "buildings",
       "name" : "Buildings"
     },
@@ -49,5 +49,5 @@
     }
   ],
   "farmFish" : 42,
-  "perfectionTotal" : 402
+  "perfectionTotal" : 401
 }

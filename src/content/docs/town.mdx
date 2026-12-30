@@ -1,0 +1,136 @@
+---
+title: Town
+description: The road to town, what each shop sells, opening hours, buying and selling, the crate, selling, tool levels, the shopkeepers' evening, and the gulls and fish by the sea.
+---
+import DataTable from '../../components/DataTable.astro';
+import Fact from '../../components/Fact.astro';
+
+The town lies east of the farm. Everything for the farm that costs money is bought in its shops and used on the farm. Nothing in Seeds, Build, Decorate or Terrain takes money.
+
+## Getting there
+
+- Follow the brick road at the middle of the farm's right edge: tap it to go to town.
+- Tap a shop to go inside, tap its keeper or counter to see its goods, and tap the door to leave.
+- You arrive where the road from the farm comes into town. A shop opens with its whole room across the screen.
+- Tap the road out of town to go back, or use Back to the Farm in the Town menu.
+- A pet lives in every shop: a dog at the Builder and a cat in each of the others. Tap it to pet it.
+- The Town button under your money opens the Town menu, which lists every shop with the time it opens or locks next.
+- The farm keeps running while you are in town.
+- Tap the well in the square to raise or lower its bucket. It changes nothing on the farm.
+- The tool button and bar work in town for changing tools and opening lists and Storage. Only the Fishing Rod can be used there, on the fish in the sea.
+
+## Shops
+
+<DataTable name="town-shops" />
+
+- Free things are never sold. Wheat seeds, farmland, water, grass, the Pet House, the Quest Board and Level 1 troughs are always ready on the farm.
+- Skins for buildings you have not unlocked or built are gray at the Night Cart.
+- Each thing is sold in one shop only, and that shop is the only one that buys it.
+- Shops sell more as you level up. Some decorations arrive only in the farm's second or third year, Halloween pieces are sold in Fall and Christmas pieces in Winter (see [Seasonal goods](#seasonal-goods)).
+- A decoration that one of your quests asks you to place stays on sale until you have it, even out of season.
+- Prices are on [Crops](../farming/crops/), [Fruit Trees](../farming/fruit-trees/), [Buildings](../buildings/), [Decorations](../decorations/), [Feeding](../animals/feeding/#trough-levels) and [Fences and Paths](../decorations/fences-and-paths/).
+- The Night Cart sells only [skins](../buildings/skins/), with [daily deals](../buildings/skins/#skin-deals), and only for [Gems](../buildings/skins/#gems).
+
+### Daily goods
+
+Things you grow, find or make are sold too, up to <Fact path="market.town.goodsADay" /> of each a farm day. They take room in [Storage](../storage-and-selling/#room). Very rare things, such as Legendary fish, Diamonds and Eridium, can be sold to a shop but never bought.
+
+The Fishing Shop sells <Fact path="market.town.fishADay" /> kinds of fish a farm day, out of those your level and the season allow. The next day it has different ones.
+
+<DataTable name="town-daily-goods" />
+
+### Seasonal goods
+
+<DataTable name="town-seasonal-goods" />
+
+## Opening hours
+
+| | Open |
+| --- | --- |
+| The seven shops | <Fact path="market.town.shopsOpen" /> to <Fact path="market.town.shopsClose" /> farm time |
+| Night Cart | <Fact path="market.town.shopsClose" /> to <Fact path="market.town.shopsOpen" /> farm time |
+
+- A shop you are already inside stays open until you leave it.
+- Sleeping in the [House](../buildings/house/#sleep) moves the clock on to the morning.
+
+## Buying and selling
+
+A shop's menu has a Buy tab and a Sell tab, each with a search, a sort and category pills once it lists enough.
+
+- Tap Buy or Sell on a row and pick how many: one at a time with - and +, or 10, 100 or Max. Max is the most you can. The prompt shows the total and what limits it, such as your money.
+- Buy lists what your level has unlocked, and ends with the level that opens the next thing.
+- Sell is your Storage list with only the things this shop takes, at the shop's price. Fish are listed by kind and stars, with a row for each fish you named, and you sell the ones on the row you tap. Searching there for something you have that another shop takes names that shop.
+- Buying is refused when it would take you over a placement limit. What stands on the farm, what is in Storage and what you bought and have not placed all count.
+- Seeds, buildings, fences, paths and decorations you bought take no room in [Storage](../storage-and-selling/#seeds-buildings-and-decorations).
+
+## The crate
+
+A bought building waits in a crate by the road on the farm.
+
+- Its materials leave Storage when you place it. Money is paid at the shop only.
+- With one building waiting and its materials in Storage, tapping the crate starts placing it.
+- Otherwise the crate opens a list of what is waiting and the materials each needs, with Place and Sell.
+
+## Selling
+
+| Where | Pays |
+| --- | --- |
+| At the shop that takes it | <Fact path="market.town.shopPaysPercent" />% of its price |
+| From [Storage](../storage-and-selling/#selling), the crate, a tool set to Sell or the Tractor | <Fact path="market.town.storagePaysPercent" />% of its price |
+| A placed decoration or fence, from its menu | <Fact path="market.town.storagePaysPercent" />% of its price |
+| A placed building, from its menu | <Fact path="terrain.refundPercent" />% of its price |
+
+- The total is always the price shown for one, times the amount.
+- A shop buys any amount of what it takes. The Night Cart buys nothing.
+
+## Levels and upgrades
+
+| Shop | Tool levels paid for there |
+| --- | --- |
+| Tinker | Every [tool](../tools/#tool-levels) but the Fishing Rod |
+| Fishing Shop | [Fishing Rod](../tools/#tool-levels) |
+
+- Each level of a [Sprinkler](../farming/fertilizer-and-sprinklers/#sprinklers), [Stock Trading PC](../decorations/#pcs-and-the-stock-market) and [trough](../animals/feeding/#trough-levels) is its own item, at its full price.
+- The shops sell buildings at Level 1. [Animal homes](../buildings/animal-homes/#upgrades), the [House](../buildings/house/#luxury-house) and [workshops](../buildings/workshops/#levels) are upgraded on the farm.
+
+## Evening
+
+The seven shopkeepers spend the evening in town after the shops close. The Night Cart's keeper stays at the cart.
+
+| | Farm time |
+| --- | --- |
+| They come out | <Fact path="market.town.shopsClose" /> to <Fact path="market.town.everybodyIsOut" /> |
+| They go home | <Fact path="market.town.headsHome" /> to <Fact path="market.town.everybodyIsIn" /> |
+
+- They visit the well, the beach, the dock, the waterfall, the benches and the shop windows, alone, in pairs, or in groups of three or four around a Lantern.
+- Tap one for a wave.
+- Every evening is different. Leaving town and coming back shows the same evening, further on.
+- A shop's windows go dark a little after its keeper is home.
+- A shopkeeper with a customer inside at closing time comes out after the customer has left.
+
+## Fireflies
+
+- At night fireflies come out from behind the trees and shops around the town and gather at the well.
+- They glow orange in Summer, deep orange in Fall, blue in Winter and green in Spring.
+- They can't be caught. Catch [fireflies](../gathering/butterflies-and-fireflies/) on the farm.
+
+## By the sea
+
+- Up to 3 seagulls visit the beach and the dock by day. None are about at night. Tap one to open its card and pet it.
+- The sea has wild fish of its own, with or without a pond on your farm. They come, go and are [caught](../gathering/fishing/#fishing-in-town) the same way as in a pond.
+
+## Chest
+
+- A chest with <Fact path="market.gems.townChest" /> [Gems](../buildings/skins/#gems) stands somewhere along the beach. Tap it to open it.
+- It holds nothing else.
+- A new one appears every farm day at midnight, in another spot.
+
+:::note[Android]
+The town is on iPhone and iPad only for now (see [Platforms](../platforms/)).
+:::
+
+## Related pages
+
+- [Storage and Selling](../storage-and-selling/)
+- [Skins](../buildings/skins/)
+- [Tools and Tool Levels](../tools/)
