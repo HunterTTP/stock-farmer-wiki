@@ -42,6 +42,6 @@ export function size(width, height) {
 
 /** Materials as "30 Logs, 3 Stones". */
 export function materials(items) {
-  return list((items ?? []).map((m) => `${m.count} ${m.name}`));
+  return list((items ?? []).map((m) => `${m.count} ${m.count === 1 ? m.name.replace(/^(Log|Stone)s$/, '$1') : m.name}`));
 }
 

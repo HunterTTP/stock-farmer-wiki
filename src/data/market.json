@@ -6,9 +6,9 @@
   "gems" : {
     "alienChest" : 200,
     "forestChest" : 5,
-    "questBonus" : 100,
+    "questBonus" : 50,
     "questBonusStamps" : 10,
-    "townChest" : 25
+    "townChest" : 5
   },
   "skinPrices" : [
     {
@@ -328,35 +328,28 @@
   ],
   "town" : {
     "everybodyIsIn" : "2:00 AM",
-    "everybodyIsOut" : "8:00 PM",
-    "fishADay" : 3,
+    "everybodyIsOut" : "9:00 PM",
     "goods" : [
       {
-        "group" : "Holiday",
-        "id" : "decoration:holidaySleigh:0",
-        "level" : 16,
-        "name" : "Holiday Sleigh",
-        "price" : 1500,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 1200,
+        "group" : "Animal Homes",
+        "id" : "building:petHouse",
+        "level" : 2,
+        "name" : "Pet House",
+        "price" : 50,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 2
+        "storagePrice" : 5,
+        "year" : 1
       },
       {
         "group" : "Storage",
         "id" : "decoration:trunk:0",
-        "level" : 4,
+        "level" : 1,
         "name" : "Trunk",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 50,
+        "storagePrice" : 7,
         "year" : 1
       },
       {
@@ -365,12 +358,53 @@
         "level" : 5,
         "name" : "Chicken Coop",
         "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 125,
+        "storagePrice" : 3.3,
+        "year" : 1
+      },
+      {
+        "group" : "Troughs & Fence",
+        "id" : "decoration:feedTrough:0",
+        "level" : 1,
+        "name" : "Square Feed Trough",
+        "price" : 100,
+        "sellPrice" : 0.6,
+        "shop" : "Builder",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Troughs & Fence",
+        "id" : "decoration:feedTrough:2",
+        "level" : 1,
+        "name" : "Long Feed Trough",
+        "price" : 100,
+        "sellPrice" : 0.6,
+        "shop" : "Builder",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Troughs & Fence",
+        "id" : "decoration:waterTrough:6",
+        "level" : 1,
+        "name" : "Square Water Trough",
+        "price" : 100,
+        "sellPrice" : 0.8,
+        "shop" : "Builder",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Troughs & Fence",
+        "id" : "decoration:waterTrough:8",
+        "level" : 1,
+        "name" : "Long Water Trough",
+        "price" : 100,
+        "sellPrice" : 0.8,
+        "shop" : "Builder",
+        "storagePrice" : 0.8,
         "year" : 1
       },
       {
@@ -379,12 +413,9 @@
         "level" : 5,
         "name" : "Beehive",
         "price" : 120,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 96,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 60,
+        "storagePrice" : 1,
         "year" : 1
       },
       {
@@ -393,12 +424,20 @@
         "level" : 6,
         "name" : "Shed",
         "price" : 500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 250,
+        "storagePrice" : 4,
+        "year" : 1
+      },
+      {
+        "group" : "Workshops",
+        "id" : "building:stoneOven",
+        "level" : 9,
+        "name" : "Stone Oven",
+        "price" : 1500,
+        "sellPrice" : 0,
+        "shop" : "Builder",
+        "storagePrice" : 103.2,
         "year" : 1
       },
       {
@@ -407,12 +446,20 @@
         "level" : 10,
         "name" : "Rabbit Hutch",
         "price" : 2000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1600,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 1000,
+        "storagePrice" : 76.9,
+        "year" : 1
+      },
+      {
+        "group" : "Workshops",
+        "id" : "building:grainMachine",
+        "level" : 11,
+        "name" : "Grain Machine",
+        "price" : 2500,
+        "sellPrice" : 0,
+        "shop" : "Builder",
+        "storagePrice" : 77.3,
         "year" : 1
       },
       {
@@ -421,26 +468,9 @@
         "level" : 13,
         "name" : "Sheep Barn",
         "price" : 3000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2400,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 1500,
-        "year" : 1
-      },
-      {
-        "group" : "Farm & Home",
-        "id" : "building:house1",
-        "level" : 13,
-        "name" : "House",
-        "price" : 4250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 3400,
-        "shop" : "Builder",
-        "storagePrice" : 2125,
+        "storagePrice" : 113.8,
         "year" : 1
       },
       {
@@ -449,12 +479,9 @@
         "level" : 14,
         "name" : "Silo",
         "price" : 750,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 600,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 375,
+        "storagePrice" : 30.4,
         "year" : 1
       },
       {
@@ -463,12 +490,20 @@
         "level" : 15,
         "name" : "Goat Barn",
         "price" : 4750,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 3800,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 2375,
+        "storagePrice" : 269.8,
+        "year" : 1
+      },
+      {
+        "group" : "Farm & Home",
+        "id" : "building:tractor1",
+        "level" : 16,
+        "name" : "Tractor",
+        "price" : 5500,
+        "sellPrice" : 0,
+        "shop" : "Builder",
+        "storagePrice" : 172,
         "year" : 1
       },
       {
@@ -477,12 +512,9 @@
         "level" : 17,
         "name" : "Pig Barn",
         "price" : 6500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 5200,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 3250,
+        "storagePrice" : 270.4,
         "year" : 1
       },
       {
@@ -491,12 +523,9 @@
         "level" : 18,
         "name" : "Stable",
         "price" : 7000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 5600,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 3500,
+        "storagePrice" : 270.6,
         "year" : 1
       },
       {
@@ -505,12 +534,9 @@
         "level" : 18,
         "name" : "Woodwork Bench",
         "price" : 7500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 6000,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 3750,
+        "storagePrice" : 216.8,
         "year" : 1
       },
       {
@@ -519,12 +545,9 @@
         "level" : 19,
         "name" : "Tailor Table",
         "price" : 8000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 6400,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 4000,
+        "storagePrice" : 217.4,
         "year" : 1
       },
       {
@@ -533,12 +556,9 @@
         "level" : 19,
         "name" : "DIY Crafting Table",
         "price" : 8500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 6800,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 4250,
+        "storagePrice" : 217.6,
         "year" : 1
       },
       {
@@ -547,12 +567,31 @@
         "level" : 19,
         "name" : "Luxury Barn",
         "price" : 9000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 7200,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 4500,
+        "storagePrice" : 667.8,
+        "year" : 1
+      },
+      {
+        "group" : "Workshops",
+        "id" : "building:dairy",
+        "level" : 20,
+        "name" : "Dairy",
+        "price" : 9500,
+        "sellPrice" : 0,
+        "shop" : "Builder",
+        "storagePrice" : 272,
+        "year" : 1
+      },
+      {
+        "group" : "Workshops",
+        "id" : "building:cheeseCellar",
+        "level" : 20,
+        "name" : "Cheese Cellar",
+        "price" : 10000,
+        "sellPrice" : 0,
+        "shop" : "Builder",
+        "storagePrice" : 272.2,
         "year" : 1
       },
       {
@@ -561,759 +600,118 @@
         "level" : 20,
         "name" : "Greenhouse",
         "price" : 10500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 8400,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 5250,
+        "storagePrice" : 272.4,
         "year" : 1
       },
       {
-        "group" : "Yard",
+        "group" : "Troughs & Fence",
+        "id" : "fence",
+        "level" : 1,
+        "name" : "Fence",
+        "price" : 10,
+        "sellPrice" : 0.1,
+        "shop" : "Builder",
+        "storagePrice" : 0.1,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
         "id" : "decoration:well:0",
-        "level" : 10,
+        "level" : 1,
         "name" : "Well",
         "price" : 800,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 640,
+        "sellPrice" : 13.8,
         "shop" : "Builder",
-        "storagePrice" : 400,
+        "storagePrice" : 13.8,
         "year" : 1
       },
       {
-        "group" : "Yard",
-        "id" : "decoration:weathercock:0",
-        "level" : 6,
-        "name" : "Weathercock",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Builder",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:campfire:0",
+        "group" : "Decorations",
+        "id" : "decoration:emptyWoodBox:0",
         "level" : 1,
-        "name" : "Campfire",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Builder",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:decorativeChest:0",
-        "level" : 10,
-        "name" : "Decorative Chest",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Builder",
-        "storagePrice" : 350,
-        "year" : 2
-      },
-      {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:0",
-        "level" : 18,
-        "name" : "Hacksaw",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:1",
-        "level" : 18,
-        "name" : "Woodworking Hammer 1",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:2",
-        "level" : 18,
-        "name" : "Woodworking Hammer 2",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:3",
-        "level" : 18,
-        "name" : "Wood Shavings",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:5",
-        "level" : 18,
         "name" : "Empty Wood Box",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "price" : 180,
+        "sellPrice" : 0.6,
         "shop" : "Builder",
-        "storagePrice" : 750,
+        "storagePrice" : 0.6,
         "year" : 1
       },
       {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:6",
-        "level" : 18,
+        "group" : "Decorations",
+        "id" : "decoration:woodBox:0",
+        "level" : 1,
         "name" : "Wood Box",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "price" : 250,
+        "sellPrice" : 0.8,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 3
+        "storagePrice" : 0.8,
+        "year" : 1
       },
       {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:7",
-        "level" : 18,
-        "name" : "Wood Cutter",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "group" : "Terrain",
+        "id" : "cover:cobblestonePath",
+        "level" : 1,
+        "name" : "Cobblestone Path",
+        "price" : 10,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 3
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:8",
-        "level" : 18,
-        "name" : "Wood Piece 1",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "group" : "Terrain",
+        "id" : "cover:wood",
+        "level" : 1,
+        "name" : "Wood Floor",
+        "price" : 10,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 3
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:9",
-        "level" : 18,
-        "name" : "Wood Piece 2",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "group" : "Terrain",
+        "id" : "cover:herringbone",
+        "level" : 1,
+        "name" : "Herringbone Floor",
+        "price" : 10,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 3
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
-        "group" : "Workshop Things",
-        "id" : "decoration:woodworkSupplies:10",
-        "level" : 18,
-        "name" : "Wood Piece 3",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
+        "group" : "Terrain",
+        "id" : "cover:courtyardCreamFloor",
+        "level" : 1,
+        "name" : "Courtyard Tile",
+        "price" : 10,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 750,
-        "year" : 3
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
-        "group" : "Yard",
-        "id" : "decoration:stoneWell:0",
-        "level" : 14,
-        "name" : "Stone Well",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
+        "group" : "Terrain",
+        "id" : "cover:brick",
+        "level" : 1,
+        "name" : "Brick Path",
+        "price" : 10,
+        "sellPrice" : 0,
         "shop" : "Builder",
-        "storagePrice" : 600,
-        "year" : 2
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
         "group" : "Materials",
         "id" : "log",
         "level" : 1,
         "name" : "Log",
-        "perDay" : 10,
-        "price" : 0.13,
-        "seasons" : [
-
-        ],
         "sellPrice" : 0.1,
         "shop" : "Builder",
         "storagePrice" : 0.06,
-        "year" : 1
-      },
-      {
-        "group" : "Materials",
-        "id" : "stone",
-        "level" : 1,
-        "name" : "Stone",
-        "perDay" : 10,
-        "price" : 0.13,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.1,
-        "shop" : "Builder",
-        "storagePrice" : 0.06,
-        "year" : 1
-      },
-      {
-        "group" : "Materials",
-        "id" : "mud",
-        "level" : 17,
-        "name" : "Mud",
-        "perDay" : 10,
-        "price" : 12.5,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 10,
-        "shop" : "Builder",
-        "storagePrice" : 6.25,
-        "year" : 1
-      },
-      {
-        "group" : "Materials",
-        "id" : "planks",
-        "level" : 18,
-        "name" : "Planks",
-        "perDay" : 10,
-        "price" : 18.75,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 15,
-        "shop" : "Builder",
-        "storagePrice" : 9.38,
-        "year" : 1
-      },
-      {
-        "group" : "Materials",
-        "id" : "bricks",
-        "level" : 19,
-        "name" : "Bricks",
-        "perDay" : 10,
-        "price" : 31.25,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 25,
-        "shop" : "Builder",
-        "storagePrice" : 15.63,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:carrot",
-        "level" : 2,
-        "name" : "Carrot Seeds",
-        "price" : 0.14,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.11,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.07,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:potato",
-        "level" : 3,
-        "name" : "Potato Tubers",
-        "price" : 0.33,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.26,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.17,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Trees",
-        "id" : "seed:apple",
-        "level" : 4,
-        "name" : "Apple Tree",
-        "price" : 18.72,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 14.98,
-        "shop" : "Seed Shop",
-        "storagePrice" : 9.36,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:beetroot",
-        "level" : 5,
-        "name" : "Beetroot Seeds",
-        "price" : 0.61,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.49,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.31,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:lettuce",
-        "level" : 6,
-        "name" : "Lettuce Seeds",
-        "price" : 0.85,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.68,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.43,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:cabbage",
-        "level" : 7,
-        "name" : "Cabbage Seeds",
-        "price" : 1.18,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 0.94,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.59,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Trees",
-        "id" : "seed:orange",
-        "level" : 8,
-        "name" : "Orange Tree",
-        "price" : 50.04,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 40.03,
-        "shop" : "Seed Shop",
-        "storagePrice" : 25.02,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:broccoli",
-        "level" : 9,
-        "name" : "Broccoli Seeds",
-        "price" : 1.64,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.31,
-        "shop" : "Seed Shop",
-        "storagePrice" : 0.82,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:cauliflower",
-        "level" : 10,
-        "name" : "Cauliflower Seeds",
-        "price" : 2.29,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.83,
-        "shop" : "Seed Shop",
-        "storagePrice" : 1.15,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:garlic",
-        "level" : 11,
-        "name" : "Garlic Cloves",
-        "price" : 3.18,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2.54,
-        "shop" : "Seed Shop",
-        "storagePrice" : 1.59,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Trees",
-        "id" : "seed:peach",
-        "level" : 12,
-        "name" : "Peach Tree",
-        "price" : 135,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 108,
-        "shop" : "Seed Shop",
-        "storagePrice" : 67.5,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:tomato",
-        "level" : 13,
-        "name" : "Tomato Seeds",
-        "price" : 4.43,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 3.54,
-        "shop" : "Seed Shop",
-        "storagePrice" : 2.22,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:raspberry",
-        "level" : 14,
-        "name" : "Raspberry Canes",
-        "price" : 6.16,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 4.93,
-        "shop" : "Seed Shop",
-        "storagePrice" : 3.08,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:zucchini",
-        "level" : 16,
-        "name" : "Zucchini Seeds",
-        "price" : 8.58,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 6.86,
-        "shop" : "Seed Shop",
-        "storagePrice" : 4.29,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Trees",
-        "id" : "seed:lemon",
-        "level" : 17,
-        "name" : "Lemon Tree",
-        "price" : 359.64,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 287.71,
-        "shop" : "Seed Shop",
-        "storagePrice" : 179.82,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:leek",
-        "level" : 18,
-        "name" : "Leek Seeds",
-        "price" : 11.65,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 9.32,
-        "shop" : "Seed Shop",
-        "storagePrice" : 5.83,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:pepper",
-        "level" : 19,
-        "name" : "Pepper Seeds",
-        "price" : 15.82,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12.66,
-        "shop" : "Seed Shop",
-        "storagePrice" : 7.91,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:eggplant",
-        "level" : 21,
-        "name" : "Eggplant Seeds",
-        "price" : 21.49,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 17.19,
-        "shop" : "Seed Shop",
-        "storagePrice" : 10.75,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Trees",
-        "id" : "seed:banana",
-        "level" : 22,
-        "name" : "Banana Tree",
-        "price" : 901.8,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 721.44,
-        "shop" : "Seed Shop",
-        "storagePrice" : 450.9,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:red_onion",
-        "level" : 23,
-        "name" : "Red Onion Sets",
-        "price" : 29.2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 23.36,
-        "shop" : "Seed Shop",
-        "storagePrice" : 14.6,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:strawberry",
-        "level" : 24,
-        "name" : "Strawberry Runners",
-        "price" : 39.66,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 31.73,
-        "shop" : "Seed Shop",
-        "storagePrice" : 19.83,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:asparagus",
-        "level" : 26,
-        "name" : "Asparagus Crowns",
-        "price" : 53.88,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 43.1,
-        "shop" : "Seed Shop",
-        "storagePrice" : 26.94,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:blackberry",
-        "level" : 27,
-        "name" : "Blackberry Canes",
-        "price" : 73.19,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 58.55,
-        "shop" : "Seed Shop",
-        "storagePrice" : 36.6,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:radish",
-        "level" : 28,
-        "name" : "Radish Seeds",
-        "price" : 75.02,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 60.02,
-        "shop" : "Seed Shop",
-        "storagePrice" : 37.51,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:turnip",
-        "level" : 29,
-        "name" : "Turnip Seeds",
-        "price" : 76.9,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 61.52,
-        "shop" : "Seed Shop",
-        "storagePrice" : 38.45,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:corn",
-        "level" : 31,
-        "name" : "Corn Seeds",
-        "price" : 78.82,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 63.06,
-        "shop" : "Seed Shop",
-        "storagePrice" : 39.41,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:pumpkin",
-        "level" : 32,
-        "name" : "Pumpkin Seeds",
-        "price" : 80.79,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 64.63,
-        "shop" : "Seed Shop",
-        "storagePrice" : 40.4,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:watermelon",
-        "level" : 33,
-        "name" : "Watermelon Seeds",
-        "price" : 82.81,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 66.25,
-        "shop" : "Seed Shop",
-        "storagePrice" : 41.41,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:pineapple",
-        "level" : 34,
-        "name" : "Pineapple Crowns",
-        "price" : 84.88,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 67.9,
-        "shop" : "Seed Shop",
-        "storagePrice" : 42.44,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:cotton",
-        "level" : 36,
-        "name" : "Cotton Seeds",
-        "price" : 87,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 69.6,
-        "shop" : "Seed Shop",
-        "storagePrice" : 43.5,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:grapes",
-        "level" : 37,
-        "name" : "Grape Cuttings",
-        "price" : 89.17,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 71.34,
-        "shop" : "Seed Shop",
-        "storagePrice" : 44.59,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:prickly_pear",
-        "level" : 38,
-        "name" : "Prickly Pear Pads",
-        "price" : 91.4,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 73.12,
-        "shop" : "Seed Shop",
-        "storagePrice" : 45.7,
-        "year" : 1
-      },
-      {
-        "group" : "Crop Seeds",
-        "id" : "seed:coffee",
-        "level" : 40,
-        "name" : "Coffee Seeds",
-        "price" : 93.69,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 74.95,
-        "shop" : "Seed Shop",
-        "storagePrice" : 46.85,
         "year" : 1
       },
       {
@@ -1321,10 +719,6 @@
         "id" : "tree:pine",
         "level" : 1,
         "name" : "Pinecone",
-        "price" : 0.31,
-        "seasons" : [
-
-        ],
         "sellPrice" : 0.25,
         "shop" : "Seed Shop",
         "storagePrice" : 0.16,
@@ -1335,10 +729,6 @@
         "id" : "tree:oak",
         "level" : 1,
         "name" : "Acorn",
-        "price" : 0.31,
-        "seasons" : [
-
-        ],
         "sellPrice" : 0.25,
         "shop" : "Seed Shop",
         "storagePrice" : 0.16,
@@ -1349,1061 +739,731 @@
         "id" : "tree:maple",
         "level" : 1,
         "name" : "Maple Seed",
-        "price" : 0.31,
-        "seasons" : [
-
-        ],
         "sellPrice" : 0.25,
         "shop" : "Seed Shop",
         "storagePrice" : 0.16,
         "year" : 1
       },
       {
-        "group" : "Holiday",
-        "id" : "decoration:wreathPost:0",
+        "group" : "Decorations",
+        "id" : "decoration:pottedFruitTree:0",
         "level" : 1,
-        "name" : "Wreath Post",
-        "price" : 200,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 160,
-        "shop" : "Paint Studio",
-        "storagePrice" : 100,
+        "name" : "Potted Apple Tree",
+        "price" : 600,
+        "sellPrice" : 44.68,
+        "shop" : "Seed Shop",
+        "storagePrice" : 44.68,
         "year" : 1
       },
       {
-        "group" : "Holiday",
-        "id" : "decoration:ghostPost:0",
-        "level" : 3,
-        "name" : "Ghost on a Post",
-        "price" : 300,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 240,
-        "shop" : "Paint Studio",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Holiday",
-        "id" : "decoration:pineGarland:0",
-        "level" : 3,
-        "name" : "Pine Garland",
-        "price" : 200,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 160,
-        "shop" : "Paint Studio",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Holiday",
-        "id" : "decoration:bowGarland:0",
-        "level" : 3,
-        "name" : "Bow Garland",
-        "price" : 250,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 200,
-        "shop" : "Paint Studio",
-        "storagePrice" : 125,
-        "year" : 2
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:emptyPot:0",
+        "group" : "Decorations",
+        "id" : "decoration:pottedFruitTree:1",
         "level" : 1,
-        "name" : "Empty Pot",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Paint Studio",
-        "storagePrice" : 75,
+        "name" : "Potted Orange Tree",
+        "price" : 600,
+        "sellPrice" : 52.51,
+        "shop" : "Seed Shop",
+        "storagePrice" : 52.51,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
+        "id" : "decoration:pottedFruitTree:2",
+        "level" : 1,
+        "name" : "Potted Peach Tree",
+        "price" : 600,
+        "sellPrice" : 60,
+        "shop" : "Seed Shop",
+        "storagePrice" : 60,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:pottedFruitTree:3",
+        "level" : 1,
+        "name" : "Potted Lemon Tree",
+        "price" : 600,
+        "sellPrice" : 60,
+        "shop" : "Seed Shop",
+        "storagePrice" : 60,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:pottedFruitTree:4",
+        "level" : 1,
+        "name" : "Potted Banana Tree",
+        "price" : 600,
+        "sellPrice" : 60,
+        "shop" : "Seed Shop",
+        "storagePrice" : 60,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
         "id" : "decoration:animalSign:0",
-        "level" : 5,
+        "level" : 1,
         "name" : "Chicken Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:1",
-        "level" : 19,
+        "level" : 1,
         "name" : "Cow Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:2",
-        "level" : 18,
+        "level" : 1,
         "name" : "Donkey Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:3",
-        "level" : 5,
+        "level" : 1,
         "name" : "Duck Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:4",
-        "level" : 15,
+        "level" : 1,
         "name" : "Goat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:5",
-        "level" : 10,
+        "level" : 1,
         "name" : "Hare Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:6",
-        "level" : 17,
+        "level" : 1,
         "name" : "Pig Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:animalSign:7",
-        "level" : 13,
+        "level" : 1,
         "name" : "Sheep Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:0",
-        "level" : 14,
+        "level" : 1,
         "name" : "Berry Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:1",
-        "level" : 7,
+        "level" : 1,
         "name" : "Cabbage Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:2",
-        "level" : 2,
+        "level" : 1,
         "name" : "Carrot Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:3",
-        "level" : 10,
+        "level" : 1,
         "name" : "Cauliflower Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:4",
-        "level" : 19,
+        "level" : 1,
         "name" : "Chili Pepper Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:5",
-        "level" : 31,
+        "level" : 1,
         "name" : "Corn Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:6",
-        "level" : 36,
+        "level" : 1,
         "name" : "Cotton Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:7",
         "level" : 1,
         "name" : "Grain Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:8",
-        "level" : 37,
+        "level" : 1,
         "name" : "Grapes Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:9",
-        "level" : 23,
+        "level" : 1,
         "name" : "Onion Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:10",
-        "level" : 34,
+        "level" : 1,
         "name" : "Pineapple Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:11",
-        "level" : 38,
+        "level" : 1,
         "name" : "Prickly Pear Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:12",
-        "level" : 32,
+        "level" : 1,
         "name" : "Pumpkin Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:13",
-        "level" : 28,
+        "level" : 1,
         "name" : "Radish Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:14",
-        "level" : 24,
+        "level" : 1,
         "name" : "Strawberry Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:15",
-        "level" : 13,
+        "level" : 1,
         "name" : "Tomato Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:16",
-        "level" : 29,
+        "level" : 1,
         "name" : "Turnip Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:17",
-        "level" : 33,
+        "level" : 1,
         "name" : "Watermelon Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:cropSign:18",
-        "level" : 16,
+        "level" : 1,
         "name" : "Zucchini Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:0",
         "level" : 1,
         "name" : "Orange Basenji Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:1",
         "level" : 1,
         "name" : "Brown German Shepherd Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:2",
         "level" : 1,
         "name" : "Brown Labrador Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:3",
         "level" : 1,
         "name" : "White Labrador Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:4",
         "level" : 1,
         "name" : "Dark Brown Labrador Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:5",
         "level" : 1,
         "name" : "Brown Basenji Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:6",
         "level" : 1,
         "name" : "Gray Basenji Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:7",
         "level" : 1,
         "name" : "Gray German Shepherd Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:dogSign:8",
         "level" : 1,
         "name" : "Dark Brown German Shepherd Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:0",
         "level" : 1,
         "name" : "Gray Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:1",
         "level" : 1,
         "name" : "Black Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:2",
         "level" : 1,
         "name" : "White Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:3",
         "level" : 1,
         "name" : "Orange Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:4",
         "level" : 1,
         "name" : "Calico Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:5",
         "level" : 1,
         "name" : "Colorpoint Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 2
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:6",
         "level" : 1,
         "name" : "Tabby Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:7",
         "level" : 1,
         "name" : "Tuxedo Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
+        "storagePrice" : 0.3,
+        "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:catSign:8",
         "level" : 1,
         "name" : "Tortoiseshell Cat Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0.3,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
-        "year" : 3
-      },
-      {
-        "group" : "Signs",
-        "id" : "decoration:plainSign:0",
-        "level" : 1,
-        "name" : "Wooden Sign",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 0.3,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
+        "id" : "decoration:emptyFabricBox:0",
+        "level" : 1,
+        "name" : "Empty Fabric Box",
+        "price" : 160,
+        "sellPrice" : 0.4,
+        "shop" : "Paint Studio",
+        "storagePrice" : 0.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:emptyPaintCan:0",
+        "level" : 1,
+        "name" : "Empty Paint Can",
+        "price" : 70,
+        "sellPrice" : 7,
+        "shop" : "Paint Studio",
+        "storagePrice" : 7,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:fullPaintCan:0",
+        "level" : 1,
+        "name" : "Full Paint Can",
+        "price" : 110,
+        "sellPrice" : 10.3,
+        "shop" : "Paint Studio",
+        "storagePrice" : 10.3,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
         "id" : "decoration:fruitSign:0",
-        "level" : 4,
+        "level" : 1,
         "name" : "Apple Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 1.86,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 1.86,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:fruitSign:1",
-        "level" : 8,
+        "level" : 1,
         "name" : "Orange Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 1.86,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 1.86,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:fruitSign:2",
-        "level" : 12,
+        "level" : 1,
         "name" : "Peach Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 1.86,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 1.86,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:fruitSign:3",
-        "level" : 17,
+        "level" : 1,
         "name" : "Lemon Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 1.86,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 1.86,
         "year" : 1
       },
       {
-        "group" : "Signs",
+        "group" : "Decorations",
         "id" : "decoration:fruitSign:4",
-        "level" : 22,
+        "level" : 1,
         "name" : "Banana Sign",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 1.86,
         "shop" : "Paint Studio",
-        "storagePrice" : 50,
+        "storagePrice" : 1.86,
         "year" : 1
       },
       {
-        "group" : "Cloth",
+        "group" : "Decorations",
         "id" : "decoration:sacks:0",
         "level" : 1,
         "name" : "Jute Sacks",
         "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
+        "sellPrice" : 20,
         "shop" : "Paint Studio",
-        "storagePrice" : 100,
+        "storagePrice" : 20,
         "year" : 1
       },
       {
-        "group" : "Rugs",
-        "id" : "decoration:wovenRug:0",
-        "level" : 6,
-        "name" : "Woven Rug",
-        "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
-        "shop" : "Paint Studio",
-        "storagePrice" : 200,
-        "year" : 1
-      },
-      {
-        "group" : "Rugs",
-        "id" : "decoration:largeRug:0",
-        "level" : 10,
-        "name" : "Large Rug",
-        "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
-        "shop" : "Paint Studio",
-        "storagePrice" : 450,
-        "year" : 1
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:0",
-        "level" : 14,
-        "name" : "Paint Brush",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 1
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:1",
-        "level" : 14,
-        "name" : "Brush and Hammer",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 1
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:2",
-        "level" : 14,
-        "name" : "Empty Paint Can",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 1
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:3",
-        "level" : 14,
-        "name" : "Full Paint Can",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 2
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:6",
-        "level" : 14,
-        "name" : "Crafting Hammer",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 2
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:7",
-        "level" : 14,
-        "name" : "Crafting Handbook",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 3
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:8",
-        "level" : 14,
-        "name" : "Crafting Pencil",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 3
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:9",
-        "level" : 14,
-        "name" : "Pencil Cup",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 3
-      },
-      {
-        "group" : "Craft Things",
-        "id" : "decoration:craftingSupplies:10",
-        "level" : 14,
-        "name" : "Photo Frame",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Paint Studio",
-        "storagePrice" : 600,
-        "year" : 3
-      },
-      {
-        "group" : "Cloth",
-        "id" : "decoration:tailorDisplay:2",
-        "level" : 10,
+        "group" : "Decorations",
+        "id" : "decoration:fabricBox:0",
+        "level" : 1,
         "name" : "Fabric Box 1",
-        "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
+        "price" : 300,
+        "sellPrice" : 30,
         "shop" : "Paint Studio",
-        "storagePrice" : 450,
+        "storagePrice" : 30,
         "year" : 1
       },
       {
-        "group" : "Cloth",
-        "id" : "decoration:tailorDisplay:3",
-        "level" : 10,
+        "group" : "Decorations",
+        "id" : "decoration:fabricBox:1",
+        "level" : 1,
         "name" : "Fabric Box 2",
-        "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
+        "price" : 300,
+        "sellPrice" : 30,
         "shop" : "Paint Studio",
-        "storagePrice" : 450,
+        "storagePrice" : 30,
         "year" : 1
       },
       {
-        "group" : "Cloth",
-        "id" : "decoration:tailorDisplay:4",
-        "level" : 10,
-        "name" : "Empty Fabric Box",
-        "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
+        "group" : "Decorations",
+        "id" : "decoration:craftingHandbook:0",
+        "level" : 1,
+        "name" : "Crafting Handbook",
+        "price" : 90,
+        "sellPrice" : 9,
         "shop" : "Paint Studio",
-        "storagePrice" : 450,
-        "year" : 3
+        "storagePrice" : 9,
+        "year" : 1
       },
       {
-        "group" : "Cloth",
-        "id" : "decoration:tailorDisplay:5",
-        "level" : 10,
-        "name" : "Black Yarn",
-        "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
-        "shop" : "Paint Studio",
-        "storagePrice" : 450,
-        "year" : 3
-      },
-      {
-        "group" : "Cloth",
+        "group" : "Decorations",
         "id" : "decoration:dressmakerDisplay:0",
-        "level" : 10,
+        "level" : 1,
         "name" : "Dressmaker Shirt Display",
         "price" : 800,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 640,
+        "sellPrice" : 80,
         "shop" : "Paint Studio",
-        "storagePrice" : 400,
+        "storagePrice" : 80,
         "year" : 1
       },
       {
-        "group" : "Cloth",
+        "group" : "Decorations",
         "id" : "decoration:dressmakerDisplay:1",
-        "level" : 10,
+        "level" : 1,
         "name" : "Dressmaker Dress Display",
         "price" : 800,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 640,
+        "sellPrice" : 80,
         "shop" : "Paint Studio",
-        "storagePrice" : 400,
-        "year" : 2
+        "storagePrice" : 80,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:fineCloth",
+        "level" : 36,
+        "name" : "Fine Cloth",
+        "price" : 5880,
+        "sellPrice" : 0,
+        "shop" : "Paint Studio",
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
         "group" : "Wool & Cloth",
         "id" : "fur",
-        "level" : 10,
+        "level" : 1,
         "name" : "Rabbit Fur",
-        "perDay" : 10,
-        "price" : 18.75,
-        "seasons" : [
-
-        ],
         "sellPrice" : 15,
         "shop" : "Paint Studio",
         "storagePrice" : 9.38,
@@ -2412,13 +1472,8 @@
       {
         "group" : "Wool & Cloth",
         "id" : "wool",
-        "level" : 13,
+        "level" : 1,
         "name" : "Wool",
-        "perDay" : 10,
-        "price" : 37.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 30,
         "shop" : "Paint Studio",
         "storagePrice" : 18.75,
@@ -2427,13 +1482,8 @@
       {
         "group" : "Wool & Cloth",
         "id" : "woolCloth",
-        "level" : 19,
+        "level" : 1,
         "name" : "Wool Cloth",
-        "perDay" : 10,
-        "price" : 168.75,
-        "seasons" : [
-
-        ],
         "sellPrice" : 135,
         "shop" : "Paint Studio",
         "storagePrice" : 84.38,
@@ -2442,13 +1492,8 @@
       {
         "group" : "Wool & Cloth",
         "id" : "furCloth",
-        "level" : 19,
+        "level" : 1,
         "name" : "Fur Cloth",
-        "perDay" : 10,
-        "price" : 84.38,
-        "seasons" : [
-
-        ],
         "sellPrice" : 67.5,
         "shop" : "Paint Studio",
         "storagePrice" : 42.19,
@@ -2457,13 +1502,8 @@
       {
         "group" : "Wool & Cloth",
         "id" : "cloth",
-        "level" : 36,
+        "level" : 1,
         "name" : "Cloth",
-        "perDay" : 10,
-        "price" : 490,
-        "seasons" : [
-
-        ],
         "sellPrice" : 392,
         "shop" : "Paint Studio",
         "storagePrice" : 245,
@@ -2472,170 +1512,54 @@
       {
         "group" : "Wool & Cloth",
         "id" : "fineCloth",
-        "level" : 36,
+        "level" : 1,
         "name" : "Fine Cloth",
-        "perDay" : 10,
-        "price" : 1470,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1176,
         "shop" : "Paint Studio",
         "storagePrice" : 735,
         "year" : 1
       },
       {
-        "group" : "Holiday",
-        "id" : "decoration:festiveFenceLights:0",
-        "level" : 6,
-        "name" : "Festive Fence Lights",
-        "price" : 300,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 240,
-        "shop" : "Tinker",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Holiday",
-        "id" : "decoration:colourfulLights:0",
-        "level" : 1,
-        "name" : "Colorful Lights",
-        "price" : 200,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 160,
-        "shop" : "Tinker",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Holiday",
-        "id" : "decoration:fairyLights:0",
-        "level" : 3,
-        "name" : "Fairy Lights",
-        "price" : 200,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 160,
-        "shop" : "Tinker",
-        "storagePrice" : 100,
-        "year" : 2
-      },
-      {
-        "group" : "Farm & Home",
+        "group" : "Sprinklers and Stock Trading PCs",
         "id" : "decoration:smallSprinkler:0",
         "level" : 3,
-        "name" : "Sprinkler Level 1",
+        "name" : "Sprinkler",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 0,
         "shop" : "Tinker",
-        "storagePrice" : 50,
+        "storagePrice" : 10,
         "year" : 1
       },
       {
-        "group" : "Farm & Home",
-        "id" : "decoration:sprinkler:0",
-        "level" : 3,
-        "name" : "Sprinkler Level 2",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Tinker",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Farm & Home",
-        "id" : "decoration:bigSprinkler:0",
-        "level" : 3,
-        "name" : "Sprinkler Level 3",
-        "price" : 500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 400,
-        "shop" : "Tinker",
-        "storagePrice" : 250,
-        "year" : 1
-      },
-      {
-        "group" : "Farm & Home",
-        "id" : "building:tractor1",
-        "level" : 16,
-        "name" : "Tractor",
-        "price" : 5500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 4400,
-        "shop" : "Tinker",
-        "storagePrice" : 2750,
-        "year" : 1
-      },
-      {
-        "group" : "Lights",
+        "group" : "Decorations",
         "id" : "decoration:lantern:0",
         "level" : 1,
         "name" : "Lantern",
         "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
+        "sellPrice" : 8.4,
         "shop" : "Tinker",
-        "storagePrice" : 75,
+        "storagePrice" : 8.4,
         "year" : 1
       },
       {
-        "group" : "Stock Trading",
+        "group" : "Sprinklers and Stock Trading PCs",
         "id" : "decoration:retroPC:0",
         "level" : 1,
-        "name" : "Stock Trading PC Level 1",
+        "name" : "Stock Trading PC",
         "price" : 500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 12.2,
         "shop" : "Tinker",
-        "storagePrice" : 250,
+        "storagePrice" : 12.2,
         "year" : 1
       },
       {
-        "group" : "Stock Trading",
-        "id" : "decoration:upgradedPC:0",
+        "group" : "Materials",
+        "id" : "stone",
         "level" : 1,
-        "name" : "Stock Trading PC Level 2",
-        "price" : 1000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 800,
+        "name" : "Stone",
+        "sellPrice" : 0.1,
         "shop" : "Tinker",
-        "storagePrice" : 500,
-        "year" : 1
-      },
-      {
-        "group" : "Stock Trading",
-        "id" : "decoration:modernPC:0",
-        "level" : 1,
-        "name" : "Stock Trading PC Level 3",
-        "price" : 2000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1600,
-        "shop" : "Tinker",
-        "storagePrice" : 1000,
+        "storagePrice" : 0.06,
         "year" : 1
       },
       {
@@ -2643,11 +1567,6 @@
         "id" : "ore-coal",
         "level" : 1,
         "name" : "Coal",
-        "perDay" : 10,
-        "price" : 2.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 2,
         "shop" : "Tinker",
         "storagePrice" : 1.25,
@@ -2658,11 +1577,6 @@
         "id" : "ore-copper",
         "level" : 1,
         "name" : "Raw Copper",
-        "perDay" : 10,
-        "price" : 7.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 6,
         "shop" : "Tinker",
         "storagePrice" : 3.75,
@@ -2671,13 +1585,8 @@
       {
         "group" : "Ores & Bars",
         "id" : "ore-iron",
-        "level" : 5,
+        "level" : 1,
         "name" : "Raw Iron",
-        "perDay" : 10,
-        "price" : 12.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 10,
         "shop" : "Tinker",
         "storagePrice" : 6.25,
@@ -2686,13 +1595,8 @@
       {
         "group" : "Ores & Bars",
         "id" : "ore-gold",
-        "level" : 12,
+        "level" : 1,
         "name" : "Raw Gold",
-        "perDay" : 10,
-        "price" : 22.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 18,
         "shop" : "Tinker",
         "storagePrice" : 11.25,
@@ -2703,9 +1607,6 @@
         "id" : "ore-diamond",
         "level" : 1,
         "name" : "Diamond",
-        "seasons" : [
-
-        ],
         "sellPrice" : 45,
         "shop" : "Tinker",
         "storagePrice" : 28.13,
@@ -2716,24 +1617,36 @@
         "id" : "ore-eridium",
         "level" : 1,
         "name" : "Eridium",
-        "seasons" : [
-
-        ],
         "sellPrice" : 60,
         "shop" : "Tinker",
         "storagePrice" : 37.5,
         "year" : 1
       },
       {
+        "group" : "Decorations",
+        "id" : "decoration:upgradedPC:0",
+        "level" : 1,
+        "name" : "Stock Trading PC Level 2",
+        "sellPrice" : 44,
+        "shop" : "Tinker",
+        "storagePrice" : 44,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:modernPC:0",
+        "level" : 1,
+        "name" : "Stock Trading PC Level 3",
+        "sellPrice" : 94,
+        "shop" : "Tinker",
+        "storagePrice" : 94,
+        "year" : 1
+      },
+      {
         "group" : "Ores & Bars",
         "id" : "copperBar",
-        "level" : 9,
+        "level" : 1,
         "name" : "Copper Bar",
-        "perDay" : 10,
-        "price" : 9,
-        "seasons" : [
-
-        ],
         "sellPrice" : 7.2,
         "shop" : "Tinker",
         "storagePrice" : 4.5,
@@ -2742,13 +1655,8 @@
       {
         "group" : "Ores & Bars",
         "id" : "ironBar",
-        "level" : 9,
+        "level" : 1,
         "name" : "Iron Bar",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
         "sellPrice" : 12,
         "shop" : "Tinker",
         "storagePrice" : 7.5,
@@ -2757,13 +1665,8 @@
       {
         "group" : "Ores & Bars",
         "id" : "goldBar",
-        "level" : 12,
+        "level" : 1,
         "name" : "Gold Bar",
-        "perDay" : 10,
-        "price" : 27,
-        "seasons" : [
-
-        ],
         "sellPrice" : 21.6,
         "shop" : "Tinker",
         "storagePrice" : 13.5,
@@ -2772,406 +1675,389 @@
       {
         "group" : "Supplies",
         "id" : "fertilizer",
-        "level" : 17,
+        "level" : 1,
         "name" : "Fertilizer",
-        "perDay" : 10,
-        "price" : 18.75,
-        "seasons" : [
-
-        ],
         "sellPrice" : 15,
         "shop" : "Tinker",
         "storagePrice" : 9.38,
         "year" : 1
       },
       {
-        "group" : "Holiday",
-        "id" : "decoration:gingerbreadHouse:0",
-        "level" : 14,
-        "name" : "Gingerbread House",
-        "price" : 1000,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 800,
-        "shop" : "Bakery",
-        "storagePrice" : 500,
-        "year" : 1
-      },
-      {
-        "group" : "Workshops",
-        "id" : "building:stoneOven",
-        "level" : 9,
-        "name" : "Stone Oven",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Bakery",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshops",
-        "id" : "building:grainMachine",
-        "level" : 11,
-        "name" : "Grain Machine",
-        "price" : 2500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2000,
-        "shop" : "Bakery",
-        "storagePrice" : 1250,
-        "year" : 1
-      },
-      {
-        "group" : "Workshops",
-        "id" : "building:dairy",
-        "level" : 20,
-        "name" : "Dairy",
-        "price" : 9500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 7600,
-        "shop" : "Bakery",
-        "storagePrice" : 4750,
-        "year" : 1
-      },
-      {
-        "group" : "Workshops",
-        "id" : "building:cheeseCellar",
-        "level" : 20,
-        "name" : "Cheese Cellar",
-        "price" : 10000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 8000,
-        "shop" : "Bakery",
-        "storagePrice" : 5000,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:emptyBasket:0",
+        "group" : "Materials",
+        "id" : "mud",
         "level" : 1,
-        "name" : "Empty Basket",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Bakery",
-        "storagePrice" : 50,
+        "name" : "Mud",
+        "sellPrice" : 10,
+        "shop" : "Tinker",
+        "storagePrice" : 6.25,
         "year" : 1
       },
       {
-        "group" : "Kitchen",
-        "id" : "decoration:milkCans:0",
-        "level" : 15,
-        "name" : "Milk Cans",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Bakery",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:milkBaskets:0",
-        "level" : 15,
-        "name" : "Milk Baskets",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Bakery",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:bakingSupplies:4",
+        "group" : "Materials",
+        "id" : "planks",
         "level" : 1,
-        "name" : "Oven Bread",
-        "price" : 350,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 280,
-        "shop" : "Bakery",
-        "storagePrice" : 175,
+        "name" : "Planks",
+        "sellPrice" : 15,
+        "shop" : "Tinker",
+        "storagePrice" : 9.38,
         "year" : 1
       },
       {
-        "group" : "Kitchen",
-        "id" : "decoration:bakingSupplies:5",
+        "group" : "Materials",
+        "id" : "bricks",
         "level" : 1,
-        "name" : "Wooden Baking Shovel 1",
-        "price" : 350,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 280,
-        "shop" : "Bakery",
-        "storagePrice" : 175,
+        "name" : "Bricks",
+        "sellPrice" : 25,
+        "shop" : "Tinker",
+        "storagePrice" : 15.63,
         "year" : 1
       },
       {
-        "group" : "Kitchen",
-        "id" : "decoration:bakingSupplies:6",
-        "level" : 1,
-        "name" : "Wooden Baking Shovel 2",
-        "price" : 350,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 280,
-        "shop" : "Bakery",
-        "storagePrice" : 175,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:eggBoxes:0",
-        "level" : 5,
-        "name" : "Empty Egg Box",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Bakery",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:eggBoxes:1",
-        "level" : 5,
-        "name" : "Egg Box",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Bakery",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:eggBoxes:2",
-        "level" : 5,
-        "name" : "Stacked Egg Boxes",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Bakery",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
-        "id" : "decoration:eggBoxes:3",
-        "level" : 5,
-        "name" : "Yellow Egg Box",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Bakery",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Kitchen",
+        "group" : "Decorations",
         "id" : "decoration:marketAccessories:3",
-        "level" : 6,
+        "level" : 1,
         "name" : "Market Accessories",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 6.6,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 6.6,
         "year" : 1
       },
       {
-        "group" : "Kitchen",
-        "id" : "decoration:cheeseShelf:1",
-        "level" : 20,
-        "name" : "Cheese Shelf",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Bakery",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:0",
-        "level" : 4,
+        "level" : 1,
         "name" : "Brown Apple Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 9.76,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 9.76,
         "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:1",
-        "level" : 8,
+        "level" : 1,
         "name" : "Brown Banana Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 40,
         "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:2",
-        "level" : 12,
+        "level" : 1,
         "name" : "Brown Lemon Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 40,
         "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:3",
-        "level" : 17,
+        "level" : 1,
         "name" : "Brown Orange Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 25.42,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 25.42,
         "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:4",
-        "level" : 22,
+        "level" : 1,
         "name" : "Brown Peach Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
+        "storagePrice" : 40,
         "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:5",
-        "level" : 4,
+        "level" : 1,
         "name" : "Dark Brown Apple Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 9.76,
         "shop" : "Bakery",
-        "storagePrice" : 200,
-        "year" : 2
+        "storagePrice" : 9.76,
+        "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:6",
-        "level" : 8,
+        "level" : 1,
         "name" : "Dark Brown Banana Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
-        "year" : 2
+        "storagePrice" : 40,
+        "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:7",
-        "level" : 12,
+        "level" : 1,
         "name" : "Dark Brown Lemon Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
-        "year" : 2
+        "storagePrice" : 40,
+        "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:8",
-        "level" : 17,
+        "level" : 1,
         "name" : "Dark Brown Orange Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 25.42,
         "shop" : "Bakery",
-        "storagePrice" : 200,
-        "year" : 2
+        "storagePrice" : 25.42,
+        "year" : 1
       },
       {
-        "group" : "Fruit Crates",
+        "group" : "Decorations",
         "id" : "decoration:fruitCrates:9",
-        "level" : 22,
+        "level" : 1,
         "name" : "Dark Brown Peach Crate",
         "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
+        "sellPrice" : 40,
         "shop" : "Bakery",
-        "storagePrice" : 200,
-        "year" : 2
+        "storagePrice" : 40,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:eggBoxes:0",
+        "level" : 1,
+        "name" : "Empty Egg Box",
+        "price" : 250,
+        "sellPrice" : 25,
+        "shop" : "Bakery",
+        "storagePrice" : 25,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:eggBoxes:1",
+        "level" : 1,
+        "name" : "Egg Box",
+        "price" : 250,
+        "sellPrice" : 25,
+        "shop" : "Bakery",
+        "storagePrice" : 25,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:eggBoxes:2",
+        "level" : 1,
+        "name" : "Stacked Egg Boxes",
+        "price" : 250,
+        "sellPrice" : 25,
+        "shop" : "Bakery",
+        "storagePrice" : 25,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:eggBoxes:3",
+        "level" : 1,
+        "name" : "Yellow Egg Box",
+        "price" : 250,
+        "sellPrice" : 25,
+        "shop" : "Bakery",
+        "storagePrice" : 25,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:milkCans:0",
+        "level" : 1,
+        "name" : "Milk Cans",
+        "price" : 300,
+        "sellPrice" : 30,
+        "shop" : "Bakery",
+        "storagePrice" : 30,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:milkBaskets:0",
+        "level" : 1,
+        "name" : "Milk Baskets",
+        "price" : 200,
+        "sellPrice" : 20,
+        "shop" : "Bakery",
+        "storagePrice" : 20,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:cheeseShelf:1",
+        "level" : 1,
+        "name" : "Cheese Shelf",
+        "price" : 700,
+        "sellPrice" : 70,
+        "shop" : "Bakery",
+        "storagePrice" : 70,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:bread",
+        "level" : 17,
+        "name" : "Bread",
+        "price" : 100,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:applePreserves",
+        "level" : 17,
+        "name" : "Apple Preserves",
+        "price" : 50,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:orangePreserves",
+        "level" : 17,
+        "name" : "Orange Preserves",
+        "price" : 60,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:peachPreserves",
+        "level" : 17,
+        "name" : "Peach Preserves",
+        "price" : 170,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:lemonPreserves",
+        "level" : 17,
+        "name" : "Lemon Preserves",
+        "price" : 450,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:honey",
+        "level" : 17,
+        "name" : "Honey",
+        "price" : 200,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:bananaPreserves",
+        "level" : 22,
+        "name" : "Banana Preserves",
+        "price" : 1130,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:turnipSoup",
+        "level" : 29,
+        "name" : "Turnip Soup",
+        "price" : 9230,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:pumpkinPie",
+        "level" : 32,
+        "name" : "Pumpkin Pie",
+        "price" : 4850,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:pineapplePreserves",
+        "level" : 34,
+        "name" : "Pineapple Preserves",
+        "price" : 5090,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:pricklyPearPreserves",
+        "level" : 38,
+        "name" : "Prickly Pear Preserves",
+        "price" : 5480,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:roastedCoffee",
+        "level" : 40,
+        "name" : "Roasted Coffee",
+        "price" : 5620,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
+      },
+      {
+        "group" : "Recipes",
+        "id" : "recipe:grapeJuice",
+        "level" : 37,
+        "name" : "Grape Juice",
+        "price" : 4010,
+        "sellPrice" : 0,
+        "shop" : "Bakery",
+        "storagePrice" : 0,
+        "year" : 1
       },
       {
         "group" : "Fresh Crops",
         "id" : "wheat",
         "level" : 1,
         "name" : "Wheat",
-        "perDay" : 10,
-        "price" : 0.13,
-        "seasons" : [
-
-        ],
         "sellPrice" : 0.1,
         "shop" : "Bakery",
         "storagePrice" : 0.06,
@@ -3180,14 +2066,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "carrot",
-        "level" : 2,
+        "level" : 1,
         "name" : "Carrot",
-        "perDay" : 10,
-        "price" : 0.37,
-        "seasons" : [
-          "Spring",
-          "Fall"
-        ],
         "sellPrice" : 0.3,
         "shop" : "Bakery",
         "storagePrice" : 0.19,
@@ -3196,14 +2076,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "potato",
-        "level" : 3,
+        "level" : 1,
         "name" : "Potato",
-        "perDay" : 10,
-        "price" : 0.83,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 0.66,
         "shop" : "Bakery",
         "storagePrice" : 0.41,
@@ -3212,14 +2086,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "apple",
-        "level" : 4,
+        "level" : 1,
         "name" : "Apple Basket",
-        "perDay" : 10,
-        "price" : 1.95,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
         "sellPrice" : 1.56,
         "shop" : "Bakery",
         "storagePrice" : 0.98,
@@ -3228,14 +2096,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "beetroot",
-        "level" : 5,
+        "level" : 1,
         "name" : "Beetroot",
-        "perDay" : 10,
-        "price" : 1.53,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 1.22,
         "shop" : "Bakery",
         "storagePrice" : 0.76,
@@ -3244,13 +2106,8 @@
       {
         "group" : "Ingredients",
         "id" : "egg",
-        "level" : 5,
+        "level" : 1,
         "name" : "Egg",
-        "perDay" : 10,
-        "price" : 6.25,
-        "seasons" : [
-
-        ],
         "sellPrice" : 5,
         "shop" : "Bakery",
         "storagePrice" : 3.13,
@@ -3259,13 +2116,8 @@
       {
         "group" : "Ingredients",
         "id" : "honey",
-        "level" : 5,
+        "level" : 1,
         "name" : "Honey",
-        "perDay" : 10,
-        "price" : 50,
-        "seasons" : [
-
-        ],
         "sellPrice" : 40,
         "shop" : "Bakery",
         "storagePrice" : 25,
@@ -3274,13 +2126,8 @@
       {
         "group" : "Ingredients",
         "id" : "honeycomb",
-        "level" : 5,
+        "level" : 1,
         "name" : "Honeycomb",
-        "perDay" : 10,
-        "price" : 31.25,
-        "seasons" : [
-
-        ],
         "sellPrice" : 25,
         "shop" : "Bakery",
         "storagePrice" : 15.63,
@@ -3289,14 +2136,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "lettuce",
-        "level" : 6,
+        "level" : 1,
         "name" : "Lettuce",
-        "perDay" : 10,
-        "price" : 2.13,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
         "sellPrice" : 1.7,
         "shop" : "Bakery",
         "storagePrice" : 1.06,
@@ -3305,14 +2146,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "cabbage",
-        "level" : 7,
+        "level" : 1,
         "name" : "Cabbage",
-        "perDay" : 10,
-        "price" : 2.95,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
         "sellPrice" : 2.36,
         "shop" : "Bakery",
         "storagePrice" : 1.48,
@@ -3321,14 +2156,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "orange",
-        "level" : 8,
+        "level" : 1,
         "name" : "Orange Basket",
-        "perDay" : 10,
-        "price" : 5.21,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
         "sellPrice" : 4.17,
         "shop" : "Bakery",
         "storagePrice" : 2.61,
@@ -3337,14 +2166,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "broccoli",
-        "level" : 9,
+        "level" : 1,
         "name" : "Broccoli",
-        "perDay" : 10,
-        "price" : 4.1,
-        "seasons" : [
-          "Spring",
-          "Fall"
-        ],
         "sellPrice" : 3.28,
         "shop" : "Bakery",
         "storagePrice" : 2.05,
@@ -3353,14 +2176,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "cauliflower",
-        "level" : 10,
+        "level" : 1,
         "name" : "Cauliflower",
-        "perDay" : 10,
-        "price" : 5.73,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
         "sellPrice" : 4.58,
         "shop" : "Bakery",
         "storagePrice" : 2.86,
@@ -3369,14 +2186,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "garlic",
-        "level" : 11,
+        "level" : 1,
         "name" : "Garlic",
-        "perDay" : 10,
-        "price" : 7.95,
-        "seasons" : [
-          "Summer",
-          "Winter"
-        ],
         "sellPrice" : 6.36,
         "shop" : "Bakery",
         "storagePrice" : 3.98,
@@ -3385,13 +2196,8 @@
       {
         "group" : "Ingredients",
         "id" : "flour",
-        "level" : 11,
+        "level" : 1,
         "name" : "Flour",
-        "perDay" : 10,
-        "price" : 10,
-        "seasons" : [
-
-        ],
         "sellPrice" : 8,
         "shop" : "Bakery",
         "storagePrice" : 5,
@@ -3400,13 +2206,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "peach",
-        "level" : 12,
+        "level" : 1,
         "name" : "Peach Basket",
-        "perDay" : 10,
-        "price" : 14.06,
-        "seasons" : [
-          "Summer"
-        ],
         "sellPrice" : 11.25,
         "shop" : "Bakery",
         "storagePrice" : 7.03,
@@ -3415,13 +2216,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "tomato",
-        "level" : 13,
+        "level" : 1,
         "name" : "Tomato",
-        "perDay" : 10,
-        "price" : 11.08,
-        "seasons" : [
-          "Summer"
-        ],
         "sellPrice" : 8.86,
         "shop" : "Bakery",
         "storagePrice" : 5.54,
@@ -3430,13 +2226,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "raspberry",
-        "level" : 14,
+        "level" : 1,
         "name" : "Raspberry",
-        "perDay" : 10,
-        "price" : 15.4,
-        "seasons" : [
-          "Summer"
-        ],
         "sellPrice" : 12.32,
         "shop" : "Bakery",
         "storagePrice" : 7.7,
@@ -3445,13 +2236,8 @@
       {
         "group" : "Ingredients",
         "id" : "goatMilk",
-        "level" : 15,
+        "level" : 1,
         "name" : "Goat Milk",
-        "perDay" : 10,
-        "price" : 22.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 18,
         "shop" : "Bakery",
         "storagePrice" : 11.25,
@@ -3460,13 +2246,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "zucchini",
-        "level" : 16,
+        "level" : 1,
         "name" : "Zucchini",
-        "perDay" : 10,
-        "price" : 21.45,
-        "seasons" : [
-          "Summer"
-        ],
         "sellPrice" : 17.16,
         "shop" : "Bakery",
         "storagePrice" : 10.73,
@@ -3475,14 +2256,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "lemon",
-        "level" : 17,
+        "level" : 1,
         "name" : "Lemon Basket",
-        "perDay" : 10,
-        "price" : 37.46,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
         "sellPrice" : 29.97,
         "shop" : "Bakery",
         "storagePrice" : 18.73,
@@ -3491,13 +2266,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "bread",
-        "level" : 17,
+        "level" : 1,
         "name" : "Bread",
-        "perDay" : 10,
-        "price" : 25,
-        "seasons" : [
-
-        ],
         "sellPrice" : 20,
         "shop" : "Bakery",
         "storagePrice" : 12.5,
@@ -3506,13 +2276,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "applePreserves",
-        "level" : 17,
+        "level" : 1,
         "name" : "Apple Preserves",
-        "perDay" : 10,
-        "price" : 5.85,
-        "seasons" : [
-
-        ],
         "sellPrice" : 4.68,
         "shop" : "Bakery",
         "storagePrice" : 2.93,
@@ -3521,13 +2286,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "orangePreserves",
-        "level" : 17,
+        "level" : 1,
         "name" : "Orange Preserves",
-        "perDay" : 10,
-        "price" : 15.64,
-        "seasons" : [
-
-        ],
         "sellPrice" : 12.51,
         "shop" : "Bakery",
         "storagePrice" : 7.82,
@@ -3536,13 +2296,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "peachPreserves",
-        "level" : 17,
+        "level" : 1,
         "name" : "Peach Preserves",
-        "perDay" : 10,
-        "price" : 42.19,
-        "seasons" : [
-
-        ],
         "sellPrice" : 33.75,
         "shop" : "Bakery",
         "storagePrice" : 21.09,
@@ -3551,13 +2306,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "lemonPreserves",
-        "level" : 17,
+        "level" : 1,
         "name" : "Lemon Preserves",
-        "perDay" : 10,
-        "price" : 112.39,
-        "seasons" : [
-
-        ],
         "sellPrice" : 89.91,
         "shop" : "Bakery",
         "storagePrice" : 56.19,
@@ -3566,14 +2316,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "leek",
-        "level" : 18,
+        "level" : 1,
         "name" : "Leek",
-        "perDay" : 10,
-        "price" : 29.13,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
         "sellPrice" : 23.3,
         "shop" : "Bakery",
         "storagePrice" : 14.56,
@@ -3582,14 +2326,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "pepper",
-        "level" : 19,
+        "level" : 1,
         "name" : "Pepper",
-        "perDay" : 10,
-        "price" : 39.55,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 31.64,
         "shop" : "Bakery",
         "storagePrice" : 19.77,
@@ -3598,13 +2336,8 @@
       {
         "group" : "Ingredients",
         "id" : "milk",
-        "level" : 19,
+        "level" : 1,
         "name" : "Milk",
-        "perDay" : 10,
-        "price" : 75,
-        "seasons" : [
-
-        ],
         "sellPrice" : 60,
         "shop" : "Bakery",
         "storagePrice" : 37.5,
@@ -3613,13 +2346,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "cheese",
-        "level" : 20,
+        "level" : 1,
         "name" : "Cheese",
-        "perDay" : 10,
-        "price" : 337.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 270,
         "shop" : "Bakery",
         "storagePrice" : 168.75,
@@ -3628,13 +2356,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "goatCheese",
-        "level" : 20,
+        "level" : 1,
         "name" : "Goat Cheese",
-        "perDay" : 10,
-        "price" : 168.75,
-        "seasons" : [
-
-        ],
         "sellPrice" : 135,
         "shop" : "Bakery",
         "storagePrice" : 84.38,
@@ -3643,13 +2366,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "agedCheese",
-        "level" : 20,
+        "level" : 1,
         "name" : "Aged Cheese",
-        "perDay" : 10,
-        "price" : 1012.5,
-        "seasons" : [
-
-        ],
         "sellPrice" : 810,
         "shop" : "Bakery",
         "storagePrice" : 506.25,
@@ -3658,14 +2376,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "eggplant",
-        "level" : 21,
+        "level" : 1,
         "name" : "Eggplant",
-        "perDay" : 10,
-        "price" : 53.72,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 42.98,
         "shop" : "Bakery",
         "storagePrice" : 26.86,
@@ -3674,14 +2386,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "banana",
-        "level" : 22,
+        "level" : 1,
         "name" : "Banana Basket",
-        "perDay" : 10,
-        "price" : 93.94,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
         "sellPrice" : 75.15,
         "shop" : "Bakery",
         "storagePrice" : 46.97,
@@ -3690,13 +2396,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "bananaPreserves",
-        "level" : 22,
+        "level" : 1,
         "name" : "Banana Preserves",
-        "perDay" : 10,
-        "price" : 281.81,
-        "seasons" : [
-
-        ],
         "sellPrice" : 225.45,
         "shop" : "Bakery",
         "storagePrice" : 140.91,
@@ -3705,14 +2406,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "red_onion",
-        "level" : 23,
+        "level" : 1,
         "name" : "Red Onion",
-        "perDay" : 10,
-        "price" : 73,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 58.4,
         "shop" : "Bakery",
         "storagePrice" : 36.5,
@@ -3721,14 +2416,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "strawberry",
-        "level" : 24,
+        "level" : 1,
         "name" : "Strawberry",
-        "perDay" : 10,
-        "price" : 99.15,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
         "sellPrice" : 79.32,
         "shop" : "Bakery",
         "storagePrice" : 49.58,
@@ -3737,13 +2426,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "asparagus",
-        "level" : 26,
+        "level" : 1,
         "name" : "Asparagus",
-        "perDay" : 10,
-        "price" : 134.7,
-        "seasons" : [
-          "Spring"
-        ],
         "sellPrice" : 107.76,
         "shop" : "Bakery",
         "storagePrice" : 67.35,
@@ -3752,14 +2436,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "blackberry",
-        "level" : 27,
+        "level" : 1,
         "name" : "Blackberry",
-        "perDay" : 10,
-        "price" : 182.98,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 146.38,
         "shop" : "Bakery",
         "storagePrice" : 91.49,
@@ -3768,14 +2446,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "radish",
-        "level" : 28,
+        "level" : 1,
         "name" : "Radish",
-        "perDay" : 10,
-        "price" : 187.55,
-        "seasons" : [
-          "Spring",
-          "Fall"
-        ],
         "sellPrice" : 150.04,
         "shop" : "Bakery",
         "storagePrice" : 93.78,
@@ -3784,13 +2456,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "radishPickles",
-        "level" : 28,
+        "level" : 1,
         "name" : "Radish Pickles",
-        "perDay" : 10,
-        "price" : 2250.6,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1800.48,
         "shop" : "Bakery",
         "storagePrice" : 1125.3,
@@ -3799,14 +2466,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "turnip",
-        "level" : 29,
+        "level" : 1,
         "name" : "Turnip",
-        "perDay" : 10,
-        "price" : 192.25,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
         "sellPrice" : 153.8,
         "shop" : "Bakery",
         "storagePrice" : 96.13,
@@ -3815,13 +2476,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "turnipSoup",
-        "level" : 29,
+        "level" : 1,
         "name" : "Turnip Soup",
-        "perDay" : 10,
-        "price" : 2307,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1845.6,
         "shop" : "Bakery",
         "storagePrice" : 1153.5,
@@ -3830,14 +2486,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "corn",
-        "level" : 31,
+        "level" : 1,
         "name" : "Corn",
-        "perDay" : 10,
-        "price" : 197.05,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
         "sellPrice" : 157.64,
         "shop" : "Bakery",
         "storagePrice" : 98.53,
@@ -3846,13 +2496,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "pumpkin",
-        "level" : 32,
+        "level" : 1,
         "name" : "Pumpkin",
-        "perDay" : 10,
-        "price" : 201.98,
-        "seasons" : [
-          "Fall"
-        ],
         "sellPrice" : 161.58,
         "shop" : "Bakery",
         "storagePrice" : 100.99,
@@ -3861,13 +2506,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "pumpkinPie",
-        "level" : 32,
+        "level" : 1,
         "name" : "Pumpkin Pie",
-        "perDay" : 10,
-        "price" : 1211.85,
-        "seasons" : [
-
-        ],
         "sellPrice" : 969.48,
         "shop" : "Bakery",
         "storagePrice" : 605.92,
@@ -3876,13 +2516,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "watermelon",
-        "level" : 33,
+        "level" : 1,
         "name" : "Watermelon",
-        "perDay" : 10,
-        "price" : 207.03,
-        "seasons" : [
-          "Summer"
-        ],
         "sellPrice" : 165.62,
         "shop" : "Bakery",
         "storagePrice" : 103.51,
@@ -3891,13 +2526,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "watermelonJuice",
-        "level" : 33,
+        "level" : 1,
         "name" : "Watermelon Juice",
-        "perDay" : 10,
-        "price" : 1242.15,
-        "seasons" : [
-
-        ],
         "sellPrice" : 993.72,
         "shop" : "Bakery",
         "storagePrice" : 621.07,
@@ -3906,14 +2536,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "pineapple",
-        "level" : 34,
+        "level" : 1,
         "name" : "Pineapple",
-        "perDay" : 10,
-        "price" : 212.2,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
         "sellPrice" : 169.76,
         "shop" : "Bakery",
         "storagePrice" : 106.1,
@@ -3922,13 +2546,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "pineapplePreserves",
-        "level" : 34,
+        "level" : 1,
         "name" : "Pineapple Preserves",
-        "perDay" : 10,
-        "price" : 1273.2,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1018.56,
         "shop" : "Bakery",
         "storagePrice" : 636.6,
@@ -3937,13 +2556,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "cotton",
-        "level" : 36,
+        "level" : 1,
         "name" : "Cotton",
-        "perDay" : 10,
-        "price" : 217.5,
-        "seasons" : [
-          "Fall"
-        ],
         "sellPrice" : 174,
         "shop" : "Bakery",
         "storagePrice" : 108.75,
@@ -3952,13 +2566,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "grapes",
-        "level" : 37,
+        "level" : 1,
         "name" : "Grapes",
-        "perDay" : 10,
-        "price" : 222.93,
-        "seasons" : [
-          "Fall"
-        ],
         "sellPrice" : 178.34,
         "shop" : "Bakery",
         "storagePrice" : 111.46,
@@ -3967,13 +2576,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "grapeJuice",
-        "level" : 37,
+        "level" : 1,
         "name" : "Grape Juice",
-        "perDay" : 10,
-        "price" : 1003.16,
-        "seasons" : [
-
-        ],
         "sellPrice" : 802.53,
         "shop" : "Bakery",
         "storagePrice" : 501.58,
@@ -3982,14 +2586,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "prickly_pear",
-        "level" : 38,
+        "level" : 1,
         "name" : "Prickly Pear",
-        "perDay" : 10,
-        "price" : 228.5,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
         "sellPrice" : 182.8,
         "shop" : "Bakery",
         "storagePrice" : 114.25,
@@ -3998,13 +2596,8 @@
       {
         "group" : "Baked & Cooked",
         "id" : "pricklyPearPreserves",
-        "level" : 38,
+        "level" : 1,
         "name" : "Prickly Pear Preserves",
-        "perDay" : 10,
-        "price" : 1371,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1096.8,
         "shop" : "Bakery",
         "storagePrice" : 685.5,
@@ -4013,14 +2606,8 @@
       {
         "group" : "Fresh Crops",
         "id" : "coffee",
-        "level" : 40,
+        "level" : 1,
         "name" : "Coffee",
-        "perDay" : 10,
-        "price" : 234.23,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
         "sellPrice" : 187.38,
         "shop" : "Bakery",
         "storagePrice" : 117.11,
@@ -4029,72 +2616,66 @@
       {
         "group" : "Baked & Cooked",
         "id" : "roastedCoffee",
-        "level" : 40,
+        "level" : 1,
         "name" : "Roasted Coffee",
-        "perDay" : 10,
-        "price" : 1405.35,
-        "seasons" : [
-
-        ],
         "sellPrice" : 1124.28,
         "shop" : "Bakery",
         "storagePrice" : 702.68,
         "year" : 1
       },
       {
+        "group" : "Holiday",
+        "id" : "decoration:gingerbreadHouse:0",
+        "level" : 1,
+        "name" : "Gingerbread House",
+        "price" : 1000,
+        "sellPrice" : 100,
+        "shop" : "Bakery",
+        "storagePrice" : 100,
+        "year" : 1
+      },
+      {
         "group" : "Aquariums",
         "id" : "decoration:smallAquarium:0",
-        "level" : 8,
+        "level" : 1,
         "name" : "Small Aquarium",
         "price" : 500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 0.8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 250,
+        "storagePrice" : 0.8,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:mediumAquarium:0",
-        "level" : 10,
+        "level" : 1,
         "name" : "Medium Aquarium",
         "price" : 900,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 720,
+        "sellPrice" : 1.4,
         "shop" : "Fishing Shop",
-        "storagePrice" : 450,
+        "storagePrice" : 1.4,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:largeAquarium:0",
-        "level" : 16,
+        "level" : 1,
         "name" : "Large Aquarium",
         "price" : 1400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1120,
+        "sellPrice" : 8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 700,
+        "storagePrice" : 8,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:grandAquarium:0",
-        "level" : 18,
+        "level" : 1,
         "name" : "Grand Aquarium",
         "price" : 2000,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1600,
+        "sellPrice" : 14.8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 1000,
+        "storagePrice" : 14.8,
         "year" : 1
       },
       {
@@ -4103,100 +2684,72 @@
         "level" : 1,
         "name" : "Small Square Aquarium",
         "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
+        "sellPrice" : 0.8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 150,
+        "storagePrice" : 0.8,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:mediumSquareAquarium:0",
-        "level" : 10,
+        "level" : 1,
         "name" : "Medium Square Aquarium",
         "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
+        "sellPrice" : 1.4,
         "shop" : "Fishing Shop",
-        "storagePrice" : 350,
+        "storagePrice" : 1.4,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:largeSquareAquarium:0",
-        "level" : 14,
+        "level" : 1,
         "name" : "Large Square Aquarium",
         "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
+        "sellPrice" : 8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 600,
+        "storagePrice" : 8,
         "year" : 1
       },
       {
         "group" : "Aquariums",
         "id" : "decoration:grandSquareAquarium:0",
-        "level" : 18,
+        "level" : 1,
         "name" : "Grand Square Aquarium",
         "price" : 1700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1360,
+        "sellPrice" : 14.8,
         "shop" : "Fishing Shop",
-        "storagePrice" : 850,
+        "storagePrice" : 14.8,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-angler",
-        "level" : 14,
+        "level" : 1,
         "name" : "Anglerfish",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 95,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 59.38,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-bigmouthbass",
-        "level" : 3,
+        "level" : 1,
         "name" : "Bigmouth Bass",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 7.5,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 4.69,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-bluegill",
         "level" : 1,
         "name" : "Bluegill",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 2.5,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 1.56,
         "year" : 1
       },
       {
@@ -4204,402 +2757,259 @@
         "id" : "fish-bluemarlin",
         "level" : 1,
         "name" : "Blue Marlin",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 310,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 193.75,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-brooktrout",
         "level" : 1,
         "name" : "Brook Trout",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 3.5,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 2.19,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-brownray",
-        "level" : 14,
+        "level" : 1,
         "name" : "Brown Ray",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 75,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 46.88,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-carp",
-        "level" : 3,
+        "level" : 1,
         "name" : "Carp",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 8.25,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 5.16,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-cod",
-        "level" : 14,
+        "level" : 1,
         "name" : "Cod",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 85,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 53.13,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-crappie",
         "level" : 1,
         "name" : "Crappie",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 3.25,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 2.03,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-dorado",
-        "level" : 8,
+        "level" : 1,
         "name" : "Dorado",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 35,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 21.88,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-haddock",
-        "level" : 8,
+        "level" : 1,
         "name" : "Haddock",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 29,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 18.13,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-harborpike",
-        "level" : 14,
+        "level" : 1,
         "name" : "Harbor Pike",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 70,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 43.75,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-jellyfish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Jellyfish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 30,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 18.75,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-kingsalmon",
-        "level" : 14,
+        "level" : 1,
         "name" : "King Salmon",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 100,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 62.5,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-lionfish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Lionfish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 24,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 15,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-lobster",
-        "level" : 8,
+        "level" : 1,
         "name" : "Lobster",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 34,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 21.25,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-longnosegar",
-        "level" : 3,
+        "level" : 1,
         "name" : "Longnose Gar",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 9,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 5.63,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-mackerel",
-        "level" : 8,
+        "level" : 1,
         "name" : "Mackerel",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 22,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 13.75,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-northernpike",
-        "level" : 3,
+        "level" : 1,
         "name" : "Northern Pike",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 10.5,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 6.56,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-octopus",
-        "level" : 14,
+        "level" : 1,
         "name" : "Octopus",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Fall",
-          "Winter"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 90,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 56.25,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-pinksalmon",
-        "level" : 3,
+        "level" : 1,
         "name" : "Pink Salmon",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 6.75,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 4.22,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-piranha",
-        "level" : 8,
+        "level" : 1,
         "name" : "Piranha",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 21,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 13.13,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-plaice",
-        "level" : 8,
+        "level" : 1,
         "name" : "Plaice",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 23,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 14.38,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-pollock",
-        "level" : 14,
+        "level" : 1,
         "name" : "Pollock",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 65,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 40.63,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-pufferfish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Pufferfish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 31,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 19.38,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-rainbowtrout",
         "level" : 1,
         "name" : "Rainbow Trout",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 3.75,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 2.34,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-redlionfish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Red Lionfish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 25,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 15.63,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-redporgy",
-        "level" : 8,
+        "level" : 1,
         "name" : "Red Porgy",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Fall"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 26,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 16.25,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-redsnapper",
-        "level" : 14,
+        "level" : 1,
         "name" : "Red Snapper",
-        "perDay" : 10,
-        "price" : 412.5,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 330,
+        "sellPrice" : 80,
         "shop" : "Fishing Shop",
-        "storagePrice" : 206.25,
+        "storagePrice" : 50,
         "year" : 1
       },
       {
@@ -4607,27 +3017,19 @@
         "id" : "fish-sailfish",
         "level" : 1,
         "name" : "Sailfish",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 210,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 131.25,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-salmon",
-        "level" : 3,
+        "level" : 1,
         "name" : "Salmon",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 11.25,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 7.03,
         "year" : 1
       },
       {
@@ -4635,90 +3037,59 @@
         "id" : "fish-sandbarshark",
         "level" : 1,
         "name" : "Sandbar Shark",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 190,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 118.75,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-sharptoothcatfish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Sharptooth Catfish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 33,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 20.63,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-sockeyesalmon",
-        "level" : 3,
+        "level" : 1,
         "name" : "Sockeye Salmon",
-        "perDay" : 10,
-        "price" : 45,
-        "seasons" : [
-          "Summer",
-          "Fall"
-        ],
-        "sellPrice" : 36,
+        "sellPrice" : 9.75,
         "shop" : "Fishing Shop",
-        "storagePrice" : 22.5,
+        "storagePrice" : 6.09,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-spadefish",
-        "level" : 8,
+        "level" : 1,
         "name" : "Spadefish",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Summer"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 28,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 17.5,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-spotcroacker",
-        "level" : 8,
+        "level" : 1,
         "name" : "Spot Croaker",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 20,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 12.5,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-squid",
-        "level" : 8,
+        "level" : 1,
         "name" : "Squid",
-        "perDay" : 10,
-        "price" : 137.5,
-        "seasons" : [
-          "Spring",
-          "Winter"
-        ],
-        "sellPrice" : 110,
+        "sellPrice" : 32,
         "shop" : "Fishing Shop",
-        "storagePrice" : 68.75,
+        "storagePrice" : 20,
         "year" : 1
       },
       {
@@ -4726,27 +3097,19 @@
         "id" : "fish-sturgeon",
         "level" : 1,
         "name" : "Sturgeon",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 240,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 150,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-sunfish",
         "level" : 1,
         "name" : "Sunfish",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 2.25,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 1.41,
         "year" : 1
       },
       {
@@ -4754,12 +3117,9 @@
         "id" : "fish-tuna",
         "level" : 1,
         "name" : "Tuna",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 290,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 181.25,
         "year" : 1
       },
       {
@@ -4767,27 +3127,19 @@
         "id" : "fish-whitemarlin",
         "level" : 1,
         "name" : "White Marlin",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1000,
+        "sellPrice" : 260,
         "shop" : "Fishing Shop",
-        "storagePrice" : 625,
+        "storagePrice" : 162.5,
         "year" : 1
       },
       {
-        "group" : "Fish of the Day",
+        "group" : "Fresh Fish",
         "id" : "fish-yellowperch",
         "level" : 1,
         "name" : "Yellow Perch",
-        "perDay" : 10,
-        "price" : 15,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 12,
+        "sellPrice" : 2.75,
         "shop" : "Fishing Shop",
-        "storagePrice" : 7.5,
+        "storagePrice" : 1.72,
         "year" : 1
       },
       {
@@ -4795,12 +3147,9 @@
         "id" : "fish-copperveinbass",
         "level" : 1,
         "name" : "Copper-Vein Bass",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 220,
+        "sellPrice" : 50,
         "shop" : "Fishing Shop",
-        "storagePrice" : 137.5,
+        "storagePrice" : 31.25,
         "year" : 1
       },
       {
@@ -4808,12 +3157,9 @@
         "id" : "fish-abyssalangler",
         "level" : 1,
         "name" : "Abyssal Angler",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 220,
+        "sellPrice" : 60,
         "shop" : "Fishing Shop",
-        "storagePrice" : 137.5,
+        "storagePrice" : 37.5,
         "year" : 1
       },
       {
@@ -4821,12 +3167,9 @@
         "id" : "fish-oozejelly",
         "level" : 1,
         "name" : "Ooze Jelly",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 660,
+        "sellPrice" : 145,
         "shop" : "Fishing Shop",
-        "storagePrice" : 412.5,
+        "storagePrice" : 90.63,
         "year" : 1
       },
       {
@@ -4834,12 +3177,9 @@
         "id" : "fish-aurorachar",
         "level" : 1,
         "name" : "Aurora Char",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 660,
+        "sellPrice" : 160,
         "shop" : "Fishing Shop",
-        "storagePrice" : 412.5,
+        "storagePrice" : 100,
         "year" : 1
       },
       {
@@ -4847,12 +3187,9 @@
         "id" : "fish-abyssgulper",
         "level" : 1,
         "name" : "Abyss Gulper",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2000,
+        "sellPrice" : 380,
         "shop" : "Fishing Shop",
-        "storagePrice" : 1250,
+        "storagePrice" : 237.5,
         "year" : 1
       },
       {
@@ -4860,12 +3197,9 @@
         "id" : "fish-radgar",
         "level" : 1,
         "name" : "Rad Gar",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 660,
+        "sellPrice" : 170,
         "shop" : "Fishing Shop",
-        "storagePrice" : 412.5,
+        "storagePrice" : 106.25,
         "year" : 1
       },
       {
@@ -4873,12 +3207,9 @@
         "id" : "fish-embertrout",
         "level" : 1,
         "name" : "Ember Trout",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2000,
+        "sellPrice" : 460,
         "shop" : "Fishing Shop",
-        "storagePrice" : 1250,
+        "storagePrice" : 287.5,
         "year" : 1
       },
       {
@@ -4886,12 +3217,9 @@
         "id" : "fish-rainbowprismfish",
         "level" : 1,
         "name" : "Rainbow Prismfish",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2000,
+        "sellPrice" : 540,
         "shop" : "Fishing Shop",
-        "storagePrice" : 1250,
+        "storagePrice" : 337.5,
         "year" : 1
       },
       {
@@ -4899,12 +3227,9 @@
         "id" : "fish-lasermarlin",
         "level" : 1,
         "name" : "Laser Marlin",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 2000,
+        "sellPrice" : 620,
         "shop" : "Fishing Shop",
-        "storagePrice" : 1250,
+        "storagePrice" : 387.5,
         "year" : 1
       },
       {
@@ -4912,12 +3237,503 @@
         "id" : "fish-violetray",
         "level" : 1,
         "name" : "Violet Ray",
-        "seasons" : [
-
-        ],
-        "sellPrice" : 660,
+        "sellPrice" : 185,
         "shop" : "Fishing Shop",
-        "storagePrice" : 412.5,
+        "storagePrice" : 115.63,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:woodenTable:0",
+        "level" : 1,
+        "name" : "Wooden Table",
+        "price" : 200,
+        "sellPrice" : 0.6,
+        "shop" : "Home Store",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:scarecrow:0",
+        "level" : 1,
+        "name" : "Scarecrow",
+        "price" : 400,
+        "sellPrice" : 1.4,
+        "shop" : "Home Store",
+        "storagePrice" : 1.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:weathercock:0",
+        "level" : 1,
+        "name" : "Weathercock",
+        "price" : 300,
+        "sellPrice" : 6.2,
+        "shop" : "Home Store",
+        "storagePrice" : 6.2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:0",
+        "level" : 1,
+        "name" : "Dry Hay Pile",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:1",
+        "level" : 1,
+        "name" : "Fresh Hay Pile",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:2",
+        "level" : 1,
+        "name" : "Dry Hay Pile with Red Rake",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:3",
+        "level" : 1,
+        "name" : "Dry Hay Pile with Yellow Rake",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:4",
+        "level" : 1,
+        "name" : "Fresh Hay Pile with Red Rake",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayPile:5",
+        "level" : 1,
+        "name" : "Fresh Hay Pile with Yellow Rake",
+        "price" : 200,
+        "sellPrice" : 2,
+        "shop" : "Home Store",
+        "storagePrice" : 2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:smallHayPile:0",
+        "level" : 1,
+        "name" : "Small Dry Hay Pile",
+        "price" : 100,
+        "sellPrice" : 0.8,
+        "shop" : "Home Store",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:smallHayPile:1",
+        "level" : 1,
+        "name" : "Small Fresh Hay Pile",
+        "price" : 100,
+        "sellPrice" : 0.8,
+        "shop" : "Home Store",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayBale:0",
+        "level" : 1,
+        "name" : "Small Hay Bale",
+        "price" : 150,
+        "sellPrice" : 1.2,
+        "shop" : "Home Store",
+        "storagePrice" : 1.2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:hayBale:1",
+        "level" : 1,
+        "name" : "Big Hay Bale",
+        "price" : 150,
+        "sellPrice" : 1.2,
+        "shop" : "Home Store",
+        "storagePrice" : 1.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:dogBowl:0",
+        "level" : 1,
+        "name" : "Blue Pet Food Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:dogBowl:2",
+        "level" : 1,
+        "name" : "Grey Pet Food Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:dogBowl:4",
+        "level" : 1,
+        "name" : "Pink Pet Food Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:dogBowl:6",
+        "level" : 1,
+        "name" : "Red Pet Food Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:petWaterBowl:1",
+        "level" : 1,
+        "name" : "Blue Pet Water Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:petWaterBowl:3",
+        "level" : 1,
+        "name" : "Grey Pet Water Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:petWaterBowl:5",
+        "level" : 1,
+        "name" : "Pink Pet Water Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:petWaterBowl:7",
+        "level" : 1,
+        "name" : "Red Pet Water Bowl",
+        "price" : 100,
+        "sellPrice" : 0.2,
+        "shop" : "Home Store",
+        "storagePrice" : 0.2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:stool:0",
+        "level" : 1,
+        "name" : "Wooden Stool 1",
+        "price" : 100,
+        "sellPrice" : 0.3,
+        "shop" : "Home Store",
+        "storagePrice" : 0.3,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:stool:1",
+        "level" : 1,
+        "name" : "Wooden Stool 2",
+        "price" : 100,
+        "sellPrice" : 0.3,
+        "shop" : "Home Store",
+        "storagePrice" : 0.3,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:parkBench:0",
+        "level" : 1,
+        "name" : "Park Bench",
+        "price" : 250,
+        "sellPrice" : 0.7,
+        "shop" : "Home Store",
+        "storagePrice" : 0.7,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:crate:0",
+        "level" : 1,
+        "name" : "Brown Empty Crate",
+        "price" : 150,
+        "sellPrice" : 0.4,
+        "shop" : "Home Store",
+        "storagePrice" : 0.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:crate:1",
+        "level" : 1,
+        "name" : "Dark Brown Empty Crate",
+        "price" : 150,
+        "sellPrice" : 0.4,
+        "shop" : "Home Store",
+        "storagePrice" : 0.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:boxes:0",
+        "level" : 1,
+        "name" : "Wooden Boxes",
+        "price" : 250,
+        "sellPrice" : 0.6,
+        "shop" : "Home Store",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:buckets:0",
+        "level" : 1,
+        "name" : "Buckets",
+        "price" : 150,
+        "sellPrice" : 10.6,
+        "shop" : "Home Store",
+        "storagePrice" : 10.6,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:logStack:0",
+        "level" : 1,
+        "name" : "Log Stack",
+        "price" : 100,
+        "sellPrice" : 1.2,
+        "shop" : "Home Store",
+        "storagePrice" : 1.2,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:boardStack:0",
+        "level" : 1,
+        "name" : "Board Stack",
+        "price" : 80,
+        "sellPrice" : 0.8,
+        "shop" : "Home Store",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:decorativeChest:0",
+        "level" : 1,
+        "name" : "Decorative Chest",
+        "price" : 700,
+        "sellPrice" : 12.8,
+        "shop" : "Home Store",
+        "storagePrice" : 12.8,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:stoneWell:0",
+        "level" : 1,
+        "name" : "Stone Well",
+        "price" : 1200,
+        "sellPrice" : 8.4,
+        "shop" : "Home Store",
+        "storagePrice" : 8.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:campfire:0",
+        "level" : 1,
+        "name" : "Campfire",
+        "price" : 300,
+        "sellPrice" : 1,
+        "shop" : "Home Store",
+        "storagePrice" : 1,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:fireplace:0",
+        "level" : 1,
+        "name" : "Fireplace",
+        "price" : 1500,
+        "sellPrice" : 6.4,
+        "shop" : "Home Store",
+        "storagePrice" : 6.4,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:window:0",
+        "level" : 1,
+        "name" : "Small Window",
+        "price" : 300,
+        "sellPrice" : 0.6,
+        "shop" : "Home Store",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:window:1",
+        "level" : 1,
+        "name" : "Wide Window",
+        "price" : 300,
+        "sellPrice" : 0.6,
+        "shop" : "Home Store",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:window:2",
+        "level" : 1,
+        "name" : "Barn Window",
+        "price" : 300,
+        "sellPrice" : 0.6,
+        "shop" : "Home Store",
+        "storagePrice" : 0.6,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:bookshelf:0",
+        "level" : 1,
+        "name" : "Bookshelf",
+        "price" : 600,
+        "sellPrice" : 0.8,
+        "shop" : "Home Store",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:sideTable:0",
+        "level" : 1,
+        "name" : "Side Table",
+        "price" : 300,
+        "sellPrice" : 0.4,
+        "shop" : "Home Store",
+        "storagePrice" : 0.4,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:petBed:0",
+        "level" : 1,
+        "name" : "Pet Bed",
+        "price" : 200,
+        "sellPrice" : 0.8,
+        "shop" : "Home Store",
+        "storagePrice" : 0.8,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:singleBed:0",
+        "level" : 1,
+        "name" : "Single Bed",
+        "price" : 700,
+        "sellPrice" : 70,
+        "shop" : "Home Store",
+        "storagePrice" : 70,
+        "year" : 1
+      },
+      {
+        "group" : "Beds, Pet Bowls and the Scarecrow",
+        "id" : "decoration:doubleBed:0",
+        "level" : 1,
+        "name" : "Double Bed",
+        "price" : 1200,
+        "sellPrice" : 120,
+        "shop" : "Home Store",
+        "storagePrice" : 120,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:wovenRug:0",
+        "level" : 1,
+        "name" : "Woven Rug",
+        "price" : 400,
+        "sellPrice" : 40,
+        "shop" : "Home Store",
+        "storagePrice" : 40,
+        "year" : 1
+      },
+      {
+        "group" : "Decorations",
+        "id" : "decoration:largeRug:0",
+        "level" : 1,
+        "name" : "Large Rug",
+        "price" : 900,
+        "sellPrice" : 90,
+        "shop" : "Home Store",
+        "storagePrice" : 90,
+        "year" : 1
+      },
+      {
+        "group" : "Furniture",
+        "id" : "furniture",
+        "level" : 1,
+        "name" : "Furniture",
+        "sellPrice" : 67.5,
+        "shop" : "Home Store",
+        "storagePrice" : 42.19,
         "year" : 1
       },
       {
@@ -4926,12 +3742,9 @@
         "level" : 1,
         "name" : "Small Christmas Tree",
         "price" : 500,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 8.3,
         "shop" : "Home Store",
-        "storagePrice" : 250,
+        "storagePrice" : 8.3,
         "year" : 1
       },
       {
@@ -4940,12 +3753,9 @@
         "level" : 1,
         "name" : "Medium Christmas Tree",
         "price" : 500,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 8.3,
         "shop" : "Home Store",
-        "storagePrice" : 250,
+        "storagePrice" : 8.3,
         "year" : 1
       },
       {
@@ -4954,13 +3764,10 @@
         "level" : 1,
         "name" : "Big Christmas Tree",
         "price" : 500,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 8.3,
         "shop" : "Home Store",
-        "storagePrice" : 250,
-        "year" : 2
+        "storagePrice" : 8.3,
+        "year" : 1
       },
       {
         "group" : "Holiday",
@@ -4968,26 +3775,42 @@
         "level" : 1,
         "name" : "Huge Christmas Tree",
         "price" : 500,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 400,
+        "sellPrice" : 8.3,
         "shop" : "Home Store",
-        "storagePrice" : 250,
-        "year" : 3
+        "storagePrice" : 8.3,
+        "year" : 1
       },
       {
         "group" : "Holiday",
-        "id" : "decoration:snowman:0",
+        "id" : "decoration:wreathPost:0",
         "level" : 1,
-        "name" : "Snowman",
-        "price" : 300,
-        "seasons" : [
-          "Winter"
-        ],
-        "sellPrice" : 240,
+        "name" : "Wreath Post",
+        "price" : 200,
+        "sellPrice" : 1.2,
         "shop" : "Home Store",
-        "storagePrice" : 150,
+        "storagePrice" : 1.2,
+        "year" : 1
+      },
+      {
+        "group" : "Holiday",
+        "id" : "decoration:holidaySleigh:0",
+        "level" : 1,
+        "name" : "Holiday Sleigh",
+        "price" : 1500,
+        "sellPrice" : 21.4,
+        "shop" : "Home Store",
+        "storagePrice" : 21.4,
+        "year" : 1
+      },
+      {
+        "group" : "Holiday",
+        "id" : "decoration:festiveFenceLights:0",
+        "level" : 1,
+        "name" : "Festive Fence Lights",
+        "price" : 300,
+        "sellPrice" : 8.2,
+        "shop" : "Home Store",
+        "storagePrice" : 8.2,
         "year" : 1
       },
       {
@@ -4996,12 +3819,9 @@
         "level" : 1,
         "name" : "Large Jack-o'-Lantern",
         "price" : 150,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 120,
+        "sellPrice" : 2.4,
         "shop" : "Home Store",
-        "storagePrice" : 75,
+        "storagePrice" : 2.4,
         "year" : 1
       },
       {
@@ -5010,927 +3830,133 @@
         "level" : 1,
         "name" : "Small Jack-o'-Lantern",
         "price" : 100,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 2.2,
         "shop" : "Home Store",
-        "storagePrice" : 50,
+        "storagePrice" : 2.2,
         "year" : 1
       },
       {
         "group" : "Holiday",
         "id" : "decoration:stackedJackOLanterns:0",
-        "level" : 3,
+        "level" : 1,
         "name" : "Stacked Jack-o'-Lanterns",
         "price" : 250,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 200,
+        "sellPrice" : 4.6,
         "shop" : "Home Store",
-        "storagePrice" : 125,
-        "year" : 2
+        "storagePrice" : 4.6,
+        "year" : 1
       },
       {
         "group" : "Holiday",
         "id" : "decoration:jackOLanternPost:0",
-        "level" : 3,
+        "level" : 1,
         "name" : "Jack-o'-Lantern Post",
         "price" : 200,
-        "seasons" : [
-          "Fall"
-        ],
-        "sellPrice" : 160,
+        "sellPrice" : 2.8,
         "shop" : "Home Store",
-        "storagePrice" : 100,
+        "storagePrice" : 2.8,
         "year" : 1
       },
       {
-        "group" : "Troughs",
-        "id" : "decoration:feedTrough:2:2",
-        "level" : 5,
-        "name" : "Long Feed Trough Level 2",
+        "group" : "Holiday",
+        "id" : "decoration:colourfulLights:0",
+        "level" : 1,
+        "name" : "Colorful Lights",
         "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
+        "sellPrice" : 8,
         "shop" : "Home Store",
-        "storagePrice" : 100,
+        "storagePrice" : 8,
         "year" : 1
       },
       {
-        "group" : "Troughs",
-        "id" : "decoration:feedTrough:0:2",
-        "level" : 5,
-        "name" : "Square Feed Trough Level 2",
+        "group" : "Holiday",
+        "id" : "decoration:pineGarland:0",
+        "level" : 1,
+        "name" : "Pine Garland",
         "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
+        "sellPrice" : 1.5,
         "shop" : "Home Store",
-        "storagePrice" : 100,
+        "storagePrice" : 1.5,
         "year" : 1
       },
       {
-        "group" : "Troughs",
-        "id" : "decoration:feedTrough:2:3",
-        "level" : 5,
-        "name" : "Long Feed Trough Level 3",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Home Store",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Troughs",
-        "id" : "decoration:feedTrough:0:3",
-        "level" : 5,
-        "name" : "Square Feed Trough Level 3",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Home Store",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Troughs",
-        "id" : "decoration:waterTrough:8:2",
-        "level" : 5,
-        "name" : "Long Water Trough Level 2",
+        "group" : "Holiday",
+        "id" : "decoration:fairyLights:0",
+        "level" : 1,
+        "name" : "Fairy Lights",
         "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
+        "sellPrice" : 8,
         "shop" : "Home Store",
-        "storagePrice" : 100,
+        "storagePrice" : 8,
         "year" : 1
       },
       {
-        "group" : "Troughs",
-        "id" : "decoration:waterTrough:6:2",
-        "level" : 5,
-        "name" : "Square Water Trough Level 2",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Troughs",
-        "id" : "decoration:waterTrough:8:3",
-        "level" : 5,
-        "name" : "Long Water Trough Level 3",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Home Store",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Troughs",
-        "id" : "decoration:waterTrough:6:3",
-        "level" : 5,
-        "name" : "Square Water Trough Level 3",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Home Store",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "fence",
+        "group" : "Holiday",
+        "id" : "decoration:snowman:0",
         "level" : 1,
-        "name" : "Fence",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
+        "name" : "Snowman",
+        "price" : 300,
+        "sellPrice" : 4.5,
         "shop" : "Home Store",
-        "storagePrice" : 1,
+        "storagePrice" : 4.5,
         "year" : 1
       },
       {
-        "group" : "Furniture",
-        "id" : "decoration:woodenTable:0",
-        "level" : 3,
-        "name" : "Wooden Table",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:scarecrow:0",
-        "level" : 6,
-        "name" : "Scarecrow",
-        "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
-        "shop" : "Home Store",
-        "storagePrice" : 200,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:0",
-        "level" : 3,
-        "name" : "Dry Hay Pile",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:1",
-        "level" : 3,
-        "name" : "Fresh Hay Pile",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:2",
-        "level" : 3,
-        "name" : "Dry Hay Pile with Red Rake",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 2
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:3",
-        "level" : 3,
-        "name" : "Dry Hay Pile with Yellow Rake",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 2
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:4",
-        "level" : 3,
-        "name" : "Fresh Hay Pile with Red Rake",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 2
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayPile:5",
-        "level" : 3,
-        "name" : "Fresh Hay Pile with Yellow Rake",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 2
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:smallHayPile:0",
+        "group" : "Holiday",
+        "id" : "decoration:ghostPost:0",
         "level" : 1,
-        "name" : "Small Dry Hay Pile",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "name" : "Ghost on a Post",
+        "price" : 300,
+        "sellPrice" : 30,
         "shop" : "Home Store",
-        "storagePrice" : 50,
+        "storagePrice" : 30,
         "year" : 1
       },
       {
-        "group" : "Yard",
-        "id" : "decoration:smallHayPile:1",
+        "group" : "Holiday",
+        "id" : "decoration:bowGarland:0",
         "level" : 1,
-        "name" : "Small Fresh Hay Pile",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayBale:0",
-        "level" : 1,
-        "name" : "Small Hay Bale",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayBale:1",
-        "level" : 1,
-        "name" : "Big Hay Bale",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:dogBowl:0",
-        "level" : 1,
-        "name" : "Blue Pet Food Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:dogBowl:2",
-        "level" : 1,
-        "name" : "Grey Pet Food Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:dogBowl:4",
-        "level" : 1,
-        "name" : "Pink Pet Food Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:dogBowl:6",
-        "level" : 1,
-        "name" : "Red Pet Food Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:petWaterBowl:1",
-        "level" : 1,
-        "name" : "Blue Pet Water Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:petWaterBowl:3",
-        "level" : 1,
-        "name" : "Grey Pet Water Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:petWaterBowl:5",
-        "level" : 1,
-        "name" : "Pink Pet Water Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:petWaterBowl:7",
-        "level" : 1,
-        "name" : "Red Pet Water Bowl",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:stool:0",
-        "level" : 1,
-        "name" : "Wooden Stool 1",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:stool:1",
-        "level" : 1,
-        "name" : "Wooden Stool 2",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:parkBench:0",
-        "level" : 3,
-        "name" : "Park Bench",
+        "name" : "Bow Garland",
         "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
+        "sellPrice" : 25,
         "shop" : "Home Store",
-        "storagePrice" : 125,
+        "storagePrice" : 25,
         "year" : 1
       },
       {
-        "group" : "Yard",
-        "id" : "decoration:buckets:0",
-        "level" : 1,
-        "name" : "Buckets",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:woodPile:0",
-        "level" : 1,
-        "name" : "Wood Pile",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:window:0",
-        "level" : 6,
-        "name" : "Small Window",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Home Store",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:window:1",
-        "level" : 6,
-        "name" : "Wide Window",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Home Store",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:window:2",
-        "level" : 6,
-        "name" : "Barn Window",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Home Store",
-        "storagePrice" : 150,
-        "year" : 2
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:bookshelf:0",
-        "level" : 8,
-        "name" : "Bookshelf",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:sideTable:0",
-        "level" : 6,
-        "name" : "Side Table",
-        "price" : 300,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 240,
-        "shop" : "Home Store",
-        "storagePrice" : 150,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:singleBed:0",
-        "level" : 10,
-        "name" : "Single Bed",
-        "price" : 700,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 560,
-        "shop" : "Home Store",
-        "storagePrice" : 350,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:doubleBed:0",
-        "level" : 14,
-        "name" : "Double Bed",
-        "price" : 1200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 960,
-        "shop" : "Home Store",
-        "storagePrice" : 600,
-        "year" : 1
-      },
-      {
-        "group" : "Pets",
-        "id" : "decoration:petBed:0",
-        "level" : 3,
-        "name" : "Pet Bed",
-        "price" : 200,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 160,
-        "shop" : "Home Store",
-        "storagePrice" : 100,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hayManger:1",
-        "level" : 6,
-        "name" : "Hay Manger",
-        "price" : 350,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 280,
-        "shop" : "Home Store",
-        "storagePrice" : 175,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:hangingManger:0",
-        "level" : 6,
-        "name" : "Hanging Manger",
-        "price" : 400,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 320,
-        "shop" : "Home Store",
-        "storagePrice" : 200,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:crate:0",
-        "level" : 1,
-        "name" : "Brown Empty Crate",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:crate:1",
-        "level" : 1,
-        "name" : "Dark Brown Empty Crate",
-        "price" : 150,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 120,
-        "shop" : "Home Store",
-        "storagePrice" : 75,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:boxes:0",
-        "level" : 3,
-        "name" : "Wooden Boxes",
-        "price" : 250,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 200,
-        "shop" : "Home Store",
-        "storagePrice" : 125,
-        "year" : 1
-      },
-      {
-        "group" : "Potted Trees",
-        "id" : "decoration:pottedFruitTree:0",
-        "level" : 4,
-        "name" : "Potted Apple Tree",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Potted Trees",
-        "id" : "decoration:pottedFruitTree:1",
-        "level" : 8,
-        "name" : "Potted Orange Tree",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Potted Trees",
-        "id" : "decoration:pottedFruitTree:2",
-        "level" : 12,
-        "name" : "Potted Peach Tree",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Potted Trees",
-        "id" : "decoration:pottedFruitTree:3",
-        "level" : 17,
-        "name" : "Potted Lemon Tree",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Potted Trees",
-        "id" : "decoration:pottedFruitTree:4",
-        "level" : 22,
-        "name" : "Potted Banana Tree",
-        "price" : 600,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 480,
-        "shop" : "Home Store",
-        "storagePrice" : 300,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "decoration:fireplace:0",
-        "level" : 16,
-        "name" : "Fireplace",
-        "price" : 1500,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1200,
-        "shop" : "Home Store",
-        "storagePrice" : 750,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
+        "group" : "Holiday",
         "id" : "decoration:pumpkin:0",
         "level" : 1,
         "name" : "Small Pumpkin",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 10,
         "shop" : "Home Store",
-        "storagePrice" : 50,
+        "storagePrice" : 10,
         "year" : 1
       },
       {
-        "group" : "Yard",
+        "group" : "Holiday",
         "id" : "decoration:pumpkin:1",
         "level" : 1,
         "name" : "Medium Pumpkin",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 10,
         "shop" : "Home Store",
-        "storagePrice" : 50,
+        "storagePrice" : 10,
         "year" : 1
       },
       {
-        "group" : "Yard",
+        "group" : "Holiday",
         "id" : "decoration:pumpkin:2",
         "level" : 1,
         "name" : "Big Pumpkin",
         "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
+        "sellPrice" : 10,
         "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Yard",
-        "id" : "decoration:watermelonDecoration:0",
-        "level" : 1,
-        "name" : "Decorative Watermelon",
-        "price" : 100,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 80,
-        "shop" : "Home Store",
-        "storagePrice" : 50,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "cover:cobblestonePath",
-        "level" : 1,
-        "name" : "Cobblestone Path",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
-        "shop" : "Home Store",
-        "storagePrice" : 1,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "cover:wood",
-        "level" : 1,
-        "name" : "Wood Floor",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
-        "shop" : "Home Store",
-        "storagePrice" : 1,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "cover:herringbone",
-        "level" : 1,
-        "name" : "Herringbone Floor",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
-        "shop" : "Home Store",
-        "storagePrice" : 1,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "cover:courtyardCreamFloor",
-        "level" : 1,
-        "name" : "Courtyard Tile",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
-        "shop" : "Home Store",
-        "storagePrice" : 1,
-        "year" : 1
-      },
-      {
-        "group" : "Fences & Paths",
-        "id" : "cover:brick",
-        "level" : 1,
-        "name" : "Brick Path",
-        "price" : 2,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 1.6,
-        "shop" : "Home Store",
-        "storagePrice" : 1,
-        "year" : 1
-      },
-      {
-        "group" : "Furniture",
-        "id" : "furniture",
-        "level" : 18,
-        "name" : "Furniture",
-        "perDay" : 10,
-        "price" : 84.38,
-        "seasons" : [
-
-        ],
-        "sellPrice" : 67.5,
-        "shop" : "Home Store",
-        "storagePrice" : 42.19,
+        "storagePrice" : 10,
         "year" : 1
       }
     ],
-    "goodsADay" : 10,
     "headsHome" : "11:00 PM",
     "shopPaysPercent" : 80,
     "shops" : [
@@ -5938,81 +3964,63 @@
         "id" : "builder",
         "name" : "Builder",
         "sells" : [
-          "Holiday",
-          "Storage",
           "Animal Homes",
-          "Farm & Home",
+          "Storage",
+          "Troughs & Fence",
           "Workshops",
-          "Yard",
-          "Workshop Things",
-          "Materials"
+          "Farm & Home",
+          "Decorations",
+          "Terrain"
         ]
       },
       {
         "id" : "seeds",
         "name" : "Seed Shop",
         "sells" : [
-          "Crop Seeds",
-          "Fruit Trees",
-          "Tree Seeds"
+          "Seeds",
+          "Trees",
+          "Decorations"
         ]
       },
       {
         "id" : "paint",
         "name" : "Paint Studio",
         "sells" : [
-          "Holiday",
-          "Craft Things",
-          "Signs",
-          "Cloth",
-          "Rugs",
-          "Wool & Cloth"
+          "Decorations",
+          "Recipes"
         ]
       },
       {
         "id" : "tinker",
         "name" : "Tinker",
         "sells" : [
-          "Holiday",
-          "Farm & Home",
-          "Lights",
-          "Stock Trading",
-          "Ores & Bars",
-          "Supplies"
+          "Sprinklers and Stock Trading PCs",
+          "Decorations"
         ]
       },
       {
         "id" : "bakery",
         "name" : "Bakery",
         "sells" : [
-          "Holiday",
-          "Workshops",
-          "Kitchen",
-          "Fruit Crates",
-          "Fresh Crops",
-          "Ingredients",
-          "Baked & Cooked"
+          "Decorations",
+          "Recipes",
+          "Holiday"
         ]
       },
       {
         "id" : "fishing",
         "name" : "Fishing Shop",
         "sells" : [
-          "Aquariums",
-          "Fish of the Day"
+          "Aquariums"
         ]
       },
       {
         "id" : "home",
         "name" : "Home Store",
         "sells" : [
-          "Holiday",
-          "Troughs",
-          "Fences & Paths",
-          "Furniture",
-          "Yard",
-          "Pets",
-          "Potted Trees"
+          "Decorations",
+          "Beds, Pet Bowls and the Scarecrow",
+          "Holiday"
         ]
       },
       {
@@ -6023,7 +4031,7 @@
         ]
       }
     ],
-    "shopsClose" : "5:00 PM",
+    "shopsClose" : "7:00 PM",
     "shopsOpen" : "5:00 AM",
     "storagePaysPercent" : 50
   }

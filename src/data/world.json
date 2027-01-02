@@ -1,7 +1,7 @@
 {
-  "backpackSlots" : 100,
+  "backpackSlots" : 10,
   "butterflies" : {
-    "eachColorChancePercent" : 19.8,
+    "eachColorChancePercent" : 16.5,
     "mostOnFarm" : 10,
     "mostReleased" : 10,
     "roamTiles" : 1,
@@ -11,27 +11,31 @@
     "xpLevelDivisor" : 600,
     "xpMultipliers" : [
       {
-        "glow" : "Common butterfly, orange firefly",
+        "glow" : "White butterfly, orange firefly",
         "multiplier" : 1
       },
       {
-        "glow" : "Uncommon",
+        "glow" : "Green",
         "multiplier" : 2
       },
       {
-        "glow" : "Rare",
+        "glow" : "Blue",
         "multiplier" : 4
       },
       {
-        "glow" : "Epic",
+        "glow" : "Cyan",
+        "multiplier" : 4
+      },
+      {
+        "glow" : "Purple",
         "multiplier" : 7
       },
       {
-        "glow" : "Legendary",
+        "glow" : "Orange butterfly, red firefly",
         "multiplier" : 10
       },
       {
-        "glow" : "Shifting",
+        "glow" : "Rainbow",
         "multiplier" : 15
       }
     ]
@@ -102,28 +106,33 @@
     "coloredPerNight" : 3,
     "colors" : [
       {
-        "chance" : "44.4%",
-        "glow" : "Uncommon",
-        "nightlyChance" : "83%"
-      },
-      {
         "chance" : "27.8%",
-        "glow" : "Rare",
+        "glow" : "Green",
         "nightlyChance" : "62%"
       },
       {
+        "chance" : "22.2%",
+        "glow" : "Blue",
+        "nightlyChance" : "53%"
+      },
+      {
+        "chance" : "22.2%",
+        "glow" : "Cyan",
+        "nightlyChance" : "53%"
+      },
+      {
         "chance" : "15.6%",
-        "glow" : "Epic",
+        "glow" : "Purple",
         "nightlyChance" : "40%"
       },
       {
         "chance" : "8.9%",
-        "glow" : "Legendary (deep orange)",
+        "glow" : "Red",
         "nightlyChance" : "24%"
       },
       {
         "chance" : "3.3%",
-        "glow" : "Shifting",
+        "glow" : "Rainbow",
         "nightlyChance" : "10%"
       }
     ],
@@ -197,8 +206,8 @@
     "maxSamples" : 300,
     "sampleIntervalSeconds" : 300
   },
-  "rainRealMinutes" : 3,
-  "rainStartsHour" : 14,
+  "rainRealMinutes" : 8,
+  "rainStartsHour" : 6,
   "realSecondsPerFarmDay" : 1440,
   "saves" : {
     "maxFarmNameLength" : 24,
@@ -212,8 +221,8 @@
     "Fall",
     "Winter"
   ],
-  "shedSlots" : 50,
-  "siloSlots" : 150,
+  "shedSlots" : 5,
+  "siloSlots" : 15,
   "sprinklerSprayDurationSeconds" : 12,
   "sprinklerSprayEverySeconds" : 60,
   "startingFarmland" : 4,
@@ -241,7 +250,7 @@
     "defaultCaptureTime" : "9 AM",
     "maxCaptureTimes" : 3
   },
-  "trunkStorageSlots" : 25,
+  "trunkStorageSlots" : 3,
   "updateCheckSeconds" : 21600,
   "waterHabitat" : {
     "interiorTilesPerAnimal" : 20,
@@ -254,36 +263,37 @@
     "windowSide" : 5
   },
   "weather" : {
+    "daysBetweenRains" : 3,
     "fadeFarmMinutes" : 20,
-    "fadeOutStart" : "4:40 PM",
-    "fullStart" : "2:20 PM",
-    "rainEnd" : "5 PM",
-    "rainHours" : 3,
-    "rainStart" : "2 PM",
+    "fadeOutStart" : "1:40 PM",
+    "fullStart" : "6:20 AM",
+    "rainEnd" : "2 PM",
+    "rainHours" : 8,
+    "rainStart" : "6 AM",
     "rainTimeline" : [
       {
         "state" : "Builds up",
-        "time" : "2:00 PM to 2:20 PM"
+        "time" : "6:00 AM to 6:20 AM"
       },
       {
         "state" : "Half built up: animals go inside",
-        "time" : "2:10 PM"
+        "time" : "6:10 AM"
       },
       {
         "state" : "Full strength",
-        "time" : "2:20 PM to 4:40 PM"
+        "time" : "6:20 AM to 1:40 PM"
       },
       {
         "state" : "Dies away",
-        "time" : "4:40 PM to 5:00 PM"
+        "time" : "1:40 PM to 2:00 PM"
       },
       {
         "state" : "Stops: animals come out",
-        "time" : "5:00 PM"
+        "time" : "2:00 PM"
       }
     ],
     "shelterDelayFarmMinutes" : 10,
-    "shelterStart" : "2:10 PM",
+    "shelterStart" : "6:10 AM",
     "winterSnowFloorPercent" : 8
   },
   "wind" : {

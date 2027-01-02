@@ -20,8 +20,8 @@ if (kind === 'building') {
   pictures = [{ icon: b.icon, alt: b.name }];
   rows = [
     ['Unlock level', `${b.unlockLevel}`],
-    ['Cost', money(b.cost)],
-    ['Materials', materials(b.materials)],
+    ['Unlock price', money(b.cost)],
+    ['Ingredients for each', materials(b.materials)],
     ['Size', `${size(b.width, b.height)} tiles`],
     ['Most you can build', count(b.limit)],
     ['Holds', b.holds == null ? '' : b.holdsFullyUpgraded ? `${b.holds} (${b.holdsFullyUpgraded} fully upgraded)` : `${b.holds}`],

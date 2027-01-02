@@ -15,8 +15,9 @@ Fruit trees are planted once and give a basket of fruit again and again. They un
 
 <DataTable name="fruit-trees" />
 
-- Each tree, such as an Apple Tree, is bought as a seed at the Seed Shop in [town](../../town/). One not yet planted sells for 80% of its price from Storage.
-- At most <Fact path="fruit-trees.apple.limit" /> trees of each kind can stand on the farm, counting seeds you have not planted.
+- Each kind of tree is unlocked once at the Seed Shop in [town](../../town/#seeds), for the cost of one tree.
+- The cost is paid for each tree, when it is planted.
+- At most <Fact path="fruit-trees.apple.limit" /> trees of each kind can stand on the farm.
 
 ## How the numbers are set
 
@@ -27,7 +28,6 @@ A fruit tree sits halfway between the crop before it and the crop after it in th
 | Basket price | <Fact path="world.cropEconomy.fruitTreeBasketMultiplier" /> times what a crop at the tree's place would sell for |
 | Ripening time | <Fact path="world.cropEconomy.fruitTreeRipenMultiplier" /> times the grow time of the crop that unlocks right after it |
 | Cost | <Fact path="world.cropEconomy.fruitTreeCostBaskets" /> baskets' worth |
-| XP per basket | <Fact path="world.cropEconomy.fruitTreeXPMultiplier" /> times what a crop of its level earns (unlock level plus one), rounded |
 
 ## Phases
 
@@ -36,7 +36,7 @@ A tree has two looks: bare while it grows, and with ripe fruit when it is ready.
 1. A new tree starts growing the moment it is placed.
    It ripens on in real time while the game is closed or in the background, for the whole time away (see [Time away](../../world/day-and-night/#time-away)).
 2. When its ripening time is up, it shows ripe fruit and waits, however long it takes you to pick it.
-3. Picking it with the Bucket gives one basket (such as an Apple Basket) and its XP, and the tree starts growing again at once.
+3. Picking it with the Bucket gives one basket (such as an Apple Basket), and the tree starts growing again at once.
 
 ## Rules
 
@@ -45,7 +45,7 @@ A tree has two looks: bare while it grows, and with ripe fruit when it is ready.
 - Water, fertilizer and a Scarecrow do not speed a tree, since it stands on grass. A [Greenhouse](../../buildings/#greenhouse) speeds up all fruit trees by 15% while placed. Seasons and weather do not change a tree.
 - Pets never ripen a tree and animals never eat one.
 - Only the Bucket picks fruit. On Sell the basket sells at once. On Store it goes to [Storage](../../storage-and-selling/).
-- A Bucket upgrade gives a chance of a second basket, with no extra XP (see [Tools](../../tools/)).
+- A Bucket upgrade gives a chance of a second basket (see [Tools](../../tools/)).
 - The Tractor does not pick fruit.
 - A moved tree keeps its growth. A destroyed tree gives no money back, and the Axe does not cut it.
 

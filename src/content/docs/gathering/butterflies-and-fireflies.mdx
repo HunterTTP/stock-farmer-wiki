@@ -1,13 +1,13 @@
 ---
 title: Butterflies and Fireflies
-description: When butterflies and fireflies appear, the odds of each wing color and glow, the XP they earn and the rules for letting them go.
+description: When butterflies and fireflies appear, the odds of each wing color and glow, their rarities and the rules for letting them go.
 sidebar:
   order: 5
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Butterflies fly by day and fireflies come out at night. Both are caught with the Net and kept in [Storage](../../storage-and-selling/). They cannot be sold. A caught one can be set free in the [Greenhouse](../../buildings/greenhouse/).
+Butterflies fly by day and fireflies come out at night. Both are caught with the Net and kept in [Storage](../../storage-and-selling/). They [sell from Storage](#selling). A caught one can be set free in the [Greenhouse](../../buildings/greenhouse/).
 
 ## Butterflies
 
@@ -16,42 +16,44 @@ Butterflies fly by day and fireflies come out at night. Both are caught with the
 | When | Full daylight, no rain, every season except Winter |
 | Chance | <Fact path="world.butterflies.spawnChancePercent" />% each second that one flies in from the edge of the map, while there are fewer than <Fact path="world.butterflies.mostOnFarm" /> |
 | Most on the farm | <Fact path="world.butterflies.mostOnFarm" /> |
-| Shifting wings | <Fact path="world.butterflies.shiftingChancePercent" />% |
-| Each of Common, Uncommon, Rare, Epic, Legendary | <Fact path="world.butterflies.eachColorChancePercent" />% |
+| A Rainbow one | <Fact path="world.butterflies.shiftingChancePercent" />% |
+| Each of White, Green, Blue, Cyan, Purple and Orange | <Fact path="world.butterflies.eachColorChancePercent" />% |
 
 - A butterfly visits a couple of crops, rocks or decorations, rests on each for a few seconds and leaves again. With nothing to visit, it crosses the farm.
-- Shifting wings slowly go round all the hues.
+- A Rainbow Butterfly's wings slowly go round all the hues.
 
 ## Fireflies
 
 Each night has exactly <Fact path="world.fireflies.perNight" /> fireflies.
 
 - The night from <Fact path="world.fireflies.windowStart" /> to <Fact path="world.fireflies.windowEnd" /> is cut into <Fact path="world.fireflies.perNight" /> equal parts, and one firefly comes out of the forest at a random moment in each part.
-- <Fact path="world.fireflies.coloredPerNight" /> of the <Fact path="world.fireflies.perNight" />, picked at random, glow in a color. The rest are the usual warm orange.
+- <Fact path="world.fireflies.coloredPerNight" /> of the <Fact path="world.fireflies.perNight" />, picked at random, glow in a color. The rest are plain Orange Fireflies.
 - Every night is the same however often you open the farm.
 
 <DataTable name="firefly-colors" />
 
-- There are no white Common fireflies.
 - A firefly whose moment passes while the game is closed is missed.
 - At most <Fact path="world.fireflies.mostOnFarm" /> fireflies are on the farm at once. One that comes out when the farm is full waits for room, and is missed if none opens before the night ends.
 - Fireflies fade out as day comes and are gone by morning.
 
 ## Catching
 
-- Only the Net catches them. A catch goes into Storage as a Butterfly of its wing color (such as "Rare Butterfly"), a "Firefly" (orange) or a colored firefly (such as "Epic Firefly").
-- Storage must have a free slot.
+- Only the Net catches them. A catch goes into Storage under its color, such as "Blue Butterfly", "Orange Firefly" or "Red Firefly".
+- Storage must have [room](../../storage-and-selling/#slots). Each color is an item of its own.
 - Each wing color and each glow is one entry in [Progress](../../progress/), counted when you catch it.
 
-## XP
+## Rarity and quests
 
-> XP = XP to leave your level ÷ <Fact path="world.butterflies.xpLevelDivisor" /> × multiplier, rounded, at least 1
+| Rarity | Butterflies | Fireflies |
+| --- | --- | --- |
+| Common | White | Orange |
+| Uncommon | Green | Green |
+| Rare | Blue, Cyan | Blue, Cyan |
+| Epic | Purple | Purple |
+| Legendary | Orange, Rainbow | Red, Rainbow |
 
-<DataTable name="butterfly-xp" />
-
-- XP is earned only for a wild one. Catching one you set free earns nothing and is not counted in Progress.
-- No XP is earned at the top level.
-- From level <Fact path="quests.questBoard.environmentFromLevel" />, Environment quests in [Quests](../../quests/#environment-quests) ask for 1 butterfly of one wing color or 1 plain orange firefly from Storage, such as "Rare Butterfly" or "Firefly", with the count on the button like any other delivery. Ones you already hold count, however long ago you caught them. A butterfly a quest needs is guaranteed within about 2 farm days of dry daylight, even on a bare farm (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Butterflies are never asked for in Winter. Seasons turn with the quests (see [Seasons](../../world/seasons/#when-a-season-turns)), so an Environment quest carried into Winter asks for a Firefly in place of a butterfly to hand in, or, if it already asks for a Firefly, names a decoration you can get at your level to set down, such as "Place a Scarecrow".
+- Catching one earns no XP. One you set free and catch again is not counted in Progress.
+- From level <Fact path="quests.questBoard.environmentFromLevel" />, Environment quests in [Quests](../../quests/#environment-quests) ask for 1 butterfly of one wing color or 1 plain firefly from Storage, such as "Blue Butterfly" or "Orange Firefly". Ones you already hold count, however long ago you caught them. A butterfly a quest needs that has not come 2 farm days after the quest opened flies in at the next dry daylight, even on a bare farm (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Butterflies are never asked for in Winter. Seasons turn with the quests (see [Seasons](../../world/seasons/#when-a-season-turns)), so an Environment quest carried into Winter asks for an Orange Firefly in place of a butterfly to hand in, or, if it already asks for an Orange Firefly, names a decoration you can get at your level to set down, such as "Place a Scarecrow".
 
 ## Setting them free
 
@@ -62,6 +64,11 @@ Each night has exactly <Fact path="world.fireflies.perNight" /> fireflies.
 - A set-free butterfly rests nearby while it is dark and flutters again by day.
 - Ones in the Greenhouse cannot be caught there. Moving the Greenhouse takes them along; removing it lets them out onto the farm where it stood, where the Net can catch them.
 - Releasing one from Storage instead throws it away for nothing.
+
+## Selling
+
+- Any butterfly or firefly sells for $1.00 from [Storage](../../storage-and-selling/#selling). No shop buys them.
+- The Net always stores a catch and never sells it.
 
 ## Related pages
 

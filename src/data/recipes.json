@@ -121,7 +121,9 @@
     "outputCount" : 1,
     "outputValue" : 20,
     "seconds" : 150,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 100,
     "xp" : 0
   },
   {
@@ -171,7 +173,9 @@
     "outputCount" : 1,
     "outputValue" : 4.68,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 50,
     "xp" : 0
   },
   {
@@ -196,7 +200,9 @@
     "outputCount" : 1,
     "outputValue" : 12.51,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 60,
     "xp" : 0
   },
   {
@@ -221,7 +227,9 @@
     "outputCount" : 1,
     "outputValue" : 33.75,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 170,
     "xp" : 0
   },
   {
@@ -246,7 +254,9 @@
     "outputCount" : 1,
     "outputValue" : 89.91,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 450,
     "xp" : 0
   },
   {
@@ -271,7 +281,9 @@
     "outputCount" : 1,
     "outputValue" : 40,
     "seconds" : 100,
+    "soldAt" : "Bakery",
     "unlockLevel" : 17,
+    "unlockPrice" : 200,
     "xp" : 0
   },
   {
@@ -400,31 +412,6 @@
     "xp" : 0
   },
   {
-    "building" : "DIY Crafting Table",
-    "coal" : 1,
-    "craftDepth" : 1,
-    "icon" : {
-      "height" : 20,
-      "src" : "sprites/decorations/emptyPot-0.png",
-      "width" : 19
-    },
-    "id" : "mudPot",
-    "input" : "Mud",
-    "inputCount" : 4,
-    "inputIcon" : {
-      "height" : 23,
-      "src" : "sprites/goods/mud.png",
-      "width" : 27
-    },
-    "maxBatchSize" : 1,
-    "output" : "Empty Pot",
-    "outputCount" : 1,
-    "outputValue" : 120,
-    "seconds" : 300,
-    "unlockLevel" : 19,
-    "xp" : 0
-  },
-  {
     "building" : "Tailor Table",
     "coal" : 1,
     "craftDepth" : 1,
@@ -546,7 +533,9 @@
     "outputCount" : 1,
     "outputValue" : 225.45,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 22,
+    "unlockPrice" : 1130,
     "xp" : 0
   },
   {
@@ -573,7 +562,9 @@
     "outputCount" : 1,
     "outputValue" : 225.45,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 22,
+    "unlockPrice" : 1130,
     "xp" : 0
   },
   {
@@ -623,7 +614,9 @@
     "outputCount" : 1,
     "outputValue" : 1845.6,
     "seconds" : 180,
+    "soldAt" : "Bakery",
     "unlockLevel" : 29,
+    "unlockPrice" : 9230,
     "xp" : 0
   },
   {
@@ -648,7 +641,9 @@
     "outputCount" : 1,
     "outputValue" : 969.48,
     "seconds" : 300,
+    "soldAt" : "Bakery",
     "unlockLevel" : 32,
+    "unlockPrice" : 4850,
     "xp" : 0
   },
   {
@@ -675,7 +670,9 @@
     "outputCount" : 1,
     "outputValue" : 969.48,
     "seconds" : 300,
+    "soldAt" : "Bakery",
     "unlockLevel" : 32,
+    "unlockPrice" : 4850,
     "xp" : 0
   },
   {
@@ -725,7 +722,9 @@
     "outputCount" : 1,
     "outputValue" : 1018.56,
     "seconds" : 420,
+    "soldAt" : "Bakery",
     "unlockLevel" : 34,
+    "unlockPrice" : 5090,
     "xp" : 0
   },
   {
@@ -775,7 +774,9 @@
     "outputCount" : 1,
     "outputValue" : 1176,
     "seconds" : 600,
+    "soldAt" : "Paint Studio",
     "unlockLevel" : 36,
+    "unlockPrice" : 5880,
     "xp" : 0
   },
   {
@@ -800,7 +801,9 @@
     "outputCount" : 1,
     "outputValue" : 802.53,
     "seconds" : 240,
+    "soldAt" : "Bakery",
     "unlockLevel" : 37,
+    "unlockPrice" : 4010,
     "xp" : 0
   },
   {
@@ -825,7 +828,9 @@
     "outputCount" : 1,
     "outputValue" : 1096.8,
     "seconds" : 420,
+    "soldAt" : "Bakery",
     "unlockLevel" : 38,
+    "unlockPrice" : 5480,
     "xp" : 0
   },
   {
@@ -850,7 +855,9 @@
     "outputCount" : 1,
     "outputValue" : 1124.28,
     "seconds" : 360,
+    "soldAt" : "Bakery",
     "unlockLevel" : 40,
+    "unlockPrice" : 5620,
     "xp" : 0
   }
 ]

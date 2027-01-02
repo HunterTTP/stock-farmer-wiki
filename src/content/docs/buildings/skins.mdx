@@ -7,13 +7,7 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A skin changes how a building looks and nothing else. Skins are bought with [Gems](#gems) at the Night Cart in [town](../../town/) and put on in the building's own menu, on its Skins tab. The Night Cart also sells a few Epic and Legendary skins each day at a discount (see [Skin deals](#skin-deals)).
-
-A Skins tab shows the original look and the skins you own. Tap one to put it on. The rest are sold at the Night Cart.
-
-:::note[Android]
-The Night Cart is on iPhone and iPad only for now. On Android skins are bought in each building's own menu, and deals and Gems at the Market Stand (see [Platforms](../../platforms/)).
-:::
+A skin changes how a building looks and nothing else. Skins are bought with [Gems](#gems) at the Night Cart in [town](../../town/) and put on in the building's own menu. The Night Cart also sells a few Epic and Legendary skins each day at a discount (see [Skin deals](#skin-deals)).
 
 ## Gems
 
@@ -21,7 +15,7 @@ Gems are the currency for skins. They are earned, never bought with money, and b
 
 | Source | Gems |
 | --- | --- |
-| [Cave](../../world/cave/#biome-chests) biome chest | 40 to 200 by biome, <Fact path="cave.chestGemsTotal" /> for all <Fact path="cave.chests" /> |
+| [Cave](../../world/cave/#biome-chests) biome chest | <Fact path="cave.chestGems" /> per chest, <Fact path="cave.chestGemsTotal" /> for all <Fact path="cave.chests" /> |
 | Quest [Bonus Reward](../../quests/#bonus-reward) | <Fact path="market.gems.questBonus" /> for every <Fact path="market.gems.questBonusStamps" /> quest stamps, with no end |
 | UFO [space chest](../../farming/crops/#the-space-chest) | <Fact path="market.gems.alienChest" /> per chest |
 | Forest [chest](../../world/forest/#chest) | <Fact path="market.gems.forestChest" /> per chest, with its other finds |
@@ -80,7 +74,7 @@ Five alien skins, all Epic or Legendary, are bought with Gems from the start, li
 ## Skin deals
 
 - Each night the Night Cart offers <Fact path="market.dailyDeals" /> random Epic or Legendary skins at <Fact path="market.dealDiscountPercent" />% off, paid in [Gems](#gems). Each shows the sale price and the full price struck through.
-- Deals are only skins you don't own yet, for buildings you have unlocked and have on the farm. With fewer left, fewer show, and with none it says to come back tomorrow.
+- Deals are only skins you don't own yet, for buildings or a Trunk that stand on the farm. With fewer left, fewer show.
 - The picks change when the Night Cart arrives at <Fact path="market.town.shopsClose" /> and stay the same until it comes back the next day, even if you close the game.
 - Buying one asks first, then unlocks the skin for every building of its kind. A bought deal stays listed as owned until the picks change.
 
@@ -89,8 +83,8 @@ Five alien skins, all Epic or Legendary, are bought with Gems from the start, li
 - A skin can be bought only while a building of that kind stands on the farm.
 - A skin costs Gems, and the price comes out of your balance when you buy it. With too few Gems the skin stays unbought.
 - A skin is bought once for each kind of building. Every building of that kind can then wear it, one skin at a time.
-- The Night Cart lists every skin as a picture, with a button for each kind of building, search, Filter and Sort.
-- Tapping a skin there opens a preview with the four seasons, Day and Night, and a swipe to the next skin. After buying, a building's skin can be equipped at once, or later from the building's Skins tab. Equipping puts it on that one building.
+- The Night Cart sells skins for each building, and each decoration with skins, that you have placed at least once. One you have removed since keeps its skins on show, but they can be bought only once it stands on the farm again.
+- A building's skin can be equipped at once after buying, or later from the building's own menu. Equipping puts it on that one building.
 - A building keeps its skin when it is moved or upgraded.
 - Destroying a building drops its skin from that building. The skins you bought stay yours.
 - A skin a building no longer sells falls back to its original look.
@@ -98,16 +92,16 @@ Five alien skins, all Epic or Legendary, are bought with Gems from the start, li
 
 ## The Trunk
 
-The Trunk (see [Decorations](../../decorations/)) has its own menu with Info and Skins tabs, and 35 skins for sale: the <Fact path="market.basicColours" /> colours, Paw Prints, ten Epic and eight Legendary skins, priced like a building's. It also has the [alien skins](#alien-skins). Its lid opens in the skin's colours and stays open while its menu is up.
+The Trunk (see [Decorations](../../decorations/)) has 35 skins for sale: the <Fact path="market.basicColours" /> colours, Paw Prints, ten Epic and eight Legendary skins, priced like a building's. It also has the [alien skins](#alien-skins). Its lid opens in the skin's colours and stays open while its menu is up.
 
 
 ## The Bookshelf
 
-The Bookshelf (an [indoor decoration](../../decorations/#indoor-decorations)) has its own menu with Info and Skins tabs, like the Trunk, and three Common skins at the small decoration Common price: Potted Fern, Candle and Ivy, and Globe and Clock. Its default look has a lamp and a framed picture on top.
+The Bookshelf (an [indoor decoration](../../decorations/#indoor-decorations)) has three Common skins at the small decoration Common price: Potted Fern, Candle and Ivy, and Globe and Clock. Its default look has a lamp and a framed picture on top.
 
 ## The Side Table
 
-The Side Table (an [indoor decoration](../../decorations/#indoor-decorations)) has the same kind of menu, and three Common skins at the small decoration Common price: Row of Books, Three Drawers, and Grained Drawers. Its default look has one drawer, a cubby and two books.
+The Side Table (an [indoor decoration](../../decorations/#indoor-decorations)) has three Common skins at the small decoration Common price: Row of Books, Three Drawers, and Grained Drawers. Its default look has one drawer, a cubby and two books.
 
 ## The Beehive
 

@@ -20,6 +20,7 @@
     "produceName" : "Apple Basket",
     "ripenSeconds" : 317,
     "unlockLevel" : 4,
+    "unlockPrice" : 18.72,
     "width" : 2,
     "xp" : 0,
     "xpAtMaxFade" : 0
@@ -45,6 +46,7 @@
     "produceName" : "Orange Basket",
     "ripenSeconds" : 736,
     "unlockLevel" : 8,
+    "unlockPrice" : 50.04,
     "width" : 2,
     "xp" : 0,
     "xpAtMaxFade" : 0
@@ -70,6 +72,7 @@
     "produceName" : "Peach Basket",
     "ripenSeconds" : 1713,
     "unlockLevel" : 12,
+    "unlockPrice" : 135,
     "width" : 2,
     "xp" : 0,
     "xpAtMaxFade" : 0
@@ -95,6 +98,7 @@
     "produceName" : "Lemon Basket",
     "ripenSeconds" : 3987,
     "unlockLevel" : 17,
+    "unlockPrice" : 359.64,
     "width" : 2,
     "xp" : 0,
     "xpAtMaxFade" : 0
@@ -120,6 +124,7 @@
     "produceName" : "Banana Basket",
     "ripenSeconds" : 9280,
     "unlockLevel" : 22,
+    "unlockPrice" : 901.8,
     "width" : 2,
     "xp" : 0,
     "xpAtMaxFade" : 0

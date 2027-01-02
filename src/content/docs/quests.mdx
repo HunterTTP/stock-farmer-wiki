@@ -35,8 +35,8 @@ On a farm that has turned in at most its first quest, quests stay out of the way
 - If that step is passed with no turn-in, such as an older save, the farm is topped up to level 2 and the first quest closes. With the tutorial off or exited first, the first quest stays in the list and pays level 2 when turned in.
 - On the fishing step the tutorial has you store the fish you catch (selling it asks for another) and turn it in for the first Fishing quest, 1 Bluegill. That is the farm's second quest, so turning it in ends the tutorial. On a new farm its XP brings level 3, and Tutorial Complete shows once the Level Up closes. A Bluegill already in Storage goes straight to the turn-in, and a board with no such quest skips it.
 - Quests still post and count as usual while hidden.
-- When the fish turn-in is skipped, the last step is "Tap the Quest Board for new quests". The board gets its mark then: ? if a quest is ready to turn in, or ! otherwise. If the Fishing Rod is still out, it first says "Tap Exit to put the rod away". Opening Quests at this step ends the tutorial; opening it earlier just shows the list and changes nothing in the tutorial.
-- Closing Quests shows Tutorial Complete: "Buy seeds in town, down the brick road east. The Cave and Forest are open too." The tracker appears then.
+- When the fish turn-in is skipped, the last step is "Tap the Quest Board for new quests". The board gets its mark then: ? if anything can be turned in, or ! otherwise. If the Fishing Rod is still out, it first says "Tap Exit to put the rod away". Opening Quests at this step ends the tutorial; opening it earlier just shows the list and changes nothing in the tutorial.
+- Closing Quests shows Tutorial Complete: "Unlock seeds in town, down the brick road east. The Cave and Forest are open too." The tracker appears then.
 - Exit Tutorial, switching the tutorial off in Settings, or turning in a second quest brings the mark, tracker and ! back at once. A farm that has turned in a second quest skips the last step.
 
 ### Categories
@@ -64,12 +64,12 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 
 | Mark | When |
 | --- | --- |
-| ? | A quest is ready to turn in, a Bonus Reward is ready to open, or the finished season is waiting for you to start the next one |
+| ? | Anything on a quest can be turned in, even if the rest of that quest is not done, a Bonus Reward is ready to open, or the finished season is waiting for you to start the next one |
 | ! | A new quest is up that you haven't opened Quests to see |
 
-- ? shows first when both apply. Opening Quests clears the !. With neither, no mark shows.
-- A tiny gold ! on an item's picture means an open quest asks for it, tracked or not. It shows on the items bar and the Storage list.
-- A quest's crop also marks its seed. A fish row marks that fish; in the Storage list only unnamed fish are marked.
+- ? shows first when both apply. Opening Quests clears the !. The ? goes once everything ready is turned in. With neither, no mark shows.
+- A tiny gold ! on an item's picture means an open quest asks for it, tracked or not. It shows in Storage too.
+- A quest's crop also marks its seed. A fish row marks that fish; in Storage only unnamed fish are marked.
 - A decoration to set down is marked until it is down.
 - The ! stays until the item is turned in, even once Storage holds enough.
 - Each quest category is a card named Crops, Animals, Fishing, Crafting, Cave or Environment. Beside the name, a little smaller, is how many of that category's quests you have done this season out of its total, such as Fishing (5 / 12). The card is tinted in that category's color: Crops green, Animals red, Fishing a true blue, Crafting purple, Cave copper and Environment pink.
@@ -105,7 +105,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - Crop rows come in round amounts: 10, 20, 30 and so on, never fewer than 10. Fruit baskets and Logs keep their own counts.
 - Once you have 20 or more farmland tiles, a crop row never asks for more than half your unlocked farmland, rounded to the nearest 10 and never under 10, such as 10 with 22 tiles or 20 with 34. A crop row already on your board is lowered to fit when you open the game, keeping its XP.
 - A crop quest for your newest crop asks for about two full harvests of your farmland, rounded to tens and never more than two harvests, such as 20 Potato at level 3 or 60 Cabbage at level 8.
-- If two harvests would be more than <Fact path="quests.questBoard.mostStoragePercentAsked" />% of your Storage, it asks for one harvest, or as much as fits.
+- If two harvests would be more than <Fact path="quests.questBoard.mostStoragePercentAsked" />% of your Storage, counted as 10 items to a [slot](../storage-and-selling/#slots), it asks for one harvest, or as much as fits.
 - An older, quicker crop asks for about two harvests of the patch you could keep replanting while it grows.
 - From about level 21, once your newest crop takes longer to grow than a third of a season, Crops quests are smaller and a season has 3 of them instead of 1. A crop row then asks for no more than your field grows of your newest crop in that time, such as 80 Turnip at level 30.
 - Every crop you have unlocked can be asked for. Crops unlocked recently are asked for more often.
@@ -113,7 +113,7 @@ A new farm opens its categories one at a time, in a chain (see [The chain](#the-
 - A Crops quest can ask for 2 to 4 fruit baskets beside another item, from the level you can plant that tree, whether or not you have one yet.
 - An Animals quest asks for 3 to 5 of an animal's Eggs, Rabbit Fur, Wool, Goat Milk, Mud, Fertilizer or Milk (6 to 8 Eggs in the first season), sized to what your own animals give. It never asks for an animal itself. Once a [Beehive](../buildings/beehive/) stands on the farm, it can also ask for 1 or 2 Honey or Honeycomb.
 - An older quest that asked for a Rabbit, Pig or Donkey now asks for 3 of its Rabbit Fur, Mud or Fertilizer, keeping its XP.
-- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. While none of it swims on your map, most new fish are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity and never asks for more than 3. Fishing quests never ask for or take a Cave fish: Cave fish are asked for only in the [Cave](#cave-quests) section. A Fishing quest for a Cave fish saved by an older version asks for a pond fish instead, of the same rarity or the highest open at your level, with the same XP.
+- A Fishing quest asks for 1 fish of one named species, such as 1 Rainbow Trout, of any rarity open at your level: Common from level 4, Uncommon from 6, Rare from 8, Epic from 14 and Legendary from 20. Only that species counts. It pays the same XP whatever the fish's rarity, set by the catch and the few minutes that fish takes to turn up. Some species live on the farm, some in the ocean by town and some in both (see [Fish](../gathering/fish/#where-fish-live)). While none of it swims in its own water, most new fish there are that species (see [Fishing](../gathering/fishing/#quests-change-the-odds)). A Fishing quest already on an older board still takes any fish of its rarity and never asks for more than 3. Fishing quests never ask for or take a Cave fish: Cave fish are asked for only in the [Cave](#cave-quests) section. A Fishing quest for a Cave fish saved by an older version asks for a farm or ocean fish instead, of the same rarity or the highest open at your level, with the same XP.
 - A Cave ore quest asks for Stone and the ores you can reach, 1 to 3 of each. Stone, Coal, Raw Copper and Raw Iron ask for up to 3, and the rare ores just 1. An ore row only asks for an ore once you have reached its Cave level (otherwise it asks for Raw Copper or Stone):
 
 | Ore | Asked for from | How many |
@@ -152,11 +152,11 @@ Once the Cave category opens in the first season (or right away from season 2 on
 ### Environment quests
 
 - Each Environment row shows the animal's, decoration's or bug's picture beside it, or a name tag for a name row. A pet, place or name row says what to do; a bug row is just the item.
-- A butterfly or firefly row asks for 1 butterfly of one wing color or 1 plain orange firefly, shown like any other delivery as "Rare Butterfly" or "Firefly" with the count on its button. You catch them with the Net, and ones already in Storage count, however long ago you caught them.
+- A butterfly or firefly row asks for 1 butterfly of one wing color or 1 plain orange firefly, such as "Blue Butterfly" or "Orange Firefly". You catch them with the Net, and ones already in Storage count, however long ago you caught them.
 - A pinecone row asks for a few Pinecones from Storage, which a pine sends to Storage when chopped down (see [Pinecones](../gathering/pinecones/)). From Fall in Year 1, each season has one Environment quest that asks only for <Fact path="world.pinecones.questTurnIn" /> Pinecones, just before its last.
 - A pet row names one kind of animal you have, such as "Pet a cat", "Pet 2 chickens", "Pet 2 sheep" or "Pet a fish". It asks for 1 to 3, never more of that kind than you have. Cats, dogs, chickens, ducks and other livestock (babies too) count, and so does a fish in a pond, petted with Pet in the fish menu.
 - A place row names one decoration, such as "Place a Scarecrow" or "Place Buckets", and always asks for 1.
-- A place row only names a decoration you could set down now: one you already have in Storage, or one whose materials you can get at your level and whose price is within $20 per level. Apart from the first Summer's 'Build a Sprinkler' Crops quest, Sprinklers, the Trunk and rocks are never asked for; trees, such as the Potted Fruit Tree and the Christmas Tree, may be.
+- A place row only names a decoration you could set down now: one you already have in Storage, or one from a set that grows with your level. A [seasonal decoration](../town/#shops) you have not unlocked is asked for only in the season it is sold. If a quest still asks for one after that season, the row changes to another decoration when the farm opens or the season turns, and the rest of the quest stays the same. Apart from the first Summer's 'Build a Sprinkler' Crops quest, Sprinklers, Trunks, troughs, rocks and indoor decorations are never asked for; trees, such as the Potted Fruit Tree and the Christmas Tree, may be.
 - A name row, "Name an animal", asks you to give a name to 1 animal that has none yet: a pet, chicken or other farm animal still called by its kind, or a fish, in a pond or in Storage, with no name of its own. Renaming one that already has a name does not count, and a blank name leaves it unnamed.
 - Every season's Environment quests ask you to pet a fish and to name an animal at least once.
 - The first Environment quest on the list asks for one Lantern, "Place a Lantern", so everyone tries one, along with petting a fish and naming an animal.
@@ -174,7 +174,7 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 - The season waits until every quest of every open category is turned in. None is skipped or carried over.
 - Quests then shows only the season's end, such as "Summer is done!", and a Start button, such as Start Fall. If that last quest earned a Bonus Reward, its Claim shows under it, so you can claim it before you start. The season turns when you tap Start. See [Seasons](../world/seasons/).
 - You can close Quests and keep playing in the old season, but you earn no XP until you start the next one. The Level display says XP paused.
-- A quest only asks for what you can get at that point: its crop, fish, ore, recipe, decoration or building is already open, and an animal's home was built in an earlier quest. No quest is impossible.
+- A quest only asks for what you can get at that point: its crop, fish, ore, recipe, decoration or building is already open, and an animal's home was built in an earlier quest. No quest is impossible. A good whose [recipe](../town/#recipes) you have not unlocked is asked for only if you already hold enough of it.
 - The list is written through season 44, the end of Year 11. From season 45 Quests repeats Year 11's four seasons in a loop: the same quests, amounts and XP every year.
 - A farm saved in season 45 or later with older random quests keeps the quests already posted and moves onto the loop for the rest of that season.
 - A farm saved mid-season moves onto the list the first time it opens. Quests already posted stay as they are.
@@ -190,18 +190,18 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 ### Build quests
 
 - Seasons 1 to 17 carry build quests: a single row such as "Build a Sheep Barn", with the building's own picture.
-- Each sits in the building's category: animal homes in Animals, workshops and the Stone Oven in Crafting or Cave, the Tractor and Greenhouse in Crops and the House in Environment. In Crops and Animals it counts inside the season's 10 or 8 quests.
+- Each sits in the building's category: animal homes in Animals, workshops and the Stone Oven in Crafting or Cave, the Tractor and Greenhouse in Crops and the Pet House in Environment. In Crops and Animals it counts inside the season's 10 or 8 quests.
 - Its button shows 0/1, then turns to Turn in once the building stands on your farm. Nothing is taken from Storage. A farm that already has the building can turn it in at once.
 - Quests for what the building gives, such as an animal's Eggs or Wool or smelted Copper Bars, come after its build quest, so a baby animal has time to grow or ore can be smelted.
-- The Shed, Silo and Pet House have no build quest.
-- The first Summer's fourth Crops quest is 'Build a Sprinkler'. A Sprinkler of any level already standing can be turned in at once.
+- The House, Shed and Silo have no build quest.
+- The first Summer's fourth Crops quest is 'Build a Sprinkler'. Its Raw Iron comes from the [Cave](../world/cave/#ore-veins-by-level), from level <Fact path="cave.veinOres.iron.firstLevel" />. A Sprinkler of any level already standing can be turned in at once.
 
 | Season | Build quest |
 | --- | --- |
 | 1 | Chicken Coop, Stone Oven |
 | 2 | Rabbit Hutch |
 | 3 | Sheep Barn |
-| 4 | House |
+| 4 | Pet House |
 | 5 | Goat Barn |
 | 6 | Tractor |
 | 7 | Grain Machine |
@@ -217,13 +217,13 @@ Quests are a fixed list, the same on every farm, replacing the old random ones. 
 
 ### Rare finds and the 2-day guarantee
 
-- While an open quest needs a fish species, butterfly colour or firefly that is not around, 80% of the new ones that appear are the one it needs.
-- A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in a pond, and a butterfly flies in at the next dry daylight moment.
+- While an open quest needs a fish species, butterfly color or firefly that is not around, 80% of the new ones that appear are the one it needs.
+- A quest never waits on bad luck: if what it needs has not appeared 2 farm days (48 minutes of play) after the quest opened, the next one appears at once. A fish shows up in its own water, and a butterfly flies in at the next dry daylight moment.
 - Cave fish appear only in their own Cave biome, and Cave ore quests only ask for ores from Cave levels you have reached (whose rocks and veins refill every midnight).
 - Appearing is guaranteed, catching is not. If a fish gets away or a butterfly leaves, the next one is boosted and guaranteed the same way.
 - Sleeping skips the clock forward, so it can bring the guarantee sooner.
-- A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment. Only dry daylight counts toward its 2 days.
-- A fish appears in any pond or lake.
+- A forced butterfly flies in even on a bare farm with nothing for it to visit, at the first dry daylight moment.
+- A farm fish appears in any pond or lake, and an ocean fish in the sea in [town](../town/#by-the-sea) once the sea has room, where it waits for your visit.
 
 ### XP
 

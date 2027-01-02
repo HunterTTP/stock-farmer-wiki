@@ -10,11 +10,11 @@
           "width" : 31
         },
         "id" : "copperveinbass",
-        "maxPrice" : 440,
-        "minPrice" : 176,
+        "maxPrice" : 100,
+        "minPrice" : 40,
         "name" : "Copper-Vein Bass",
         "rarity" : "Rare",
-        "value" : 220
+        "value" : 50
       },
       {
         "biome" : "Water",
@@ -24,11 +24,11 @@
           "width" : 28
         },
         "id" : "abyssalangler",
-        "maxPrice" : 440,
-        "minPrice" : 176,
+        "maxPrice" : 120,
+        "minPrice" : 48,
         "name" : "Abyssal Angler",
         "rarity" : "Rare",
-        "value" : 220
+        "value" : 60
       },
       {
         "biome" : "Slime",
@@ -38,11 +38,11 @@
           "width" : 28
         },
         "id" : "oozejelly",
-        "maxPrice" : 1320,
-        "minPrice" : 528,
+        "maxPrice" : 290,
+        "minPrice" : 116,
         "name" : "Ooze Jelly",
         "rarity" : "Epic",
-        "value" : 660
+        "value" : 145
       },
       {
         "biome" : "Ice",
@@ -52,11 +52,11 @@
           "width" : 32
         },
         "id" : "aurorachar",
-        "maxPrice" : 1320,
-        "minPrice" : 528,
+        "maxPrice" : 320,
+        "minPrice" : 128,
         "name" : "Aurora Char",
         "rarity" : "Epic",
-        "value" : 660
+        "value" : 160
       },
       {
         "biome" : "Space",
@@ -66,11 +66,11 @@
           "width" : 29
         },
         "id" : "abyssgulper",
-        "maxPrice" : 4000,
-        "minPrice" : 1600,
+        "maxPrice" : 760,
+        "minPrice" : 304,
         "name" : "Abyss Gulper",
         "rarity" : "Legendary",
-        "value" : 2000
+        "value" : 380
       },
       {
         "biome" : "Radioactive",
@@ -80,11 +80,11 @@
           "width" : 32
         },
         "id" : "radgar",
-        "maxPrice" : 1320,
-        "minPrice" : 528,
+        "maxPrice" : 340,
+        "minPrice" : 136,
         "name" : "Rad Gar",
         "rarity" : "Epic",
-        "value" : 660
+        "value" : 170
       },
       {
         "biome" : "Lava",
@@ -94,11 +94,11 @@
           "width" : 32
         },
         "id" : "embertrout",
-        "maxPrice" : 4000,
-        "minPrice" : 1600,
+        "maxPrice" : 920,
+        "minPrice" : 368,
         "name" : "Ember Trout",
         "rarity" : "Legendary",
-        "value" : 2000
+        "value" : 460
       },
       {
         "biome" : "Prism",
@@ -108,11 +108,11 @@
           "width" : 31
         },
         "id" : "rainbowprismfish",
-        "maxPrice" : 4000,
-        "minPrice" : 1600,
+        "maxPrice" : 1080,
+        "minPrice" : 432,
         "name" : "Rainbow Prismfish",
         "rarity" : "Legendary",
-        "value" : 2000
+        "value" : 540
       },
       {
         "biome" : "Circuit",
@@ -122,11 +122,11 @@
           "width" : 32
         },
         "id" : "lasermarlin",
-        "maxPrice" : 4000,
-        "minPrice" : 1600,
+        "maxPrice" : 1240,
+        "minPrice" : 496,
         "name" : "Laser Marlin",
         "rarity" : "Legendary",
-        "value" : 2000
+        "value" : 620
       },
       {
         "biome" : "Eridium",
@@ -136,11 +136,11 @@
           "width" : 32
         },
         "id" : "violetray",
-        "maxPrice" : 1320,
-        "minPrice" : 528,
+        "maxPrice" : 370,
+        "minPrice" : 148,
         "name" : "Violet Ray",
         "rarity" : "Epic",
-        "value" : 660
+        "value" : 185
       }
     ],
     "priceMultiple" : 2
@@ -159,11 +159,12 @@
         "width" : 27
       },
       "id" : "bluegill",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 5,
+      "minPrice" : 2,
       "name" : "Bluegill",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 2.5
     },
     {
       "icon" : {
@@ -172,11 +173,12 @@
         "width" : 29
       },
       "id" : "brooktrout",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 7,
+      "minPrice" : 2.8,
       "name" : "Brook Trout",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 3.5
     },
     {
       "icon" : {
@@ -185,11 +187,12 @@
         "width" : 30
       },
       "id" : "crappie",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 6.5,
+      "minPrice" : 2.6,
       "name" : "Crappie",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 3.25
     },
     {
       "icon" : {
@@ -198,11 +201,12 @@
         "width" : 30
       },
       "id" : "rainbowtrout",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 7.5,
+      "minPrice" : 3,
       "name" : "Rainbow Trout",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 3.75
     },
     {
       "icon" : {
@@ -211,11 +215,12 @@
         "width" : 27
       },
       "id" : "sunfish",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 4.5,
+      "minPrice" : 1.8,
       "name" : "Sunfish",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 2.25
     },
     {
       "icon" : {
@@ -224,11 +229,12 @@
         "width" : 31
       },
       "id" : "yellowperch",
-      "maxPrice" : 24,
-      "minPrice" : 10,
+      "livesIn" : "Farm",
+      "maxPrice" : 5.5,
+      "minPrice" : 2.2,
       "name" : "Yellow Perch",
       "rarity" : "Common",
-      "value" : 12
+      "value" : 2.75
     },
     {
       "icon" : {
@@ -237,11 +243,12 @@
         "width" : 29
       },
       "id" : "bigmouthbass",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm",
+      "maxPrice" : 15,
+      "minPrice" : 6,
       "name" : "Bigmouth Bass",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 7.5
     },
     {
       "icon" : {
@@ -250,11 +257,12 @@
         "width" : 28
       },
       "id" : "carp",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm",
+      "maxPrice" : 16.5,
+      "minPrice" : 6.6,
       "name" : "Carp",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 8.25
     },
     {
       "icon" : {
@@ -263,11 +271,12 @@
         "width" : 30
       },
       "id" : "longnosegar",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm",
+      "maxPrice" : 18,
+      "minPrice" : 7.2,
       "name" : "Longnose Gar",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 9
     },
     {
       "icon" : {
@@ -276,11 +285,12 @@
         "width" : 30
       },
       "id" : "northernpike",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm",
+      "maxPrice" : 21,
+      "minPrice" : 8.4,
       "name" : "Northern Pike",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 10.5
     },
     {
       "icon" : {
@@ -289,11 +299,12 @@
         "width" : 30
       },
       "id" : "pinksalmon",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm and ocean",
+      "maxPrice" : 13.5,
+      "minPrice" : 5.4,
       "name" : "Pink Salmon",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 6.75
     },
     {
       "icon" : {
@@ -302,11 +313,12 @@
         "width" : 29
       },
       "id" : "salmon",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm and ocean",
+      "maxPrice" : 22.5,
+      "minPrice" : 9,
       "name" : "Salmon",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 11.25
     },
     {
       "icon" : {
@@ -315,11 +327,12 @@
         "width" : 30
       },
       "id" : "sockeyesalmon",
-      "maxPrice" : 72,
-      "minPrice" : 29,
+      "livesIn" : "Farm and ocean",
+      "maxPrice" : 19.5,
+      "minPrice" : 7.8,
       "name" : "Sockeye Salmon",
       "rarity" : "Uncommon",
-      "value" : 36
+      "value" : 9.75
     },
     {
       "icon" : {
@@ -328,11 +341,12 @@
         "width" : 31
       },
       "id" : "dorado",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 70,
+      "minPrice" : 28,
       "name" : "Dorado",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 35
     },
     {
       "icon" : {
@@ -341,11 +355,12 @@
         "width" : 28
       },
       "id" : "haddock",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 58,
+      "minPrice" : 23.2,
       "name" : "Haddock",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 29
     },
     {
       "icon" : {
@@ -354,11 +369,12 @@
         "width" : 24
       },
       "id" : "jellyfish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 60,
+      "minPrice" : 24,
       "name" : "Jellyfish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 30
     },
     {
       "icon" : {
@@ -367,11 +383,12 @@
         "width" : 26
       },
       "id" : "lionfish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 48,
+      "minPrice" : 19.2,
       "name" : "Lionfish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 24
     },
     {
       "icon" : {
@@ -380,11 +397,12 @@
         "width" : 20
       },
       "id" : "lobster",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 68,
+      "minPrice" : 27.2,
       "name" : "Lobster",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 34
     },
     {
       "icon" : {
@@ -393,11 +411,12 @@
         "width" : 29
       },
       "id" : "mackerel",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 44,
+      "minPrice" : 17.6,
       "name" : "Mackerel",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 22
     },
     {
       "icon" : {
@@ -406,11 +425,12 @@
         "width" : 29
       },
       "id" : "piranha",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Farm",
+      "maxPrice" : 42,
+      "minPrice" : 16.8,
       "name" : "Piranha",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 21
     },
     {
       "icon" : {
@@ -419,11 +439,12 @@
         "width" : 29
       },
       "id" : "plaice",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 46,
+      "minPrice" : 18.4,
       "name" : "Plaice",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 23
     },
     {
       "icon" : {
@@ -432,11 +453,12 @@
         "width" : 29
       },
       "id" : "pufferfish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 62,
+      "minPrice" : 24.8,
       "name" : "Pufferfish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 31
     },
     {
       "icon" : {
@@ -445,11 +467,12 @@
         "width" : 26
       },
       "id" : "redlionfish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 50,
+      "minPrice" : 20,
       "name" : "Red Lionfish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 25
     },
     {
       "icon" : {
@@ -458,11 +481,12 @@
         "width" : 29
       },
       "id" : "redporgy",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 52,
+      "minPrice" : 20.8,
       "name" : "Red Porgy",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 26
     },
     {
       "icon" : {
@@ -471,11 +495,12 @@
         "width" : 30
       },
       "id" : "sharptoothcatfish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Farm",
+      "maxPrice" : 66,
+      "minPrice" : 26.4,
       "name" : "Sharptooth Catfish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 33
     },
     {
       "icon" : {
@@ -484,11 +509,12 @@
         "width" : 29
       },
       "id" : "spadefish",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 56,
+      "minPrice" : 22.4,
       "name" : "Spadefish",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 28
     },
     {
       "icon" : {
@@ -497,11 +523,12 @@
         "width" : 28
       },
       "id" : "spotcroacker",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 40,
+      "minPrice" : 16,
       "name" : "Spot Croaker",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 20
     },
     {
       "icon" : {
@@ -510,11 +537,12 @@
         "width" : 29
       },
       "id" : "squid",
-      "maxPrice" : 220,
-      "minPrice" : 88,
+      "livesIn" : "Ocean",
+      "maxPrice" : 64,
+      "minPrice" : 25.6,
       "name" : "Squid",
       "rarity" : "Rare",
-      "value" : 110
+      "value" : 32
     },
     {
       "icon" : {
@@ -523,11 +551,12 @@
         "width" : 28
       },
       "id" : "angler",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 190,
+      "minPrice" : 76,
       "name" : "Anglerfish",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 95
     },
     {
       "icon" : {
@@ -536,11 +565,12 @@
         "width" : 30
       },
       "id" : "brownray",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 150,
+      "minPrice" : 60,
       "name" : "Brown Ray",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 75
     },
     {
       "icon" : {
@@ -549,11 +579,12 @@
         "width" : 30
       },
       "id" : "cod",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 170,
+      "minPrice" : 68,
       "name" : "Cod",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 85
     },
     {
       "icon" : {
@@ -562,11 +593,12 @@
         "width" : 30
       },
       "id" : "harborpike",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Farm",
+      "maxPrice" : 140,
+      "minPrice" : 56,
       "name" : "Harbor Pike",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 70
     },
     {
       "icon" : {
@@ -575,11 +607,12 @@
         "width" : 30
       },
       "id" : "kingsalmon",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Farm and ocean",
+      "maxPrice" : 200,
+      "minPrice" : 80,
       "name" : "King Salmon",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 100
     },
     {
       "icon" : {
@@ -588,11 +621,12 @@
         "width" : 30
       },
       "id" : "octopus",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 180,
+      "minPrice" : 72,
       "name" : "Octopus",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 90
     },
     {
       "icon" : {
@@ -601,11 +635,12 @@
         "width" : 30
       },
       "id" : "pollock",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 130,
+      "minPrice" : 52,
       "name" : "Pollock",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 65
     },
     {
       "icon" : {
@@ -614,11 +649,12 @@
         "width" : 31
       },
       "id" : "redsnapper",
-      "maxPrice" : 660,
-      "minPrice" : 264,
+      "livesIn" : "Ocean",
+      "maxPrice" : 160,
+      "minPrice" : 64,
       "name" : "Red Snapper",
       "rarity" : "Epic",
-      "value" : 330
+      "value" : 80
     },
     {
       "icon" : {
@@ -627,11 +663,12 @@
         "width" : 29
       },
       "id" : "bluemarlin",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Ocean",
+      "maxPrice" : 620,
+      "minPrice" : 248,
       "name" : "Blue Marlin",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 310
     },
     {
       "icon" : {
@@ -640,11 +677,12 @@
         "width" : 30
       },
       "id" : "sailfish",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Ocean",
+      "maxPrice" : 420,
+      "minPrice" : 168,
       "name" : "Sailfish",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 210
     },
     {
       "icon" : {
@@ -653,11 +691,12 @@
         "width" : 28
       },
       "id" : "sandbarshark",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Ocean",
+      "maxPrice" : 380,
+      "minPrice" : 152,
       "name" : "Sandbar Shark",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 190
     },
     {
       "icon" : {
@@ -666,11 +705,12 @@
         "width" : 28
       },
       "id" : "sturgeon",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Farm and ocean",
+      "maxPrice" : 480,
+      "minPrice" : 192,
       "name" : "Sturgeon",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 240
     },
     {
       "icon" : {
@@ -679,11 +719,12 @@
         "width" : 30
       },
       "id" : "tuna",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Ocean",
+      "maxPrice" : 580,
+      "minPrice" : 232,
       "name" : "Tuna",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 290
     },
     {
       "icon" : {
@@ -692,11 +733,12 @@
         "width" : 32
       },
       "id" : "whitemarlin",
-      "maxPrice" : 2000,
-      "minPrice" : 800,
+      "livesIn" : "Ocean",
+      "maxPrice" : 520,
+      "minPrice" : 208,
       "name" : "White Marlin",
       "rarity" : "Legendary",
-      "value" : 1000
+      "value" : 260
     }
   ],
   "maxNameLength" : 20,
@@ -707,7 +749,7 @@
       "doubleBackPercent" : 20,
       "fillSeconds" : 2.9,
       "fishFromLevel" : 1,
-      "fishValue" : 12,
+      "fishValue" : 3,
       "name" : "Common",
       "species" : 6,
       "speed" : 44,
@@ -720,7 +762,7 @@
       "doubleBackPercent" : 0,
       "fillSeconds" : 3.6,
       "fishFromLevel" : 1,
-      "fishValue" : 36,
+      "fishValue" : 9,
       "name" : "Uncommon",
       "species" : 7,
       "speed" : 60,
@@ -733,7 +775,7 @@
       "doubleBackPercent" : 0,
       "fillSeconds" : 5.3,
       "fishFromLevel" : 1,
-      "fishValue" : 110,
+      "fishValue" : 27.5,
       "name" : "Rare",
       "species" : 15,
       "speed" : 92,
@@ -746,7 +788,7 @@
       "doubleBackPercent" : 0,
       "fillSeconds" : 6.9,
       "fishFromLevel" : 1,
-      "fishValue" : 330,
+      "fishValue" : 82.5,
       "name" : "Epic",
       "species" : 8,
       "speed" : 114,
@@ -759,7 +801,7 @@
       "doubleBackPercent" : 0,
       "fillSeconds" : 8.2,
       "fishFromLevel" : 1,
-      "fishValue" : 1000,
+      "fishValue" : 250,
       "name" : "Legendary",
       "species" : 6,
       "speed" : 132,

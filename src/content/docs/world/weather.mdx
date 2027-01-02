@@ -1,35 +1,39 @@
 ---
 title: Weather
-description: The daily rain and Winter snow, how hard it falls through the afternoon, when animals shelter, thunder and lightning odds, wind and clouds.
+description: The rain and heavy snow every third day, how hard it falls through the morning, when animals shelter, thunder and lightning odds, wind and clouds.
 sidebar:
   order: 2
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-The weather follows the farm's clock and is the same every day: there are no random rain days. Rain waters all outdoor farmland while it falls, and the weather changes where animals stay and whether butterflies fly, never what anything sells for.
+The weather follows the farm's clock and day count: there are no random rain days. Rain waters all outdoor farmland while it falls, and the weather changes where animals stay and whether butterflies fly, never what anything sells for.
 
-![Rain falling over the farm in the afternoon, with grey clouds](../../../assets/world/rain.webp)
+![Rain falling over the farm, with grey clouds](../../../assets/world/rain.webp)
 
 ## Rain
 
-It rains every day in Spring, Summer and Fall from <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> on the farm's clock: <Fact path="world.weather.rainHours" /> farm hours, or <Fact path="world.rainRealMinutes" /> real minutes. It builds up over <Fact path="world.weather.fadeFarmMinutes" /> farm minutes and dies away over the last <Fact path="world.weather.fadeFarmMinutes" />.
+In Spring, Summer and Fall it rains every <Fact path="world.weather.daysBetweenRains" /> days, from <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" /> on the farm's clock: <Fact path="world.weather.rainHours" /> farm hours, or <Fact path="world.rainRealMinutes" /> real minutes. It builds up over <Fact path="world.weather.fadeFarmMinutes" /> farm minutes and dies away over the last <Fact path="world.weather.fadeFarmMinutes" />.
+
+- Rain days are Day 3, 6, 9 and so on by the farm's day count. Other days are dry.
+- A new farm's first rain comes on Day 3.
+- A [sleep](../day-and-night/#sleep) that wakes you on a rain day wakes you as the rain begins.
 
 <DataTable name="rain-timeline" />
 
 What rain changes:
 
-- Rain waters all outdoor farmland, wherever the clouds are, for as long as it falls: the tiles soak a few at a time as it starts and dry the same way when it ends (see [Farmland and Water](../../farming/farmland-and-water/#watering-and-growth)).
+- Rain waters all outdoor farmland, wherever the clouds are, for as long as it falls, so crops there grow: the tiles soak a few at a time as it starts and dry the same way when it ends (see [Farmland and Water](../../farming/farmland-and-water/#watering-and-growth)).
 - Animals with a home shelter from <Fact path="world.weather.shelterStart" /> to <Fact path="world.weather.rainEnd" />. Inside, hens lay nothing, nothing can be milked or shorn, and pets ripen nothing.
 - No new butterflies come while it rains, and set-free butterflies rest.
-- Sprinklers stop spraying. Their growth boost stays.
+- Sprinklers stop spraying. Their land stays watered.
 - Ducks stay out on the water.
 
 ## Winter snow
 
-In Winter snow falls in place of rain, all day and night. It falls at <Fact path="world.weather.winterSnowFloorPercent" />% strength outside the rain hours and builds to a full storm from <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" />.
+In Winter snow falls in place of rain, all day and night. Every <Fact path="world.weather.daysBetweenRains" /> days, on the days it would rain, it builds to a full storm from <Fact path="world.weather.rainStart" /> to <Fact path="world.weather.rainEnd" />. The rest of the time it falls at <Fact path="world.weather.winterSnowFloorPercent" />% strength.
 
-- For animal shelter, Winter's storm works like rain: animals shelter from <Fact path="world.weather.shelterStart" /> to <Fact path="world.weather.rainEnd" /> and at night. The lighter snow the rest of the day does not send them in.
+- For animal shelter, Winter's storm works like rain: animals shelter from <Fact path="world.weather.shelterStart" /> to <Fact path="world.weather.rainEnd" /> and at night. The lighter snow does not send them in.
 - Winter snow never waters farmland.
 - Snow brings no thunder.
 - No butterflies fly in Winter at all.

@@ -4,13 +4,14 @@ description: Fertilizer, Sprinklers (Levels 1 to 3), and the Scarecrow, with the
 sidebar:
   order: 4
 ---
+import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-A sprinkler keeps farmland watered so its crops grow at full watered speed, and fertilizer and a Scarecrow speed up crops on both watered and dry farmland. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
+A sprinkler keeps farmland watered so its crops grow, and fertilizer and a Scarecrow speed up crops on watered farmland. A [Greenhouse](../../buildings/#greenhouse) also speeds up growth across the whole farm. How boosts combine is on [Growth](../growth/).
 
 ## Fertilizer
 
-Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster on both watered and dry farmland. With watered soil that is 2.25× the base speed (roughly half the grow time).
+Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPercent" />% faster while the tile is watered: 2.25× the base speed, or a little under half the base grow time.
 
 | | Fertilizer |
 | --- | --- |
@@ -27,14 +28,13 @@ Fertilizer makes a crop on its tile grow <Fact path="terrain.fertilizerSpeedUpPe
 
 ## Sprinklers
 
-A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there grow at watered speed.
+A sprinkler keeps the farmland around it watered every day (see [Farmland and Water](../farmland-and-water/)), so crops there never wait for water.
 
-- Each level of Sprinkler is its own item, sold by the Tinker in [town](../../town/) from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. Placing one takes its materials from Storage. A stored one is set down first, for free.
+- The Sprinkler is [unlocked once](../../town/#unlocking) at the Tinker in town for <Fact path="decorations.smallSprinkler.cost" as="money" />, from level <Fact path="decorations.smallSprinkler.availableFromLevel" />. Each one placed then takes <Fact path="decorations.smallSprinkler.materials" as="materials" /> from Storage and no money. A stored one is set down first, for free.
+- A new Sprinkler is Level 1. Levels 2 and 3 are [upgrades](#upgrading) of a placed one.
 
 | | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
-| Price | <Fact path="decorations.smallSprinkler.cost" as="money" /> | <Fact path="decorations.sprinkler.cost" as="money" /> | <Fact path="decorations.bigSprinkler.cost" as="money" /> |
-| Materials | <Fact path="decorations.smallSprinkler.materials" as="materials" /> | <Fact path="decorations.sprinkler.materials" as="materials" /> | <Fact path="decorations.bigSprinkler.materials" as="materials" /> |
 | Reach | 1 tile (3×3) | 2 tiles (5×5) | 3 tiles (7×7) |
 | Does | <Fact path="decorations.smallSprinkler.effect" /> | <Fact path="decorations.sprinkler.effect" /> | <Fact path="decorations.bigSprinkler.effect" /> |
 
@@ -42,19 +42,20 @@ A sprinkler keeps the farmland around it watered every day (see [Farmland and Wa
 - A sprinkler stands on one tile of any terrain.
 - The land stays watered as long as the sprinkler stands, whether or not it is spraying. Farmland watered by several sprinklers or the Watering Can grows at the same watered speed.
 - A moved sprinkler waters its new land, and its old land dries out tile by tile.
-- Selling a placed sprinkler returns <Fact path="market.town.storagePaysPercent" />% of its price and none of its materials. The Tinker pays <Fact path="market.town.shopPaysPercent" />% for a stored one.
+- Selling a sprinkler, placed or from Storage, pays about 10% of its unlock price, never more than its ingredients are worth. No ingredients come back, and no shop takes it.
 
-### Changing levels
+### Upgrading
 
-Tap a placed sprinkler with any tool, the Axe too, to open its menu, with Move, Store and Sell. The Axe never takes a sprinkler down.
+A placed sprinkler is upgraded from its own menu, on the farm or in the Greenhouse, one level at a time.
 
-- A placed sprinkler keeps its level. For a higher one, buy it at the Tinker and set it down, then store or sell the old one.
+<DataTable name="piece-upgrades" where="piece" is="Sprinkler" columns="To,Price,Ingredients" />
+
+- No player level is needed, and nothing more is unlocked in town.
+- An upgraded sprinkler keeps its place, skin, Fountain mode and pattern.
+- Moving or storing a sprinkler keeps its level. Each level is its own item in Storage.
+- The Axe never takes a sprinkler down.
 - A stored sprinkler is set down again with Fountain mode off, the Classic pattern and the Original skin.
 - A new sprinkler sprays at once, and the land in reach soaks up the water during that spray.
-
-:::note[Android]
-On Android a placed Sprinkler is upgraded to the next level where it stands.
-:::
 
 ### Spray schedule
 
@@ -62,7 +63,7 @@ The spray is a picture: it never changes the boost.
 
 - A sprinkler sprays as soon as it is placed, and the land in reach soaks up the water during that first spray.
 - After that every sprinkler sprays together once every <Fact path="world.sprinklerSprayEverySeconds" as="duration" /> (an hour of the farm's clock), for <Fact path="world.sprinklerSprayDurationSeconds" as="duration" /> each time.
-- Sprinklers do not spray while it rains.
+- Sprinklers do not spray while it rains, and their land stays watered.
 - A sprinkler in Fountain mode sprays all the time, rain or not. The switch is in each sprinkler's menu and sets only that sprinkler. It stays when the sprinkler is moved, and a new sprinkler starts with it off.
 
 ### Fountain patterns
@@ -84,8 +85,6 @@ Patterns only change the look. Every pattern waters the same square.
 
 ### Sprinkler skins
 
-A sprinkler's menu has Info and Skins tabs. The Skins tab shows the skins you own. Tap one to put it on that sprinkler.
-
 | Tier | Skins |
 | --- | --- |
 | Default (free) | Original |
@@ -96,7 +95,6 @@ A sprinkler's menu has Info and Skins tabs. The Skins tab shows the skins you ow
 
 - Each skin costs its tier's small decoration price in [Gems](../../buildings/skins/#prices). No level is needed.
 - A skin is bought once for every sprinkler of every size, at the Night Cart in [town](../../town/).
-- Tapping a skin at the Night Cart opens a preview: a sprinkler in the skin on a patch of grass, spraying all the time in its Fountain pattern, with the four seasons, Day and Night, and a swipe to the next skin.
 - A sprinkler keeps its skin when it is moved.
 - The Common and Rare skins recolour the sprinkler. The Epic and Legendary skins also colour its water, with sparkles round it, in any pattern.
 - Skins only change the look. Sprinkler skins are bought with Gems only.
@@ -107,7 +105,8 @@ A Scarecrow is a decoration that makes crops near it grow <Fact path="terrain.sc
 
 | | Scarecrow |
 | --- | --- |
-| Cost | <Fact path="decorations.scarecrow.cost" as="money" /> |
+| Unlock price | <Fact path="decorations.scarecrow.cost" as="money" /> at the Home Store in [town](../../town/#unlocking) |
+| Ingredients for each | <Fact path="decorations.scarecrow.materials" as="materials" /> |
 | Does | <Fact path="decorations.scarecrow.effect" /> |
 
 - Reach is a square around it, diagonals included.

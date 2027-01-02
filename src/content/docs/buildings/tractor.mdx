@@ -11,6 +11,9 @@ The Tractor drives out, harvests the ripe tiles of one crop and brings them home
 
 <Infobox kind="building" id="tractor1" />
 
+- Unlock it once at the Builder, then each Tractor placed takes its ingredients (see [Buildings](../)). Only one can stand on a farm.
+- Selling it gives back the price in [All buildings](../#all-buildings).
+
 ## Looks
 
 The Tractor faces one of four ways: <Fact path="buildings.tractor1.styles" />. Facing Right or Left it covers 2×2 tiles. Facing Front or Back it stands 2 tiles tall on one column, with its sides hanging over the tiles beside it. It drives out from the front, and a parked Tractor reserves all of its tiles.
@@ -24,7 +27,7 @@ While placing or moving the Tractor, the Rotate button turns it a quarter turn c
 3. When it has taken them all, it drives home.
 
 - The Tractor menu lists only ground crops. Ground crops blocked from its path appear greyed out at the bottom under Unreachable.
-- It takes only ripe tiles and leaves the rest. One crop is harvested per trip.
+- It takes only ripe tiles and leaves the rest. One crop is harvested per trip. A crop waiting for water is listed as "Needs water".
 - A crop with water, a fence, a rock, a tree, a building or anything else standing on its tile is left where it is and counts as unreachable.
 - It cannot harvest fruit trees.
 - An active trip keeps going while you are away; come back to the Tractor parked with the load, or finishing up where it would be.
@@ -36,20 +39,20 @@ While placing or moving the Tractor, the Rotate button turns it a quarter turn c
 
 Gathered crops ride in the Tractor until it is unloaded.
 
-- Store moves as many as fit into Storage and leaves the rest aboard. When Storage is full, nothing moves.
+- Store moves as many as fit into Storage and leaves the rest aboard. Crops fit while their stack has space or a slot is free (see [Slots](../../storage-and-selling/#slots)).
 - Sell sells the whole load of that crop at the current price, even with Storage full, since it never goes into Storage.
 - The Scythe unloads the Tractor too: into Storage on Store, or sold all at once on Sell, even with Storage full.
-- The XP for the crops is earned when they are stored or sold.
 - Unloading works at any time, even while the Tractor is driving.
 - A new trip cannot start until the load is fully unloaded.
 - The Tractor never gives a second crop from a tile, whatever the Scythe's level.
 
 ## Coal fuel
 
-The Tractor has a Fuel card in its menu with a Coal slot that holds up to <Fact path="mining.coalSlotMax" /> Coal. **+** adds one Coal from Storage and **-** takes one out. You can also select Coal in Storage and drag or tap it onto the Tractor to fill the slot (see [Workshops](../workshops/#coal-fuel)).
+The Tractor has a Fuel card in its menu with one Coal slot that holds as much Coal as you put in. **+** adds one Coal from Storage, **-** takes one out and **All** puts in all you have. You can also select Coal in Storage and drag or tap it onto the Tractor to add up to <Fact path="mining.coalPerTouch" /> at a time (see [Workshops](../workshops/#coal-fuel)).
 
 - Each harvest trip burns <Fact path="mining.coalPerTractorRun" /> Coal when it starts.
 - If the slot is empty, a new trip waits until Coal is added. A trip already under way finishes normally.
+- Moving the Tractor keeps its Coal. Selling it puts the Coal back in Storage.
 
 ## Moving and destroying
 

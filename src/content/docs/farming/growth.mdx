@@ -1,17 +1,17 @@
 ---
 title: Growth
-description: How crops grow in real time on watered and dry farmland, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and why animals leave crops alone.
+description: How crops grow in real time on watered farmland, the boosts that speed them up and how they multiply, the odds of pets ripening crops, and why animals leave crops alone.
 sidebar:
   order: 5
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Crops grow in real time on farmland (see [Farmland and Water](../farmland-and-water/#watering-and-growth)). Watered farmland grows crops at <Fact path="terrain.waterMultiplier" />× their base speed, and dry farmland grows them to ripe at <Fact path="terrain.drySpeedPercentOfWatered" />% of the watered speed (<Fact path="terrain.dryMultiplier" />× base speed, <Fact path="terrain.dryTimesSlower" /> times as long).
+Crops grow in real time, and only on watered farmland (see [Farmland and Water](../farmland-and-water/#watering-and-growth)). Watered farmland grows crops at <Fact path="terrain.waterMultiplier" />× their base speed. On dry farmland a crop waits and keeps the growth it has made.
 
 ## Real time
 
-- Both watered and dry crops grow while the game is closed too, for the whole time away (see [Time away](../../world/day-and-night/#time-away)).
+- Crops on watered farmland grow while the game is closed too, for the whole time away (see [Time away](../../world/day-and-night/#time-away)). Crops on dry farmland wait.
 - Seasons and the time of day never change grow time.
 - [Fruit trees](../fruit-trees/) grow the same way. They start again each time they are picked, and receive the Greenhouse boost while a Greenhouse stands on the farm.
 - Planted [tree saplings](../../decorations/planted-trees/#saplings) also grow in real time, open or closed, taking 1 real hour to become a full Pine, Oak or Maple. Sleeping, watering, fertilizer, Scarecrows and the Greenhouse do not speed them up.
@@ -20,18 +20,19 @@ Crops grow in real time on farmland (see [Farmland and Water](../farmland-and-wa
 
 | Boost | Effect | Where |
 | --- | --- | --- |
-| Dry soil | <Fact path="terrain.dryMultiplier" />× base speed (<Fact path="terrain.drySpeedPercentOfWatered" />% of watered speed) | Unwatered farmland |
-| Watered soil | <Fact path="terrain.waterMultiplier" />× base speed (<Fact path="terrain.dryTimesSlower" />× faster than dry) | Watered by the Watering Can, a Sprinkler, or rain while it falls (see [Farmland and Water](../farmland-and-water/)) |
+| Dry soil | No growth | Unwatered farmland |
+| Watered soil | <Fact path="terrain.waterMultiplier" />× base speed | Watered by the Watering Can, a Sprinkler, or rain while it falls (see [Farmland and Water](../farmland-and-water/)) |
 | Fertilizer | <Fact path="terrain.fertilizerSpeedUpPercent" />% faster | On the tile, until its crop is harvested (see [Fertilizer and Sprinklers](../fertilizer-and-sprinklers/)) |
 | Scarecrow | <Fact path="terrain.scarecrowSpeedUpPercent" />% faster | Within <Fact path="terrain.scarecrowReach" /> tiles of a Scarecrow |
 | Greenhouse | 15% faster | Across the whole farm (crops and fruit trees) while placed (see [Buildings](../../buildings/#greenhouse)) |
 
-> Grow time = base grow time ÷ (<Fact path="terrain.waterMultiplier" /> if watered, <Fact path="terrain.dryMultiplier" /> if dry) ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
+> Grow time = base grow time ÷ <Fact path="terrain.waterMultiplier" /> on watered soil ÷ (<Fact path="terrain.fertilizerMultiplier" /> if fertilized) ÷ (<Fact path="terrain.scarecrowMultiplier" /> near a Scarecrow) ÷ (1.15 with a Greenhouse)
 
+- The grow time counts only the time the tile is watered.
 - Watered soil, fertilizer and a Scarecrow together make a crop grow about <Fact path="terrain.allBoostsMultiplier" /> times as fast, so it takes about <Fact path="terrain.allBoostsTimeSavedPercent" />% less time. Adding a Greenhouse stacks on top for about 2.72× speed (about 63.2% less time).
 - Each boost counts once per tile, however many sources reach it.
-- Boosts apply continuously while active. Placing a Scarecrow or building a Greenhouse speeds up crops already growing, and removing one slows them again without losing progress.
-- Watering a dry tile speeds its crop up from its current progress. When a tile dries, its crop keeps growing at the dry speed without losing progress.
+- Boosts apply for as long as they last. Placing a Scarecrow or building a Greenhouse speeds up crops already growing, and removing one slows them again without losing progress.
+- Watering a dry tile carries its crop on from where it was. When a tile dries, its crop waits and loses nothing.
 
 ### Example
 
@@ -39,7 +40,7 @@ Leek has a base grow time of <Fact path="crops.leek.growSeconds" as="duration" /
 
 | Boosts on the tile | Ripe after |
 | --- | --- |
-| Dry farmland | 59 min 4 s |
+| Dry farmland | Never, until it is watered |
 | Watered soil | 14 min 46 s |
 | Watered soil and fertilizer | 9 min 51 s |
 | Watered soil, fertilizer and Scarecrow | 9 min 23 s |
@@ -53,7 +54,7 @@ A cat or dog standing on a growing crop may make it ripen at once. The longer it
 
 - The time counts up while the pet walks from one crop tile to the next, and starts again from zero once it steps off farmland with a crop.
 - About 1 in 5 pets ripen a crop within their first <Fact path="animals.pets.cropRushCapSeconds" as="duration" /> on crops, and about half within 30 s.
-- It works only on a growing crop, never on a fruit tree or a ripe crop, and never while the pet is inside its house at night or in heavy rain.
+- It works on any unripe crop, on dry farmland too, and never on a fruit tree or a ripe crop, and never while the pet is inside its house at night or in heavy rain.
 - A Hungry or Thirsty pet is half as likely to ripen a crop, every second it stands there, until it eats or drinks.
 - It happens only while the game is open.
 

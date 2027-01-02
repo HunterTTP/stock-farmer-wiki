@@ -28,7 +28,6 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 | A hen lays | About every <Fact path="animals.chickens.layEverySeconds" as="duration" /> on average, at random |
 | Eggs waiting per hen | At most <Fact path="animals.chickens.eggsWaitingPerHen" /> |
 | An egg sells for | <Fact path="animals.chickens.eggValue" as="money" /> |
-| XP per egg | <Fact path="animals.chickens.eggXP" /> (the coop's unlock level plus one) |
 | Coops allowed | <Fact path="buildings.chickenCoop.limit" /> |
 
 ## Hatching
@@ -44,6 +43,7 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 - By default each chick grows into a hen of a random color, each of the <Fact path="animals.chickens.henColorCount" /> equally likely: <Fact path="animals.chickens.henColors" />.
 - A coop can be set to hatch only one hen color, or one of <Fact path="animals.chickens.roosterColorCount" /> rooster colors. The choice moves with the coop. Chickens already hatched keep their look.
 - Roosters lay no eggs. Apart from that they behave like hens.
+- Chickens eat and drink from troughs, and also drink from [water tiles](../feeding/#drinking-from-water-tiles) on the farm.
 
 ## Laying
 
@@ -59,7 +59,7 @@ The Chicken Coop hatches chicks. Chicks grow into chickens, and hens lay eggs on
 - Only the Bucket collects an egg. Any other tool, or an empty hand, is told to use the Bucket. The Scythe still cuts a crop on the same tile.
 - Eggs on the ground can be collected at any time, at night and in the rain too, while the hens are inside.
 - The egg always goes to Storage; sell it from there. A full Storage leaves it on the ground.
-- A Bucket upgrade gives a chance of a second egg, with no extra XP (see [Tools](../../tools/)).
+- A Bucket upgrade gives a chance of a second egg (see [Tools](../../tools/)).
 - An egg blocks its tile: nothing can be built, fertilized or set down there, no terrain can be laid there, and no wild tree or rock grows there.
 - Crop seeds tapped on an egg are refused. Seeds dragged over it are planted beneath it, and the egg stays to be collected.
 - Eggs never spoil and stay until collected. A moved coop's eggs stay where they lie.

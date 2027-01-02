@@ -1,9 +1,7 @@
 {
   "allBoostsMultiplier" : 2.36,
   "allBoostsTimeSavedPercent" : 57.7,
-  "dryMultiplier" : 0.375,
-  "drySpeedPercentOfWatered" : 25,
-  "dryTimesSlower" : 4,
+  "dryMultiplier" : 0,
   "farmlandAtMaxLevel" : 500,
   "farmlandAtPlusTwoEnd" : 250,
   "farmlandCost" : 0,
@@ -12,7 +10,6 @@
   "farmlandHalvedFromLevel" : 21,
   "farmlandPlusTwoFromLevel" : 4,
   "farmlandPlusTwoToLevel" : 20,
-  "fenceCost" : 2,
   "fertilizerCost" : 30,
   "fertilizerMultiplier" : 1.5,
   "fertilizerSpeedUpPercent" : 50,

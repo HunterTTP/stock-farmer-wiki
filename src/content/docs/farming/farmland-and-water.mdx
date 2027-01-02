@@ -1,20 +1,20 @@
 ---
 title: Farmland and Water
-description: What farmland, water and grass cost, how many farmland tiles each level allows, and how watering speeds up crop growth.
+description: What farmland, water and grass cost, how many farmland tiles each level allows, and how watering makes crops grow.
 sidebar:
   order: 3
 ---
 import Fact from '../../../components/Fact.astro';
 import DataTable from '../../../components/DataTable.astro';
 
-Crops grow only on farmland. Farmland, water and grass are laid with the Terrain tool.
+Crops grow only on watered farmland. Farmland, water and grass are laid with the Terrain tool.
 
 ## Terrain
 
 | Terrain | Cost | What it does |
 | --- | --- | --- |
 | Farmland | <Fact path="terrain.farmlandCost" as="money" /> | Soil for crops. Limited by level. |
-| Water | <Fact path="terrain.waterCost" as="money" /> | Unlimited. Its Color (Default, Shallows, Shoal and ten fixed colors) is a look only. Refills the Watering Can. Big enough water holds fish and ducks. |
+| Water | <Fact path="terrain.waterCost" as="money" /> | Unlimited. Its Color (Default, Shallows, Shoal and ten fixed colors) is a look only. Refills the Watering Can. Animals drink at its edge. Big enough water holds fish and ducks. |
 | Grass | Free | Clears farmland, water and paths back to grass. |
 
 - Any terrain replaces another at once. Farmland over water removes the water, and water over farmland removes the farmland.
@@ -26,6 +26,7 @@ Crops grow only on farmland. Farmland, water and grass are laid with the Terrain
 - By day, water looks deeper the further it lies from the shore, up to about four tiles in. A single tile or a one-tile strip stays lighter.
 - Water holds fish and ducks when it has a tile with water on all eight sides (see [Fishing](../../gathering/fishing/#where-fish-live) and [Ducks](../../animals/ducks/)).
 - Ponds refill the Watering Can when it is below full, and do not water nearby farmland on their own.
+- Chickens and farm animals drink from water tiles (see [Feeding](../../animals/feeding/#drinking-from-water-tiles)).
 
 ## Farmland limit
 
@@ -41,18 +42,19 @@ The total for every level is in the [level table](../../levels/#level-table). At
 
 ## Watering and growth
 
-Crops grow on both watered and dry farmland, all the way to ripe. Watering makes them grow <Fact path="terrain.dryTimesSlower" /> times as fast.
+Crops grow only while their farmland is watered.
 
 - A crop on watered farmland grows at <Fact path="terrain.waterMultiplier" />× its base speed, so it ripens in its base grow time ÷ <Fact path="terrain.waterMultiplier" />.
-- A crop on dry farmland grows at <Fact path="terrain.drySpeedPercentOfWatered" />% of the watered speed (<Fact path="terrain.dryMultiplier" />× base speed), taking <Fact path="terrain.dryTimesSlower" /> times as long as a watered one.
-- Planting on dry farmland is allowed. Watering the tile later speeds the crop up from its current progress.
-- An unripe crop on dry farmland shows its time left at the dry speed plus "Needs water" when tapped, in the Destroy prompt, and in the Tractor menu.
+- A crop on dry farmland does not grow. It keeps the growth it has made and goes on from there once its tile is watered.
+- Planting on dry farmland is allowed. The crop starts to grow when the tile is watered.
+- A ripe crop stays ripe when its tile dries.
+- Tapping an unripe crop on dry farmland says that it needs water. The Tractor menu lists it as "Needs water" in place of a time.
 - Hand-watered farmland stays watered until its crop is harvested. After the harvest the tile is dry again.
-- While it [rains](../../world/weather/#rain), all outdoor farmland is watered, wherever the clouds are. The tiles soak a few at a time as the rain starts and dry the same way when it ends, like land around a Sprinkler that is set down or taken away. Hand-watered tiles and tiles in a Sprinkler's reach stay watered. Rain does not reach farmland inside the Greenhouse, and Winter snow never waters farmland.
+- While it [rains](../../world/weather/#rain), all outdoor farmland is watered, wherever the clouds are. The tiles soak a few at a time as the rain starts and dry the same way when it ends, like land around a Sprinkler that is set down or taken away. Hand-watered tiles and tiles in a Sprinkler's reach stay watered. It rains one day in <Fact path="world.weather.daysBetweenRains" />, so crops left to the rain alone wait most of the time. Rain does not reach farmland inside the Greenhouse, and Winter snow never waters farmland.
 - A [Sprinkler](../fertilizer-and-sprinklers/) keeps the farmland in its reach watered every day, whether or not it is spraying.
 - Farmland watered by several sources grows at the same watered speed.
-- Fertilizer, a Scarecrow and a Greenhouse multiply both watered and dry growth speeds (see [Growth](../growth/)).
-- Time away counts the same: watered crops grow at watered speed, and dry crops grow at dry speed.
+- Fertilizer, a Scarecrow and a Greenhouse multiply the watered speed (see [Growth](../growth/)). They do nothing for a crop on dry farmland.
+- Time away counts the same: crops on watered farmland grow, and crops on dry farmland wait.
 - [Fruit trees](../fruit-trees/) stand on grass and need no water.
 
 ## Watering Can
@@ -66,11 +68,11 @@ The can starts at Level 1, holding 20 tiles of water. It waters one tile at a ti
 - Watering an already-watered tile uses no water from the can.
 - Tapping or dragging the Watering Can on a pond refills it only when it is below full.
 - A new farm's Watering Can starts with enough water for 4 tiles. In the farm tutorial, you water the first Wheat right away, then refill at the nearest pond during the second planting.
-- The tutorial plants and waters three times: Wheat to sell, Wheat for the first quest, then 4 Carrots left growing. It gives you the Carrot Seeds you need.
+- The tutorial plants and waters three times: Wheat to sell, Wheat for the first quest, then 4 Carrots left growing. It unlocks Carrot free and covers any money you are short for planting them.
 - If the tutorial's Wheat is all dry, it shows you where to water instead of waiting. With an empty can and no pond on the farm, it fills the can for you.
 
 ### Sprinkler soaking
 
 - Farmland around a newly placed or moved Sprinkler soaks up water one tile at a time, in a random order, about <Fact path="terrain.soakingPaceSeconds" /> s apart.
 - A large area soaks a little faster, so it finishes within <Fact path="terrain.longestSoakingSeconds" as="duration" />.
-- Farmland that loses its last Sprinkler dries out the same way, tile by tile. Its crop keeps growing at watered speed until its own tile dries, then slows to the dry speed.
+- Farmland that loses its last Sprinkler dries out the same way, tile by tile. Its crop keeps growing until its own tile dries, then waits for water.

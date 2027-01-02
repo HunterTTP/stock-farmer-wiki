@@ -31,7 +31,7 @@ Homes, their size and their upgrades are on [Animal Homes](../buildings/animal-h
 
 ## Time
 
-- Chickens, pets and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat and thirsty <Fact path="animals.troughs.wateredSeconds" as="duration" /> after they drink, then grow and give their items at half speed until they eat or drink (see [Feeding](feeding/)). They eat and drink from the troughs and bowls in their home (see [Troughs and bowls](feeding/#troughs-and-bowls)).
+- Chickens, pets and farm animals other than ducks get hungry <Fact path="animals.hunger.fedSeconds" as="duration" /> after they eat and thirsty <Fact path="animals.troughs.wateredSeconds" as="duration" /> after they drink, then grow and give their items at half speed until they eat or drink (see [Feeding](feeding/)). They eat and drink from [troughs and bowls](feeding/#troughs-and-bowls), and chickens and farm animals also drink from [water tiles](feeding/#drinking-from-water-tiles).
 - Babies grow up, homes have babies, grown animals make their items and get hungry while the game is closed too, for the whole time away (see [Time away](../world/day-and-night/#time-away)).
 - Hens lay eggs and pets ripen crops only while the game is open.
 
@@ -55,18 +55,19 @@ From level <Fact path="quests.questBoard.environmentFromLevel" />, an Environmen
 - Animals can share a tile, but they prefer tiles with no other animal on them, and a long wander stops short of one. Heading for food or shelter, they take a free way if there is one, and walk through when there is not.
 - Farm animals and chickens keep away from a driving Tractor. Pets do not.
 - Ducks stay on water and swim anywhere the water joins up.
+- Between walks an animal keeps busy: farm animals graze, chickens peck, dogs sniff, cats sit or doze, and all of them look around. One with no room to walk does the same where it stands.
 - Reopening the game puts every animal back on the tile it was last on.
 
 ## Night and rain
 
-- Animals with a home go in once it is <Fact path="world.dayNight.shelterDarknessPercent" />% dark (from <Fact path="world.dayNight.eveningHalfDark" />) or once the rain is half built up (<Fact path="world.weather.shelterDelayFarmMinutes" /> farm minutes after it starts at <Fact path="world.weather.rainStart" />). They come out when the night or the rain is over.
+- Animals with a home go in once it is <Fact path="world.dayNight.shelterDarknessPercent" />% dark (from <Fact path="world.dayNight.eveningHalfDark" />) or once the rain is half built up (<Fact path="world.weather.shelterDelayFarmMinutes" /> farm minutes after it starts at <Fact path="world.weather.rainStart" />, on every third day). They come out when the night or the rain is over.
 - They walk back to the tile below their home's door, then fade in through the door, and come back out of the same door.
 - Zoomed in close, each one plays the building door sound as it goes in or out.
 - If an old farm left something on that tile, they use the nearest free tile along the front of the home instead.
 - An animal indoors cannot be tapped and does nothing for the farm: hens lay no eggs, nothing can be milked or shorn, and pets ripen nothing.
 - Eggs already on the ground can still be collected with the Bucket while the hens are inside.
 - Ducks have no home and stay out.
-- In Winter, snow falls all day, but animals only shelter for the night and the rain hours. See [Weather](../world/weather/).
+- In Winter, snow falls all day, but animals only shelter for the night and the heavy snow, on the same days and hours as the rain. See [Weather](../world/weather/).
 
 ## Pests
 

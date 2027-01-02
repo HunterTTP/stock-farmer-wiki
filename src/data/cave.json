@@ -1,6 +1,7 @@
 {
   "biomes" : 10,
-  "chestGemsTotal" : 1040,
+  "chestGems" : 25,
+  "chestGemsTotal" : 250,
   "chests" : 10,
   "cooldownHours" : 2,
   "cooldownSeconds" : 7200,
@@ -187,7 +188,8 @@
       "level" : 4,
       "veins" : [
         "Coal",
-        "Raw Copper"
+        "Raw Copper",
+        "Raw Iron"
       ]
     },
     {
@@ -196,7 +198,8 @@
       "veins" : [
         "Coal",
         "Coal",
-        "Raw Copper"
+        "Raw Copper",
+        "Raw Iron"
       ]
     },
     {
@@ -610,7 +613,7 @@
       "id" : "11",
       "medium" : "8%",
       "plainMax" : 34,
-      "plainMin" : 33,
+      "plainMin" : 32,
       "roomSize" : 11,
       "small" : "90%",
       "things" : 36
@@ -663,8 +666,8 @@
       "name" : "Raw Copper"
     },
     {
-      "biome" : "Water",
-      "firstLevel" : 6,
+      "biome" : "Earth",
+      "firstLevel" : 4,
       "id" : "iron",
       "name" : "Raw Iron"
     },
@@ -687,12 +690,11 @@
       "name" : "Eridium"
     }
   ],
-  "veinsMax" : 3,
+  "veinsMax" : 4,
   "veinsMin" : 2,
   "zones" : [
     {
       "bigHealth" : 15,
-      "chestGems" : 40,
       "first" : 1,
       "healthPercent" : 100,
       "id" : "earth",
@@ -706,12 +708,12 @@
       "veinHealth" : 10,
       "veinOres" : [
         "Coal",
-        "Raw Copper"
+        "Raw Copper",
+        "Raw Iron"
       ]
     },
     {
       "bigHealth" : 19,
-      "chestGems" : 50,
       "first" : 6,
       "healthPercent" : 125,
       "id" : "water",
@@ -731,7 +733,6 @@
     },
     {
       "bigHealth" : 23,
-      "chestGems" : 60,
       "first" : 11,
       "healthPercent" : 150,
       "id" : "slime",
@@ -751,7 +752,6 @@
     },
     {
       "bigHealth" : 26,
-      "chestGems" : 75,
       "first" : 16,
       "healthPercent" : 175,
       "id" : "ice",
@@ -772,7 +772,6 @@
     },
     {
       "bigHealth" : 30,
-      "chestGems" : 90,
       "first" : 21,
       "healthPercent" : 200,
       "id" : "space",
@@ -793,7 +792,6 @@
     },
     {
       "bigHealth" : 34,
-      "chestGems" : 105,
       "first" : 26,
       "healthPercent" : 225,
       "id" : "radioactive",
@@ -814,7 +812,6 @@
     },
     {
       "bigHealth" : 38,
-      "chestGems" : 120,
       "first" : 31,
       "healthPercent" : 250,
       "id" : "lava",
@@ -835,7 +832,6 @@
     },
     {
       "bigHealth" : 41,
-      "chestGems" : 140,
       "first" : 36,
       "healthPercent" : 275,
       "id" : "prism",
@@ -857,7 +853,6 @@
     },
     {
       "bigHealth" : 45,
-      "chestGems" : 160,
       "first" : 41,
       "healthPercent" : 300,
       "id" : "circuit",
@@ -879,7 +874,6 @@
     },
     {
       "bigHealth" : 49,
-      "chestGems" : 200,
       "first" : 46,
       "healthPercent" : 325,
       "id" : "eridium",

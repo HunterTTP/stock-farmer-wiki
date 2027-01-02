@@ -10,6 +10,20 @@ export const data = Object.fromEntries(
 
 const level = (value) => (value == null ? '' : `${value}`);
 const yes = (value) => (value ? 'Yes' : '');
+const townGood = (id) => data.market.town.goods.find((g) => g.id === id);
+// A Sprinkler or Stock Trading PC is upgraded where it stands, for the difference between two levels' prices and ingredients.
+const upgradeStep = (piece, fromID, toID, to) => {
+  const [from, next] = [fromID, toID].map((id) => data.decorations.find((d) => d.id === id));
+  const held = (name) => from.materials.find((m) => m.name.replace(/s$/, '') === name.replace(/s$/, ''))?.count ?? 0;
+  return {
+    piece,
+    to: `Level ${to}`,
+    icon: next.icon,
+    price: next.cost - from.cost,
+    materials: next.materials.map((m) => ({ ...m, count: m.count - held(m.name) })).filter((m) => m.count > 0),
+  };
+};
+const decorationGood = (r) => data.market.town.goods.find((g) => g.id.startsWith(`decoration:${r.id}:`));
 
 export const tables = {
   crops: {
@@ -18,10 +32,10 @@ export const tables = {
     columns: [
       ['Crop', (r) => r.name],
       ['Unlock level', (r) => level(r.unlockLevel)],
-      ['Seed cost (per tile)', (r) => money(r.seedPrice)],
+      ['Unlock cost', (r) => money(r.unlockPrice)],
+      ['Planting cost (per tile)', (r) => money(r.seedPrice)],
       ['Sells for', (r) => money(r.sellValue)],
       ['Grows in', (r) => duration(r.growSeconds)],
-      ['XP', (r) => count(r.xp)],
     ],
   },
   'fruit-trees': {
@@ -31,10 +45,10 @@ export const tables = {
     columns: [
       ['Tree', (r) => r.name],
       ['Unlock level', (r) => level(r.unlockLevel)],
-      ['Cost (once)', (r) => money(r.cost)],
+      ['Unlock cost', (r) => money(r.unlockPrice)],
+      ['Planting cost (each)', (r) => money(r.cost)],
       ['Basket sells for', (r) => money(r.basketValue)],
       ['Ripens in', (r) => duration(r.ripenSeconds)],
-      ['XP', (r) => count(r.xp)],
       ['Most of a kind', (r) => count(r.limit)],
     ],
   },
@@ -44,9 +58,10 @@ export const tables = {
     columns: [
       ['Building', (r) => r.name],
       ['Unlock level', (r) => level(r.unlockLevel)],
-      ['Cost', (r) => money(r.cost)],
-      ['Materials', (r) => materials(r.materials)],
-      ['Sold at', (r) => r.soldAt ?? 'Free in Build'],
+      ['Unlock price', (r) => money(r.cost)],
+      ['Ingredients for each', (r) => materials(r.materials)],
+      ['Unlocked at', (r) => r.soldAt ?? 'From the start'],
+      ['Sells back for', (r) => money(townGood(`building:${r.id}`)?.storagePrice, { zero: '' })],
       ['Size (tiles)', (r) => size(r.width, r.height)],
       ['Most you can build', (r) => count(r.limit)],
       ['What it does', (r) => r.purpose],
@@ -57,11 +72,11 @@ export const tables = {
     icon: (r) => r.icon,
     columns: [
       ['Workshop', (r) => r.name],
-      ['Level 1 holds', (r) => count(r.levelHolds[0])],
       ['To Level 2', (r) => money(r.levelCosts[0])],
-      ['Level 2 holds', (r) => count(r.levelHolds[1])],
       ['To Level 3', (r) => money(r.levelCosts[1])],
-      ['Level 3 holds', (r) => count(r.levelHolds[2])],
+      ['To Level 4', (r) => money(r.levelCosts[2])],
+      ['To Level 5', (r) => money(r.levelCosts[3])],
+      ['To Level 6', (r) => money(r.levelCosts[4])],
     ],
   },
   'home-upgrades': {
@@ -105,6 +120,7 @@ export const tables = {
     columns: [
       ['Fish', (r) => r.name],
       ['Rarity', (r) => r.rarity],
+      ['Lives in', (r) => r.livesIn],
       ['Sells for', (r) => `${money(r.minPrice)} to ${money(r.maxPrice)}`],
     ],
   },
@@ -144,7 +160,7 @@ export const tables = {
       ['Rarity', (r) => r.name],
       ['Bites from level', (r) => level(r.fishFromLevel)],
       ['Kinds of fish', (r) => count(r.species)],
-      ['2-star fish sells for', (r) => money(r.fishValue)],
+      ['Typical 2-star fish sells for', (r) => money(r.fishValue)],
     ],
   },
   ores: {
@@ -180,22 +196,38 @@ export const tables = {
       ['From', (r) => `${r.inputCount} ${r.input}` + (r.extraInput ? ` and ${r.extraInputCount} ${r.extraInput}` : '')],
       ['Takes', (r) => duration(r.seconds)],
       ['Each sells for', (r) => money(r.outputValue)],
-      ['XP', (r) => count(r.xp)],
       ['Unlock level', (r) => level(r.unlockLevel)],
+      ['Unlocked at', (r) => r.soldAt ?? 'Comes with the workshop'],
+      ['Unlock price', (r) => (r.unlockPrice == null ? '' : money(r.unlockPrice))],
     ],
   },
   decorations: {
-    rows: () => data.decorations,
+    rows: () => data.decorations.filter((r) => r.soldAt),
     icon: (r) => r.icon,
     columns: [
       ['Decoration', (r) => r.name],
-      ['Cost', (r) => money(r.cost)],
-      ['Materials', (r) => materials(r.materials)],
-      ['Sold at', (r) => r.soldAt ?? 'Free in Build'],
-      ['Sells for', (r) => money(r.sellValue)],
+      ['Unlock price', (r) => money(r.cost)],
+      ['Ingredients for each', (r) => materials(r.materials)],
+      ['Unlocked at', (r) => r.soldAt],
+      ['Sells back for', (r) => money(decorationGood(r)?.storagePrice, { zero: '' })],
       ['Size (tiles)', (r) => size(r.width, r.height)],
       ['Looks', (r) => count(r.looks)],
       ['Does', (r) => r.effect ?? ''],
+    ],
+  },
+  'piece-upgrades': {
+    rows: () => [
+      upgradeStep('Sprinkler', 'smallSprinkler', 'sprinkler', 2),
+      upgradeStep('Sprinkler', 'sprinkler', 'bigSprinkler', 3),
+      upgradeStep('Stock Trading PC', 'retroPC', 'upgradedPC', 2),
+      upgradeStep('Stock Trading PC', 'upgradedPC', 'modernPC', 3),
+    ],
+    icon: (r) => r.icon,
+    columns: [
+      ['Piece', (r) => r.piece],
+      ['To', (r) => r.to],
+      ['Price', (r) => money(r.price)],
+      ['Ingredients', (r) => materials(r.materials)],
     ],
   },
   'town-shops': {
@@ -203,29 +235,6 @@ export const tables = {
     columns: [
       ['Shop', (r) => r.name],
       ['Sells', (r) => list(r.sells)],
-    ],
-  },
-  'town-daily-goods': {
-    rows: () => data.market.town.goods.filter((r) => r.perDay),
-    columns: [
-      ['Item', (r) => r.name],
-      ['Shop', (r) => r.shop],
-      ['Price', (r) => money(r.price)],
-      ['Shop pays', (r) => money(r.sellPrice)],
-      ['Storage pays', (r) => money(r.storagePrice)],
-      ['From level', (r) => count(r.level)],
-      ['Seasons', (r) => (r.seasons.length ? list(r.seasons) : 'All year')],
-    ],
-  },
-  'town-seasonal-goods': {
-    rows: () => data.market.town.goods.filter((r) => !r.perDay && r.price != null && (r.seasons.length || r.year > 1)),
-    columns: [
-      ['Item', (r) => r.name],
-      ['Shop', (r) => r.shop],
-      ['Price', (r) => money(r.price)],
-      ['From level', (r) => count(r.level)],
-      ['Seasons', (r) => (r.seasons.length ? list(r.seasons) : 'All year')],
-      ["From the farm's year", (r) => count(r.year)],
     ],
   },
   'skin-prices': {
@@ -238,18 +247,12 @@ export const tables = {
       ['Legendary (Gems)', (r) => count(r.legendary)],
     ],
   },
-  caveChestGems: {
-    rows: () => data.cave.zones,
-    columns: [
-      ['Biome', (r) => r.name],
-      ['Chest pays (Gems)', (r) => count(r.chestGems)],
-    ],
-  },
   paths: {
     rows: () => data.terrain.paths,
     columns: [
       ['Path', (r) => r.name],
-      ['Cost per tile', (r) => money(r.cost)],
+      ['Unlock price', (r) => money(data.market.town.goods.find((g) => g.id.startsWith('cover:') && g.name === r.name)?.price ?? 0)],
+      ['Price per tile', (r) => money(r.cost)],
       ['Looks', (r) => list(r.looks)],
     ],
   },
@@ -346,14 +349,13 @@ export const tables = {
       ['Kind', (r) => r.kind],
     ],
   },
-  'animal-produce-xp': {
+  'animal-produce': {
     rows: () => data.animals.produceXP,
     icon: (r) => r.icon,
     columns: [
       ['Item', (r) => r.item],
       ['From', (r) => r.from],
       ['Collect with', (r) => r.tool],
-      ['XP', (r) => count(r.xp)],
     ],
   },
   'pet-crop-rush': {
@@ -410,7 +412,7 @@ export const tables = {
     rows: () => data.fish.stars.averagePricePercentByRodLevel.map((percent, i) => ({ level: i + 1, percent })),
     columns: [
       ['Fishing Rod level', (r) => `${r.level}`],
-      ["Average fish sells for, against its rarity's price", (r) => `${r.percent}%`],
+      ["Average fish sells for, against its kind's 2-star price", (r) => `${r.percent}%`],
     ],
   },
   'firefly-colors': {
@@ -419,13 +421,6 @@ export const tables = {
       ['Glow of a colored firefly', (r) => r.glow],
       ['Chance', (r) => r.chance],
       ['Chance a night has at least one', (r) => r.nightlyChance],
-    ],
-  },
-  'butterfly-xp': {
-    rows: () => data.world.butterflies.xpMultipliers,
-    columns: [
-      ['Wings or glow', (r) => r.glow],
-      ['Multiplier', (r) => count(r.multiplier)],
     ],
   },
   'darkness-timeline': {

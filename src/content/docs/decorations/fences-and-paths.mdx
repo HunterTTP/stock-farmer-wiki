@@ -7,22 +7,21 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Fences are set down with the Decorate tool. Paths and grass are laid with the Terrain tool.
+Fences stand on grass and hold animals in. Paths and grass are laid as terrain.
 
 ## Fences
 
-Fences are bought at the Home Store in [town](../../town/), <Fact path="terrain.fenceCost" as="money" /> a piece, any number at a time. Each piece set down uses one up, in the chosen color. Fence pieces join to the fences next to them, whatever their color.
+The Fence is [unlocked once](../../town/#unlocking) at the Builder in [town](../../town/) for <Fact path="market.town.goods.fence.price" as="money" />, all colors together. Each piece set down then takes 1 Log from Storage and no money, in the chosen color. Fence pieces join to the fences next to them, whatever their color.
 
 | Color | Looks |
-| --- | --- | --- |
-| Wood | The fence as it always was |
+| --- | --- |
+| Wood | The plain wooden fence |
 | Light Wood | Paler, lighter wood |
 | Dark Wood | Darker brown wood |
 
-- Pick the color on the Fence's Color row, in the items bar or in the Decorate list's Fence details. It is remembered, and the Fence's picture shows it.
+- The color last picked is remembered.
 - Each fence keeps the color it was set down in.
 - All colors are one Fence in Storage.
-
 - A fence stands on bare grass only: not on water, farmland, a crop, a building, a rock, a tree or an animal, and not in front of an animal home.
 - No animal can pass a fence. Hungry chickens and farm animals eat ripe Wheat only from a tile right beside it, so a fenced field is safe from them.
 - Farmland and water cannot be laid on a fence's tile. Paths and grass can.
@@ -33,20 +32,21 @@ Fences are bought at the Home Store in [town](../../town/), <Fact path="terrain.
 
 | To do this | What happens |
 | --- | --- |
-| Sell a placed fence with the Decorate tool | It gives back <Fact path="market.town.storagePaysPercent" />% of its price, or nothing for a free Fence from an animal home |
-| Take it down with the Axe | One pass puts it in Storage as a Fence. Storage needs a free slot. |
-| Set a fence | Uses one you own, a stored one first, for no money |
+| Sell a placed fence | It pays <Fact path="market.town.goods.fence.storagePrice" as="money" />, or nothing for a free Fence from an animal home |
+| Take it down with the Axe | One pass puts it in Storage as a Fence. Storage needs [room](../../storage-and-selling/#slots) for it. |
+| Set a fence | Uses a stored one first, for free, then 1 Log |
+| Drag to set a row | Stops when the Logs run out, and says so |
 
 ## Paths
 
-Every path is available from the start. Paths that cost money are sold at the Home Store in [town](../../town/), any number at a time, and each tile laid uses one up. Free ones are always in Terrain.
+Dirt Path is free and always in Terrain. Every other path is unlocked once at the Builder in [town](../../town/#unlocking), from the start of the game, then costs money for each tile you lay. Wood Floor, Herringbone Floor and Brick Path are one unlock each, with all their looks.
 
 <DataTable name="paths" />
 
-- Dirt Path, Wood Floor, Herringbone Floor and Brick Path each come in several looks. Tap the arrow over the Terrain items bar to open the Terrain list, open the path's Details and choose its look there; this also picks the path up. It remembers the last look you picked.
+- Dirt Path, Wood Floor, Herringbone Floor and Brick Path each come in several looks. The last look picked is remembered.
 - Each tile keeps the look it was laid in.
 - Every path and floor tile can also be painted on building interior floors (except the entrance tile); Grass indoors restores the room's starting floor.
-
+- Clearing or replacing a paid tile gives no money back.
 - Paths are looks only: they change no speeds and animals walk on them like grass.
 - A path replaces farmland or water on its tile, and removes the farmland's fertilizer.
 - A path can be laid under a fence, a building or a decoration, and stays when the thing is removed.

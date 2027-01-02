@@ -8,56 +8,17 @@ import Fact from '../../components/Fact.astro';
 Your level decides what you can plant, build and craft, and how much farmland you can have. XP raises your level.
 
 - You start at level 1 with 0 XP.
-- Selling crops, fish and goods earns money. Harvesting crops, collecting animal produce, collecting finished workshop batches, catching butterflies and fireflies, and finishing quests earn XP.
-- The top level is <Fact path="world.maxLevel" />, where Coffee unlocks. No more XP is earned there, and quests, workshops, animals, fish and butterflies pay none.
+- Finishing [quests](../quests/) is the only thing that earns XP. Harvesting, animals, workshops, fishing and catching insects earn none: their goods sell for money and fill quests.
+- The top level is <Fact path="world.maxLevel" />, where Coffee unlocks. No more XP is earned there.
 - XP is never lost. Several levels can be gained at once.
-- Your level shows at the top left of the screen as "LVL" over its number, beside your money and Gems, with a thin XP bar along the bottom of that panel. Tap it to open Progress, which shows your XP toward the next level.
 
 ## What earns XP
 
 | Action | XP |
 | --- | --- |
-| Harvest a crop tile with the Scythe | The crop's XP at your level (always at least 1 XP; see [Crops](../farming/crops/)) |
-| Pick a fruit basket with the Bucket | The tree's XP at your level (see [Fruit Trees](../farming/fruit-trees/)) |
-| Collect what an animal made | Static XP by animal kind (see below) |
-| Collect a finished workshop batch | 8 XP per minute of craft time (1.25× for two-step recipes) |
-| Catch a butterfly or a wild firefly with the Net | Depends on color |
-| Complete a quest | Paid for the time the quest takes |
+| Complete a quest | The XP set for that quest, paid for the time it takes |
 | Turn in the first quest (4 Wheat) in the farm tutorial | 12 XP, which reaches level 2 |
-
-### Crops and fruit
-
-- Through level 9, a crop earns its unlock level plus one (Wheat 1, Carrot 3, Potato 4, up to Broccoli 10), and a fruit tree basket earns one and a half times its level's crop XP, rounded.
-- From level 10 to level 22, crop XP gradually tapers down by grow time (always staying at least 1 XP) so animals, quests and workshops become the fastest way to level up while crops stay essential for money, quest targets and workshop ingredients.
-- A second crop from a tool level earns no XP.
-- The [Tractor](../buildings/tractor/) earns the XP when its load is stored or sold.
-
-### Animal produce
-
-Each animal pays a fixed XP per item collected (3.2 XP per minute of its base interval), so upgrading homes and tending animals pays steady XP at every level. Hand-feeding earns no direct XP, and a hungry animal produces at half speed until fed.
-
-<DataTable name="animal-produce-xp" columns="Item,From,XP" />
-
-A second item from a tool level earns no XP. See [Animals](../animals/).
-
-### Workshop recipes
-
-Collecting a finished workshop batch pays 8 XP per minute of craft time, multiplied by 1.25 for two-step recipes made from another crafted good (such as Bread, Furniture, Fine Cloth and Aged Cheese). Starting a batch pays no XP until it is collected.
-
-### Fish
-
-Catching a fish earns no XP. Fish earn XP when you hand them in for quests (see [Quests](../quests/#xp)).
-
-### Butterflies and fireflies
-
-These earn a share of the XP needed to leave your level.
-
-| Catch | XP |
-| --- | --- |
-| Butterfly or wild firefly | XP to leave the level ÷ <Fact path="world.butterflies.xpLevelDivisor" /> × color multiplier (1, 2, 4, 7, 10, or <Fact path="world.butterflies.shiftingXPMultiplier" /> for Shifting) |
-
-- Each catch earns at least 1 XP. One you set free earns nothing when caught again.
-- See [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/#xp).
+| Anything else | None |
 
 ### Quests
 
@@ -66,15 +27,15 @@ These earn a share of the XP needed to leave your level.
 
 ## How level XP is worked out
 
-The XP needed to leave a level is <Fact path="world.harvestsPerLevel" /> harvests of a full field of the newest crop:
+The XP needed to leave a level is set by this formula:
 
-> XP to leave a level = <Fact path="world.harvestsPerLevel" /> × pacing field at that level × XP of the crop that unlocks at that level
+> XP to leave a level = <Fact path="world.harvestsPerLevel" /> × pacing field at that level × level factor
 
-- The pacing field is a fixed figure per level that sets how much XP a level takes. It starts at 4 and follows the farmland curve the game had before the farmland limit was lowered to 250 at level 20 and 500 at level 40, so level XP did not change. It is not the farmland limit.
-- Level 1: 4 tiles × 3 harvests × 1 XP (Wheat) = 12 XP.
-- Level 2: 8 tiles × 3 × 3 XP (Carrot) = 72 XP.
-- Level 3: 14 tiles × 3 × 4 XP (Potato) = 168 XP.
-- At a level where a fruit tree unlocks, the tree's plain XP is used, without the extra half. Level 4 (Apple Tree) is 22 tiles × 3 × 5 XP = 330 XP.
+- The pacing field is a fixed figure for each level that starts at 4. It is not the farmland limit.
+- The level factor is the level plus one, and 1 at level 1.
+- Level 1: 3 × 4 × 1 = 12 XP.
+- Level 2: 3 × 8 × 3 = 72 XP.
+- Level 3: 3 × 14 × 4 = 168 XP.
 
 ## Level table
 
@@ -93,5 +54,6 @@ Total XP is what you need to be at that level. Farmland is the most tiles you ca
 ## Leveling up
 
 - A level-up unlocks everything listed for the new level in the level table at once.
-- Farmland, crops, fruit trees, buildings, recipes, home upgrades and the levels where rarer fish bite more often all unlock by level. So do the Sprinkler, at level <Fact path="decorations.smallSprinkler.availableFromLevel" />, the Trunk, at level <Fact path="decorations.trunk.availableFromLevel" />, and troughs, at level <Fact path="buildings.chickenCoop.unlockLevel" />. Other decorations and tree seeds never do: decorations need only money, and Pinecone, Acorn and Maple Seed are open from Level 1 (see [Planted Trees](../decorations/planted-trees/)).
+- Farmland, crops, fruit trees, buildings, recipes, home upgrades and the levels where rarer fish bite more often all unlock by level. So do Sprinklers, at level <Fact path="decorations.smallSprinkler.availableFromLevel" />. Other decorations, the Trunk and troughs included, floors and tree seeds need no level (see [Planted Trees](../decorations/planted-trees/)).
+- A crop, fruit tree, building, Sprinkler or Tractor your level has opened is [unlocked in town](../town/#unlocking) before you can plant or place it. So is a [recipe](../town/#recipes) that does not come with its workshop.
 - A card for something sold in [town](../town/) names its shop, such as "At the Builder in town".

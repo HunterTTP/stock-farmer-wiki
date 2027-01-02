@@ -1,54 +1,65 @@
 ---
 title: Storage and Selling
-description: How much Storage holds, what adds room, and the rules for selling, storing, trashing and using what you gather.
+description: The slots of Storage and what fits in them, what adds more, and the rules for selling, storing, trashing and using what you gather.
 sidebar:
   order: 21
 ---
 import Fact from '../../components/Fact.astro';
 
-Storage holds what you gather: crops, fruit, eggs, logs, stones, ore, fish and more. Storage holds a fixed number of items, every kind counted together, one slot per item.
+Storage holds what you gather: crops, fruit, eggs, logs, stones, ore, fish and more. It is made of slots, and each slot holds a stack of one item.
 
-## Room
+## Slots
 
-| Source | Adds | Unlocks at level | Cost | Materials |
+A new farm has <Fact path="world.backpackSlots" /> slots. Each slot holds up to 100 of one item.
+
+- Another stack of the same item takes another slot.
+- More of an item fits while its stack has space, even when every slot is taken. A new item needs a free slot.
+- Something that gives several kinds at once, such as a tree's logs and seed or a [Forest](../world/forest/) chest, needs room for all of them.
+- Fish take one slot for each kind, whatever their stars and names.
+- Each size of a decoration and each color of butterfly or firefly is an item of its own.
+- Stacks stay where you put them. One can be moved to an empty slot, swapped with another item or used to top up a stack of the same item.
+- A farm with more stacks than slots keeps everything. It cannot start new stacks until it is back under the limit, and it can still sell, use and trash what it has.
+
+## More slots
+
+| Source | Adds | Unlocks at level | Price | Ingredients for each |
 | --- | --- | --- | --- | --- |
 | Storage itself | <Fact path="world.backpackSlots" /> slots | From the start | | |
-| Shed | <Fact path="buildings.shed.storageAdded" /> slots each | <Fact path="buildings.shed.unlockLevel" /> | <Fact path="buildings.shed.cost" as="money" /> | <Fact path="buildings.shed.logs" /> Logs, <Fact path="buildings.shed.stones" /> Stones |
-| Silo | <Fact path="buildings.silo.storageAdded" /> slots each | <Fact path="buildings.silo.unlockLevel" /> | <Fact path="buildings.silo.cost" as="money" /> | <Fact path="buildings.silo.logs" /> Logs, <Fact path="buildings.silo.stones" /> Stones |
+| Shed | <Fact path="buildings.shed.storageAdded" /> slots each | <Fact path="buildings.shed.unlockLevel" /> | <Fact path="buildings.shed.cost" as="money" /> | <Fact path="buildings.shed.materials" as="materials" /> |
+| Silo | <Fact path="buildings.silo.storageAdded" /> slots each | <Fact path="buildings.silo.unlockLevel" /> | <Fact path="buildings.silo.cost" as="money" /> | <Fact path="buildings.silo.materials" as="materials" /> |
 
 - Up to <Fact path="world.storageBuildingLimit" /> Sheds and <Fact path="world.storageBuildingLimit" /> Silos can stand on a farm.
-- A Trunk unlocks at level <Fact path="decorations.trunk.availableFromLevel" /> and adds <Fact path="world.trunkStorageSlots" /> slots each, for <Fact path="decorations.trunk.cost" as="money" /> and <Fact path="decorations.trunk.materials.Logs.count" /> Logs. At most <Fact path="decorations.trunk.limit" /> can stand on a farm.
+- A Trunk adds <Fact path="world.trunkStorageSlots" /> slots. It is [unlocked once](../town/#unlocking) at the Builder for <Fact path="decorations.trunk.cost" as="money" />, and each one placed takes <Fact path="decorations.trunk.materials" as="materials" />. At most <Fact path="decorations.trunk.limit" /> can stand on a farm.
+- Shed and Silo prices are paid once, to unlock them.
 - Barns and the Stable add no room.
-- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the rest of Storage still holds everything stored.
+- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the slots left still hold every stack.
 
 ## Money
 
 Money is in dollars and cents, shown in green.
 
-- Prices and money always show the cents, such as $48,143.00 or $0.40: a shop pays $0.10 for a cheap crop such as Wheat. Where room is short, big amounts drop the cents ($1,234) or shorten ($100K), but anything under $1.00 always shows its cents.
-- What you hold always matches what you can buy: if it shows as enough, it is enough. A price you cannot afford shows in red.
+- Prices and money always show the cents, such as $48,143.00 or $0.40: a shop pays $0.10 for a cheap crop such as Wheat.
 
-## Seeds, buildings and decorations
+## Stored decorations and fences
 
-What you buy in [town](../town/) and have not placed yet is listed in Storage with everything else, under Seeds, Buildings, Terrain (fences and paths) or Decorations. A decoration you picked up and one you bought share a row.
+Decorations and fences you found or took down are listed in Storage with everything else.
 
-- It takes no slots, so a full Storage never stops you buying.
-- Setting a thing down uses the copies you found or picked up first, then the bought ones. No money moves on the farm.
-- **Sell** pays <Fact path="market.town.storagePaysPercent" />% of the shop price. The shop that takes a thing pays <Fact path="market.town.shopPaysPercent" />%.
-- Selling what you bought, or any decoration or fence, is not counted as money earned.
-- Bought tree seeds share one row with the ones you found and pay the same.
-- A piece that came free with a building has its own row. It pays nothing and can be trashed.
-- Sprinklers, Stock Trading PCs and troughs have one row for each level, with the level in the name. A free trough above Level 1 still pays for its level.
+- They are set down first, for free. After that each new one takes its ingredients (see [Decorations](../decorations/#setting-down)).
+- One sells for about 10% of its unlock price, never more than its ingredients are worth, in Storage or at the shop that takes it. No ingredients come back.
+- Selling a decoration or fence is not counted as money earned.
+- Crop and fruit tree seeds are never kept in Storage (see [Seeds](../town/#seeds)).
+- A piece that came free with a building is an item of its own. It sells for $0.10 in Storage, and no shop takes it.
+- Each level of a Sprinkler, Stock Trading PC or trough is an item of its own. From Level 2 up, its name says the level. A free trough above Level 1 pays for its level instead.
+- No shop takes a Sprinkler or Trunk.
 
 ## Store or Sell
 
-The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starting on Sell on a new farm: switching it on any of them sets it for all five. The Fishing Rod asks on each catch, the Net always stores, and the Watering Can gathers nothing, so both squares appear greyed out while holding them without changing your chosen mode.
+The Scythe, Axe, Pickaxe, Shears and Bucket share one Store or Sell mode, starting on Sell on a new farm: switching it on any of them sets it for all five. The Fishing Rod asks on each catch, the Net always stores, and the Watering Can gathers nothing.
 
-On Store, the Store square and the selected item's frame in the bar glow purple. On Sell they stay green.
 
 | Choice | What happens |
 | --- | --- |
-| Store | The harvest goes into Storage, one slot per item. If Storage is full, the harvest is refused with "Storage is full" and the crop stays where it is. |
+| Store | The harvest goes into Storage. Without [room](#slots) for it, the harvest is refused with "Storage is full" and the crop stays where it is. |
 | Sell | Each thing sells the moment it is gathered, at the price Storage pays for it (logs and stones from the Axe and Pickaxe, a fence or decoration taken down by the Axe at its Storage price). It needs no room in Storage. |
 
 - The tutorial's first Wheat is sold as it is cut. The tutorial then asks you to switch to Store for the quest's Wheat, and asks again on a gathering step if Sell is picked.
@@ -56,72 +67,54 @@ On Store, the Store square and the selected item's frame in the bar glow purple.
 - Quests only count what you store or deliver, so use Store for what a quest needs.
 - A Scythe on Sell sells the Tractor's whole load. On Store, the Tractor stores as many as fit and keeps the rest aboard (see [Tractor](../buildings/tractor/#unloading)).
 - Things sold on the spot still show in the next day's harvest summary.
-- Each catch with the Fishing Rod can be sold or kept: the catch card's Sell and Store buttons decide for that fish.
-- While a tool stores things, each stored item's count flies up to top centre. The backpack card appears when the first count arrives: the backpack with how full Storage is (such as 42/120) and a fill bar on top, and the items gathered stacked below it. Each line shows the item's name alongside the amount just collected and the total now in Storage, such as "Wheat +3 (x15)", and that total rises as each count lands. Each later count lands in the card and hops it gently. Once you pause, the card flies into the tool button with its counts. It shakes when Storage is full, and with Reduce Motion on it fades in place.
-- In Sell mode, each dropped piece flies to the harvest pop-up and adds its price to the pop-up's money as it lands. The pop-up's money shows only once pieces arrive, then moves to your balance once you pause. The [Cave](../world/cave/#drops) and the [Forest](../world/forest/#chopping) follow Store or Sell too.
+- Each catch with the Fishing Rod can be sold or kept: the choice is made for that fish.
+- The [Cave](../world/cave/#drops) and the [Forest](../world/forest/#chopping) follow Store or Sell too.
 
 ## Selling
 
-Things are sold from Storage with Sell on the item's row, or on the Sell tab of the shop in [town](../town/#buying-and-selling) that takes them. Sell asks how many: pick with - and +, or tap 10, 100 or Max. The prompt shows the total before you sell.
+Anything in Storage can be sold there, in any amount, or at the shop in [town](../town/#buying-and-selling) that takes it. Anything can also be trashed: it is gone for good and pays nothing. Trashed butterflies, fireflies and fish are released.
 
-Tapping Storage on the tool ring opens the full Storage list by default. Using Select on an item closes the list and opens the Storage bar holding it; closing the list any other way returns to what was showing before. The arrow over the Storage bar and the backpack tile above it also open the list.
-
-- Under the Storage title, the list shows how full Storage is, with the Trunk, Shed and Silo beside it. Each shows how many stand on the farm and opens its page; a locked one is greyed.
-- Items appear in one flat list. A row of category pills under the top filters it, each with its count: All, Crops, Animals, Fishing, Crafting, Materials, Environment and Decorations (Materials holds Logs, Stone and ore; live chickens sit under Animals).
-- The Filter button at the end of the pills opens a search box and the sort options. Typing in the search box shows only rows whose name contains the text, and the pill counts show only those rows; while a search is set, a pill under the categories shows it with an x to clear it. The search clears when the list closes.
-- The sort options order rows by Catalog, Count, Value or Name, Ascending or Descending. Lists open sorted by Count, highest first, until you pick another sort.
-- Rows keep their places while the list is open, so selling some of an item leaves its row where it is. The list sorts again when you reopen it or change the sort or category.
-- Each item row shows its picture with a count badge, name, price each (or "Can't be sold") and its buttons:
-
-| Button | Shown for | What it does |
-| --- | --- | --- |
-| Sell | Everything that can be sold | Asks how many, then sells them |
-| Release or Trash | Things that can't be sold: Release for butterflies and fireflies, Trash for the rest | Asks how many. They are gone for good and pay nothing |
-| Details | Every item | Expands its summary (what it is for) and stats (stored count, sale price, total value, quest need, and rarity/rating for fish) |
-| Select | Every item, fish too | Holds it on the Storage bar straight away. On a fish row it holds that fish (the newest of a row of several). Tapping the farm with an item that has no use yet (see [Using stored items](#using-stored-items)) says so and changes nothing |
-
-- Details for a stored item also shows how many of it your Quests need.
-- Storage pays <Fact path="market.town.storagePaysPercent" />% of a thing's price and the shop that takes it pays <Fact path="market.town.shopPaysPercent" />%, so a trip to [town](../town/#selling) is worth more.
+- Storage pays <Fact path="market.town.storagePaysPercent" />% of a thing's price and the shop that takes it pays <Fact path="market.town.shopPaysPercent" />%, so a trip to [town](../town/#selling) is worth more. Decorations and fences pay the same in both. Sprinklers, Trunks, butterflies and fireflies sell only from Storage.
 - The total is always the price shown for one, times the amount.
 - Prices never change with time, season or how much you sell.
-- A shop pays $0.10 for a Log or a Stone and Storage pays $0.06, so Storage offers Sell and not Trash for them.
-- Butterflies and fireflies cannot be sold. They can be set free or released (see [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/)).
+- A shop pays $0.10 for a Log or a Stone and Storage pays $0.06.
+- A butterfly or firefly of any kind sells for $1.00 in Storage. No shop buys them, and the Net never sells a catch. They can also be set free or released (see [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/)).
 - Every sale counts toward the next day's summary of sales (see [Day and Night](../world/day-and-night/#day-summary)) and toward Money Earned in [Progress](../progress/).
 
 ## Fish
 
 Fish are kept one by one, each with its own stars, number and name (see [Fishing](../gathering/fishing/#your-fish)).
 
-- Unnamed fish of a kind share one row per star count, from 5 stars down to 1, with a badge such as ×3 on the picture. A named fish has its own row, listed first.
-- Each fish sells for the price its stars set. A row's Sell takes only the fish of that row.
-- Selling some of a row sells the earliest caught first.
-- Fish can be renamed from Details inside Storage. Naming a row of several names its newest fish, which then gets its own row.
-- A fish's rarity shows in its name's colour and inside Details in Storage. Quest rows show no rarity tag.
+- Every fish of a kind shares that kind's slot.
+- Each fish sells for the price its kind and stars set (see [Fish](../gathering/fish/#all-fish)).
+- Fish are sold by stars, and a fish you named on its own. Of several with the same stars, the earliest caught sells first.
+- A fish in Storage can be named or renamed.
 - Picking a kind of fish to let go or to feed takes its fish with the most stars to let go, and the one with the fewest stars to feed, unless you pick one fish.
 
 ## Using stored items
 
-Some stored items can be used on the farm. Each use takes one from Storage and costs no money. Coal fills a whole Coal slot at once.
+Some stored items can be used on the farm. Each use takes one from Storage and costs no money. Coal adds up to <Fact path="mining.coalPerTouch" /> to a Coal slot at once.
 
 | Item | Use |
 | --- | --- |
-| Decorations and fences | Set down on the farm. Picking one from the Decorate or Build bar also uses stored ones first (see [Decorations](../decorations/#setting-down)) |
+| Decorations and fences | Set down on the farm. Stored ones are always used first (see [Decorations](../decorations/#setting-down)) |
 | Tree seeds (Pinecone, Acorn, Maple Seed) | Plant a sapling on the farm (see [Planted Trees](../decorations/planted-trees/)) |
 | Fertilizer | Fertilize one farmland tile each |
 | Food | Feed an animal (see [Feeding](../animals/feeding/)) |
 | Fish | Let go in free water |
 | Butterflies and fireflies | Set free in the Greenhouse. Fireflies only at night. |
-| Coal | Drag or tap onto workshops and the Tractor to fill their Coal slots (see [Workshops](../buildings/workshops/#coal-fuel)) |
+| Coal | Drag or tap onto workshops and the Tractor to add it to their Coal slots (see [Workshops](../buildings/workshops/#coal-fuel)) |
 
 ## Taking decorations down
 
-The Axe takes a decoration or a fence down in one pass and puts it into Storage, one entry for each decoration and size, keeping its look. The Buckets, Cheese Shelf, Decorative Chest, Hanging Manger, Hay Manger, Jute Sacks, Market Accessories, Milk Baskets, Milk Cans, Park Bench, Wood Pile, Wooden Boxes and Wooden Sign each have one entry for all their looks, so a stored one loses the look it had. The Axe passes sprinklers by. Tapping a placed decoration and choosing Store also puts it into Storage, for no money. A Trunk cannot be stored, either way, while Storage needs its slots; it can still be sold. A room's starting item stays free there: it sells for nothing, and the next one of it set down is that free copy. A starting fence post from an animal home is stored as a free Fence and stays free if set down on the farm. A free piece on the farm goes into Storage even with the Axe set to Sell, so it always needs a free slot. A stored decoration sells for <Fact path="market.town.storagePaysPercent" />% of its price. A rock is broken with the Pickaxe instead.
+The Axe takes a decoration or a fence down in one pass and puts it into Storage, keeping its look. The Buckets, Cheese Shelf, Decorative Chest, Jute Sacks, Log Stack, Market Accessories, Milk Baskets, Milk Cans, Park Bench and Wooden Boxes are each one item for all their looks, so a stored one loses the look it had. The Axe passes sprinklers by. A placed decoration can also be stored from its own menu, for no money. A Trunk cannot be stored or sold while Storage needs its slots. A room's starting item stays free: placed, it sells for nothing, in Storage it sells for $0.10, and the next one of it set down is that free copy. A starting fence post from an animal home is stored as a free Fence and stays free if set down on the farm. A free piece on the farm goes into Storage even with the Axe set to Sell, so it always needs room. A rock is broken with the Pickaxe instead.
 
 ## When Storage is full
 
-- Gathering into Storage stops. A tool set to Sell still works.
+- Storage is full for an item when none of its stacks has space and no slot is free.
+- Gathering that item into Storage stops. A tool set to Sell still works.
 - A rock or tree is not broken or felled unless everything it gives fits, unless its tool is set to Sell.
-- A workshop keeps its finished goods until there is room.
+- A workshop gives as many finished goods as fit and keeps the rest.
 - The Tractor's Store moves as many as fit and leaves the rest aboard. A new trip waits until the load is all off, so sell the load from the Tractor's menu, sell from Storage to make room, or take it with a Scythe set to Sell.
 - A second item from a tool level is only taken if it fits.
-- Selling or trashing frees room.
+- Selling, trashing or using the last of a stack frees its slot.

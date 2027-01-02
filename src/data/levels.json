@@ -1,7 +1,11 @@
 [
   {
     "buildings" : [
-      "Quest Board"
+      "House",
+      "Quest Board",
+      "Trunk",
+      "Feed Trough",
+      "Water Trough"
     ],
     "crops" : [
       "Wheat"
@@ -79,7 +83,7 @@
   },
   {
     "buildings" : [
-      "Trunk"
+
     ],
     "crops" : [
 
@@ -106,9 +110,7 @@
   {
     "buildings" : [
       "Chicken Coop",
-      "Beehive",
-      "Feed Trough",
-      "Water Trough"
+      "Beehive"
     ],
     "crops" : [
       "Beetroot"
@@ -316,8 +318,7 @@
   },
   {
     "buildings" : [
-      "Sheep Barn",
-      "House"
+      "Sheep Barn"
     ],
     "crops" : [
       "Tomato"

@@ -12,6 +12,7 @@
     "seedPrice" : 0,
     "sellValue" : 0.1,
     "unlockLevel" : 1,
+    "unlockPrice" : 0,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -28,6 +29,7 @@
     "seedPrice" : 0.14,
     "sellValue" : 0.3,
     "unlockLevel" : 2,
+    "unlockPrice" : 0.7,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -44,6 +46,7 @@
     "seedPrice" : 0.33,
     "sellValue" : 0.66,
     "unlockLevel" : 3,
+    "unlockPrice" : 1.65,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -60,6 +63,7 @@
     "seedPrice" : 0.61,
     "sellValue" : 1.22,
     "unlockLevel" : 5,
+    "unlockPrice" : 3.05,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -76,6 +80,7 @@
     "seedPrice" : 0.85,
     "sellValue" : 1.7,
     "unlockLevel" : 6,
+    "unlockPrice" : 4.25,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -92,6 +97,7 @@
     "seedPrice" : 1.18,
     "sellValue" : 2.36,
     "unlockLevel" : 7,
+    "unlockPrice" : 5.9,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -108,6 +114,7 @@
     "seedPrice" : 1.64,
     "sellValue" : 3.28,
     "unlockLevel" : 9,
+    "unlockPrice" : 8.2,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -124,6 +131,7 @@
     "seedPrice" : 2.29,
     "sellValue" : 4.58,
     "unlockLevel" : 10,
+    "unlockPrice" : 11.45,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -140,6 +148,7 @@
     "seedPrice" : 3.18,
     "sellValue" : 6.36,
     "unlockLevel" : 11,
+    "unlockPrice" : 15.9,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -156,6 +165,7 @@
     "seedPrice" : 4.43,
     "sellValue" : 8.86,
     "unlockLevel" : 13,
+    "unlockPrice" : 22.15,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -172,6 +182,7 @@
     "seedPrice" : 6.16,
     "sellValue" : 12.32,
     "unlockLevel" : 14,
+    "unlockPrice" : 30.8,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -188,6 +199,7 @@
     "seedPrice" : 8.58,
     "sellValue" : 17.16,
     "unlockLevel" : 16,
+    "unlockPrice" : 42.9,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -204,6 +216,7 @@
     "seedPrice" : 11.65,
     "sellValue" : 23.3,
     "unlockLevel" : 18,
+    "unlockPrice" : 58.25,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -220,6 +233,7 @@
     "seedPrice" : 15.82,
     "sellValue" : 31.64,
     "unlockLevel" : 19,
+    "unlockPrice" : 79.1,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -236,6 +250,7 @@
     "seedPrice" : 21.49,
     "sellValue" : 42.98,
     "unlockLevel" : 21,
+    "unlockPrice" : 107.45,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -252,6 +267,7 @@
     "seedPrice" : 29.2,
     "sellValue" : 58.4,
     "unlockLevel" : 23,
+    "unlockPrice" : 146,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -268,6 +284,7 @@
     "seedPrice" : 39.66,
     "sellValue" : 79.32,
     "unlockLevel" : 24,
+    "unlockPrice" : 198.3,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -284,6 +301,7 @@
     "seedPrice" : 53.88,
     "sellValue" : 107.76,
     "unlockLevel" : 26,
+    "unlockPrice" : 269.4,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -300,6 +318,7 @@
     "seedPrice" : 73.19,
     "sellValue" : 146.38,
     "unlockLevel" : 27,
+    "unlockPrice" : 365.95,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -316,6 +335,7 @@
     "seedPrice" : 75.02,
     "sellValue" : 150.04,
     "unlockLevel" : 28,
+    "unlockPrice" : 375.1,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -332,6 +352,7 @@
     "seedPrice" : 76.9,
     "sellValue" : 153.8,
     "unlockLevel" : 29,
+    "unlockPrice" : 384.5,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -348,6 +369,7 @@
     "seedPrice" : 78.82,
     "sellValue" : 157.64,
     "unlockLevel" : 31,
+    "unlockPrice" : 394.1,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -364,6 +386,7 @@
     "seedPrice" : 80.79,
     "sellValue" : 161.58,
     "unlockLevel" : 32,
+    "unlockPrice" : 403.95,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -380,6 +403,7 @@
     "seedPrice" : 82.81,
     "sellValue" : 165.62,
     "unlockLevel" : 33,
+    "unlockPrice" : 414.05,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -396,6 +420,7 @@
     "seedPrice" : 84.88,
     "sellValue" : 169.76,
     "unlockLevel" : 34,
+    "unlockPrice" : 424.4,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -412,6 +437,7 @@
     "seedPrice" : 87,
     "sellValue" : 174,
     "unlockLevel" : 36,
+    "unlockPrice" : 435,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -428,6 +454,7 @@
     "seedPrice" : 89.17,
     "sellValue" : 178.34,
     "unlockLevel" : 37,
+    "unlockPrice" : 445.85,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -444,6 +471,7 @@
     "seedPrice" : 91.4,
     "sellValue" : 182.8,
     "unlockLevel" : 38,
+    "unlockPrice" : 457,
     "xp" : 0,
     "xpAtMaxFade" : 0
   },
@@ -460,6 +488,7 @@
     "seedPrice" : 93.69,
     "sellValue" : 187.38,
     "unlockLevel" : 40,
+    "unlockPrice" : 468.45,
     "xp" : 0,
     "xpAtMaxFade" : 0
   }

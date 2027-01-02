@@ -1,16 +1,14 @@
 [
   {
-    "animals" : "Cat or dog",
     "cost" : 0,
-    "height" : 1,
-    "holds" : 1,
+    "height" : 4,
     "icon" : {
-      "height" : 43,
-      "src" : "sprites/buildings/petHouse.png",
-      "width" : 32
+      "height" : 135,
+      "src" : "sprites/buildings/house1.png",
+      "width" : 158
     },
-    "id" : "petHouse",
-    "limit" : 18,
+    "id" : "house1",
+    "limit" : 1,
     "logs" : 6,
     "materials" : [
       {
@@ -26,12 +24,53 @@
         "name" : "Raw Copper"
       }
     ],
+    "name" : "House",
+    "purpose" : "Tap a bed inside to sleep until tomorrow",
+    "recipes" : [
+
+    ],
+    "stones" : 2,
+    "styles" : [
+
+    ],
+    "takesCoal" : false,
+    "unlockLevel" : 1,
+    "width" : 4
+  },
+  {
+    "animals" : "Cat or dog",
+    "cost" : 50,
+    "height" : 1,
+    "holds" : 1,
+    "icon" : {
+      "height" : 43,
+      "src" : "sprites/buildings/petHouse.png",
+      "width" : 32
+    },
+    "id" : "petHouse",
+    "limit" : 18,
+    "logs" : 4,
+    "materials" : [
+      {
+        "count" : 4,
+        "name" : "Logs"
+      },
+      {
+        "count" : 1,
+        "name" : "Stones"
+      },
+      {
+        "count" : 1,
+        "name" : "Raw Copper"
+      }
+    ],
     "name" : "Pet House",
     "purpose" : "A home for your furry friend",
     "recipes" : [
 
     ],
-    "stones" : 2,
+    "soldAt" : "Builder",
+    "stones" : 1,
     "styles" : [
 
     ],
@@ -99,13 +138,13 @@
       }
     ],
     "name" : "Shed",
-    "purpose" : "Adds 50 slots to storage",
+    "purpose" : "Adds 5 slots to storage",
     "recipes" : [
 
     ],
     "soldAt" : "Builder",
     "stones" : 5,
-    "storageAdded" : 50,
+    "storageAdded" : 5,
     "styles" : [
 
     ],
@@ -123,11 +162,17 @@
     },
     "id" : "stoneOven",
     "levelCosts" : [
+      150,
+      300,
+      675,
       1275,
-      1800
+      2100
     ],
     "levelHolds" : [
+      1,
+      2,
       3,
+      4,
       5,
       6
     ],
@@ -149,7 +194,7 @@
     "name" : "Stone Oven",
     "purpose" : "Smelts ore, bakes bread and cooks preserves",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 3,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Copper Bar",
       "Iron Bar",
@@ -169,7 +214,7 @@
       "Prickly Pear Preserves",
       "Roasted Coffee"
     ],
-    "soldAt" : "Bakery",
+    "soldAt" : "Builder",
     "stones" : 9,
     "styles" : [
 
@@ -203,7 +248,7 @@
       },
       {
         "count" : 12,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       }
     ],
     "name" : "Rabbit Hutch",
@@ -230,12 +275,18 @@
     },
     "id" : "grainMachine",
     "levelCosts" : [
-      1625,
-      5625
+      250,
+      500,
+      1125,
+      2125,
+      3500
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 47,
@@ -250,20 +301,20 @@
       },
       {
         "count" : 12,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       }
     ],
     "name" : "Grain Machine",
     "purpose" : "Mills flour, presses juice, makes compost",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Flour",
       "Fertilizer",
       "Watermelon Juice",
       "Grape Juice"
     ],
-    "soldAt" : "Bakery",
+    "soldAt" : "Builder",
     "stones" : 6,
     "styles" : [
 
@@ -297,7 +348,7 @@
       },
       {
         "count" : 18,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       }
     ],
     "name" : "Sheep Barn",
@@ -307,45 +358,6 @@
     ],
     "soldAt" : "Builder",
     "stones" : 7,
-    "styles" : [
-
-    ],
-    "takesCoal" : false,
-    "unlockLevel" : 13,
-    "width" : 4
-  },
-  {
-    "cost" : 4250,
-    "height" : 4,
-    "icon" : {
-      "height" : 135,
-      "src" : "sprites/buildings/house1.png",
-      "width" : 158
-    },
-    "id" : "house1",
-    "limit" : 1,
-    "logs" : 54,
-    "materials" : [
-      {
-        "count" : 54,
-        "name" : "Logs"
-      },
-      {
-        "count" : 8,
-        "name" : "Stones"
-      },
-      {
-        "count" : 18,
-        "name" : "Copper Bar"
-      }
-    ],
-    "name" : "House",
-    "purpose" : "Tap a bed inside to sleep until tomorrow",
-    "recipes" : [
-
-    ],
-    "soldAt" : "Builder",
-    "stones" : 8,
     "styles" : [
 
     ],
@@ -375,17 +387,17 @@
       },
       {
         "count" : 4,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       }
     ],
     "name" : "Silo",
-    "purpose" : "Adds 150 slots to storage",
+    "purpose" : "Adds 15 slots to storage",
     "recipes" : [
 
     ],
     "soldAt" : "Builder",
     "stones" : 7,
-    "storageAdded" : 150,
+    "storageAdded" : 15,
     "styles" : [
       "Tower",
       "Tower and Shed"
@@ -414,16 +426,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 8,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Goat Barn",
@@ -432,7 +440,7 @@
 
     ],
     "soldAt" : "Builder",
-    "stones" : 8,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -457,16 +465,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 8,
-        "name" : "Stones"
-      },
-      {
         "count" : 16,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 7,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Tractor",
@@ -474,8 +478,8 @@
     "recipes" : [
 
     ],
-    "soldAt" : "Tinker",
-    "stones" : 8,
+    "soldAt" : "Builder",
+    "stones" : 0,
     "styles" : [
       "Right",
       "Left",
@@ -506,16 +510,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 9,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Pig Barn",
@@ -524,7 +524,7 @@
 
     ],
     "soldAt" : "Builder",
-    "stones" : 9,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -552,16 +552,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 9,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Stable",
@@ -570,7 +566,7 @@
 
     ],
     "soldAt" : "Builder",
-    "stones" : 9,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -588,12 +584,18 @@
     },
     "id" : "woodworkBench",
     "levelCosts" : [
-      4875,
-      16875
+      750,
+      1500,
+      3375,
+      6375,
+      10500
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 68,
@@ -603,28 +605,24 @@
         "name" : "Logs"
       },
       {
-        "count" : 10,
-        "name" : "Stones"
-      },
-      {
         "count" : 20,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 9,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Woodwork Bench",
     "purpose" : "Saws logs into planks and furniture",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Planks",
       "Furniture"
     ],
     "soldAt" : "Builder",
-    "stones" : 10,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -642,12 +640,18 @@
     },
     "id" : "tailorTable",
     "levelCosts" : [
-      5200,
-      18000
+      800,
+      1600,
+      3600,
+      6800,
+      11200
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 74,
@@ -657,22 +661,18 @@
         "name" : "Logs"
       },
       {
-        "count" : 11,
-        "name" : "Stones"
-      },
-      {
         "count" : 20,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 9,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Tailor Table",
     "purpose" : "Spins wool, rabbit fur and cotton into cloth",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Wool Cloth",
       "Fur Cloth",
@@ -680,7 +680,7 @@
       "Fine Cloth"
     ],
     "soldAt" : "Builder",
-    "stones" : 11,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -698,12 +698,18 @@
     },
     "id" : "diyTable",
     "levelCosts" : [
-      5525,
-      19125
+      850,
+      1700,
+      3825,
+      7225,
+      11900
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 76,
@@ -713,30 +719,25 @@
         "name" : "Logs"
       },
       {
-        "count" : 12,
-        "name" : "Stones"
-      },
-      {
         "count" : 20,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 9,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "DIY Crafting Table",
     "purpose" : "Makes bricks, pots and pickles",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Bricks",
       "Bricks",
-      "Empty Pot",
       "Radish Pickles"
     ],
     "soldAt" : "Builder",
-    "stones" : 12,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -764,16 +765,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 12,
-        "name" : "Stones"
-      },
-      {
         "count" : 60,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 30,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Luxury Barn",
@@ -782,7 +779,7 @@
 
     ],
     "soldAt" : "Builder",
-    "stones" : 12,
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -800,12 +797,18 @@
     },
     "id" : "dairy",
     "levelCosts" : [
-      6175,
-      21375
+      950,
+      1900,
+      4275,
+      8075,
+      13300
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 80,
@@ -815,28 +818,24 @@
         "name" : "Logs"
       },
       {
-        "count" : 13,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Dairy",
     "purpose" : "Turns milk and goat milk into cheese",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Cheese",
       "Goat Cheese"
     ],
-    "soldAt" : "Bakery",
-    "stones" : 13,
+    "soldAt" : "Builder",
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -854,12 +853,18 @@
     },
     "id" : "cheeseCellar",
     "levelCosts" : [
-      6500,
-      22500
+      1000,
+      2000,
+      4500,
+      8500,
+      14000
     ],
     "levelHolds" : [
+      1,
       2,
+      3,
       4,
+      5,
       6
     ],
     "logs" : 82,
@@ -869,27 +874,23 @@
         "name" : "Logs"
       },
       {
-        "count" : 14,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Cheese Cellar",
     "purpose" : "Ages cheese into pricier aged cheese",
     "queueMaxSlots" : 6,
-    "queueStartingSlots" : 2,
+    "queueStartingSlots" : 1,
     "recipes" : [
       "Aged Cheese"
     ],
-    "soldAt" : "Bakery",
-    "stones" : 14,
+    "soldAt" : "Builder",
+    "stones" : 0,
     "styles" : [
 
     ],
@@ -914,16 +915,12 @@
         "name" : "Logs"
       },
       {
-        "count" : 4,
-        "name" : "Stones"
-      },
-      {
         "count" : 24,
-        "name" : "Copper Bar"
+        "name" : "Raw Copper"
       },
       {
         "count" : 12,
-        "name" : "Iron Bar"
+        "name" : "Raw Iron"
       }
     ],
     "name" : "Greenhouse",
@@ -932,7 +929,7 @@
 
     ],
     "soldAt" : "Builder",
-    "stones" : 4,
+    "stones" : 0,
     "styles" : [
 
     ],

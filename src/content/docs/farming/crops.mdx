@@ -1,6 +1,6 @@
 ---
 title: Crops
-description: All crops with their unlock level, seed cost, sale price, grow time and XP, how their prices are set, and the rules for planting and harvesting.
+description: All crops with their unlock level, seed cost, sale price and grow time, how their prices are set, and the rules for planting and harvesting.
 sidebar:
   order: 1
 ---
@@ -15,14 +15,10 @@ Crops grow on [farmland](../farmland-and-water/) from seeds and are cut once wit
 
 <DataTable name="crops" />
 
-- Seeds are bought at the Seed Shop in [town](../../town/), any number at a time. Each tile planted uses one seed. Wheat seeds are free and never run out.
+- Each crop is unlocked once at the Seed Shop in [town](../../town/#seeds), for 5 times its seed cost.
+- The seed cost is paid for each tile planted. Wheat is free and always unlocked.
 - "Sells for" is paid per tile harvested, when it is sold.
-- XP is earned for each tile harvested (see [Levels](../../levels/)).
-- Crops grow at full watered speed on watered farmland and at <Fact path="terrain.drySpeedPercentOfWatered" />% of watered speed on dry farmland. Grow time is the base time, which [water, fertilizer, Scarecrows and the Greenhouse](../growth/) speed up.
-
-:::note[Android]
-Buying in town is on iPhone and iPad only for now. On Android the seed cost is paid for each tile planted (see [Platforms](../../platforms/)).
-:::
+- Crops grow only on watered farmland, and wait on dry farmland. "Grows in" is the base time, which [water, fertilizer, Scarecrows and the Greenhouse](../growth/) speed up.
 
 ## How prices and times are set
 
@@ -36,18 +32,18 @@ Every crop's numbers follow from its place in the unlock order.
 | Grow time (Potato to Blackberry) | Potato takes <Fact path="world.cropEconomy.potatoGrowSeconds" as="duration" />. Each crop after it takes about <Fact path="world.cropEconomy.growTimeStep" /> times as long as the one before, up to <Fact path="world.cropEconomy.slowestGrowSeconds" as="duration" /> for Blackberry |
 | Grow time (Blackberry on) | <Fact path="world.cropEconomy.slowestGrowSeconds" as="duration" /> for every crop |
 | Money per minute of growing | <Fact path="world.cropEconomy.earningsStepPercent" />% more than the crop before, up to <Fact path="world.cropEconomy.lastFullGrowthCrop" />. <Fact path="world.cropEconomy.lateEarningsStepPercent" />% more for each crop after <Fact path="world.cropEconomy.lastFullGrowthCrop" /> |
-| XP | Unlock level plus one (Wheat 1, Carrot 3, Potato 4), whatever the grow time |
 
 Prices are rounded to whole cents, so the earliest crops sit a little off the <Fact path="world.cropEconomy.earningsStepPercent" />% step.
 
 ## Planting
 
 - A crop is planted on farmland with nothing on it: no crop, fertilizer is fine, no decoration or building.
+- Dry farmland can be planted too, but the crop waits there until its tile is watered (see [Watering and growth](../farmland-and-water/#watering-and-growth)).
 - An egg on the tile stops a tap. Dragging the seeds over it plants beneath the egg, which stays where it lies for the Bucket.
-- Only unlocked crops can be planted, and each tile uses one seed. The Seeds bar shows Wheat and the seeds you own, with how many.
-- Every crop unlocks at its own level on every farm. Leek or Asparagus already planted or in Storage still grows, harvests and sells.
+- Only crops unlocked at the [Seed Shop](../../town/#seeds) can be planted, and each tile costs the seed cost.
+- Every crop opens at its own level on every farm. Leek or Asparagus already planted or in Storage still grows, harvests and sells.
 - A banner at the top of the screen counts the seeds of one crop as they go in, that reads "Planted", the crop's icon, then the count, such as ×24. It keeps counting through one drag, stays a moment after you lift your finger, then fades; a new drag or a different crop starts the count again.
-- Each tile is one crop, harvested as a whole for one item and one set of XP.
+- Each tile is one crop, harvested as a whole for one item.
 - Each tile shows four small plants that change from sprout to growing to full size at their own moments. The last one finishes exactly when the crop is ripe.
 
 Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
@@ -68,11 +64,11 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 ## Harvesting
 
 - Only the Scythe harvests a ripe crop. The tile is empty again afterwards, and its fertilizer is used up.
-- With the Scythe on Sell the crop sells at once and needs no storage room. On Store it goes to [Storage](../../storage-and-selling/), which needs one free slot.
-- A Scythe upgrade gives a chance of a second crop from the tile (see [Tools](../../tools/)). The second crop earns no XP and is only taken if it fits in Storage.
+- With the Scythe on Sell the crop sells at once and needs no storage room. On Store it goes to [Storage](../../storage-and-selling/), which needs [room for it](../../storage-and-selling/#slots).
+- A Scythe upgrade gives a chance of a second crop from the tile (see [Tools](../../tools/)). The second crop is only taken if it fits in Storage.
 - Each cut crop plays a coin and flies straight from its tile to the harvest pop-up, with no drop to the ground. Fruit and animal produce do the same. Logs, stone and ore also fly straight from where they appear, without landing first, but keep their own sounds (see [Trees, Logs and Stones](../../gathering/trees-logs-and-stones/#logs-and-stones)).
 - The [Tractor](../../buildings/tractor/) can harvest ripe crops for you.
-- Destroying a crop removes it for no money or XP. The seed cost is not refunded, and fertilizer on the tile stays for the next crop.
+- Destroying a crop removes it for no money. The seed cost is not refunded, and fertilizer on the tile stays for the next crop.
 
 ## Animals and pets
 
@@ -81,11 +77,11 @@ Most planting materials are Seeds (Wheat Seeds, Carrot Seeds). The others are:
 
 ## Nighttime UFO visits
 
-On some dry nights a UFO takes ripe crops from your field and leaves a space chest in their place.
+On some nights a UFO takes ripe crops from your field and leaves a space chest in their place.
 
 | Rule | Value |
 | --- | --- |
-| When | Dry nights (no rain), 9 PM to 3 AM on the farm's clock |
+| When | 9 PM to 3 AM on the farm's clock |
 | Chance | 15% a night, rolled at most once a night, with at least 20 minutes of play between rolls |
 | How often | At least 2 seasons between visits (the game has no months; a season is its calendar step) |
 | Needs | Level 5, the core tutorial finished, and at least 3 ripe crops on the farm |
@@ -93,7 +89,7 @@ On some dry nights a UFO takes ripe crops from your field and leaves a space che
 | Leaves | A space chest on the middle tile of that patch |
 
 - Only ripe crops are taken. Seedlings, growing crops and fruit trees are never taken.
-- Taken crops give no money, XP or Storage, and count for no quest or Progress.
+- Taken crops give no money, do not go to Storage, and count for no quest or Progress.
 - It only comes while you are on the farm with nothing going on: no menu or card open, no sleep, Cave, Forest, fishing, placing, dragging or finger on the screen. A night it can't come is not used up, so it can still come later that night.
 
 ### The visit

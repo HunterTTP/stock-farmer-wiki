@@ -19,7 +19,7 @@ A new farm's rocks and veins are scattered at random over open grass between the
 
 <DataTable name="rocks" />
 
-- Stones sell for $0.10 each and are used for building (see [Buildings](../../buildings/)).
+- Stones sell for $0.10 each at the Tinker and $0.06 from Storage, and are used for some buildings and Sprinklers (see [Buildings](../../buildings/)).
 - A wild rock or vein gives a random amount by size, the same on every farm:
 
 | Size | Gives |
@@ -58,9 +58,11 @@ The six ores, from common to rare, are Coal, Copper, Iron, Gold, Diamond and Eri
 - **Raw metals:** Copper, Iron and Gold are mined raw (Raw Copper, Raw Iron, Raw Gold) and smelted into bars at the Stone Oven.
 - **Final items:** Coal, Diamond and Eridium come out ready to use or sell.
 - **Coal** fuels the Tractor and every workshop (see [Workshops](../../buildings/workshops/#coal-fuel)).
-- **Raw Copper** is used for the Pet House, the Stone Oven and sprinklers.
-- **Copper Bars and Iron Bars** are used for buildings and upgrades from level 10 up.
-- **Gold, Diamond and Eridium** are sold for money or asked for by quests.
+- **Raw Copper** is used for most buildings, Trunks and many [decorations](../../decorations/#all-decorations).
+- **Raw Iron** is used for Sprinklers, the bigger buildings and some decorations.
+- **Raw Gold** is used for Level 3 [troughs](../../animals/feeding/#trough-levels) and the Level 3 Stock Trading PC.
+- **Copper Bars and Iron Bars** are used for upgrades of animal homes and the House.
+- **Diamond and Eridium** are sold for money or asked for by quests.
 
 ### Where each ore comes from
 
@@ -84,7 +86,7 @@ Copper, Iron and Gold are smelted into bars in a Stone Oven from level <Fact pat
 <DataTable name="ores" where="madeAt" is="Stone Oven" columns="Ore,Made into,Where,Recipe,Sells for" />
 
 - Each bar takes 1 Raw ore and <Fact path="mining.coalPerRun" /> Coal and finishes in <Fact path="mining.smeltSeconds" as="duration" />.
-- Each Stone Oven queue slot smelts 1 bar (starting with <Fact path="buildings.stoneOven.queueStartingSlots" /> slots).
+- A Stone Oven smelts one bar after another. More of the same bar stacks in one queue slot (see [Queues](../../buildings/workshops/#queues)).
 - A bar sells for <Fact path="mining.artisanOreMultiplier" /> times the price of one piece of its raw ore.
 
 ## A new farm's rocks and veins

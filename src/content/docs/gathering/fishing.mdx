@@ -7,13 +7,13 @@ sidebar:
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Fish swim in ponds and in the Cave's streams, and are caught with the Fishing Rod, from [Tools](../../tools/). A catch is sold on the spot or stored. Every kind of fish is listed on [Fish](../fish/).
+Fish swim in ponds on the farm, in the sea in town and in the Cave's streams, and are caught with the Fishing Rod, from [Tools](../../tools/). A catch is sold on the spot or stored. Every kind of fish is listed on [Fish](../fish/).
 
 ![A pond with fish shadows under the water](../../../assets/gathering/pond.webp)
 
 ## Where fish live
 
-A body of water holds fish if it has interior tiles: water tiles with water on all eight sides. A 3×3 puddle has one. Water you lay yourself counts too.
+A body of water holds fish if it has interior tiles: water tiles with water on all eight sides. A 3×3 puddle has one. Water you lay yourself counts too. Some kinds live on the farm, some in the ocean and a few in both (see [Fish](../fish/#where-fish-live)).
 
 | Limit | Rule |
 | --- | --- |
@@ -46,7 +46,7 @@ A body of water holds fish if it has interior tiles: water tiles with water on a
 
 ## Which fish appear
 
-A new fish first gets a rarity, then one kind of that rarity, each kind equally likely. Every rarity can bite from level 1, with rarer ones likelier at higher levels.
+A new fish first gets a rarity, then one kind of that rarity that lives in that water, each equally likely. Every rarity can bite from level 1, with rarer ones likelier at higher levels.
 
 <DataTable name="rarities" columns="Rarity,Bites from level,Kinds of fish" />
 
@@ -54,16 +54,16 @@ The chance of each rarity at your level:
 
 <DataTable name="fish-spawn-odds" />
 
-The odds shift every <Fact path="fish.spawnRateStep" /> levels and stay put from level <Fact path="fish.spawnRateTopLevel" />. A fish keeps the rarity it was drawn with, so fish already swimming do not change when you level up.
+No Common fish lives in the ocean, so in the sea in town the Common share goes to Uncommon fish. The odds shift every <Fact path="fish.spawnRateStep" /> levels and stay put from level <Fact path="fish.spawnRateTopLevel" />. A fish keeps the rarity it was drawn with, so fish already swimming do not change when you level up.
 
 ### Quests change the odds
 
-While a Fishing quest asks for a pond species and none of it swims wild on your map, about four in every five new fish that appear in ponds and lakes are that species (split evenly if several quests each need one). The rest, and every new fish once one of it is on the map, lean toward the quest's rarity: about three in every five are of that rarity, plus that rarity's usual share of the rest. The rarity one tier above it is likelier too, about one in four, since the next Fishing quest may ask for it; this only counts once Fishing quests can ask for that tier at your level. The rest are drawn by the usual odds above.
+A quest changes the odds only in water where its species lives: on the farm, in the sea in town, or both. While a Fishing quest asks for a species and none of it swims wild there, about four in every five new fish are that species (split evenly if several quests each need one). The rest, and every new fish once one of it swims there, lean toward the quest's rarity: about three in every five are of that rarity, plus that rarity's usual share of the rest. The rarity one tier above it is likelier too, about one in four, since the next Fishing quest may ask for it; this only counts once Fishing quests can ask for that tier at your level. The rest are drawn by the usual odds above.
 
-- A quest never waits on bad luck: if its species has not appeared 2 farm days after the quest opened, one appears at once (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Catching it is still up to you.
+- A quest never waits on bad luck: if its species has not appeared 2 farm days after the quest opened, one appears at once in its own water, and an ocean fish waits for you in town. With 3 fish already in the sea, it comes once there is room (see [Quests](../../quests/#rare-finds-and-the-2-day-guarantee)). Catching it is still up to you.
 - The boost stops as soon as Storage holds every fish the quest still needs, or the row is turned in.
 - It never brings in a rarity that could not appear anyway, and it does not change the fish a new farm starts with.
-- Fishing quests ask for pond fish only. The Cave section's Cave fish quest changes nothing in ponds: that fish swims only in its own Cave biome.
+- Fishing quests ask for farm and ocean fish only. The Cave section's Cave fish quest changes nothing in ponds: that fish swims only in its own Cave biome.
 
 ## Stars
 
@@ -76,9 +76,9 @@ The share of new fish with each rating, by the Fishing Rod's level, and what the
 
 <DataTable name="fish-stars" />
 
-> Price = rarity's price × the stars' price factor, rounded to the nearest whole dollar
+> Price = the kind's 2-star price × the stars' price factor, rounded to the nearest cent
 
-Each kind's 1-star and 5-star prices are on [Fish](../fish/#all-fish). The average fish sells for a little more than its rarity's price, and more with a better rod:
+Each kind's 1-star and 5-star prices are on [Fish](../fish/#all-fish). The average fish sells for a little more than its kind's 2-star price, and more with a better rod:
 
 <DataTable name="fish-star-income" />
 
@@ -88,7 +88,7 @@ A fish caught before stars had a weight. It is rated once, by how heavy it was f
 
 <DataTable name="fish-old-weights" />
 
-- From then on its stars set its price like any other fish's. A heavy fish sells for more than before and a light one for less.
+- From then on its stars set its price like any other fish's. A heavy fish gets more stars and so a higher price than a light one of its kind.
 - Progress records convert the same way.
 
 ## Catching a fish
@@ -105,15 +105,24 @@ Tap a fish with the Fishing Rod in hand to cast at it, or tap it with anything e
 - Each Rod level also gives better odds of more stars (see [Stars](#stars)).
 - Landing wild fish gets the Rod's next level ready, and the Fishing Shop in [town](../../town/) gives it for a fee (see [Tools](../../tools/#tool-levels)).
 - Giving up mid-fight sends the fish away for good, and its place waits <Fact path="fish.spawning.respawnSeconds" as="duration" />.
-- Storage does not need room to start. With Storage full, a catch can still be sold.
+- Storage does not need room to start. Without room, a catch can still be sold.
 
 <DataTable name="tool-upgrades" where="tool" is="Fishing Rod" />
 
 ## Fishing in town
 
-The sea in [town](../../town/) has wild fish of its own, also when your farm has no pond. It follows the rules of a pond of its size: the same fish places, kinds, stars, prices and waiting times.
+The sea in [town](../../town/) has wild fish of its own, also when your farm has no pond. Only [ocean fish](../fish/#where-fish-live) swim there.
 
-- A place in the sea waits after a catch as a pond's does, also while you are away from town.
+| Rule | In the sea |
+| --- | --- |
+| Fish at a time | At most 3, all along the coast |
+| Uncommon fish | Near the shore |
+| Rare and Epic fish | In the deeper water |
+| Legendary fish | Only in the darkest water, far to the southeast |
+| The first time | Each place has a fish half the time, and at least one fish is there |
+
+- A fish stays in its own stretch of water.
+- Odds, stars and waiting times are those of a pond. A place in the sea waits after a catch as a pond's does, also while you are away from town.
 - Fishing in town never changes the fish in your ponds.
 
 ## Fishing in the Cave
@@ -128,7 +137,7 @@ Every level of the [Cave](../../world/cave/) has one fish a day, always its biom
 | Next fish after a catch or giving up | At midnight on your device's calendar, also while the game is closed |
 | Swims away | Never |
 
-- Each fish is always the biome's own Cave fish. Pond fish never appear in the Cave. Every biome's Cave fish and its price are on [Fish](../fish/#cave-fish).
+- Farm and ocean fish never appear in the Cave. Every biome's Cave fish and its price are on [Fish](../fish/#cave-fish).
 - Each level's fish has its own day: catching one leaves the biome's other levels' fish where they are.
 - A fish stays until it is caught or you give up on it.
 - Days you miss don't add up: a level never holds more than one fish.
@@ -137,7 +146,7 @@ Every level of the [Cave](../../world/cave/) has one fish a day, always its biom
 - A biome's Cave fish is caught only in that biome. It never appears in a pond on its own.
 - Setting the device clock back never strands a level: its next fish still comes within about a day.
 - Catching a fish in the Cave counts toward the Fishing Rod's level like any other.
-- With Storage full, a Cave catch can still be sold.
+- Without room in Storage, a Cave catch can still be sold.
 - A Fishing quest that asks for any fish of a rarity never takes a Cave fish. Cave fish are asked for in the Cave section of Quests (see [Quests](../../quests/#cave-quests)).
 
 ## XP for fish
@@ -173,7 +182,7 @@ A stored fish can be put back in any free water tile, one fish per tile.
 - Each fish place on a new farm starts with a fish half the time.
 - Every new farm has at least one Rare fish: if none was drawn, the first fish becomes a random Rare kind, or one is added.
 - Every new farm also has one Uncommon fish: one is added in an empty fish place, or, with no room for another fish, the first Common fish becomes a random Uncommon kind.
-- The other fish on a new farm are Common.
+- The other fish on a new farm are Common. All of them are kinds that live on the farm.
 
 ## Related pages
 

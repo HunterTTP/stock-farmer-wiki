@@ -7,13 +7,16 @@ sidebar:
 import Fact from '../../../components/Fact.astro';
 import Infobox from '../../../components/Infobox.astro';
 
-The House is your home on the farm. Go inside and tap its bed to sleep until tomorrow (see [Sleep](#sleep)).
+The House is your home on the farm and the first thing you build. Go inside and tap its bed to sleep until tomorrow (see [Sleep](#sleep)).
 
 <Infobox kind="building" id="house1" />
 
-- Its menu has two tabs: Info and Skins (see [Skins](../skins/)). Info has Move, Upgrade and Sell.
+- It is unlocked from the start and costs no money. Each one placed takes its ingredients.
+- The [tutorial](../../world/new-farm/#tutorial) has you gather the ingredients, build it and go inside.
 - Only one House can be built, in either form.
-- A rebuilt House is the plain House again.
+- Selling a House pays what its ingredients are worth, at most $1.00. A Luxury House also pays back <Fact path="terrain.refundPercent" />% of its upgrade.
+- A rebuilt House is the plain House again, with its starting items.
+- It can wear [skins](../skins/).
 
 ## Luxury House
 
@@ -23,8 +26,8 @@ The Luxury House is an upgrade of the House in place, bought from the House menu
 | --- | --- | --- |
 | Size (tiles) | <Fact path="buildings.house1.width" />×<Fact path="buildings.house1.height" /> | <Fact path="home-upgrades.house.width" />×<Fact path="home-upgrades.house.height" /> |
 | Unlocks at level | <Fact path="buildings.house1.unlockLevel" /> | <Fact path="home-upgrades.house.unlockLevel" /> |
-| Cost | <Fact path="buildings.house1.cost" as="money" /> | <Fact path="home-upgrades.house.cost" as="money" /> more |
-| Materials | <Fact path="buildings.house1.materials" as="materials" /> | <Fact path="home-upgrades.house.materials" as="materials" /> more |
+| Price | None | <Fact path="home-upgrades.house.cost" as="money" /> for each upgrade |
+| Ingredients | <Fact path="buildings.house1.materials" as="materials" /> | <Fact path="home-upgrades.house.materials" as="materials" /> more |
 
 - Its room is much bigger, with more space to decorate (see [Inside](#inside) for sizes).
 - It has a second floor, reached by a small door inside (see [Upstairs](#upstairs)).
@@ -69,6 +72,3 @@ The Luxury House has a small door on its back wall, between the two windows. Tap
 - **Leaving:** choose **Exit Luxury House** under Close in the House menu to go straight outside.
 - **Doors stay clear:** nothing can stand on the floor in front of either small door or hang on the wall over it.
 
-:::note[Android]
-House interiors are on iPhone and iPad only for now.
-:::

@@ -13,10 +13,10 @@ You play by dragging a tool over the farm or tapping a tile with it.
 | --- | --- | --- |
 | Seeds | Plant seeds and fruit trees | [Crops](../farming/crops/), [Fruit Trees](../farming/fruit-trees/) |
 | Tools | Gather or water crops with one of seven implements | [Below](#implements) |
-| Fertilize | Spread fertilizer and place sprinklers | [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/) |
+| Fertilize | Spread fertilizer | [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/) |
 | Terrain | Lay farmland, water and paths, or clear them back to grass | [Farmland and Water](../farming/farmland-and-water/) |
-| Build | Place free buildings and pieces, and ones waiting in the [crate](../town/#the-crate) | [Buildings](../buildings/) |
-| Decorate | Set down decorations and fences you own | [Decorations](../decorations/), [Fences and Paths](../decorations/fences-and-paths/) |
+| Build | Place unlocked buildings, Sprinklers, Trunks and troughs | [Buildings](../buildings/) |
+| Decorate | Set down decorations and fences you have unlocked or stored | [Decorations](../decorations/), [Fences and Paths](../decorations/fences-and-paths/) |
 
 ## Implements
 
@@ -34,9 +34,9 @@ Tools holds one implement at a time. Most gather their own kind of thing and pas
 | Fishing Rod | [Fishing](../gathering/fishing/) |
 | Net | [Butterflies and Fireflies](../gathering/butterflies-and-fireflies/) |
 
-- Store and Sell is one shared mode across the Scythe, Axe, Pickaxe, Shears and Bucket, starting on Store. Switching to Sell on any of them sets Sell for all five (using the Store and Sell squares above the Tools bar), and it stays when you switch tools (see [Storage and Selling](../storage-and-selling/#store-or-sell)).
-- The Net, Fishing Rod and Watering Can have no Store or Sell choice: both squares are greyed out while holding them, and switching to them keeps your shared mode.
-- The Fishing Rod's choice is the default for a catch. The catch card still has Sell and Store buttons for each fish, with the one matching the Rod's choice filled.
+- Store and Sell is one shared mode across the Scythe, Axe, Pickaxe, Shears and Bucket, starting on Sell in a new farm's tutorial. Switching it on any of them switches it for all five, and it stays when you switch tools (see [Storage and Selling](../storage-and-selling/#store-or-sell)).
+- The Net, Fishing Rod and Watering Can have no Store or Sell choice, and switching to them keeps your shared mode.
+- The Fishing Rod asks on each catch.
 - The Watering Can waters farmland and refills at any pond when below full.
 
 ## Tool levels
@@ -64,25 +64,14 @@ What counts as a use:
 
 - Saplings, placed rocks, fences, refills, fish you let go, workshop batches, Beehive collections and the Tractor count no uses.
 - The counts below are uses in all, from the first.
-- Level 2 is likely in your first season, Level 3 in the second and Level 4 in the third. The Shears run one season later.
+- Level 2 is likely in your first season, Level 3 in the second and Level 4 in the third. The Shears run one season later. The Fishing Rod takes longest: Level 2 in the second season, Level 3 late in the third and Level 4 after the fourth.
 - A tool never loses a level.
 - When a level is ready, a message says so, such as "Axe ready to upgrade at the Tinker in town". Uses keep counting toward the level after it while the fee is unpaid.
 - The shop lists each tool with its fee, and with how many more uses it needs until it is ready.
-- Paying the fee shows a card.
-- The card pops in the new picture in a glowing ring of its tier's colour, with a chime, the level (such as Level 3), and what the level does with each increase shown beside the new number (such as 25% (+15%) chance of harvesting double crops; unchanged numbers stay without brackets). Level 4 adds Max level and purple Eridium rays. The card stays up until you tap OK (tapping the card or the farm does nothing); the next level's card then shows.
-- The tool's button shows its level and a line that fills in the tier's colour as it gets closer to the next level.
-- The arrow above the Tools bar opens the Tools list. Each tool's Details show:
-  - its level and tier, such as Level 2 · Iron
-  - a bar with how many uses remain until the next level, or Max level, when the bar turns grey (as does the line under the tool in the bar)
-  - its summary and stats
 
 <DataTable name="tool-upgrades" />
 
-:::note[Android]
-Tool fees are on iPhone and iPad only for now. On Android a tool levels up for free by use (see [Platforms](../platforms/)).
-:::
-
-- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, seed, wool, rabbit fur, milk, goat milk, mud or fertilizer gathered. The second item pays or stores like the first and earns no XP and is only taken if it fits in Storage.
+- The chance of a second item from the Scythe or the Bucket is rolled for each crop, fruit basket, egg, seed, wool, rabbit fur, milk, goat milk, mud or fertilizer gathered. The second item pays or stores like the first and is only taken if it fits in Storage.
 - Workshop batches, Beehive Honey and Honeycomb, butterflies and fireflies never give a second item, and neither does the Tractor.
 - Any Axe fells any tree and any Pickaxe breaks any rock or vein. Each swing deals damage equal to the tool's level (1 to 4) everywhere (farm, Forest and Cave), and nothing with health breaks in one swing from full health. Swings equal health divided by the tool's level, rounded up (see [Trees, Logs and Stones](../gathering/trees-logs-and-stones/#wild-trees), [Mining](../gathering/mining/#breaking-a-rock) and [Cave](../world/cave/#mining)).
 - Higher Axe and Pickaxe levels also give extra logs from grown trees and extra stones from plain wild rocks (added on top of what the tree or rock gives by size). Placed rocks give none.

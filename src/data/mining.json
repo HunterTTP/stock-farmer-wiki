@@ -2,8 +2,8 @@
   "artisanOreMultiplier" : 1.2,
   "artisanStandardMultiplier" : 1.5,
   "coalPerRun" : 1,
+  "coalPerTouch" : 10,
   "coalPerTractorRun" : 1,
-  "coalSlotMax" : 10,
   "mostPerBreak" : 10,
   "newMap" : {
     "bigRocks" : 6,

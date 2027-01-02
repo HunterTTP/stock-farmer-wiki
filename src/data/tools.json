@@ -408,7 +408,7 @@
     "upgrades" : [
       {
         "effects" : [
-          "Catch circle 1.5× as wide",
+          "Catch circle 1.3× as wide",
           "Rare, Epic and Legendary fish 1.25× as often"
         ],
         "fee" : 250,
@@ -419,14 +419,14 @@
         },
         "level" : 2,
         "shop" : "Fishing Shop",
-        "summary" : "Catch circle half as wide again. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often. Better odds of more stars",
+        "summary" : "Catch circle about 1.3× as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.25 as often. Better odds of more stars",
         "tier" : "Iron",
-        "uses" : 12,
+        "uses" : 24,
         "usesName" : "wild fish landed"
       },
       {
         "effects" : [
-          "Catch circle 2.25× as wide",
+          "Catch circle 1.7× as wide",
           "Rare, Epic and Legendary fish 1.5× as often"
         ],
         "fee" : 750,
@@ -437,14 +437,14 @@
         },
         "level" : 3,
         "shop" : "Fishing Shop",
-        "summary" : "Catch circle more than twice as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often. Better odds of more stars",
+        "summary" : "Catch circle about 1.7× as wide. Fish luck: Rare, Epic and Legendary fish turn up ×1.5 as often. Better odds of more stars",
         "tier" : "Gold",
-        "uses" : 30,
+        "uses" : 60,
         "usesName" : "wild fish landed"
       },
       {
         "effects" : [
-          "Catch circle 2.6× as wide",
+          "Catch circle 2.1× as wide",
           "Rare, Epic and Legendary fish 1.75× as often"
         ],
         "fee" : 1500,
@@ -455,9 +455,9 @@
         },
         "level" : 4,
         "shop" : "Fishing Shop",
-        "summary" : "Catch circle about 2.6× as wide. Fish luck ×1.75. Best odds of more stars",
+        "summary" : "Catch circle about 2.1× as wide. Fish luck ×1.75. Best odds of more stars",
         "tier" : "Eridium",
-        "uses" : 50,
+        "uses" : 100,
         "usesName" : "wild fish landed"
       }
     ]

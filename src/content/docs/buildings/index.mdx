@@ -1,30 +1,26 @@
 ---
 title: Buildings
-description: Every building with its cost, materials, size, unlock level and limit, plus the rules for placing, moving and destroying buildings.
+description: Every building with its unlock price, ingredients, size, unlock level and limit, plus the rules for placing, moving and destroying buildings.
 sidebar:
   order: 0
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Buildings are bought in [town](../town/) for money and take materials from Storage when they are placed (logs, stones, Raw Copper for the Pet House and Stone Oven, and Copper Bars and Iron Bars from level 10 up), and each unlocks at a player level.
+Each building is unlocked once in [town](../town/#unlocking) for money, from the level that opens it. The [House](house/) is unlocked from the start. Every building you place then takes its ingredients from Storage and no money.
 
 ## All buildings
 
 <DataTable name="buildings" />
 
-- **Buying:** a bought building waits in the [crate](../town/#the-crate) by the farm road until you place it. A building over its limit cannot be bought, counting the ones still in the crate. Moving a building is free.
-- **Materials** come from Storage when the building is placed. The Pet House costs no money, is picked straight from Build and takes Raw Copper besides its logs and stones; the Stone Oven takes Raw Copper; buildings from level 10 up take Copper Bars and Iron Bars.
+- **Unlocking:** the Builder sells every unlock. The House and the Quest Board need none.
+- **Ingredients** come from Storage each time a building is placed, three kinds at most. A building at its limit cannot be placed again. Moving a building is free.
 - **Size** is width × height in tiles. Only the bottom row is ground the building stands on.
 - **Most you can build:** a blank means no limit. The Stone Oven, Grain Machine, Woodwork Bench, Tailor Table, DIY Crafting Table, Dairy and Cheese Cellar have none. The Chicken Coop, Shed, Silo and Beehive allow <Fact path="buildings.chickenCoop.limit" /> each, and the Pet House one for every kind of pet. Every other building is one per farm.
 - Level unlocks are listed on the [Levels](../levels/) page.
-- The Sprinkler (level <Fact path="decorations.smallSprinkler.availableFromLevel" />, see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)), the Trunk (level <Fact path="decorations.trunk.availableFromLevel" />, see [Decorations](../decorations/)) and the Feed and Water Troughs (level 5, see [Feeding](../animals/feeding/#troughs-and-bowls)) are in Build too. Every level of Sprinkler is sold at the Tinker and the Trunk at the Builder; Level 1 troughs are free of money, and the Home Store sells Levels 2 and 3.
-- **Levels:** the shops sell buildings at Level 1. [Animal homes](animal-homes/#upgrades), the [House](house/#luxury-house) and [workshops](workshops/#levels) are upgraded on the farm from their own menus.
+- Sprinklers (from level <Fact path="decorations.smallSprinkler.availableFromLevel" />, see [Fertilizer and Sprinklers](../farming/fertilizer-and-sprinklers/)) are in Build too, and work like buildings: one unlock at the Tinker, then ingredients for each one placed. So does the Trunk (see [Decorations](../decorations/)). Feed and Water Troughs (see [Feeding](../animals/feeding/#troughs-and-bowls)) are placed from Build as well.
+- **Levels:** a new building starts at Level 1. [Animal homes](animal-homes/#upgrades), the [House](house/#luxury-house) and [workshops](workshops/#levels) are upgraded on the farm.
 - Every building except the Greenhouse can wear bought skins (see [Skins](skins/)).
-
-:::note[Android]
-Buying in town is on iPhone and iPad only for now. On Android a building is paid for as it is placed (see [Platforms](../platforms/)).
-:::
 
 ## Greenhouse
 
@@ -57,17 +53,13 @@ Every room comes with starting items, such as a table, a trough or a lantern (li
 - **Tapping:** tapping a Lantern, a Sprinkler, a Trunk, an Aquarium or a glowing decoration opens its menu. Tapping a Fireplace turns its fire off or on. Tapping a bed opens its Sleep until Tomorrow menu (see [House](house/#sleep)). Tapping other pieces does nothing. With a standing piece selected in Decorate, tapping a rug places that piece on the rug.
 - **Turning:** beds, rugs and Long troughs have a Rotate button in their Move menu instead of Flip. Each tap steps the piece to its next look: a bed goes Upright, Upright mirrored, Right, Head-first, Head-first mirrored, Left, a rug goes Upright, Right, Head-first, Left, and a Long Feed or Water Trough turns 90 degrees between horizontal and vertical. Long troughs also turn on the farm. It keeps its look once placed. A stored piece comes back unturned.
 - **Rugs:** the Woven Rug and the Large Rug lie flat on the floor. Furniture and animals stand on them and walk over them. A rug cannot overlap another rug, a stall, the entrance or Greenhouse farmland.
-- **Windows:** every room's back-wall windows are starting decorations (the Greenhouse's glass wall stays fixed). Long press a window to move it along the back wall, nudge, flip or store it. Small, Wide and Barn windows are in Decorate's Indoor category, go only on solid back walls, and keep their night, rain and snow views wherever placed.
+- **Windows:** every room's back-wall windows are starting decorations (the Greenhouse's glass wall stays fixed). Long press a window to move it along the back wall, nudge, flip or store it. Small, Wide and Barn windows go only on solid back walls, and keep their night, rain and snow views wherever placed.
 - **Christmas lights:** a light string from Decorate's Christmas category hangs across the whole back wall, one per room (not in the Greenhouse). Windows still go under it and move as before. Long press it to store it.
-- **Selling from Storage:** store a piece from its Move menu to place it again or sell it in Storage (see [Storing and selling](../decorations/#storing-and-selling)). A starting item you store stays free: in Storage it sells for nothing, and set down again, on the farm or in a room, it still returns nothing.
+- **Selling from Storage:** store a piece from its Move menu to place it again or sell it in Storage (see [Storing and selling](../decorations/#storing-and-selling)). A starting item you store stays free: in Storage it sells for $0.10, and set down again, on the farm or in a room, it still returns nothing when sold.
 - **Indoors only:** the six [Indoor decorations](../decorations/#indoor-decorations) go only inside buildings.
 - **Restrictions:** signs cannot be placed inside any building, sprinklers go only in the [Greenhouse](greenhouse/#inside), Stock Trading PCs go only in the [House](house/#inside), fences go only in animal homes with stalls, and tree seeds stay on the farm. The Axe does nothing inside; Store is how a room piece goes to Storage.
 - **Counts:** decorations inside, starting items included, count toward placement limits and On Farm counts. A Trunk placed inside adds to Storage.
 - **Moving and destroying the building:** moving a building carries its room with it. Destroying a building refunds the pieces you bought inside it, and a rebuilt one comes with its starting items again.
-
-:::note[Android]
-Building interiors are on iPhone and iPad only for now.
-:::
 
 ## Looks
 
@@ -90,7 +82,7 @@ A building's ground is its bottom row of tiles. The rest of its picture rises ov
 - Bare farmland under a building becomes ground for it. Animals standing there are moved to a free tile.
 - The upper rows of a building may overlap trees, fences and decorations behind it, and may rise past the back edge of the map. The Tractor stays fully inside the map.
 - The Pet House and every animal home need the tile in front of their door to stay plain ground (grass, farmland or a crop). A home cannot be placed or moved where that tile is water, a fence, a rock, a tree, another building, or under a fruit tree or decoration. Nothing placed later may cover it, and no water may be laid there.
-- Building charges its money and materials when it is placed.
+- Placing a building takes its ingredients and costs no money.
 
 ## Moving
 
@@ -120,15 +112,14 @@ The Move menu's Flip button mirrors a building or decoration left to right. Tap 
 
 | Thing | Gives back |
 | --- | --- |
-| Building | <Fact path="terrain.refundPercent" />% of its price, and of the money spent on upgrading an animal home or a workshop, plus every decoration inside it |
-| Decoration, fence or sprinkler | <Fact path="market.town.storagePaysPercent" />% of its price |
-| Anything that cost only materials | Less than $1.00, and never more than its materials would pay |
+| Building | About 10% of its unlock price, never more than its ingredients are worth (the "Sells back for" price in [All buildings](#all-buildings)), plus <Fact path="terrain.refundPercent" />% of the money spent on upgrades, plus every decoration inside it. A [House](house/) has no unlock price and pays what its ingredients are worth, at most $1.00 |
+| Decoration, fence, Sprinkler or Trunk | About 10% of its unlock price, never more than its ingredients are worth |
 | Tree you planted | No money. A sapling puts its seed back in Storage |
 | Fruit tree | Nothing |
 
-- Selling a building with rooms (the House, Luxury House, Greenhouse, coops, Rabbit Hutch, barns and Stable) also sells every decoration inside, at <Fact path="market.town.storagePaysPercent" />% of its price. Its menu and the question before selling show the total. A room's starting items give nothing, and fish in an Aquarium go to Storage.
-- Materials never come back.
-- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the rest of Storage still holds everything stored.
+- Selling a building with rooms (the House, Luxury House, Greenhouse, coops, Rabbit Hutch, barns and Stable) also sells every decoration inside, at its usual price. Its menu and the question before selling show the total. A room's starting items give nothing, and fish in an Aquarium go to Storage.
+- Ingredients never come back. The unlock stays, so you can place another for its ingredients.
+- A Shed, a Silo, a Trunk or a building with Trunks inside can only be sold while the slots left still hold every stack (see [Slots](../storage-and-selling/#slots)).
 - A destroyed workshop loses its level and any batch in progress. A destroyed animal home loses its level and its animals.
 - A Tractor cannot be destroyed while it is driving or carrying a load.
 

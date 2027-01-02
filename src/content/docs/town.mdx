@@ -1,11 +1,11 @@
 ---
 title: Town
-description: The road to town, what each shop sells, opening hours, buying and selling, the crate, selling, tool levels, the shopkeepers' evening, and the gulls and fish by the sea.
+description: The road to town, what each shop sells, opening hours, buying, selling, tool levels, the shopkeepers' evening, and the gulls and ocean fish by the sea.
 ---
 import DataTable from '../../components/DataTable.astro';
 import Fact from '../../components/Fact.astro';
 
-The town lies east of the farm. Everything for the farm that costs money is bought in its shops and used on the farm. Nothing in Seeds, Build, Decorate or Terrain takes money.
+The town lies east of the farm. Its shops sell [seeds](#seeds), buildings, floors and decorations, each [unlocked once](#unlocking), and buy what you make and gather.
 
 ## Getting there
 
@@ -14,34 +14,59 @@ The town lies east of the farm. Everything for the farm that costs money is boug
 - You arrive where the road from the farm comes into town. A shop opens with its whole room across the screen.
 - Tap the road out of town to go back, or use Back to the Farm in the Town menu.
 - A pet lives in every shop: a dog at the Builder and a cat in each of the others. Tap it to pet it.
-- The Town button under your money opens the Town menu, which lists every shop with the time it opens or locks next.
 - The farm keeps running while you are in town.
 - Tap the well in the square to raise or lower its bucket. It changes nothing on the farm.
+- Shop windows show the weather and time outside, as a [Window](../decorations/#indoor-decorations) at home does.
 - The tool button and bar work in town for changing tools and opening lists and Storage. Only the Fishing Rod can be used there, on the fish in the sea.
 
 ## Shops
 
 <DataTable name="town-shops" />
 
-- Free things are never sold. Wheat seeds, farmland, water, grass, the Pet House, the Quest Board and Level 1 troughs are always ready on the farm.
-- Skins for buildings you have not unlocked or built are gray at the Night Cart.
-- Each thing is sold in one shop only, and that shop is the only one that buys it.
-- Shops sell more as you level up. Some decorations arrive only in the farm's second or third year, Halloween pieces are sold in Fall and Christmas pieces in Winter (see [Seasonal goods](#seasonal-goods)).
-- A decoration that one of your quests asks you to place stays on sale until you have it, even out of season.
+- Wheat seeds, farmland, water, grass, Dirt Path, the [House](../buildings/house/) and the Quest Board are unlocked from the start. The Pet House unlocks at the Builder from level <Fact path="buildings.petHouse.unlockLevel" /> for <Fact path="buildings.petHouse.cost" as="money" />.
+- The Night Cart lists skins only for things you have placed at least once.
+- No shop sells anything you gather, grow, catch or make, such as crops, eggs, flour, cloth, fish, logs, stones, ores and bars. Shops only buy them. Logs sell at the Builder, and Stones, Planks, Bricks and Mud at the Tinker.
+- The Builder sells every building but the House, the Trunk, Feed and Water Troughs, the Fence, every paid path, the Well, the Empty Wood Box and the Wood Box. It buys Logs and its own pieces, but no Trunks.
+- The Seed Shop sells the Potted Fruit Tree decoration beside its seeds.
+- The Home Store sells every holiday decoration but the Gingerbread House, which is at the Bakery.
+- Each thing for sale is sold in one shop only. A shop buys only its own things, and no shop buys back an unlock, a Sprinkler or a Trunk.
+- Decorations, troughs, Stock Trading PCs, fences and floors, and the Trunk, can be unlocked from the start.
+- The Pumpkin, the four jack-o'-lanterns and Ghost on a Post are sold only in Fall, and the Christmas Tree, Snowman, Holiday Sleigh, Gingerbread House, Wreath Post, Pine Garland, Bow Garland, Festive Fence Lights, Colorful Lights and Fairy Lights only in Winter. Out of season they are not in the shop's list. Everything else is sold all year.
+- Seeds, buildings, recipes, Sprinklers and the Tractor open with your level. Until then they are listed with the level that opens them.
 - Prices are on [Crops](../farming/crops/), [Fruit Trees](../farming/fruit-trees/), [Buildings](../buildings/), [Decorations](../decorations/), [Feeding](../animals/feeding/#trough-levels) and [Fences and Paths](../decorations/fences-and-paths/).
 - The Night Cart sells only [skins](../buildings/skins/), with [daily deals](../buildings/skins/#skin-deals), and only for [Gems](../buildings/skins/#gems).
 
-### Daily goods
+### Unlocking
 
-Things you grow, find or make are sold too, up to <Fact path="market.town.goodsADay" /> of each a farm day. They take room in [Storage](../storage-and-selling/#room). Very rare things, such as Legendary fish, Diamonds and Eridium, can be sold to a shop but never bought.
+| Thing | At the shop | On the farm |
+| --- | --- | --- |
+| Crops and fruit trees | Unlocked once, from the level that opens them | The seed cost for each one planted |
+| Buildings, the Tractor and the Trunk | Unlocked once at the Builder, from the level that opens them | Their ingredients for each one placed |
+| Sprinklers | Unlocked once at the Tinker, from the level that opens them | Their ingredients for each one placed, and a price and ingredients for each upgrade |
+| Recipes that do not come with a workshop | Unlocked once, from the level that opens them | Their ingredients, time and Coal for each run |
+| Floors (every path but Dirt Path) | Unlocked once, from the start | A price for each tile laid |
+| Decorations, fences, troughs and Stock Trading PCs | Unlocked once, from the start | Their ingredients for each one placed. Copies in Storage are placed first, for free |
 
-The Fishing Shop sells <Fact path="market.town.fishADay" /> kinds of fish a farm day, out of those your level and the season allow. The next day it has different ones.
+- A building's unlock price is on [Buildings](../buildings/#all-buildings), and a floor's on [Paths](../decorations/fences-and-paths/#paths).
+- An unlock is yours for good and leaves the shop's list. It cannot be sold back. A seasonal decoration you have unlocked can be placed in any season.
+- A Sprinkler or Stock Trading PC is unlocked once and starts at Level 1. Placed ones are upgraded where they stand (see [Levels and upgrades](#levels-and-upgrades)). One unlock covers every size, look and color of a decoration.
+- Nothing takes more than 3 kinds of ingredients. Some decorations can be unlocked long before you can get what they take, such as Wool, Mud or Pumpkins.
 
-<DataTable name="town-daily-goods" />
+### Seeds
 
-### Seasonal goods
+- The Seed Shop sells each crop and fruit tree once, as an unlock, from the level that opens it.
+- Unlocking a crop costs 5 times the cost of planting one, and a fruit tree the same as planting one (see [Crops](../farming/crops/) and [Fruit Trees](../farming/fruit-trees/)).
+- An unlocked seed stays yours and leaves the shop's list. It cannot be sold back.
+- On the farm you pay the seed cost for each one you plant. Seeds are never kept in [Storage](../storage-and-selling/).
+- Wheat is free and always unlocked.
+- Pinecones, Acorns and Maple Seeds are not sold in any shop. The Seed Shop buys them.
 
-<DataTable name="town-seasonal-goods" />
+### Recipes
+
+- Each [workshop](../buildings/workshops/) comes with its first three goods. The Bakery sells the other recipes for the Stone Oven and Grain Machine, and the Paint Studio the ones for the Tailor Table.
+- A recipe costs 5 times what one of the good is worth, to the nearest $10.00 and at least $50.00. Every price is on [Crafting](../crafting/#all-recipes).
+- You can unlock a recipe before you have its workshop. It then works in every workshop of that kind.
+- Farms from before recipes were sold keep every one they had made.
 
 ## Opening hours
 
@@ -55,30 +80,17 @@ The Fishing Shop sells <Fact path="market.town.fishADay" /> kinds of fish a farm
 
 ## Buying and selling
 
-A shop's menu has a Buy tab and a Sell tab, each with a search, a sort and category pills once it lists enough.
-
-- Tap Buy or Sell on a row and pick how many: one at a time with - and +, or 10, 100 or Max. Max is the most you can. The prompt shows the total and what limits it, such as your money.
-- Buy lists what your level has unlocked, and ends with the level that opens the next thing.
-- Sell is your Storage list with only the things this shop takes, at the shop's price. Fish are listed by kind and stars, with a row for each fish you named, and you sell the ones on the row you tap. Searching there for something you have that another shop takes names that shop.
-- Buying is refused when it would take you over a placement limit. What stands on the farm, what is in Storage and what you bought and have not placed all count.
-- Seeds, buildings, fences, paths and decorations you bought take no room in [Storage](../storage-and-selling/#seeds-buildings-and-decorations).
-
-## The crate
-
-A bought building waits in a crate by the road on the farm.
-
-- Its materials leave Storage when you place it. Money is paid at the shop only.
-- With one building waiting and its materials in Storage, tapping the crate starts placing it.
-- Otherwise the crate opens a list of what is waiting and the materials each needs, with Place and Sell.
+- An unlock shows its price and what each one takes after that, and asks first.
+- Things above your level are shown too, and cannot be unlocked yet. Decorations out of season are not shown.
+- A shop buys only the things it takes, in any amount, at the shop's price. Fish are sold by kind and stars, and a fish you named is sold on its own.
 
 ## Selling
 
 | Where | Pays |
 | --- | --- |
 | At the shop that takes it | <Fact path="market.town.shopPaysPercent" />% of its price |
-| From [Storage](../storage-and-selling/#selling), the crate, a tool set to Sell or the Tractor | <Fact path="market.town.storagePaysPercent" />% of its price |
-| A placed decoration or fence, from its menu | <Fact path="market.town.storagePaysPercent" />% of its price |
-| A placed building, from its menu | <Fact path="terrain.refundPercent" />% of its price |
+| From [Storage](../storage-and-selling/#selling), a tool set to Sell or the Tractor | <Fact path="market.town.storagePaysPercent" />% of its price |
+| A building, Sprinkler, decoration or fence, placed or stored | About 10% of its unlock price, never more than its ingredients are worth (see [Destroying](../buildings/#destroying)) |
 
 - The total is always the price shown for one, times the amount.
 - A shop buys any amount of what it takes. The Night Cart buys nothing.
@@ -90,8 +102,8 @@ A bought building waits in a crate by the road on the farm.
 | Tinker | Every [tool](../tools/#tool-levels) but the Fishing Rod |
 | Fishing Shop | [Fishing Rod](../tools/#tool-levels) |
 
-- Each level of a [Sprinkler](../farming/fertilizer-and-sprinklers/#sprinklers), [Stock Trading PC](../decorations/#pcs-and-the-stock-market) and [trough](../animals/feeding/#trough-levels) is its own item, at its full price.
-- The shops sell buildings at Level 1. [Animal homes](../buildings/animal-homes/#upgrades), the [House](../buildings/house/#luxury-house) and [workshops](../buildings/workshops/#levels) are upgraded on the farm.
+- A placed [Sprinkler](../farming/fertilizer-and-sprinklers/#upgrading) or [Stock Trading PC](../decorations/#pcs-and-the-stock-market) is upgraded from its own menu, on the farm or in a room, for money and ingredients.
+- A new building or trough starts at Level 1. [Troughs](../animals/feeding/#trough-levels), [animal homes](../buildings/animal-homes/#upgrades), the [House](../buildings/house/#luxury-house) and [workshops](../buildings/workshops/#levels) are upgraded on the farm.
 
 ## Evening
 
@@ -117,17 +129,14 @@ The seven shopkeepers spend the evening in town after the shops close. The Night
 ## By the sea
 
 - Up to 3 seagulls visit the beach and the dock by day. None are about at night. Tap one to open its card and pet it.
-- The sea has wild fish of its own, with or without a pond on your farm. They come, go and are [caught](../gathering/fishing/#fishing-in-town) the same way as in a pond.
+- The sea has wild [ocean fish](../gathering/fish/#where-fish-live) of its own, with or without a pond on your farm: at most 3 at a time, all along the coast. Uncommon ones swim near the shore, Rare and Epic ones in deeper water, and Legendary ones only in the darkest water, far to the southeast (see [Fishing in town](../gathering/fishing/#fishing-in-town)).
+- No Common fish lives in the sea.
 
 ## Chest
 
 - A chest with <Fact path="market.gems.townChest" /> [Gems](../buildings/skins/#gems) stands somewhere along the beach. Tap it to open it.
 - It holds nothing else.
 - A new one appears every farm day at midnight, in another spot.
-
-:::note[Android]
-The town is on iPhone and iPad only for now (see [Platforms](../platforms/)).
-:::
 
 ## Related pages
 

@@ -1,13 +1,13 @@
 ---
 title: Fish
-description: Every fish with its rarity and sale price range, what each of the five rarities means, and the Cave fish, one to each Cave biome.
+description: Every fish with its rarity, the water it lives in and its sale price range, what each of the five rarities means, and the Cave fish, one to each Cave biome.
 sidebar:
   order: 2
 ---
 import DataTable from '../../../components/DataTable.astro';
 import Fact from '../../../components/Fact.astro';
 
-Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of fish has one of five rarities, which sets when it can appear, how often, how hard it is to catch and what it sells for.
+Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of fish has one of five rarities, which sets how often it appears and how hard it is to catch. Every kind has its own price, and rarer kinds sell for more.
 
 ## Rarities
 
@@ -15,16 +15,22 @@ Fish are caught with the Fishing Rod (see [Fishing](../fishing/)). Every kind of
 
 <DataTable name="fish-rarity-details" />
 
-- The odds of each rarity at each level are on [Fishing](../fishing/#which-fish-appear). Within a rarity, every kind is equally likely, so a rarity with fewer kinds gives each of them more often.
-- Common fish are the small pond fish, Uncommon the bigger freshwater fish, Rare the small, exotic and sea fish, Epic the larger sea fish and Legendary the giants.
-- Butterflies and fireflies use the same rarity colors (see [Butterflies and Fireflies](../butterflies-and-fireflies/)).
+- The odds of each rarity at each level are on [Fishing](../fishing/#which-fish-appear). Within a rarity, every kind that lives in the same water is equally likely.
+- No Common fish lives in the ocean.
+
+## Where fish live
+
+- **Farm:** ponds and every other water on the farm.
+- **Ocean:** the sea in [town](../../town/) (see [Fishing in town](../fishing/#fishing-in-town)).
+- **Farm and ocean:** both.
+
+A fish you caught can be let go in any water on the farm.
 
 ## All fish
 
 <DataTable name="fish" />
 
-- "Sells for" is what a 1-star and a 5-star fish of that kind fetch: <Fact path="fish.stars.lowestPricePercent" />% and <Fact path="fish.stars.topPricePercent" />% of its rarity's price (see [Fishing](../fishing/#stars)).
-- A 2-star fish sells for its rarity's price.
+- "Sells for" is what a 1-star and a 5-star fish of that kind fetch: <Fact path="fish.stars.lowestPricePercent" />% and <Fact path="fish.stars.topPricePercent" />% of the kind's 2-star price (see [Fishing](../fishing/#stars)).
 - The price is the same when the fish is sold later from [Storage](../../storage-and-selling/#fish).
 - Every fish can also be fed to an animal (see [Feeding](../../animals/feeding/)).
 
@@ -34,8 +40,7 @@ The Cave has <Fact path="fish.cave.count" /> fish of its own, one for each of it
 
 <DataTable name="caveFish" />
 
-- A biome's streams hold only its own Cave fish, never a pond fish.
-- A Cave fish sells for <Fact path="fish.cave.priceMultiple" /> times the price of a pond fish of the same rarity, with the same star factors.
-- The Fish table and the rarity counts above list pond fish only. Cave fish never appear in ponds on their own.
-- Cave fish are iPhone and iPad only for now (see [Platforms](../../platforms/)).
+- A biome's streams hold only its own Cave fish, never a farm or ocean fish.
+- Cave fish sell for more than farm and ocean fish of the same rarity, and each kind has its own price: within a rarity, the deeper its biome, the more it is worth. The star factors are the same.
+- The Fish table and the rarity counts above list farm and ocean fish only. Cave fish never appear in ponds on their own.
 - Once caught, a Cave fish is like any other stored fish: it is numbered, can be named, sold or fed to an animal, and can be let go into a pond.

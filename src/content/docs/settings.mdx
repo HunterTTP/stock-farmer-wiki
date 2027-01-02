@@ -1,9 +1,10 @@
 ---
 title: Settings
-description: The few settings that touch how the game plays, and what they leave alone.
+description: The few settings that touch how the game plays, what they leave alone, and the quiet moments when the music rests.
 ---
+import Fact from '../../components/Fact.astro';
 
-No setting changes prices, timers, odds or any other rule. Most settings change only sound, looks or controls. Sound is its own button in the tool circle's menu, between Storage and Settings, with a pair of wooden music notes. It holds the song playing, Previous, Play or Pause, Next, the song list and the Master, Music, Effects and Ambience volumes. The menu's Exit button, with the farmhouse door, saves the farm and goes back to the Main Menu, like Main Menu in Settings. These are the ones that touch play:
+No setting changes prices, timers, odds or any other rule. Most settings change only sound, looks or controls. These are the ones that touch play:
 
 | Setting | What it does |
 | --- | --- |
@@ -14,5 +15,25 @@ No setting changes prices, timers, odds or any other rule. Most settings change 
 | Sound → Songs | Seasonal music matches morning (5 AM to 11 AM), midday (11 AM to 7 PM) and night (7 PM to 5 AM) on the farm clock with a rolling no-repeat cooldown. Time-of-day picking is on by default for every season; tapping shuffle by a season switches it to sequential list order. |
 | Sound → Cave music | In the Cave, each biome plays its five songs one after another on a loop. Now Playing shows the biome's own cover, Previous and Next move through its songs, and the song list shows them. |
 | Graphics → Hide Clouds Within | A slider (0× to 8×, starting at 2.0×) that hides clouds, their shadows and their falling rain or snow when zoomed in to or closer than the chosen zoom, fading them back in as you zoom out. All the way left (Never) always shows clouds; all the way right (Always) always hides them. Clouds change nothing in the game. |
+
+## Quiet moments
+
+At a few moments the music rests and nature is heard: rain, crickets, birds and waves, a little louder than usual.
+
+| Moment | When | Music rests for |
+| --- | --- | --- |
+| Midnight | 12 AM | 60 s |
+| Deep night | 1:30 AM | 2 min |
+| Rain | <Fact path="world.weather.rainStart" /> on [rain days](../world/weather/#rain) | 1 min 30 s |
+| Nightfall | 8:30 PM | 60 s |
+| Arriving in town | The first visit of each farm day | 60 s |
+| Fishing in the town's sea | Once each farm day | 2 min |
+
+- The song playing finishes first, and a new one starts after the rest.
+- In Winter only the two town moments happen.
+- Playing, skipping or picking a song brings the music back at once.
+- With the Ambience or Master volume at 0 the music plays on.
+
+## Saves
 
 Every farm has its own save. Farms save by themselves as you play.

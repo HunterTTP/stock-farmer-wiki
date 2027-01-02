@@ -17,6 +17,8 @@ import Fact from '../../components/Fact.astro';
 - **Coal** fuels every run: <Fact path="mining.coalPerRun" /> Coal from the workshop's Coal slot per item crafted.
 - **Each sells for** is the sale price of one item made.
 - **Unlock level** is the level of the workshop or of the crop that goes in, whichever is higher. Bars open with the Stone Oven at level <Fact path="mining.processingLevel" />, and Stone Oven food recipes open from level <Fact path="mining.stoneOvenFoodLevel" />.
+- **Unlocked at** is the shop in [town](../town/#recipes) that sells the recipe, once, for the **Unlock price**. A workshop comes with its first three goods.
+- Two ways to make the same good share one unlock.
 - Collect finished goods with the Bucket. Queue and Coal slot rules are on [Workshops](../buildings/workshops/).
 
 ## How artisan goods are priced
@@ -26,8 +28,8 @@ Flour, Bread, Planks, Cloth, Bricks and Cheese have set prices. Every other good
 > Artisan good price = sale price of one ingredient × number that go in × <Fact path="mining.artisanStandardMultiplier" />, rounded to whole cents
 
 - A bar uses <Fact path="mining.artisanOreMultiplier" /> in place of <Fact path="mining.artisanStandardMultiplier" />.
-- Fertilizer (from Compost) and an Empty Pot (from Mud) also have set prices.
-- A workshop recipe earns no XP. Its profit is the gap between the good's price and its ingredients'.
+- Fertilizer (from Compost) also has a set price.
+- The profit of a recipe is the gap between the good's price and its ingredients'.
 
 Worked examples:
 
@@ -69,11 +71,11 @@ Spins wool, rabbit fur and cotton into cloth and cloth into fine cloth.
 
 ## DIY Crafting Table
 
-Makes bricks from stones or Mud, an Empty Pot from Mud and pickles from radishes.
+Makes bricks from stones or Mud, and pickles from radishes.
 
 <DataTable name="recipes" where="building" is="DIY Crafting Table" />
 
-- Mud comes from pigs. An Empty Pot goes to Storage like a bought one, ready to set down.
+- Mud comes from pigs.
 
 ## Dairy
 

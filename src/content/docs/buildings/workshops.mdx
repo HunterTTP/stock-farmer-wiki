@@ -19,53 +19,50 @@ A workshop takes goods from Storage, works for a set time and gives back somethi
 | Stone Oven | <Fact path="buildings.stoneOven.unlockLevel" /> | Copper, Iron and Gold Bars (from level <Fact path="mining.processingLevel" />); Bread, preserves, Turnip Soup, Pumpkin Pie, Roasted Coffee (from level <Fact path="mining.stoneOvenFoodLevel" />) |
 | Woodwork Bench | <Fact path="buildings.woodworkBench.unlockLevel" /> | Planks, Furniture |
 | Tailor Table | <Fact path="buildings.tailorTable.unlockLevel" /> | Cloth, Wool Cloth, Fur Cloth, Fine Cloth |
-| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks (from Stone or Mud), Empty Pot (from Mud), Radish Pickles |
+| DIY Crafting Table | <Fact path="buildings.diyTable.unlockLevel" /> | Bricks (from Stone or Mud), Radish Pickles |
 | Dairy | <Fact path="buildings.dairy.unlockLevel" /> | Cheese, Goat Cheese |
 | Cheese Cellar | <Fact path="buildings.cheeseCellar.unlockLevel" /> | Aged Cheese |
 
-Costs and sizes are in the [Buildings](../) table.
+Unlock prices, ingredients and sizes are in the [Buildings](../) table.
 
 ## Coal fuel
 
-Every workshop has a Fuel card in its menu with a Coal slot that holds up to <Fact path="mining.coalSlotMax" /> Coal, one per tick on its gauge.
+Every workshop has a Fuel card in its menu with one Coal slot. It holds as much Coal as you put in, and the card shows how much is left in Storage.
 
-- **+** adds one Coal from Storage and **-** takes one out. When **+** is greyed, tapping it says why: the slot is full or there is no Coal in Storage.
-- Or select Coal in Storage and drag it across workshops and the Tractor. Each one it touches fills to the max, until the Coal in Storage runs out. Full ones and buildings without a Coal slot are passed over. Tapping one with Coal held fills it too, unless it is full or you are out of Coal; then the tap opens its menu.
-- A slot that already holds more than <Fact path="mining.coalSlotMax" /> Coal from an older save keeps it; adding is blocked until it burns below the limit.
+- **+** adds one Coal from Storage and **-** takes one out. Hold either one to keep going. **All** puts in all the Coal in Storage.
+- Or select Coal in Storage and drag it across workshops and the Tractor. Each one gets up to <Fact path="mining.coalPerTouch" /> Coal, once for each drag, until the Coal in Storage runs out. Buildings without a Coal slot are passed over. Each tap on one with Coal held adds up to <Fact path="mining.coalPerTouch" /> too; once you are out of Coal, the tap opens its menu.
 - Each recipe run makes one item and burns <Fact path="mining.coalPerRun" /> Coal as it begins.
 - A workshop finishes the item already in hand if its Coal slot empties, then stops until Coal is added.
 - While the game is closed, offline progress stops once the Coal in the slot is spent.
-- Moving a workshop keeps its Coal slot. Destroying it drops any Coal held in the slot.
+- Moving a workshop keeps the Coal in its slot. Selling it puts that Coal back in Storage, even when every slot is taken.
 
 ## Levels
 
-A workshop is built at Level 1 and can be upgraded to Level 2 and then Level 3. Its level sets how many batches its queue holds.
+A workshop is built at Level 1 with one queue slot. Each upgrade adds one more, up to six at Level 6.
 
 <DataTable name="workshop-levels" />
 
 - Each workshop has its own level. It is upgraded from its own menu on the farm, at any hour.
 - An upgrade takes money only, with no player level beyond the workshop's own.
-- Queue slots bought for a kind of workshop stay on every workshop of that kind, including ones built later. They count toward its level, so the next level costs less and buys only the slots above them.
-- Moving a workshop keeps its level.
-
-:::note[Android]
-Workshops have no levels on Android. Queue slots are bought one at a time, for every workshop of a kind.
-:::
+- Queue slots bought for a kind of workshop stay on every workshop of that kind, including ones built later. They count toward its level, so the next upgrade adds the slot above them.
+- Workshops built before levels went up to 6 keep every slot they had, and the next upgrade adds one.
+- Moving a workshop keeps its level. Selling it gives back 80% of what its upgrades cost.
 
 ## Queues
 
 - Every recipe makes one item and costs only its ingredients, time and Coal (no money).
+- The slot after the last one shows a lock. Tap it to see the upgrade that opens it.
 - Queuing the same recipe again stacks onto the last slot and finishes one item at a time; queuing a different recipe starts a new slot. A full queue still accepts more of its last item.
 - Queuing a recipe takes its ingredients from Storage at once (and Coal from the Coal slot as each run starts). Canceling a queued slot refunds all of its ingredients.
 - Work carries on while the game is closed, for the whole time away, until the queue empties or the Coal slot empties (see [Time away](../../world/day-and-night/#time-away)).
 - Finished goods wait in the output tray until collected and do not take up queue slots.
-- A workshop's first recipe is open as soon as the workshop is. Each other recipe opens at its own level.
+- A workshop comes with its first three goods, and each opens at its own level. Other recipes are unlocked once in [town](../../town/#recipes), and a workshop makes only the ones you have.
 
 ## Collecting
 
 - Only the Bucket collects a finished batch.
-- The goods go to Storage. With no room in Storage they stay in the workshop.
-- Collecting earns no XP. Crafting quests ask for the goods from Storage (see [Quests](../../quests/)).
+- The goods go to Storage. Any that do not fit stay in the workshop.
+- Crafting quests ask for the goods from Storage (see [Quests](../../quests/)).
 
 ## Moving and destroying
 
